@@ -20,7 +20,7 @@ export function createWorld(renderer: THREE.WebGLRenderer) {
     update(dt: number, time: number, reduced: boolean) { snow.update(dt, time, reduced); lights.update(time, reduced); },
     dispose() {
       const geometries = new Set<THREE.BufferGeometry>(); const mats = new Set<THREE.Material>(); const textures = new Set<THREE.Texture>();
-      scene.traverse(object => { if (object instanceof THREE.Mesh || object instanceof THREE.Points) { geometries.add(object.geometry); for (const mat of Array.isArray(object.material) ? object.material : [object.material]) { mats.add(mat); for (const value of Object.values(mat)) if (value instanceof THREE.Texture) textures.add(value); } } });
+      scene.traverse(object => { if (object instanceof THREE.Mesh || object instanceof THREE.Points || object instanceof THREE.Sprite) { geometries.add(object.geometry); for (const mat of Array.isArray(object.material) ? object.material : [object.material]) { mats.add(mat); for (const value of Object.values(mat)) if (value instanceof THREE.Texture) textures.add(value); } } });
       geometries.forEach(g => g.dispose()); textures.forEach(t => t.dispose()); mats.forEach(m => m.dispose()); environmentMap.dispose();
     },
   };

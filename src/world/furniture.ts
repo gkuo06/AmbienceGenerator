@@ -1,6 +1,7 @@
 import * as THREE from 'three';
 import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
 import { Builder } from './builder';
+import { chairFootprint, chairOffset, HEARTH_CHAIR } from './config';
 import { labelTexture, random, type Materials } from './materials';
 
 export class Furniture {
@@ -20,57 +21,102 @@ export class Furniture {
     this.rounded(m.walnut, x, y + .46, z, .49, .065, .49, ry);
     this.rounded(m.green, x, y + .505, z, .43, .045, .42, ry);
     for (const dx of [-.19, .19]) for (const dz of [-.18, .18]) b.rod(m.walnut, p(dx * 1.22, .025, dz * 1.22), p(dx, .46, dz), .026);
-    const curve = new THREE.CatmullRomCurve3([new THREE.Vector3(-.245, .61, .17), new THREE.Vector3(-.24, .93, .23), new THREE.Vector3(0, 1.01, .29), new THREE.Vector3(.24, .93, .23), new THREE.Vector3(.245, .61, .17)]);
-    const arch = b.geometry('chair-back', () => new THREE.TubeGeometry(curve, 20, .026, 6, false));
+    const arch = b.geometry('chair-back', () => {
+      // Sink the uprights into the seat frame and meet the crossbar at its ends.
+      const curve = new THREE.CatmullRomCurve3([
+        new THREE.Vector3(-.216, .46, .17), new THREE.Vector3(-.235, .79, .21),
+        new THREE.Vector3(-.225, .93, .23), new THREE.Vector3(0, 1.01, .29),
+        new THREE.Vector3(.225, .93, .23), new THREE.Vector3(.235, .79, .21),
+        new THREE.Vector3(.216, .46, .17),
+      ]);
+      return new THREE.TubeGeometry(curve, 24, .026, 6, false);
+    });
     b.add(arch, m.walnut, [x, y, z], [1, 1, 1], [0, ry, 0]);
-    box(m.walnut, 0, .79, .255, .36, .1, .045);
-    b.solid(x, y + .49, z + Math.cos(ry) * .03, .55, .98, .57, 'chair');
+    box(m.walnut, 0, .79, .21, .47, .1, .045);
+    const bounds = chairFootprint(x, z, ry);
+    b.solid(bounds.x, y + .49, bounds.z, bounds.width, .98, bounds.depth, 'chair');
   }
 
-  cup(x: number, y: number, z: number) {
+  cup(x: number, y: number, z: number, ry = 0) {
     const { b, m } = this;
     b.cylinder(m.cream, x, y + .012, z, .105, .024, .105, 20);
     b.cylinder(m.cream, x, y + .074, z, .052, .11, .065, 18);
     b.cylinder(m.coffee, x, y + .131, z, .055, .004, .055, 18);
     const handle = b.geometry('cup-handle', () => new THREE.TorusGeometry(.035, .009, 6, 12));
-    b.add(handle, m.cream, [x + .066, y + .075, z], [1, 1, 1]);
+    b.add(handle, m.cream, [x + .066 * Math.cos(ry), y + .075, z - .066 * Math.sin(ry)], [1, 1, 1], [0, ry, 0]);
   }
 
   book(x: number, y: number, z: number, ry = .15, open = false) {
     const { b, m } = this;
     if (open) {
       b.box(m.darkWood, x, y + .015, z, .47, .02, .29, ry);
-      b.box(m.paper, x - .113, y + .035, z, .215, .025, .27, ry);
-      b.box(m.paper, x + .113, y + .035, z, .215, .025, .27, ry);
-      for (let i = 0; i < 8; i++) b.box(m.oak, x, y + .049, z - .1 + i * .025, .39, .001, .0018, ry);
+      for (const dx of [-.113, .113]) b.box(m.paper, x + dx * Math.cos(ry), y + .035, z - dx * Math.sin(ry), .215, .025, .27, ry);
+      for (let i = 0; i < 8; i++) {
+        const dz = -.1 + i * .025;
+        b.box(m.oak, x + dz * Math.sin(ry), y + .049, z + dz * Math.cos(ry), .39, .001, .0018, ry);
+      }
     } else {
       b.box(m.green, x, y + .026, z, .24, .052, .34, ry);
       b.box(m.paper, x + .006, y + .028, z + .008, .228, .032, .32, ry);
     }
   }
 
-  lamp(x: number, y: number, z: number) {
+  lamp(x: number, y: number, z: number, height = .45) {
     const { b, m } = this;
+    const top = y + height;
     b.cylinder(m.brass, x, y + .025, z, .14, .05, .13, 20);
-    b.rod(m.brass, [x, y + .04, z], [x, y + .39, z], .018);
-    b.rod(m.brass, [x, y + .39, z], [x, y + .45, z - .08], .018);
+    b.cylinder(m.brass, x, y + .065, z, .067, .04, .042, 20);
+    b.rod(m.brass, [x, y + .04, z], [x, top - .06, z], .018);
+    b.rod(m.brass, [x, top - .06, z], [x, top, z - .08], .018);
     const shade = b.geometry('banker-shade', () => {
-      const geo = new THREE.CylinderGeometry(.115, .115, .34, 16, 1, true, 0, Math.PI);
-      geo.rotateZ(Math.PI / 2); geo.rotateX(Math.PI); return geo;
+      const geo = new THREE.CylinderGeometry(.115, .115, .39, 16, 1, false, 0, Math.PI);
+      return geo.rotateZ(Math.PI / 2);
     });
-    b.add(shade, m.lampGreen, [x, y + .45, z - .06], [1, 1, 1]);
-    b.box(m.glow, x, y + .43, z - .065, .28, .018, .1);
+    b.add(shade, m.lampGreen, [x, top, z - .06], [1, 1, 1]);
+    b.box(m.glow, x, top - .013, z - .065, .33, .016, .16);
+    for (const dx of [-.196, .196]) b.sphere(m.brass, x + dx, top + .04, z - .06, .019);
   }
 
-  table(x: number, z: number, options: { floor?: number; width?: number; depth?: number; reading?: boolean; chairs?: boolean } = {}) {
+  galleryTable({ x, floor: y, z, radius }: { x: number; floor: number; z: number; radius: number }) {
+    const { b, m } = this;
+    // Thin brass inlay and a turned pedestal leave both readers legroom.
+    b.cylinder(m.walnut, x, y + .771, z, radius, .058, radius, 56);
+    b.cylinder(m.brass, x, y + .737, z, radius, .01, radius, 56);
+    b.cylinder(m.darkWood, x, y + .707, z, radius - .065, .05, radius, 56);
+    b.cylinder(m.black, x, y + .64, z, .095, .084, .285, 24);
+    b.cylinder(m.black, x, y + .36, z, .068, .5, .06, 24);
+    for (const h of [.15, .575]) b.cylinder(m.brass, x, y + h, z, .079, .028, .079, 24);
+    b.cylinder(m.black, x, y + .085, z, .32, .105, .076, 32);
+    b.cylinder(m.black, x, y + .023, z, .335, .046, .335, 32);
+    b.solidCylinder(x, y + .4, z, radius, .8, 'table');
+    for (const side of [-1, 1]) {
+      this.chair(x + side * chairOffset(radius * 2), y, z, side * Math.PI / 2);
+    }
+    this.cup(x + .34, y + .8, z + .175, -.35);
+    this.cup(x - .44, y + .8, z + .032, Math.PI);
+    this.lamp(x - .205, y + .8, z - .15, .61);
+    this.book(x - .045, y + .8, z + .27, Math.PI / 2, true);
+  }
+
+  table(x: number, z: number, options: { floor?: number; width?: number; depth?: number; reading?: boolean; chairs?: 2 | 4 } = {}) {
     const { b, m } = this; const y = options.floor ?? 0; const w = options.width ?? 1.35; const d = options.depth ?? .85;
     this.rounded(m.walnut, x, y + .755, z, w, .09, d);
     b.box(m.darkWood, x, y + .64, z, w - .14, .15, d - .14);
     for (const dx of [-w / 2 + .1, w / 2 - .1]) for (const dz of [-d / 2 + .1, d / 2 - .1]) b.box(m.walnut, x + dx, y + .36, z + dz, .065, .72, .065);
     b.solid(x, y + .4, z, w, .8, d, 'table');
-    if (options.chairs !== false) { this.chair(x, y, z - d / 2 - .39, Math.PI); this.chair(x, y, z + d / 2 + .39); }
-    this.cup(x + w * .25, y + .8, z + .06);
-    this.book(x - w * .18, y + .8, z + .04, -.13, options.reading ?? false);
+    const places = options.chairs === 4 ? [-w / 4, w / 4] : [0];
+    for (const dx of places) {
+      this.chair(x + dx, y, z - chairOffset(d), Math.PI);
+      this.chair(x + dx, y, z + chairOffset(d));
+    }
+    if (options.chairs === 4) {
+      this.cup(x - w / 4, y + .8, z - .19);
+      this.cup(x + w / 4, y + .8, z + .19);
+      this.book(x - w / 4, y + .8, z + .18, -.13);
+    } else {
+      this.cup(x + w * .25, y + .8, z + .06);
+      this.book(x - w * .18, y + .8, z + .04, -.13, options.reading ?? false);
+    }
     if (options.reading) this.lamp(x - w * .31, y + .8, z - .16);
     else {
       b.cylinder(m.brass, x, y + .845, z - .15, .042, .09, .036);
@@ -114,7 +160,7 @@ export class Furniture {
     for (const dx of [-.32, .32]) for (const dz of [-.32, .32]) { const v = p(dx, .12, dz); b.box(m.walnut, v[0], v[1], v[2], .075, .24, .075, ry); }
     for (const dx of [-.22, .0, .22]) { const v = p(dx, .93, .2); b.sphere(m.brass, v[0], v[1], v[2], .012); }
     // Conservative world-space bounds include the rotated, projecting armrests.
-    b.solid(x, .62, z, 1.36, 1.24, 1.34, 'armchair');
+    b.solid(x, .62, z, HEARTH_CHAIR.width, 1.24, HEARTH_CHAIR.depth, 'armchair');
   }
 
   sign(text: string, subtitle: string, x: number, y: number, z: number, w: number, h: number, ry = 0) {
@@ -136,7 +182,34 @@ export class Furniture {
     b.solid(-5.05, .61, .34, .99, 1.22, 4.78, 'espresso bar');
     b.box(m.charcoal, -6.59, .5, .35, .66, 1, 4.6);
     b.box(m.stone, -6.59, 1.025, .35, .72, .06, 4.7);
-    b.solid(-6.59, .55, .35, .74, 1.1, 4.7, 'back bar');
+    b.solid(-6.59, 1.46, .35, .74, 2.92, 4.7, 'back bar');
+    // A panelled cabinet fills the wall beneath the two clerestory windows.
+    b.box(m.darkWood, -6.938, 1.99, .35, .115, 1.9, 4.7);
+    b.box(m.walnut, -6.63, 2.865, .35, .73, .13, 4.84);
+    b.box(m.brass, -6.26, 2.845, .35, .018, .025, 4.77);
+    for (const z of [-1.965, -.8, .35, 1.5, 2.665]) {
+      b.box(m.walnut, -6.635, 2.28, z, .53, 1.08, .064);
+      b.box(m.oak, -6.35, 2.28, z, .045, 1.08, .082);
+    }
+    for (const y of [1.76, 2.28, 2.79]) {
+      b.box(m.walnut, -6.63, y, .35, .57, .065, 4.7);
+      b.box(m.glow, -6.4, y - .038, .35, .045, .012, 4.58);
+    }
+    for (const [i, z] of [-1.38, -.225, .925, 2.08].entries()) {
+      for (const [row, y] of [1.7925, 2.3125].entries()) {
+        for (let j = -1; j <= 1; j++) {
+          const itemZ = z + j * .29;
+          if ((i + row) % 3 === 1) {
+            this.cup(-6.53, y, itemZ, Math.PI / 2);
+          } else {
+            const h = .205 + .035 * (j + 1);
+            b.cylinder(row === 1 ? m.green : m.cream, -6.55, y + h / 2, itemZ, .094, h);
+            b.cylinder(m.brass, -6.55, y + h + .016, itemZ, .099, .032);
+            b.box(m.paper, -6.455, y + h * .56, itemZ, .008, .065, .08);
+          }
+        }
+      }
+    }
     for (const z of [-1.25, -.18, .89, 1.96]) {
       b.cylinder(m.walnut, -4.08, .77, z, .24, .09);
       b.cylinder(m.black, -4.08, .4, z, .035, .7);
@@ -150,14 +223,8 @@ export class Furniture {
     b.box(m.brass, -6.21, 1.46, -.6, .03, .12, .94);
     b.box(m.black, -6.16, 1.09, -.6, .21, .05, 1.06);
     for (const z of [-.88, -.34]) { b.cylinder(m.brass, -6.18, 1.29, z, .045, .1); this.cup(-6.13, 1.11, z); }
-    for (let j = 0; j < 6; j++) this.cup(-6.45, 1.57, -.96 + j * .145);
-    for (const y of [1.9, 2.5]) {
-      b.box(m.walnut, -6.65, y, .65, .53, .055, 2.85);
-      for (let j = 0; j < 9; j++) {
-        const z = -.54 + j * .31; b.cylinder(j % 3 ? m.cream : m.green, -6.6, y + .15, z, .075, .25, .065);
-      }
-    }
-    this.sign('CAFÉ & LIBRAIRIE', 'ESPRESSO  ·  CHOCOLAT  ·  THÉ', -6.96, 2.1, -1.32, 1.05, .64, Math.PI / 2);
+    for (let j = 0; j < 4; j++) this.cup(-6.45, 1.57, -.96 + j * .235);
+    this.sign('CAFÉ & LIBRAIRIE', 'ESPRESSO  ·  CHOCOLAT  ·  THÉ', -6.87, 1.4, 1.04, 1.56, .56, Math.PI / 2);
     this.cup(-5.02, 1.15, 1.7); this.book(-5, 1.15, -.4);
   }
 

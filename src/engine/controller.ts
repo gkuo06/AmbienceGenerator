@@ -10,6 +10,7 @@ export class FirstPersonController {
   dragged = false;
   readonly keys = new Set<string>();
   private drag = false;
+  private captured = false;
   private abort = new AbortController();
   private stepTime = 0;
   constructor(public walker: Walker, private camera: THREE.PerspectiveCamera, private canvas: HTMLCanvasElement, private pause: () => void, private fallback: () => void) {
@@ -17,7 +18,6 @@ export class FirstPersonController {
     document.addEventListener('keydown', event => {
       if (!this.active || event.target instanceof HTMLInputElement || event.target instanceof HTMLSelectElement) return;
       if (['KeyW', 'KeyA', 'KeyS', 'KeyD', 'ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight', 'ShiftLeft', 'ShiftRight'].includes(event.code)) { event.preventDefault(); this.keys.add(event.code); }
-      if (event.code === 'Escape') this.pause();
     }, options);
     document.addEventListener('keyup', event => this.keys.delete(event.code), options);
     document.addEventListener('mousemove', event => {
@@ -29,8 +29,11 @@ export class FirstPersonController {
     canvas.addEventListener('mousedown', () => { this.drag = true; this.dragged = false; }, options);
     document.addEventListener('mouseup', () => { this.drag = false; }, options);
     document.addEventListener('pointerlockchange', () => {
-      this.keys.clear(); this.walker.stop();
-      if (document.pointerLockElement !== canvas && this.active) this.pause();
+      // A delayed unlock from sitting must not pause a new walking session.
+      if (document.pointerLockElement === canvas) {
+        if (this.active) this.captured = true;
+        else document.exitPointerLock();
+      } else if (this.captured) this.pause();
     }, options);
     window.addEventListener('blur', () => { this.release(); this.pause(); }, options);
     document.addEventListener('visibilitychange', () => { if (document.hidden) { this.release(); this.pause(); } }, options);
@@ -43,7 +46,7 @@ export class FirstPersonController {
     } catch { if (this.active) this.fallback(); }
   }
   release() {
-    this.active = false; this.keys.clear(); this.walker.stop(); this.drag = false;
+    this.active = false; this.captured = false; this.keys.clear(); this.walker.stop(); this.drag = false;
     if (document.pointerLockElement === this.canvas) document.exitPointerLock();
   }
   update(dt: number) {

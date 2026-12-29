@@ -1,5 +1,6 @@
 import * as THREE from 'three';
 import { Builder } from './builder';
+import { GALLERY_TABLES, HALL_TABLES, HEARTH_CHAIR, ROOM, WINDOW_TABLE } from './config';
 import type { Materials } from './materials';
 
 export function lighting(b: Builder, m: Materials) {
@@ -15,7 +16,7 @@ export function lighting(b: Builder, m: Materials) {
 
   const pendantShape = [new THREE.Vector2(0, 0), new THREE.Vector2(.21, .015), new THREE.Vector2(.31, .15), new THREE.Vector2(.32, .3), new THREE.Vector2(.23, .45), new THREE.Vector2(.09, .52)];
   const shade = b.geometry('pendant', () => new THREE.LatheGeometry(pendantShape, 24));
-  for (const x of [-2.45, 2.65]) for (const z of [-.2, 3.05]) {
+  for (const { x, z } of HALL_TABLES) {
     const y = 4.65;
     b.rod(m.black, [x, 6.94, z], [x, y + .52, z], .013);
     b.cylinder(m.brass, x, 6.91, z, .12, .08); b.cylinder(m.brass, x, y + .53, z, .085, .07);
@@ -23,11 +24,12 @@ export function lighting(b: Builder, m: Materials) {
     b.sphere(m.glow, x, y + .25, z, .095, .14, .095);
     const lamp = new THREE.PointLight('#ffc27a', 33, 9, 2); lamp.position.set(x, y + .1, z); scene.add(lamp);
   }
+  const shelfZ = ROOM.galleryBackZ + .62;
   for (const x of [-4.8, 0, 4.8]) {
-    b.rod(m.brass, [x, 6.6, -5.37], [x, 6.55, -5.05], .018);
-    b.box(m.brass, x, 6.56, -5.03, .56, .08, .12); b.box(m.glow, x, 6.51, -5.04, .48, .02, .08);
+    b.rod(m.brass, [x, 6.6, shelfZ - .32], [x, 6.55, shelfZ], .018);
+    b.box(m.brass, x, 6.56, shelfZ, .56, .08, .12); b.box(m.glow, x, 6.51, shelfZ + .01, .48, .02, .08);
   }
-  const gallery = new THREE.PointLight('#ffd29b', 44, 10, 2); gallery.position.set(-1, 5.6, -3.7); scene.add(gallery);
+  const gallery = new THREE.PointLight('#ffd29b', 44, 10, 2); gallery.position.set(-1, 5.6, ROOM.galleryEdgeZ - 1.7); scene.add(gallery);
   const bar = new THREE.PointLight('#ffbd71', 18, 6, 2); bar.position.set(-5.6, 2.6, .4); scene.add(bar);
   const fireLight = new THREE.PointLight('#ff9e46', 16, 7, 2); fireLight.position.set(0, .9, -4.9); scene.add(fireLight);
   // Warm light below the gallery balances the naturally shadowed alcove.
@@ -70,7 +72,11 @@ function addContactShadows(scene: THREE.Scene) {
   gradient.addColorStop(0, 'rgba(12,8,4,.48)'); gradient.addColorStop(.45, 'rgba(12,8,4,.27)'); gradient.addColorStop(1, 'rgba(12,8,4,0)'); ctx.fillStyle = gradient; ctx.fillRect(0, 0, 64, 64);
   const mat = new THREE.MeshBasicMaterial({ map: new THREE.CanvasTexture(canvas), transparent: true, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -1 });
   const geometry = new THREE.PlaneGeometry(1, 1);
-  const shadows = [[-2.155, 0, -.133, 2.2, 1.7], [-2.155, 0, 2.489, 2.2, 1.7], [2.555, 0, -.133, 2.2, 1.7], [2.555, 0, 2.489, 2.2, 1.7], [-4.733, 0, 4.844, 2, 1.7], [4.111, 0, 4.8, 2, 1.7], [-1.73, .03, -3.45, 1.7, 1.7], [1.73, .03, -3.45, 1.7, 1.7], ...[-4.89, -1.33, 2.22].map(x => [x, 3.3, -2.7, 2.5, 1.6])];
+  const shadows = [
+    ...[...HALL_TABLES, WINDOW_TABLE].map(({ x, z, width }) => [x, 0, z, width + .85, 1.7]),
+    ...[HEARTH_CHAIR.x, -HEARTH_CHAIR.x].map(x => [x, .03, HEARTH_CHAIR.z, 1.7, 1.7]),
+    ...GALLERY_TABLES.map(({ x, floor, z, radius }) => [x, floor, z, radius * 3.2, radius * 3.2]),
+  ];
   for (const [x, y, z, w, d] of shadows) {
     const mesh = new THREE.Mesh(geometry, mat); mesh.rotation.x = -Math.PI / 2; mesh.position.set(x, y + .006, z); mesh.scale.set(w, d, 1); scene.add(mesh);
   }

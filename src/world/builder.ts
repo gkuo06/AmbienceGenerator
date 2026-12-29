@@ -35,14 +35,17 @@ export class Builder {
   sphere(m: THREE.Material, x: number, y: number, z: number, sx: number, sy = sx, sz = sx) {
     this.add(this.geometry('sphere', () => new THREE.SphereGeometry(1, 12, 8)), m, [x, y, z], [sx, sy, sz]);
   }
-  rod(m: THREE.Material, a: number[], b: number[], radius: number) {
+  rod(m: THREE.Material, a: number[], b: number[], radius: number, geometry?: THREE.BufferGeometry) {
     const start = new THREE.Vector3(...a as [number, number, number]), end = new THREE.Vector3(...b as [number, number, number]);
     const difference = end.clone().sub(start); const center = start.clone().add(end).multiplyScalar(.5);
     const quat = new THREE.Quaternion().setFromUnitVectors(new THREE.Vector3(0, 1, 0), difference.clone().normalize());
     const euler = new THREE.Euler().setFromQuaternion(quat);
-    this.add(this.geometry('rod', () => new THREE.CylinderGeometry(1, 1, 1, 8)), m, center.toArray(), [radius, difference.length(), radius], [euler.x, euler.y, euler.z]);
+    this.add(geometry ?? this.geometry('rod', () => new THREE.CylinderGeometry(1, 1, 1, 8)), m, center.toArray(), [radius, difference.length(), radius], [euler.x, euler.y, euler.z]);
   }
   solid(x: number, y: number, z: number, w: number, h: number, d: number, label: string) { this.colliders.push(boxCollider(x, y, z, w, h, d, label)); }
+  solidCylinder(x: number, y: number, z: number, radius: number, h: number, label: string) {
+    this.colliders.push({ ...boxCollider(x, y, z, radius * 2, h, radius * 2, label), radius });
+  }
   flush() {
     for (const { geometry, material, matrices, colors } of this.batches.values()) {
       const mesh = new THREE.InstancedMesh(geometry, material, matrices.length);

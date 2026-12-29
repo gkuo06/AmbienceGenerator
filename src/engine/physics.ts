@@ -1,6 +1,6 @@
 import { ROOM, SPAWN, type Vec3 } from '../world/config';
 
-export interface Collider { minX: number; maxX: number; minY: number; maxY: number; minZ: number; maxZ: number; label: string }
+export interface Collider { minX: number; maxX: number; minY: number; maxY: number; minZ: number; maxZ: number; label: string; radius?: number }
 export function boxCollider(x: number, y: number, z: number, w: number, h: number, d: number, label: string): Collider {
   return { minX: x - w / 2, maxX: x + w / 2, minY: y - h / 2, maxY: y + h / 2, minZ: z - d / 2, maxZ: z + d / 2, label };
 }
@@ -33,6 +33,11 @@ export class Walker {
   overlaps(x: number, y: number, z: number): Collider | undefined {
     return this.colliders.find(c => {
       if (y + this.height <= c.minY + 0.02 || y >= c.maxY - 0.02) return false;
+      if (c.radius !== undefined) {
+        const dx = x - (c.minX + c.maxX) / 2;
+        const dz = z - (c.minZ + c.maxZ) / 2;
+        return dx * dx + dz * dz < (c.radius + this.radius) ** 2 - 1e-7;
+      }
       const dx = x - Math.max(c.minX, Math.min(c.maxX, x));
       const dz = z - Math.max(c.minZ, Math.min(c.maxZ, z));
       return dx * dx + dz * dz < this.radius * this.radius - 1e-7;

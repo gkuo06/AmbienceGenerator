@@ -1,7 +1,7 @@
 import * as THREE from 'three';
 import './style.css';
 import { createWorld } from './world/createWorld';
-import { SEATS, type Seat, type Vec3 } from './world/config';
+import { nearestSeat, SEATS, type Seat, type Vec3 } from './world/config';
 import { Walker } from './engine/physics';
 import { FirstPersonController } from './engine/controller';
 
@@ -26,9 +26,26 @@ function start() {
   let settingsOverride = false;
   let noticeTimeout: ReturnType<typeof setTimeout>;
   const notice = (text: string) => { clearTimeout(noticeTimeout); element('notice').textContent = text; element('notice').hidden = false; noticeTimeout = setTimeout(() => { element('notice').hidden = true; }, 6500); };
-  const controller = new FirstPersonController(walker, camera, canvas, () => {
+  function pause() {
     if (mode === 'walking') { mode = 'paused'; controller.release(); updateUI(); }
-  }, () => notice('Mouse capture is unavailable. Drag to look, or use the arrow keys. WASD still moves.'));
+  }
+  const controller = new FirstPersonController(walker, camera, canvas, pause,
+    () => notice('Mouse capture is unavailable. Drag to look, or use the arrow keys. WASD still moves.'));
+
+  element('seat-count').textContent = `${SEATS.length} QUIET SPOTS`;
+  for (const seat of SEATS) {
+    const item = document.createElement('li');
+    const marker = document.createElement('span');
+    const details = document.createElement('div');
+    const name = document.createElement('h3');
+    const directions = document.createElement('p');
+    marker.textContent = seat.id;
+    name.textContent = seat.name;
+    directions.textContent = seat.directions;
+    details.append(name, directions);
+    item.append(marker, details);
+    element('seat-guide').append(item);
+  }
 
   function updateUI() {
     document.body.dataset.mode = mode;
@@ -41,25 +58,25 @@ function start() {
     if (currentSeat) element('seat-name').textContent = currentSeat.name;
   }
   function updateNearby() {
-    nearby = mode === 'walking' ? SEATS.find(seat => Math.abs(seat.approach[1] - walker.position[1]) < .35 && Math.hypot(seat.approach[0] - walker.position[0], seat.approach[2] - walker.position[2]) < seat.range) ?? null : null;
+    nearby = mode === 'walking' ? nearestSeat(walker.position) : null;
     element('sit-prompt').hidden = !nearby;
     if (nearby) element('prompt-title').textContent = nearby.prompt;
     element('floor-label').textContent = walker.position[1] > 3.1 ? 'READING GALLERY' : walker.position[1] > .3 ? 'THE STAIRCASE' : 'GROUND FLOOR';
   }
-  async function explore() { if (mode === 'seated' || mode === 'transition') return; mode = 'walking'; updateUI(); await controller.explore(); }
+  function explore() {
+    mode = 'walking'; updateUI(); void controller.explore();
+  }
   async function transition(change: () => void) {
     const fade = element('fade'); mode = 'transition'; controller.release(); nearby = null; updateUI();
     if (!reducedMotion) { fade.classList.add('visible'); await new Promise(resolve => setTimeout(resolve, 220)); }
-    change(); updateUI();
-    // Focus after revealing the controls; focusing a hidden button is ignored by browsers.
-    if (currentSeat) element('stand').focus({ preventScroll: true });
-    else element('resume-button').focus({ preventScroll: true });
+    change();
     if (!reducedMotion) { await new Promise(resolve => requestAnimationFrame(resolve)); fade.classList.remove('visible'); }
   }
   async function sit(seat: Seat) {
     if (mode !== 'walking') return;
     await transition(() => {
       currentSeat = seat; mode = 'seated'; camera.position.fromArray(seat.camera); camera.lookAt(new THREE.Vector3(...seat.target));
+      updateUI(); element('stand').focus({ preventScroll: true });
     });
   }
   async function stand() {
@@ -67,7 +84,11 @@ function start() {
     const seat = currentSeat;
     await transition(() => {
       walker.reset(seat.approach); controller.yaw = Math.atan2(seat.approach[0] - seat.camera[0], seat.approach[2] - seat.camera[2]); controller.pitch = -.02;
-      controller.update(0); currentSeat = null; mode = 'paused';
+      controller.update(0); currentSeat = null;
+      if (document.hidden || !document.hasFocus()) {
+        // Don't recapture input if the user switched windows during the fade.
+        mode = 'paused'; updateUI();
+      } else explore();
     });
   }
   element('explore').addEventListener('click', explore);
@@ -81,7 +102,10 @@ function start() {
   document.addEventListener('keydown', event => {
     if (event.repeat || document.querySelector('dialog[open]')) return;
     if (event.code === 'KeyE' && nearby && mode === 'walking') { event.preventDefault(); void sit(nearby); }
-    if (event.code === 'Escape' && mode === 'seated') { event.preventDefault(); void stand(); }
+    if (event.code === 'Escape') {
+      if (mode === 'seated') { event.preventDefault(); void stand(); }
+      else if (mode === 'walking') pause();
+    }
   });
   for (const name of ['guide', 'settings']) {
     const dialog = element<HTMLDialogElement>(`${name}-dialog`);

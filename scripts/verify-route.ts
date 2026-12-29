@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import { Walker, type Collider } from '../src/engine/physics';
 import type { Vec3 } from '../src/world/config';
+import { toWindow, toGreenLamp, toGallery, toHearth } from '../tests/routes';
 
 const colliders = JSON.parse(fs.readFileSync('artifacts/colliders.json', 'utf8')) as Collider[];
 const walker = new Walker(colliders);
@@ -16,4 +17,4 @@ function route(points: Vec3[]) {
     if (steps === 2400) throw new Error('Route blocked');
   }
 }
-route([[0,0,4.02],[-3.57,0,4.02],[0,0,4.02],[3.4,0,4.02],[3.4,0,3.35],[4.9,0,3.35],[4.9,0,4.1],[6.05,0,4.1],[6.05,3.3,-2.65],[6.05,3.3,-4.2],[-3.85,3.3,-4.2],[-3.85,3.3,-4.08],[-3.85,3.3,-4.2],[6.05,3.3,-4.2],[6.05,3.3,-2.7],[6.05,0,4.1],[4.9,0,4.1],[4.9,0,3.35],[3.4,0,3.35],[3.4,0,4.02],[0,0,4.02],[0,0,-2.35],[-2.68,0,-2.35],[-2.68,0,-2.68]]);
+route([...toWindow, ...toGreenLamp, ...toGallery, ...toHearth]);

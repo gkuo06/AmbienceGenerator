@@ -1,155 +1,102 @@
-# L’hiver — development progress
+# L’hiver — World 01 development handoff
 
-Last updated: 28 December 2026, America/Los_Angeles. This is the continuation record for the next Codex session. Read [AGENTS.md](WinterCafe/WinterCafe/AGENTS.md) in full, then [DESIGN.md](DESIGN.md), then this file. AGENTS.md is unchanged and must not be edited.
+Updated 28 December 2026, Pacific time. Read [AGENTS.md](AGENTS.md) in full, then [DESIGN.md](DESIGN.md) and this file. Preserve the original brief and [floor plan](Cafe-Plan.svg). Use [src/world/config.ts](../src/world/config.ts) for the latest layout, seating and cameras. When changing the design, record the decision in DESIGN.md before updating this handoff.
 
-## Current state
+## Start here
 
-**World 01’s first playable implementation is complete and locally verified.** The two-story café is traversable, all three seats work, and the production build passes the recorded tests. No new implementation milestone has been requested or started. The current update creates the design and progress documents; it does not change application code or rerun the application test suite.
+**The café is playable locally with five seats, B through F.** A is the standing entrance. The [production preview](http://127.0.0.1:4173/) was running at handoff. The latest visual change tilted the hearth camera up 2.9°. The outstanding test failure is in the field guide check for E. All five seats were reachable in Chromium.
 
-The production preview at **http://localhost:4173/** returned **HTTP 200** and the bookshop page during this documentation update. Recheck it in a new session rather than assuming the process survives. The development server uses **http://localhost:5173/**. Both bind to `127.0.0.1`; nothing has been deployed.
+Work from the repository root, `C:\Users\garok\OneDrive\Desktop\AmbienceGenerator`. At handoff, `main` and `origin/main` pointed to `c337176`. **The current scene, controls, tests and documentation include uncommitted changes.** Run `git status --short --branch` and inspect the diff before editing. A fresh checkout of that commit alone will miss this work.
 
-At the start of this documentation update, Git was on `main`, with a clean working tree at `a0cb33d` (`initial commit`). The application, references and existing verification records were already present. DESIGN.md and PROGRESS.md are the only intended changes in this update; no commit is being made. Check live Git status before subsequent work.
+- [tests/routes.ts](../tests/routes.ts) is untracked and required by both the browser suite and the standalone route. Preserve it with the implementation.
+- The newer screenshots and [technical audit](../Winter-Cafe-Technical-Audit.pdf) are also untracked. The manifest and lockfile already contain a change to the `@types/node` range. Preserve existing work.
+- This milestone is a local, desktop-first Three.js experience. There is no deployment, backend, authentication, audio or video playback. Media fields are placeholders. Genre and shuffle remain undecided.
 
-## Completed features
+## Unresolved test and next steps
 
-| Area | Implemented |
+1. **Fix the field guide assertion in [tests/world.browser.ts](../tests/world.browser.ts), currently line 153.** The green-lamp test selects `#seat-guide li` with `.last()`. F now comes after E, so the test reads the candlelit corner’s directions. The heading list passed, and a separate check matched all five descriptions to their seat records. The intended check passed when scoped to E by heading.
+
+   ```ts
+   const lamp = page.locator('#seat-guide li').filter({
+     has: page.getByRole('heading', { name: 'By the green lamp', exact: true }),
+   })
+   await expect(lamp).toContainText('front window behind you')
+   ```
+
+2. Run the focused test with `npm.cmd run test:browser -- --grep "green lamp" --reporter=list`, then run the full suite. Expect 11 passes once the assertion is fixed. Keep the guide order and the separate F test. The standard full run refreshes screenshots and [browser-results.json](../artifacts/browser-results.json).
+3. Reconcile the five-seat list with [DESIGN.md](DESIGN.md) and [README.md](../README.md), which still list B through E. Refresh [VERIFICATION.md](../VERIFICATION.md) and this handoff from the new results. Keep the dated record of older measurements distinct from current evidence.
+
+## Latest checks
+
+The handoff checks ran against the local production preview on 28 December. An isolated build and browser run wrote outputs to a temporary directory to preserve the repository’s saved reports and images.
+
+| Check | Observed result |
 | --- | --- |
-| Project | Vite + strict TypeScript + Three.js; dependencies and lockfile; local development and production preview scripts |
-| Architecture | 14 × 12 × 7 m shell; full-width rear gallery at Y=3.3, Z=−6…−2; remaining hall double height; east stair with 18 visible treads; south arched glazing/entrance |
-| Floor-plan arrangement | West espresso bar, north fireplace, bookcases, six café tables, three gallery desks, four stools, two hearth armchairs; clear central aisle |
-| Procedural construction | Instanced primitive builder; reusable tables, curved chairs, armchairs, bookcases, books, lamps, cups, cabinetry and plants; generated wood/parquet/plaster/rug/sign textures |
-| Movement | Camera-relative WASD, mouse pointer lock, Shift brisk walk, arrow-key look, drag fallback, gravity, circle/height collision, stair ramp and floor selection |
-| Input safety | Escape pause/release, pointer-lock loss, blur and hidden-tab release; keys and velocity cleared; late lock-request handling |
-| Seating | B window, C gallery, D hearth; in-range E/click prompt; short fade; fixed seated 3D camera; hidden exploration HUD; cursor release; safe stand approaches |
-| Scene mood | Warm interior lights, amber pendants and green reading lamps, limestone hearth with procedural flames, cool snowy street with façades, trees and lamps |
-| UI/accessibility | Welcome screen, quiet HUD, field guide, settings, visible focus, reduced-motion preference, graphics quality and look sensitivity |
-| Runtime/performance | Instancing, shared geometry/textures, cached shadow map, frame caps, resolution limits, Battery saver, hidden-tab rendering pause and disposal routines |
-| Evidence | Physics/browser suites, four designated camera captures plus welcome, runtime/performance reports, README and dated VERIFICATION record |
+| Strict TypeScript and Vite build | Passed. The new JavaScript and CSS matched the files served from `dist/` byte for byte. The current [tsconfig](../tsconfig.json) covers `src` and `vite.config.ts` only. |
+| Physics | All 8 tests passed, including circular table rims, stair traversal, floor selection, gravity and rail blocking. |
+| Standalone walk | All 14 waypoints reached. All 79 entries in [colliders.json](../artifacts/colliders.json) matched the live scene. |
+| Playwright Chromium | **10 passed, 1 failed in 41.5 s.** The E guide selector above was the only failure. The separate F sit and Escape test passed. |
+| Walking and seating | A → B → E → east stairs → C → down the same stairs → D passed. The circuit ended walking at D’s return point with no collision or application errors. |
+| Controls and layout | Passed checks for prompt selection, stand and Escape, mouse capture refusal, blur, reduced motion, Battery saver, west wall and bar collisions, both aisles, stair clearance and the gallery rail. |
 
-## Important decisions and fixes to preserve
+**Report history.** The saved [browser report](../artifacts/browser-results.json) shows 10/10 in 34.1 s starting at `2026-12-29T07:21:43.040Z`. It predates the F test and final D tilt. The later [runtime report](../artifacts/runtime-report.json) covers the B → E → C → D circuit. The separate hearth checks passed at 1440 × 900 and 960 × 729 after the tilt. F has its own test and capture outside the shared route.
 
-- **The floor plan governs dimensions and direction.** North is −Z, stairs are east, bar west, fireplace north, entrance south. Furniture icons are schematic; use rectangular walnut tables and the specified chair style. See DESIGN.md for coordinates and source paths.
-- **Seat records separate safe approaches from camera positions.** `src/world/config.ts` holds both plus prompts and reserved media/mix fields. Standing returns to the approach in paused mode, with no automatic mouse recapture.
-- **Detailed geometry uses simple collision bounds.** The solver and procedural builder are separate from render mesh detail. The stair uses a hidden continuous ramp beneath the visible treads. Do not remove colliders to make a test route pass through furniture.
-- **Escape is handled explicitly.** The first browser checks exposed reliance on browser-managed pointer-lock release. The controller now pauses directly on Escape and releases a late lock request if exploration has already stopped.
-- **Focus follows visibility.** Seat/resume buttons are focused after the UI reveals them; focusing a hidden button had been ignored by the browser.
-- **Armchair bounds include rotated armrests.** The live geometry uses collision width 1.36 m and depth 1.34 m, rather than the original 1.08 × 1.08 m bounds.
-- **Route clearance matters.** The verified route goes around the front-right table/chairs and the stair newel. Useful ground-floor waypoints are `(0,0,4.02) → (3.4,0,4.02) → (3.4,0,3.35) → (4.9,0,3.35) → (4.9,0,4.1) → (6.05,0,4.1)`, then north up the stair. Traverse the gallery behind the chairs near Z=−4.2. Approach the hearth across Z≈−2.35 before moving into D’s approach. The full route is in `tests/world.browser.ts`.
-- **The final hearth is less overexposed.** Dark soot backing, three crossed logs, smaller embers, fire light base 16, and alcove fill 18 replaced the earlier washed-out arrangement.
-- **Use the supported PCF shadow setting.** The deprecated `PCFSoftShadowMap` setting was replaced with `PCFShadowMap`. Static shadow caching is intentional.
-- **Settings are local presentation preferences.** `lhiver-settings` in localStorage is the only persistence; there is no account or backend.
-- **Seated scenes still render.** The future video-cover rendering pause is only a design requirement for a later media player, not a feature already implemented.
+The browser’s `walkRoute` advances the production physics at 120 Hz and checks arrival height. [scripts/verify-route.ts](../scripts/verify-route.ts) checks horizontal arrival using the saved collision data. Separate tests exercise real keyboard and pointer events. Blur is dispatched programmatically. Native app switching and a fully manual end-to-end walk are separate coverage gaps.
 
-## Last implementation verification
+## Seat map and interaction rules
 
-The final application checks were run on 28 December 2026 local time. The browser report stores its start as `2026-12-29T02:48:30.352Z`, which is the same evening in Los Angeles.
+Positions below are safe standing returns in metres, ordered X, Y, Z. Each link opens a saved view. [config.ts](../src/world/config.ts) holds the seat names, prompts, directions, approaches, cameras, targets, interaction ranges and future media settings. The welcome count and field guide are generated from `SEATS`.
 
-| Check | Last observed result |
-| --- | --- |
-| TypeScript / production build | Passed; approximately 578 kB JS / 153 kB gzip |
-| Physics suite | 7 passed |
-| Browser suite | 3 passed, 0 failed, 0 skipped, 0 flaky; 34.5 s |
-| Complete route | A → B → east stair → C → same stair down → D passed |
-| Seat lifecycle | Sit/stand at B, C, D; safe approach returns; no reported overlap at return positions |
-| Input | Live W/D and mouse input, E, click-to-sit, Escape and Stand exercised |
-| Blur handling | Dispatched blur cleared held keys, active movement and velocity; position remained fixed afterward |
-| Reduced motion / graphics setting | Reduced-motion seating and absence of fades passed; Battery saver applied at 0.8 scale |
-| Console errors | Final circuit recorded no application console errors or uncaught exceptions |
-| Visual review | Welcome, A, B, C, D inspected; no obvious near-plane clipping in the designated views |
-| Local preview | HTTP 200 after implementation and again during this documentation update |
+| View | Approach | Where to find it and what to preserve |
+| --- | --- | --- |
+| [A · Entrance](../artifacts/01-entrance-A.png) | `(0, 0, 5)` | Standing spawn looking north down the central aisle. |
+| [B · The window table](../artifacts/02-window-B.png) | `(-3.57, 0, 3.65)` | North chair at the southwest table. Looks southeast through the front windows. |
+| [C · Above the pages](../artifacts/03-gallery-C.png) | `(3.71, 3.3, -7.05)` | First gallery chair on the left from the landing. Looks along the rail toward the espresso bar. Keep the mug clear of the Stand button. |
+| [D · By the fire](../artifacts/04-hearth-D.png) | `(-2.68, 0, -2.68)` | Left armchair, reachable straight from A. Keep the fire, mug and opposite armchair in frame. |
+| [E · By the green lamp](../artifacts/11-green-lamp-E.png) | `(-3.57, 0, 5.05)` | South chair opposite B, front window behind the player. Higher view over the lamp and book toward the west street and bar. |
+| [F · The candlelit corner](../artifacts/13-candlelit-F.png) | `(2.7175, 0, 4.385)` | Turn right at the entrance. The outer chair on the near side of the first long table looks across the café toward the bar, gallery and fire. |
 
-The route test advances the **production collision/gravity solver** through waypoints at 120 Hz; it does not teleport between seats. It is not a fully manual end-to-end WASD walkthrough. The separate input test exercises actual browser keyboard/mouse input; its mouse-look assertion is conditional on acquiring pointer lock. The blur assertion dispatches an event to the production handler, rather than testing an operating-system app switch. Keep these evidence limits explicit.
+- **D’s latest camera** stays at `(-1.73, 1.14, -3.45)`. The target is `(0.55, 1.04, -5.34)`. Raising its Y from 0.89 to 1.04 preserved the previous rightward framing. The coffee table stays at Z = −4.12. Compare the [smaller hearth capture](../artifacts/07-hearth-coffee.png).
+- **F follows the furniture.** Its chair is derived from `HALL_TABLES[3]`. Recheck that reference if table order changes. Its camera is `(3.2375, 1.6, 4.295)` looking at `(-2.7, 0.81, -0.93)`.
+- **Prompt selection** uses `nearestSeat` while walking, with less than 0.35 m vertical separation. B, E and F use 0.95 m from the chair footprint. The closer chair wins where B and E overlap. D uses 1.35 m from its armchair bounds, including the armrests. C uses 1.3 m from the standing approach.
+- **Controls** live in [main.ts](../src/main.ts) and [controller.ts](../src/engine/controller.ts). WASD walks, Shift speeds up, and mouse, drag or arrows control the view. E or click sits. Escape or **Stand up** resumes walking at the safe approach with cleared velocity and canvas focus. Escape while walking pauses. Keep the repeat guard and protection against delayed pointer unlock. If focus is lost during the fade, remain paused. Reduced motion skips fades and bob and freezes fire and snow.
 
-Performance samples used Chromium with **Intel Arc integrated graphics through ANGLE/Direct3D 11**, **1440 × 900**, **Balanced**, **1× pixel ratio**. The warmed-up entrance sample was approximately **60 fps**, **83 draw calls**, **137,298 triangles**, before the final minor hearth revision. The final circuit’s returned hearth approach sample was approximately **60 fps**, **60 draw calls**, **131,904 triangles**. Camera culling changes counts. These are observations on one device, not a guaranteed minimum for all laptops or camera positions.
+## Layout decisions to preserve
 
-## Known issues and remaining uncertainty
+- **Shell and gallery.** Ground floor 14 × 12 m, ceiling 7 m. Y is up and north is −Z. The entrance is south, fireplace north, bar west and stairs east. The ground floor kept its length. Only the upper floor extends behind the fire. The gallery and stair moved 3.15 m north from the original plan. The gallery spans Z = −9.15…−5.15 at Y = 3.3. Its rail projects about 39 cm past the bookcase faces.
+- **Upstairs.** The 18 east stair treads rise north from Z = 0.45 to −5.15. Keep the ramp, railing opening and landing aligned. The [three round tables](../artifacts/10-mezzanine.png) are 1.30 m across, with facing chairs, offset green lamps and circular collision bounds. Keep Z = −7.05 walkable behind them.
+- **Main hall.** All four rectangular 2.25 × 0.85 m tables seat four each. The [left pair](../artifacts/13-left-tables.png) grew 0.90 m toward the centre, keeping the bar-side edge at X = −2.83. Maintain the 1.61 m central aisle and the [1.20 m gap between chair backs](../artifacts/05-cross-aisle.png) at Z = 1.15. The separate window table seats two, with 0.265 m to the sill. The former stair-side table stays removed. Z = 4.65 leads across the room to the stairs.
+- **Corner windows.** Four [west arches](../artifacts/08-west-windows.png) overlook a [snowy crossroads](../artifacts/09-street-corner.png) shared with the south frontage. The middle two start above the opaque back bar. Keep the counter, wall and cabinetry solid. Outdoor geometry is scenery behind closed windows.
 
-No blocking gameplay defect remains in the verified routes and interactions. That does not establish that every position, browser or input path is bug-free.
+[architecture.ts](../src/world/architecture.ts) places the shell and furniture. [furniture.ts](../src/world/furniture.ts) builds the visible pieces and registers collision bounds through [builder.ts](../src/world/builder.ts). Update both together. [physics.ts](../src/engine/physics.ts) uses a 0.24 m radius, 1.72 m standing height and a continuous stair ramp. Pendants and shadows in [lighting.ts](../src/world/lighting.ts) follow the table layout.
 
-| Item | Status and continuation guidance |
-| --- | --- |
-| Approved reference image unavailable | Local reference folder was empty; ChatGPT Library link was inaccessible. AGENTS.md explicitly allowed its visual-description fallback. Exact artwork fidelity remains unverified; compare if the image becomes available. |
-| Direct3D shader warning | Recorded Three.js environment-map compilation warning `X4122` about floating-point precision. Rendering completed and the app error collection was empty. It remains an observed non-blocking warning; do not describe the console as warning-free or hide diagnostics to claim a fix. |
-| Stale auxiliary collider snapshot | **Confirmed during this documentation review:** `artifacts/colliders.json` still contains 1.08 × 1.08 m armchair bounds, while current source uses 1.36 × 1.34 m. `scripts/verify-route.ts` consumes that file. Regenerate it with the inspection script against a freshly built preview before trusting the standalone route script. The passing browser circuit uses live scene colliders and is unaffected. |
-| Broader browser/input coverage | Firefox, Safari, touch navigation and older integrated GPUs are untested. Drag-look fallback, native OS focus switching, repeated rapid seat transitions and resize/context-loss behavior need targeted checks if those areas are changed or issues are reported. |
-| Inspection helper portability | `scripts/inspect.mjs` hard-codes Direct3D 11 and is currently a Windows-oriented helper. `playwright.config.ts` already applies that argument only on Windows. Adjust the helper when testing another OS. |
-| Multi-world reuse incomplete | Components and seat records are reusable, but floor logic and some room placement remain World 01-specific. A general world loader/player is future work, not a completed feature. |
-| Exterior exploration | Street geometry is visible through closed glazing; walking outside and opening the entrance are not implemented. This is the current interior-first scope. |
+## Local workflow
 
-The default headless browser path was initially very slow and caused timeouts/weak movement samples. Switching the isolated test browser to full Chromium’s Direct3D path enabled the integrated GPU and produced the passing results. Do not treat those initial software/test-rendering failures as outstanding gameplay bugs, or assume the normal app needs special launch flags when browser hardware acceleration works.
-
-## Next steps
-
-These are continuation priorities, not a newly approved expansion of scope. No code work is currently underway.
-
-1. **Establish the live baseline.** Read the three project documents, inspect Git status, and check whether the preview is running. Use the current source and final browser report as the baseline. Regenerate the stale collider snapshot if using the standalone route helper.
-2. **Review the playable experience with the user’s feedback.** Prioritize room proportions, lighting/material quality, seating composition, and comfort of circulation. Compare the approved artwork if accessible. Preserve the plan orientation and usable aisle/stair approaches.
-3. **Validate targeted edge cases.** On any movement/UI change, check native focus switching, pointer-lock refusal and drag fallback, rapid sit/stand/E/Escape actions, resize, rail/newel corners and furniture returns. Add regression tests for actual discovered failures rather than repeating implementation details.
-4. **Expand compatibility/performance evidence as needed.** Check another browser or lower-powered GPU, longer seated sessions, and battery/high-detail modes. Record viewport, quality, renderer and camera with results. Keep existing instancing and shadow constraints during visual upgrades.
-5. **Prepare reuse only when another world is requested.** Separate world-specific floor/collision configuration and app lifecycle responsibilities before adding World 02. Keep each seat’s interaction and future media configuration together.
-
-Do not start AI video generation, music/audio integration, authentication, databases, monetization, paid services or deployment under this milestone. Video playback, independent audio tracks, and suspend/resume when video covers the scene are reserved future design only. Genre and shuffle remain undecided.
-
-## Start, build and test
-
-Workspace: `C:\Users\garok\OneDrive\Desktop\ambienceGenerator`.
-
-The installed lockfile versions at this update are Three.js **0.183.2**, Vite **7.3.8**, TypeScript **5.9.3**, and Playwright **1.66.1**. The earlier session used Node **26.15.1** from `C:\Program Files\nodejs`. Preserve the lockfile; do not upgrade dependencies just to resume the project. Dependencies and the isolated Chromium test browser are already installed on this machine.
-
-In PowerShell, if Node/npm are missing from PATH:
+Use PowerShell at the repository root. This machine has Node 26.15.1, npm 11.21.3, Three.js 0.183.2, TypeScript 5.9.3, Vite 7.3.8 and Playwright 1.66.1. Dependencies and Chromium are installed. On a fresh checkout use `npm.cmd ci` and, if needed, `npx.cmd playwright install chromium`.
 
 ```powershell
-$env:Path = 'C:\Program Files\nodejs;' + $env:Path
+git status --short --branch
+npm.cmd test
+npm.cmd run build
+netstat.exe -ano | Select-String '127.0.0.1:4173 .*LISTENING'
+# Start only if the preview is down
+npm.cmd run preview
 ```
 
-Use `npm.cmd` if PowerShell rejects the npm script wrapper. On a fresh checkout without dependencies, use `npm ci`. For development:
+The build includes type checking. Preview serves `dist/`, so rebuild after source edits. For hot reload use `npm.cmd run dev` on port 5173. Browser tests expect the production preview on port 4173. In a second terminal run the following checks.
 
-```sh
-npm run dev
+```powershell
+npm.cmd run test:browser
+# Refresh the collision snapshot after geometry changes before checking the standalone route
+node scripts/inspect.mjs
+npx.cmd tsx scripts/verify-route.ts
 ```
 
-For the production preview and validation:
+The browser suite writes to [artifacts/](../artifacts/). The inspection helper overwrites `inspection.png`, `performance.json` and `colliders.json`. The localhost-only [test page](http://127.0.0.1:4173/?test=1) exposes `window.__world` for snapshots, seat records, colliders, facing and routes. [playwright.config.ts](../playwright.config.ts) uses isolated Chromium with Direct3D 11 on Windows. The inspection helper assumes Windows. Earlier sandbox restrictions on Vite and Chromium required running those checks with approval.
 
-```sh
-npm run typecheck
-npm test
-npm run build
-npm run preview
-```
+## Open questions and later work
 
-Leave the preview running, then in another terminal:
-
-```sh
-# Only if the test browser is missing:
-npx playwright install chromium
-npm run test:browser
-```
-
-Browser tests expect an already-running preview at `http://127.0.0.1:4173`; they do not start it. The preview serves `dist/`, so source edits require another build. Ports 4173/5173 are strict: check an existing listener rather than starting duplicate servers or assuming an old process ID is still valid.
-
-Earlier Vite/esbuild commands were blocked by Windows sandbox parent-directory access during config resolution, and dependency/browser installation needed authorized access outside the sandbox. Build and preview succeeded with the required tool escalation. If that exact restriction recurs, handle the tool permission boundary; it was not an application compile defect. Existing personal Chrome windows were not used for verification; Playwright uses an isolated profile.
-
-## Evidence and helper files
-
-| Path | Purpose / freshness |
-| --- | --- |
-| `VERIFICATION.md` | Detailed final implementation verification and its limits |
-| `artifacts/browser-results.json` | Final 3-test passing suite and timing |
-| `artifacts/runtime-report.json` | Final circuit snapshot, GPU, error/warning collection and returned position |
-| `artifacts/performance.json` | Earlier warmed-up entrance sample; predates final small hearth revision |
-| `artifacts/00-welcome.png` | Final welcome capture |
-| `artifacts/01-entrance-A.png` | Final standing entrance capture |
-| `artifacts/02-window-B.png` | Final window-seat capture |
-| `artifacts/03-gallery-C.png` | Final gallery-seat capture |
-| `artifacts/04-hearth-D.png` | Final hearth-seat capture after lighting correction |
-| `artifacts/floor-plan.png` | Rasterized source SVG used for visual inspection |
-| `artifacts/preview.log`, `artifacts/preview-error.log` | Logs from the background preview started in the implementation session; inspect dates before relying on them |
-| `scripts/inspect.mjs` | Opens the local test page, waits 10 s, captures `inspection.png`, performance and collider snapshots; overwrites those auxiliary artifacts |
-| `scripts/verify-route.ts` | Checks a deterministic route using the exported collider snapshot; refresh the snapshot first |
-| `scripts/format-style.mjs` | Formatting-only helper for `src/style.css`; not an app runtime dependency |
-
-For the optional helpers, after building and starting preview: `node scripts/inspect.mjs`, then `npx tsx scripts/verify-route.ts`. The inspection helper is Windows-oriented as noted above. `artifacts/inspection.png` is an auxiliary capture, not one of the final four seat/entrance verification views.
-
-## Documentation maintenance
-
-Keep durable mechanics, decisions and architecture in DESIGN.md; update it first when those change. Then update this file with actual completed work, verified results, current bugs/unknowns, and the next concrete step. Distinguish historical test evidence from newly executed checks. Keep AGENTS.md intact and preserve the supplied references. Do not claim deferred media features, untested compatibility, or a stale generated artifact as completed or verified.
+- **Performance.** The [saved entrance sample](../artifacts/performance.json) measured 59.5 fps, 107 draw calls and 229,322 triangles after 10 seconds at 1440 × 900, Balanced, 1× on an RTX 3060 Ti. The 60 fps cap limits what this tells us about spare capacity. The earlier Intel Arc run used an older layout. Preserve instancing and the cached PCF shadow map. The Direct3D shader precision warning `X4122` recurred without application errors.
+- **Coverage.** Prioritize rapid sit/stand, real focus changes, resizing and a long seated session on a lower-powered GPU when changing those systems. Firefox and Safari remain unverified. Desktop keyboard and mouse are the supported controls.
+- **Future worlds.** The technical audit describes an earlier three-seat snapshot. Its camera list, collider count and verification results have since changed. Its profiling, asset loading and world separation proposals remain suggestions. `Walker` still imports café-specific floor data, and `main.ts` owns scene-specific controls and quality settings.
+- **Future media.** Visible seated views continue rendering the live scene. Hidden tabs skip world updates and rendering. If media is requested later, keep the 3D view available until a muted video fully covers it, suspend rendering during coverage and restore the live view on failure or stand. Keep music and ambience independent.

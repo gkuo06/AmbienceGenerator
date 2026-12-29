@@ -52,6 +52,61 @@ function parquetMap() {
   return texture(element, 3);
 }
 
+function pavingMap() {
+  const { element, ctx } = canvas(512);
+  const rnd = random(63);
+  ctx.fillStyle = '#293b51';
+  ctx.fillRect(0, 0, 512, 512);
+  for (let row = 0; row < 32; row++) {
+    for (let col = -1; col < 16; col++) {
+      const x = col * 32 + (row % 2) * 16;
+      const y = row * 16;
+      ctx.fillStyle = `hsl(214, 26%, ${26 + rnd() * 11}%)`;
+      ctx.beginPath(); ctx.roundRect(x + 1, y + 1, 30, 14, 3); ctx.fill();
+      ctx.fillStyle = '#b8cef62e'; ctx.fillRect(x + 4, y + 1, 24, 1);
+    }
+  }
+  for (let i = 0; i < 16000; i++) {
+    ctx.fillStyle = rnd() > .6 ? '#cfdeee27' : '#17223137';
+    ctx.fillRect(rnd() * 512, rnd() * 512, rnd() * 4, 2);
+  }
+  return texture(element, 22);
+}
+
+// A small set of lit interiors is shared across the instanced street fronts.
+export function windowLight(shop: boolean) {
+  const { element, ctx } = canvas(256);
+  const rnd = random(shop ? 121 : 128);
+  const light = ctx.createRadialGradient(128, 102, 10, 128, 140, 170);
+  light.addColorStop(0, '#ffe1a4'); light.addColorStop(.58, '#dc904e'); light.addColorStop(1, '#5e3b33');
+  ctx.fillStyle = light; ctx.fillRect(0, 0, 256, 256);
+  if (shop) {
+    for (const y of [126, 220]) {
+      ctx.fillStyle = '#3d2b2b'; ctx.fillRect(0, y, 256, 7);
+      for (let x = 6; x < 245; x += 13 + rnd() * 9) {
+        const h = 16 + rnd() * 23;
+        ctx.fillStyle = ['#58362f', '#82512d', '#513b2d', '#ad7442'][Math.floor(rnd() * 4)];
+        ctx.fillRect(x, y - h, 13, h);
+        ctx.fillStyle = '#e3aa68'; ctx.fillRect(x, y - h + 8, 12, 6);
+      }
+    }
+    for (const x of [64, 192]) {
+      ctx.fillStyle = '#513532'; ctx.fillRect(x, 0, 2, 38);
+      ctx.beginPath(); ctx.arc(x, 38, 18, Math.PI, 2 * Math.PI); ctx.fill();
+      ctx.fillStyle = '#fff2b2'; ctx.fillRect(x - 14, 38, 28, 4);
+    }
+  } else {
+    for (const x of [0, 204]) {
+      ctx.fillStyle = '#713c38aa'; ctx.fillRect(x, 0, 52, 256);
+      for (let u = 4; u < 52; u += 12) {
+        ctx.fillStyle = '#50292b7d'; ctx.fillRect(x + u, 0, 4, 256);
+      }
+    }
+    ctx.fillStyle = '#472f2e99'; ctx.fillRect(0, 213, 256, 43);
+  }
+  return new THREE.MeshBasicMaterial({ map: texture(element) });
+}
+
 function plasterMap() {
   const { element, ctx } = canvas(256); const rnd = random(82);
   ctx.fillStyle = '#d6c4a8'; ctx.fillRect(0, 0, 256, 256);
@@ -74,12 +129,18 @@ export function rugTexture() {
 }
 
 export function labelTexture(text: string, subtitle = '', bg = '#26332d', ink = '#d7c49b') {
-  const element = document.createElement('canvas'); element.width = 1024; element.height = 512;
+  const element = document.createElement('canvas'); element.width = 1024; element.height = subtitle ? 512 : 128;
   const ctx = element.getContext('2d')!; ctx.fillStyle = bg; ctx.fillRect(0, 0, 1024, 512);
+  if (!subtitle) {
+    ctx.strokeStyle = ink; ctx.lineWidth = 3; ctx.strokeRect(10, 9, 1004, 110);
+    ctx.fillStyle = ink; ctx.textAlign = 'center'; ctx.font = '74px Georgia'; ctx.letterSpacing = '7px';
+    ctx.fillText(text, 512, 90, 960);
+    return texture(element);
+  }
   ctx.strokeStyle = ink; ctx.lineWidth = 2; ctx.strokeRect(22, 22, 980, 468);
   ctx.textAlign = 'center'; ctx.fillStyle = ink;
-  ctx.font = '52px Georgia'; ctx.fillText(text, 512, subtitle ? 235 : 275);
-  if (subtitle) { ctx.font = '24px Georgia'; ctx.fillText(subtitle, 512, 315); }
+  ctx.font = '52px Georgia'; ctx.fillText(text, 512, 235);
+  ctx.font = '24px Georgia'; ctx.fillText(subtitle, 512, 315);
   return texture(element);
 }
 
@@ -97,14 +158,14 @@ export function createMaterials() {
     leather: standard('#655040', .9), brass: standard('#aa8150', .32, .58),
     black: standard('#141a19', .65), cream: standard('#dfd1ae', .4),
     paper: standard('#bcb094', .96), coffee: standard('#291a10', .35),
-    snow: standard('#bbcfdf', 1), road: standard('#3b4e60', .93),
+    snow: standard('#88a9d4', 1), road: new THREE.MeshLambertMaterial({ map: pavingMap(), color: '#7095bf' }),
     roof: standard('#283944'), facade: standard('#607080'),
     glow: new THREE.MeshBasicMaterial({ color: '#ffd69a', toneMapped: false }),
     ember: new THREE.MeshBasicMaterial({ color: '#ed6325', toneMapped: false }),
     soot: new THREE.MeshBasicMaterial({ color: '#1b1814' }),
     amber: new THREE.MeshStandardMaterial({ color: '#bd7632', emissive: '#f9a945', emissiveIntensity: .7, transparent: true, opacity: .75, roughness: .28, side: THREE.DoubleSide }),
     glass: new THREE.MeshStandardMaterial({ color: '#9fc5d5', transparent: true, opacity: .055, roughness: .17, metalness: .1, depthWrite: false, side: THREE.DoubleSide }),
-    lampGreen: new THREE.MeshStandardMaterial({ color: '#235d43', roughness: .24, metalness: .1, emissive: '#244f25', emissiveIntensity: .14 }),
+    lampGreen: new THREE.MeshStandardMaterial({ color: '#16683d', roughness: .24, metalness: .1, emissive: '#1b672c', emissiveIntensity: .46 }),
     rug: new THREE.MeshStandardMaterial({ map: rugTexture(), roughness: 1 }),
   };
   return materials;

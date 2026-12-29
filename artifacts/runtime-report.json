@@ -1,7 +1,7 @@
 {
-  "circuit": "A → B → C → D",
+  "circuit": "A → B → E → C → D",
   "state": {
-    "mode": "paused",
+    "mode": "walking",
     "position": [
       -2.68,
       0,
@@ -20,18 +20,18 @@
       0
     ],
     "keys": [],
-    "active": false,
+    "active": true,
     "seat": null,
-    "nearby": null,
+    "nearby": "D",
     "colliding": null,
-    "calls": 60,
-    "triangles": 131904,
-    "fps": 59.99700014999244,
+    "calls": 88,
+    "triangles": 225752,
+    "fps": 59.39417937042171,
     "reducedMotion": false,
     "quality": "balanced",
     "pixelRatio": 1,
-    "pointerLocked": false,
-    "gpu": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    "pointerLocked": true,
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x000024C9) Direct3D11 vs_5_0 ps_5_0, D3D11)"
   },
   "errors": [],
   "warnings": [

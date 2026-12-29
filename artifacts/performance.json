@@ -28,13 +28,13 @@
     "seat": null,
     "nearby": null,
     "colliding": null,
-    "calls": 83,
-    "triangles": 137298,
-    "fps": 59.99999999999999,
+    "calls": 107,
+    "triangles": 229322,
+    "fps": 59.51790496974504,
     "reducedMotion": false,
     "quality": "balanced",
     "pixelRatio": 1,
     "pointerLocked": false,
-    "gpu": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x000024C9) Direct3D11 vs_5_0 ps_5_0, D3D11)"
   }
 }

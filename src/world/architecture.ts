@@ -1,7 +1,7 @@
 import * as THREE from 'three';
 import { Builder } from './builder';
 import { Furniture } from './furniture';
-import { ROOM } from './config';
+import { GALLERY_TABLES, HALL_TABLES, HEARTH_CHAIR, ROOM, WINDOW_TABLE } from './config';
 import type { Materials } from './materials';
 
 function archShape(cx: number, bottom: number, spring: number, radius: number) {
@@ -12,37 +12,47 @@ function archShape(cx: number, bottom: number, spring: number, radius: number) {
 }
 
 export function architecture(b: Builder, m: Materials, f: Furniture) {
+  const { galleryEdgeZ: edge, galleryBackZ: back, galleryY } = ROOM;
+  const depth = 6 - back;
+  const middle = (6 + back) / 2;
   b.box(m.floor, 0, -.12, 0, 14, .24, 12);
-  b.box(m.plaster, 0, 7.12, 0, 14.5, .24, 12.5);
+  b.box(m.plaster, 0, 7.12, middle, 14.5, .24, depth + .5);
+  b.box(m.plaster, 7.13, 3.5, middle, .26, 7, depth + .5);
+  westWindows(b, m);
   for (const x of [-7.13, 7.13]) {
-    b.box(m.plaster, x, 3.5, 0, .26, 7, 12.5); b.solid(x, 3.5, 0, .26, 7, 12.5, 'side wall');
-    b.box(m.walnut, Math.sign(x) * 6.97, .65, 0, .09, 1.3, 12);
-    for (const y of [.12, 1.28, 6.65, 6.83]) b.box(y > 6 ? m.stone : m.oak, Math.sign(x) * 6.91, y, 0, .15, .09, 12);
-    for (let z = -5.8; z < 6; z += .78) {
-      b.box(m.oak, Math.sign(x) * 6.9, .67, z, .05, 1.03, .035);
-    }
+    b.solid(x, 3.5, middle, .26, 7, depth + .5, x < 0 ? 'west glazing' : 'side wall');
+    for (const y of [6.65, 6.83]) b.box(m.stone, Math.sign(x) * 6.91, y, middle, .15, .09, depth);
+    b.box(m.walnut, Math.sign(x) * 6.97, galleryY + .46, (edge + back) / 2, .09, .92, edge - back);
   }
-  b.box(m.plaster, 0, 3.5, -6.13, 14.5, 7, .26); b.solid(0, 3.5, -6.13, 14.5, 7, .26, 'north wall');
+  b.box(m.walnut, 6.97, .65, 0, .09, 1.3, 12);
+  for (const y of [.12, 1.28]) b.box(m.oak, 6.91, y, 0, .15, .09, 12);
+  for (let z = -5.8; z < 6; z += .78) b.box(m.oak, 6.9, .67, z, .05, 1.03, .035);
+  // Two separate north walls let the gallery continue behind the fireplace.
+  b.box(m.plaster, 0, 1.55, -6.13, 14.5, 3.1, .26);
+  b.solid(0, 1.55, -6.13, 14.5, 3.1, .26, 'north wall');
+  b.box(m.plaster, 0, 5, back - .13, 14.5, 4, .26);
+  b.solid(0, 5, back - .13, 14.5, 4, .26, 'gallery wall');
   b.solid(0, 3.5, 6.13, 14.5, 7, .26, 'front glazing');
-  // Structural rear gallery: top surface is exactly Y=3.3, edge exactly Z=-2.
-  b.box(m.floor, 0, 3.18, -4, 14, .24, 4);
-  b.box(m.darkWood, 0, 3.09, -2.02, 14, .34, .14);
-  b.box(m.oak, 0, 3.3, -1.99, 14, .065, .16);
-  b.box(m.plaster, 0, 3.025, -4, 13.95, .04, 3.8);
-  for (const x of [-3.65, 3.65]) {
-    b.box(m.walnut, x, 1.49, -2.15, .19, 2.98, .19);
-    b.box(m.oak, x, .16, -2.15, .28, .32, .28);
-    b.box(m.oak, x, 2.9, -2.15, .31, .16, .31);
-    b.solid(x, 1.5, -2.15, .23, 3, .23, 'gallery column');
-    b.rod(m.walnut, [x, 2.4, -2.15], [x - .6, 3, -2.15], .055);
-    b.rod(m.walnut, [x, 2.4, -2.15], [x + .6, 3, -2.15], .055);
+  b.box(m.floor, 0, galleryY - .12, (edge + back) / 2, 14, .24, edge - back);
+  const railEnd = ROOM.stairs.minX;
+  const railMid = (railEnd - 7) / 2;
+  b.box(m.darkWood, railMid, 3.13, edge, railEnd + 7, .34, .16);
+  b.box(m.walnut, railMid, 3.27, edge + .03, railEnd + 7, .07, .19);
+  b.box(m.brass, railMid, 3.02, edge + .09, railEnd + 7, .018, .035);
+  b.box(m.walnut, 0, 3.04, (edge + back) / 2, 14, .04, edge - back);
+  for (const x of [-6.65, -1.65, 1.65, 5.12]) {
+    b.box(m.walnut, x, 1.5, -5.59, .17, 3, .65);
+    b.box(m.oak, x, 2.88, -5.55, .28, .16, .78);
+    b.solid(x, 1.5, -5.59, .17, 3, .65, 'shelf pilaster');
   }
   // Full-width gallery rail stops at the east stair opening.
-  const railEnd = 5.27;
-  for (const y of [3.41, 4.3]) b.box(y > 4 ? m.walnut : m.brass, (-7 + railEnd) / 2, y, -1.96, 7 + railEnd, .065, .065);
-  for (let x = -6.9; x < railEnd; x += .26) b.rod(m.brass, [x, 3.41, -1.96], [x, 4.29, -1.96], .014);
-  for (let x = -6.9; x < railEnd; x += 1.3) { b.box(m.walnut, x, 3.83, -1.96, .065, 1.06, .065); b.sphere(m.brass, x, 4.37, -1.96, .046); }
-  b.solid((-7 + railEnd) / 2, 3.85, -1.96, 7 + railEnd, 1.1, .12, 'gallery railing');
+  const railZ = edge + .025;
+  for (const y of [3.41, 4.3]) b.box(y > 4 ? m.walnut : m.brass, railMid, y, railZ, 7 + railEnd, .065, .065);
+  for (let x = -6.9; x < railEnd; x += .26) b.rod(m.brass, [x, 3.41, railZ], [x, 4.29, railZ], .014);
+  for (let x = -6.9; x < railEnd; x += 1.3) { b.box(m.walnut, x, 3.83, railZ, .065, 1.06, .065); b.sphere(m.brass, x, 4.37, railZ, .046); }
+  b.box(m.walnut, railEnd, 3.83, railZ, .09, 1.06, .09);
+  b.sphere(m.brass, railEnd, 4.39, railZ, .06);
+  b.solid(railMid, 3.85, railZ, 7 + railEnd, 1.1, .12, 'gallery railing');
 
   const s = ROOM.stairs; const tread = (s.bottomZ - s.topZ) / s.count; const rise = s.rise / s.count;
   for (let i = 0; i < s.count; i++) {
@@ -51,7 +61,7 @@ export function architecture(b: Builder, m: Materials, f: Furniture) {
     b.box(m.oak, (s.minX + s.maxX) / 2, h - .018, z + .012, s.maxX - s.minX + .03, .036, tread + .025);
     if (i % 2 === 0) {
       b.rod(m.brass, [s.minX, h, z], [s.minX, h + 1, z], .019);
-      b.solid(s.minX, h + .5, z, .08, 1, tread * 2, 'stair railing');
+      b.solid(s.minX, (h + 1) / 2, z, .08, h + 1, tread * 2, 'stair railing');
     }
   }
   for (const x of [s.minX, 6.92]) b.rod(m.walnut, [x, .96, s.bottomZ + .08], [x, 4.3, s.topZ - .08], .044);
@@ -59,9 +69,9 @@ export function architecture(b: Builder, m: Materials, f: Furniture) {
   b.box(m.walnut, s.minX, .52, s.bottomZ + .02, .09, 1.04, .09);
   b.sphere(m.brass, s.minX, 1.08, s.bottomZ + .02, .065);
   // Ceiling coffers and perimeter cornice remain above the open hall.
-  for (const z of [-5.8, -2, 1.8, 5.8]) b.box(m.darkWood, 0, 6.91, z, 14, .18, .18);
-  for (const x of [-6.8, -3.6, 0, 3.6, 6.8]) b.box(m.darkWood, x, 6.94, 0, .16, .12, 12);
-  b.box(m.stone, 0, 6.75, -5.95, 14, .13, .12);
+  for (const z of [back + .2, edge, -1.55, 2.12, 5.8]) b.box(m.darkWood, 0, 6.91, z, 14, .18, .18);
+  for (const x of [-6.8, -3.6, 0, 3.6, 6.8]) b.box(m.darkWood, x, 6.94, middle, .16, .12, depth);
+  b.box(m.stone, 0, 6.75, back + .05, 14, .13, .12);
   southWindows(b, m);
 
   // Hearth sits on the north wall under the gallery, never mirrored.
@@ -74,7 +84,8 @@ export function architecture(b: Builder, m: Materials, f: Furniture) {
   }
   b.box(m.stone, 0, 1.81, -5.62, 2.76, .28, .65);
   b.box(m.stone, 0, 1.99, -5.6, 2.99, .1, .79);
-  b.box(m.stone, 0, 2.46, -5.81, 2.17, .83, .3);
+  b.box(m.stone, 0, 2.5, -5.81, 2.17, 1, .3);
+  b.box(m.stone, 0, 2.94, -5.61, 2.53, .14, .82);
   f.sign('L’HIVER', 'LIVRES · CAFÉ · TRANQUILLITÉ', 0, 2.48, -5.64, 1.55, .52);
   b.solid(0, 1.43, -5.58, 3.15, 2.86, 1.04, 'fireplace');
   b.rod(m.darkWood, [-.68, .29, -5.32], [.65, .3, -5.64], .085);
@@ -83,29 +94,78 @@ export function architecture(b: Builder, m: Materials, f: Furniture) {
   for (let i = 0; i < 7; i++) b.sphere(m.ember, -.54 + i * .18, .255, -5.45 + Math.sin(i * 3) * .09, .035, .018, .028);
   for (const x of [-.82, .82]) { b.box(m.black, x, .24, -5.32, .06, .32, .42); b.sphere(m.brass, x, .43, -5.18, .04); }
   b.box(m.rug, 0, .014, -3.46, 4.93, .028, 2.04);
-  f.armchair(-1.73, -3.45, -.53); f.armchair(1.73, -3.45, .53);
-  b.cylinder(m.walnut, 0, .51, -3.51, .47, .09, .47, 28);
-  b.cylinder(m.darkWood, 0, .25, -3.51, .06, .48);
-  b.cylinder(m.darkWood, 0, .035, -3.51, .3, .06);
-  b.solid(0, .28, -3.51, .94, .56, .94, 'hearth table');
-  f.book(-.12, .56, -3.5); f.cup(.19, .56, -3.44);
-  for (const x of [-5.4, -3.15, 3.15, 5.4]) f.bookshelf(x, 0, -5.72, 2.12, 2.88, 5);
-  for (let x = -5.55; x <= 5.6; x += 2.22) f.bookshelf(x, 3.3, -5.72, 2.14, 3.1, 6);
-  for (const x of [-4.89, -1.33, 2.22]) {
-    f.table(x, -2.53, { floor: 3.3, width: 2.08, depth: .62, reading: true, chairs: false });
-    f.chair(x, 3.3, -3.36, Math.PI);
-  }
+  f.armchair(HEARTH_CHAIR.x, HEARTH_CHAIR.z, -.53);
+  f.armchair(-HEARTH_CHAIR.x, HEARTH_CHAIR.z, .53);
+  const coffeeZ = -4.12;
+  b.cylinder(m.walnut, 0, .51, coffeeZ, .47, .09, .47, 28);
+  b.cylinder(m.darkWood, 0, .25, coffeeZ, .06, .48);
+  b.cylinder(m.darkWood, 0, .035, coffeeZ, .3, .06);
+  b.solid(0, .28, coffeeZ, .94, .56, .94, 'hearth table');
+  f.book(.19, .555, coffeeZ + .08); f.cup(-.23, .555, coffeeZ - .03, -1.3);
+  for (const x of [-5.35, -2.95]) f.bookshelf(x, 0, -5.72, 2.33, 2.88, 5);
+  for (const x of [2.57, 4.22]) f.bookshelf(x, 0, -5.72, 1.59, 2.88, 5);
+  b.box(m.walnut, 5.23, 1.51, -5.55, .13, 3.02, .84);
+  for (let x = -5.55; x <= 5.6; x += 2.22) f.bookshelf(x, galleryY, back + .28, 2.14, 3.1, 6);
+  for (const table of GALLERY_TABLES) f.galleryTable(table);
   f.bar();
-  for (const x of [-2.155, 2.555]) for (const z of [-.133, 2.489]) f.table(x, z);
-  f.table(-4.733, 4.844, { width: 1.4, depth: .78, reading: true });
-  f.table(4.111, 4.8, { width: 1.3, depth: .78, reading: true });
-  f.plant(-6.35, 0, 4.7, 1.1); f.plant(6.35, 3.3, -4.8, 1.2);
+  for (const table of [...HALL_TABLES, WINDOW_TABLE]) f.table(table.x, table.z, table);
+  f.plant(-6.35, 0, 4.7, 1.1); f.plant(6.35, galleryY, back + 1.1, 1.2);
   // Side-wall prints, skirting and framed quiet details.
   for (const z of [-.3, 2.2]) {
     b.box(m.walnut, 6.95, 3.8, z, .1, 1.15, .82);
     f.sign('BOTANIQUE', 'ÉTUDES D’HIVER', 6.89, 3.8, z, .7, 1.02, -Math.PI / 2);
   }
-  f.sign('LA GALERIE', 'PRENEZ VOTRE TEMPS', 6.88, 2.1, 4.25, .68, .36, -Math.PI / 2);
+  f.sign('LA GALERIE', 'PRENEZ VOTRE TEMPS', 6.88, 2.1, s.bottomZ + .65, .68, .36, -Math.PI / 2);
+}
+
+function westWindows(b: Builder, m: Materials) {
+  // In this wall's local space, horizontal distance runs south along the street.
+  const wall = new THREE.Shape();
+  const start = ROOM.galleryBackZ - .25;
+  wall.moveTo(start, 0); wall.lineTo(6.25, 0); wall.lineTo(6.25, 7); wall.lineTo(start, 7); wall.closePath();
+  const radius = 1.15, spring = 5.1;
+  const point = (z: number, y: number, x = -6.955) => [x, y, z];
+  for (const z of [-3.66, -.99, 1.68, 4.35]) {
+    // The two middle openings start above the continuous, opaque back bar.
+    const aboveBar = z > -2 && z < 2.7;
+    const bottom = aboveBar ? 2.97 : .48;
+    const opening = archShape(z, bottom, spring, radius);
+    wall.holes.push(new THREE.Path(opening.getPoints(32)));
+    const glass = new THREE.Mesh(new THREE.ShapeGeometry(opening, 32), m.glass);
+    glass.rotation.y = -Math.PI / 2; glass.position.x = -7.07; b.scene.add(glass);
+    const height = spring - bottom;
+    for (const side of [-1, 1]) {
+      b.box(m.darkWood, -6.97, bottom + height / 2, z + side * radius, .16, height, .105);
+      b.box(m.black, -6.958, bottom + height / 2, z + side * radius / 3, .07, height, .043);
+    }
+    for (const y of aboveBar ? [bottom, 4.04, spring] : [bottom, 1.67, 2.97, 4.04, spring]) {
+      b.box(m.black, -6.955, y, z, .095, y === spring || y === bottom ? .085 : .041, radius * 2);
+    }
+    // Rounded outer frame, inner fan and radial glazing bars.
+    for (const r of [radius, .46]) {
+      let previous = point(z + r, spring);
+      for (let i = 1; i <= 32; i++) {
+        const a = Math.PI * i / 32;
+        const next = point(z + r * Math.cos(a), spring + r * Math.sin(a));
+        b.rod(r === radius ? m.darkWood : m.black, previous, next, r === radius ? .057 : .022);
+        previous = next;
+      }
+    }
+    for (let i = 1; i < 6; i++) {
+      const a = Math.PI * i / 6;
+      const at = (r: number) => point(z + r * Math.cos(a), spring + r * Math.sin(a));
+      b.rod(m.black, at(.46), at(radius), .018);
+    }
+    if (!aboveBar) {
+      b.box(m.stone, -6.92, .435, z, .32, .115, 2.5);
+      b.solid(-6.92, .435, z, .32, .115, 2.5, 'west sill');
+      b.box(m.walnut, -6.96, .19, z, .1, .38, 2.46);
+    }
+  }
+  const mesh = new THREE.Mesh(new THREE.ExtrudeGeometry(wall, { depth: .26, bevelEnabled: false, curveSegments: 32 }), m.plaster);
+  mesh.rotation.y = -Math.PI / 2; mesh.position.x = -7;
+  mesh.receiveShadow = mesh.castShadow = true;
+  b.scene.add(mesh);
 }
 
 function southWindows(b: Builder, m: Materials) {
@@ -127,8 +187,10 @@ function southWindows(b: Builder, m: Materials) {
     b.box(m.walnut, w.x, w.bottom, 5.96, w.radius * 2 + .18, .1, .22);
     b.box(m.darkWood, w.x, (w.bottom + w.spring) / 2, 5.96, .055, w.spring - w.bottom, .08);
     for (const y of w.x === 0 ? [2.6, w.spring] : [2.5, w.spring]) b.box(m.darkWood, w.x, y, 5.96, w.radius * 2, .055, .08);
-    if (w.x !== 0) b.box(m.stone, w.x, .42, 5.83, w.radius * 2 + .2, .13, .4);
-    else {
+    if (w.x !== 0) {
+      b.box(m.stone, w.x, .42, 5.83, w.radius * 2 + .2, .13, .4);
+      b.solid(w.x, .42, 5.83, w.radius * 2 + .2, .13, .4, 'window sill');
+    } else {
       for (const x of [-.11, .11]) b.rod(m.brass, [x, 1.02, 5.86], [x, 1.4, 5.86], .023);
       b.box(m.charcoal, 0, .4, 6, 1.9, .7, .08);
     }

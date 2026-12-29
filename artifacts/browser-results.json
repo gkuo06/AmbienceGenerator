@@ -2,11 +2,11 @@
   "config": {
     "argv": [
       "C:\\Program Files\\nodejs\\node.exe",
-      "C:\\Users\\garok\\OneDrive\\Desktop\\ambienceGenerator\\node_modules\\@playwright\\test\\cli.js",
+      "C:\\Users\\garok\\OneDrive\\Desktop\\AmbienceGenerator\\node_modules\\@playwright\\test\\cli.js",
       "test"
     ],
-    "configFile": "C:\\Users\\garok\\OneDrive\\Desktop\\ambienceGenerator\\playwright.config.ts",
-    "rootDir": "C:/Users/garok/OneDrive/Desktop/ambienceGenerator/tests",
+    "configFile": "C:\\Users\\garok\\OneDrive\\Desktop\\AmbienceGenerator\\playwright.config.ts",
+    "rootDir": "C:/Users/garok/OneDrive/Desktop/AmbienceGenerator/tests",
     "failOnFlakyTests": false,
     "forbidOnly": false,
     "fullyParallel": false,
@@ -22,7 +22,7 @@
     "preserveOutput": "always",
     "projects": [
       {
-        "outputDir": "C:/Users/garok/OneDrive/Desktop/ambienceGenerator/test-results",
+        "outputDir": "C:/Users/garok/OneDrive/Desktop/AmbienceGenerator/test-results",
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
@@ -30,7 +30,7 @@
         },
         "id": "",
         "name": "",
-        "testDir": "C:/Users/garok/OneDrive/Desktop/ambienceGenerator/tests",
+        "testDir": "C:/Users/garok/OneDrive/Desktop/AmbienceGenerator/tests",
         "testIgnore": [],
         "testMatch": [
           "**/*.browser.ts"
@@ -42,15 +42,15 @@
       {
         "grep": {},
         "grepInvert": null,
-        "outputDir": "C:\\Users\\garok\\OneDrive\\Desktop\\ambienceGenerator\\test-results",
+        "outputDir": "C:\\Users\\garok\\OneDrive\\Desktop\\AmbienceGenerator\\test-results",
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
           "actualWorkers": 1
         },
         "name": "",
-        "testDir": "C:\\Users\\garok\\OneDrive\\Desktop\\ambienceGenerator\\tests",
-        "snapshotDir": "C:\\Users\\garok\\OneDrive\\Desktop\\ambienceGenerator\\tests",
+        "testDir": "C:\\Users\\garok\\OneDrive\\Desktop\\AmbienceGenerator\\tests",
+        "snapshotDir": "C:\\Users\\garok\\OneDrive\\Desktop\\AmbienceGenerator\\tests",
         "testIgnore": [],
         "testMatch": "**/*.browser.ts",
         "timeout": 180000,
@@ -107,7 +107,7 @@
       "line": 0,
       "specs": [
         {
-          "title": "complete A → B → upstairs C → downstairs D walk and seating circuit",
+          "title": "complete A → B → E → upstairs C → downstairs D walk and seating circuit",
           "ok": true,
           "tags": [],
           "tests": [
@@ -122,12 +122,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 20264,
+                  "duration": 13662,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-29T02:48:30.995Z",
+                  "startTime": "2026-12-29T07:21:43.475Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -135,9 +135,247 @@
               "status": "expected"
             }
           ],
-          "id": "ce06ed16880674222882-0ef2c1618c81ce6cac89",
+          "id": "ce06ed16880674222882-095f0ace9d6433eb3e0f",
           "file": "world.browser.ts",
-          "line": 16,
+          "line": 35,
+          "column": 1
+        },
+        {
+          "title": "west windows wrap the corner around a solid espresso bar",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1238,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-29T07:21:57.387Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ce06ed16880674222882-b3a9c5e82c5005c74996",
+          "file": "world.browser.ts",
+          "line": 86,
+          "column": 1
+        },
+        {
+          "title": "the two window prompts follow the closest chair on each side of the table",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1449,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-29T07:21:58.629Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ce06ed16880674222882-42ef3ca0963d6eb52e66",
+          "file": "world.browser.ts",
+          "line": 103,
+          "column": 1
+        },
+        {
+          "title": "green lamp view is reachable directly from the entrance and listed in the field guide",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1891,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-29T07:22:00.081Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ce06ed16880674222882-eef7b69cb6864752332b",
+          "file": "world.browser.ts",
+          "line": 133,
+          "column": 1
+        },
+        {
+          "title": "gallery tables have opposing chairs and an open walkway to the bar overlook",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1459,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-29T07:22:01.974Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ce06ed16880674222882-7f4f839d1ead0ef7c895",
+          "file": "world.browser.ts",
+          "line": 158,
+          "column": 1
+        },
+        {
+          "title": "the hearth is discoverable by walking straight ahead and from either side of the chair",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5045,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-29T07:22:03.436Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ce06ed16880674222882-d58c8e744934982bc8ac",
+          "file": "world.browser.ts",
+          "line": 201,
+          "column": 1
+        },
+        {
+          "title": "both table rows allow cross-traffic and leave the windows and stair clear",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1290,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-29T07:22:08.483Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ce06ed16880674222882-080dbecac385ad43b333",
+          "file": "world.browser.ts",
+          "line": 222,
+          "column": 1
+        },
+        {
+          "title": "standing keeps movement and drag look available if mouse recapture fails",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1776,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-29T07:22:09.775Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ce06ed16880674222882-a27e8ab89a42d1804623",
+          "file": "world.browser.ts",
+          "line": 254,
           "column": 1
         },
         {
@@ -156,12 +394,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 4100,
+                  "duration": 2395,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-29T02:48:51.705Z",
+                  "startTime": "2026-12-29T07:22:11.554Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -171,7 +409,7 @@
           ],
           "id": "ce06ed16880674222882-30fdec9c7f524144a949",
           "file": "world.browser.ts",
-          "line": 57,
+          "line": 275,
           "column": 1
         },
         {
@@ -190,12 +428,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 8437,
+                  "duration": 2958,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-29T02:48:55.813Z",
+                  "startTime": "2026-12-29T07:22:13.952Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -205,7 +443,7 @@
           ],
           "id": "ce06ed16880674222882-e332ac145136804cb54a",
           "file": "world.browser.ts",
-          "line": 77,
+          "line": 295,
           "column": 1
         }
       ]
@@ -213,9 +451,9 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-12-29T02:48:30.352Z",
-    "duration": 34457.837999999996,
-    "expected": 3,
+    "startTime": "2026-12-29T07:21:43.040Z",
+    "duration": 34084.186,
+    "expected": 10,
     "skipped": 0,
     "unexpected": 0,
     "flaky": 0
