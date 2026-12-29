@@ -83,7 +83,7 @@
       [
         "json",
         {
-          "outputFile": "artifacts/browser-results.json"
+          "outputFile": "artifacts/phase1/reports/browser-results.json"
         }
       ]
     ],
@@ -100,6 +100,162 @@
     "webServer": null
   },
   "suites": [
+    {
+      "title": "assets.browser.ts",
+      "file": "assets.browser.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "lazy GLB, PBR maps, KTX2 transcoding, cache reuse and disposal leave colliders intact",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3475,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-29T19:16:16.872Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "94e05852bb49f6e2a589-9a58e61fac4b0d29f458",
+          "file": "assets.browser.ts",
+          "line": 36,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "phase2a.browser.ts",
+      "file": "phase2a.browser.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "the normal production URL exposes no developer controls",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 503,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-29T19:16:20.565Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "7738ea81113b756c89e6-326dc740c9dd854d74c4",
+          "file": "phase2a.browser.ts",
+          "line": 11,
+          "column": 1
+        },
+        {
+          "title": "F3 metrics, F4 canvas-only capture and F6 camera download work on the developer URL",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1490,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-29T19:16:21.071Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "7738ea81113b756c89e6-f852ba68db600aab1b15",
+          "file": "phase2a.browser.ts",
+          "line": 18,
+          "column": 1
+        },
+        {
+          "title": "seated limiter, suspension, benchmark cancellation and standing restore the correct state",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6124,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "Measured seated FPS for 60, 30, 24, 15 [ \u001b[33m60.02\u001b[39m, \u001b[33m30.01\u001b[39m, \u001b[33m24\u001b[39m, \u001b[33m15\u001b[39m ]\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-29T19:16:22.563Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "7738ea81113b756c89e6-d3db635fb0a4d32038d2",
+          "file": "phase2a.browser.ts",
+          "line": 55,
+          "column": 1
+        }
+      ]
+    },
     {
       "title": "world.browser.ts",
       "file": "world.browser.ts",
@@ -122,12 +278,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 13662,
+                  "duration": 11116,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-29T07:21:43.475Z",
+                  "startTime": "2026-12-29T19:16:28.706Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -137,7 +293,7 @@
           ],
           "id": "ce06ed16880674222882-095f0ace9d6433eb3e0f",
           "file": "world.browser.ts",
-          "line": 35,
+          "line": 40,
           "column": 1
         },
         {
@@ -156,12 +312,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 1238,
+                  "duration": 1176,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-29T07:21:57.387Z",
+                  "startTime": "2026-12-29T19:16:39.825Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -171,7 +327,7 @@
           ],
           "id": "ce06ed16880674222882-b3a9c5e82c5005c74996",
           "file": "world.browser.ts",
-          "line": 86,
+          "line": 94,
           "column": 1
         },
         {
@@ -190,12 +346,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 1449,
+                  "duration": 1381,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-29T07:21:58.629Z",
+                  "startTime": "2026-12-29T19:16:41.004Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -205,7 +361,7 @@
           ],
           "id": "ce06ed16880674222882-42ef3ca0963d6eb52e66",
           "file": "world.browser.ts",
-          "line": 103,
+          "line": 111,
           "column": 1
         },
         {
@@ -224,12 +380,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 1891,
+                  "duration": 1738,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-29T07:22:00.081Z",
+                  "startTime": "2026-12-29T19:16:42.387Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -239,7 +395,7 @@
           ],
           "id": "ce06ed16880674222882-eef7b69cb6864752332b",
           "file": "world.browser.ts",
-          "line": 133,
+          "line": 141,
           "column": 1
         },
         {
@@ -258,12 +414,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 1459,
+                  "duration": 1402,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-29T07:22:01.974Z",
+                  "startTime": "2026-12-29T19:16:44.127Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -273,7 +429,7 @@
           ],
           "id": "ce06ed16880674222882-7f4f839d1ead0ef7c895",
           "file": "world.browser.ts",
-          "line": 158,
+          "line": 169,
           "column": 1
         },
         {
@@ -292,12 +448,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 5045,
+                  "duration": 4925,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-29T07:22:03.436Z",
+                  "startTime": "2026-12-29T19:16:45.531Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -307,7 +463,7 @@
           ],
           "id": "ce06ed16880674222882-d58c8e744934982bc8ac",
           "file": "world.browser.ts",
-          "line": 201,
+          "line": 212,
           "column": 1
         },
         {
@@ -326,12 +482,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 1290,
+                  "duration": 1177,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-29T07:22:08.483Z",
+                  "startTime": "2026-12-29T19:16:50.458Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -341,7 +497,7 @@
           ],
           "id": "ce06ed16880674222882-080dbecac385ad43b333",
           "file": "world.browser.ts",
-          "line": 222,
+          "line": 233,
           "column": 1
         },
         {
@@ -360,12 +516,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 1776,
+                  "duration": 1683,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-29T07:22:09.775Z",
+                  "startTime": "2026-12-29T19:16:51.638Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -375,7 +531,7 @@
           ],
           "id": "ce06ed16880674222882-a27e8ab89a42d1804623",
           "file": "world.browser.ts",
-          "line": 254,
+          "line": 265,
           "column": 1
         },
         {
@@ -394,12 +550,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 2395,
+                  "duration": 2227,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-29T07:22:11.554Z",
+                  "startTime": "2026-12-29T19:16:53.322Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -409,7 +565,7 @@
           ],
           "id": "ce06ed16880674222882-30fdec9c7f524144a949",
           "file": "world.browser.ts",
-          "line": 275,
+          "line": 286,
           "column": 1
         },
         {
@@ -428,12 +584,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 2958,
+                  "duration": 1966,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-29T07:22:13.952Z",
+                  "startTime": "2026-12-29T19:16:55.551Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -443,7 +599,41 @@
           ],
           "id": "ce06ed16880674222882-e332ac145136804cb54a",
           "file": "world.browser.ts",
-          "line": 295,
+          "line": 306,
+          "column": 1
+        },
+        {
+          "title": "candlelit corner seat faces across the hall",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1619,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-29T19:16:57.519Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ce06ed16880674222882-6b1ed7faf83159239b74",
+          "file": "world.browser.ts",
+          "line": 332,
           "column": 1
         }
       ]
@@ -451,9 +641,9 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-12-29T07:21:43.040Z",
-    "duration": 34084.186,
-    "expected": 10,
+    "startTime": "2026-12-29T19:16:16.430Z",
+    "duration": 42844.49,
+    "expected": 15,
     "skipped": 0,
     "unexpected": 0,
     "flaky": 0

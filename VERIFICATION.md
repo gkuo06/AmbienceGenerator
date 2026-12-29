@@ -1,6 +1,6 @@
 # World 01 — verification record
 
-Verified locally on 28 December 2026 against the optimized production build.
+Verified locally on 29 December 2026 against the optimized production build.
 
 **Running preview:** http://localhost:4173/  
 **Restart:** `npm run preview` from the project root. After source changes, run `npm run build` first. See [README.md](README.md) for installation and Windows PATH instructions.
@@ -10,9 +10,13 @@ Verified locally on 28 December 2026 against the optimized production build.
 | Check | Result |
 | --- | --- |
 | TypeScript strict type check | Passed |
-| Vite production build | Passed with JavaScript approximately 597 kB / 159 kB gzip |
+| Vite production build | Passed. Initial app and Three.js chunks total about 658 kB, 177 kB gzip. The GLB and KTX2 loader chunk and Basis decoder files load on demand. |
 | Physics tests | 8 passed, including circular collision bounds at the gallery tables |
-| Chromium browser tests | 10 passed in 34.1 seconds on the revised build |
+| Chromium browser tests | 15 passed in 42.8 seconds on the optimized build |
+| Scheduling, timing and resource tests | 6 passed, including hidden-tab recovery, fractional rates and missing or disjoint GPU timers |
+| Benchmark and reference suite | 2 passed. A, B, C and D were timed with motion enabled. Live camera matrices matched the exported poses at B through F. |
+| Developer tools | F3 overlay, F4 PNG, F6 JSON, F7 rate controls, F8 suspend/resume, F9 cancellation, resize, input freeze and disabled ordinary-preview controls passed. |
+| Asset fixtures | GLB parsing, cached independent instances, PBR material and lightmap channels, KTX2 worker transcode, disposal and unchanged collision data passed. |
 | West wall | Walked up to the solid bar and west window sill. Both stopped movement at their expected edges. Inspected the snowy intersection through the west and south glazing. |
 | Window chairs | Both prompts follow the nearer chair and disappear farther into the aisle. Reached the new seat directly from the entrance, sat using both E and click, and stood using both Escape and Stand. Verified the welcome count and field guide. |
 | Production preview | Rendered the café at `http://127.0.0.1:4173/` |
@@ -21,10 +25,10 @@ Verified locally on 28 December 2026 against the optimized production build.
 | Hearth | Held W from the entrance until the armchair prompt appeared and pressed E to sit. Confirmed the prompt on both sides of the chair and its absence farther down the aisle. |
 | Furniture | Four chairs at each main table and two at the window table. The left tables span X = −2.83 to −0.58. The nearest window chair clears the sill by 0.265 m. |
 | Application console errors / uncaught exceptions | None in the complete route test |
-| Standing entrance and four seated camera views | Captured and visually inspected |
-| Safe stand positions | B, C, D and E returned to walking with canvas focus and no collision or resume prompt |
+| Standing entrance and five seated camera views | Captured and visually inspected |
+| Safe stand positions | B, C, D, E and F returned to walking with canvas focus and no collision or resume prompt |
 | Stair traversal | Ascended from ground to Y=3.3; returned to Y=0 through the same stair |
-| HUD / cursor / fixed seated camera | Verified on all four seats |
+| HUD / cursor / fixed seated camera | Verified in the seating circuit and the separate F check |
 | Escape / focus release | Escape stood from the gallery after transient activation expired. Holding Escape at B allowed movement. A separate press paused. Blur cleared keys and velocity. |
 | Mouse capture refusal | Simulated rejection on standing. Drag look and keyboard movement remained available. |
 | Reduced motion | Fades disabled; preference applied; sit/stand remained functional |
@@ -36,31 +40,32 @@ The browser circuit and standalone route share waypoints in `tests/routes.ts`. T
 
 ## Captured views
 
-- [Welcome screen](artifacts/00-welcome.png)
-- [A — standing entrance](artifacts/01-entrance-A.png)
-- [B — southwest window table](artifacts/02-window-B.png)
-- [C — espresso bar from the gallery](artifacts/03-gallery-C.png)
-- [D — hearth armchair](artifacts/04-hearth-D.png)
-- [E — by the green lamp](artifacts/11-green-lamp-E.png)
-- [Espresso bar view at the reference size of 1084 × 879](artifacts/12-espresso-view.png)
-- [Cross-aisle facing the stairs](artifacts/05-cross-aisle.png)
-- [Cross-aisle between the widened tables facing the bar](artifacts/13-left-tables.png)
-- [Gallery at the reference size of 960 × 729](artifacts/06-gallery-overlook.png)
-- [Fire, coffee and opposite armchair at 960 × 729](artifacts/07-hearth-coffee.png)
-- [West windows and espresso bar](artifacts/08-west-windows.png)
-- [Snowy street corner](artifacts/09-street-corner.png)
-- [Round tables from the mezzanine landing](artifacts/10-mezzanine.png)
-- [Visually inspected source floor plan](artifacts/floor-plan.png)
+- [Welcome screen](artifacts/phase1/images/00-welcome.png)
+- [A — standing entrance](artifacts/phase1/images/01-entrance-A.png)
+- [B — southwest window table](artifacts/phase1/images/02-window-B.png)
+- [C — espresso bar from the gallery](artifacts/phase1/images/03-gallery-C.png)
+- [D — hearth armchair](artifacts/phase1/images/04-hearth-D.png)
+- [E — by the green lamp](artifacts/phase1/images/11-green-lamp-E.png)
+- [F — candlelit corner](artifacts/phase1/images/14-candlelit-F.png)
+- [Espresso bar view at the reference size of 1084 × 879](artifacts/phase1/images/12-espresso-view.png)
+- [Cross-aisle facing the stairs](artifacts/phase1/images/05-cross-aisle.png)
+- [Cross-aisle between the widened tables facing the bar](artifacts/phase1/images/13-left-tables.png)
+- [Gallery at the reference size of 960 × 729](artifacts/phase1/images/06-gallery-overlook.png)
+- [Fire, coffee and opposite armchair at 960 × 729](artifacts/phase1/images/07-hearth-coffee.png)
+- [West windows and espresso bar](artifacts/phase1/images/08-west-windows.png)
+- [Snowy street corner](artifacts/phase1/images/09-street-corner.png)
+- [Round tables from the mezzanine landing](artifacts/phase1/images/10-mezzanine.png)
+- [Visually inspected source floor plan](artifacts/phase1/images/floor-plan.png)
 
-These screenshots capture the live 3D room. No obvious near-plane clipping was seen in the five designated camera views.
+The six [clean captures](artifacts/phase2a/reference) show the live 3D room without the HUD. No obvious near-plane clipping was seen. [RGB comparison](artifacts/phase2a/comparison.json) and [seated camera JSON](artifacts/phase2a/cameras.json) record the visual checks.
 
 ## Performance observations
 
-The revised build ran on an **NVIDIA GeForce RTX 3060 Ti via ANGLE/Direct3D 11** at **1440 × 900**, Balanced quality, 1× device pixel ratio. After a 10-second warm-up the entrance measured about **59.5 fps**, **107 draw calls** and **229,322 triangles**. The final circuit snapshot at the hearth approach recorded about **59.5 fps**, **88 draw calls** and **225,752 triangles**. These samples apply to this browser and GPU.
+See the [Phase 2A performance report](PHASE2A.md) for the full before-and-after data and the five-region experiment. In the final capped circuit the standing return at D measured 60 FPS with 88 calls and 225,752 triangles. The separate seated D benchmark used the actual armchair pose, which submitted 83 calls and 223,636 triangles. The older entrance sample below predates Phase 2A.
 
 The Direct3D shader compiler emitted a floating-point precision warning while compiling Three.js’s environment-map shader. The scene rendered successfully, and the application error collection was empty. The earlier deprecated shadow-filter setting was replaced with the supported PCF setting.
 
-Machine-readable reports: [browser suite](artifacts/browser-results.json), [final circuit](artifacts/runtime-report.json), [entrance performance sample](artifacts/performance.json).
+The [browser suite](artifacts/phase1/reports/browser-results.json) and [final circuit](artifacts/phase1/reports/runtime-report.json) are current. The [earlier capped entrance sample](artifacts/phase1/reports/performance.json) remains available for context.
 
 ## Known limits
 

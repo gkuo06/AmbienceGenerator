@@ -11,17 +11,18 @@ export class FirstPersonController {
   readonly keys = new Set<string>();
   private drag = false;
   private captured = false;
+  private frozen = false;
   private abort = new AbortController();
   private stepTime = 0;
   constructor(public walker: Walker, private camera: THREE.PerspectiveCamera, private canvas: HTMLCanvasElement, private pause: () => void, private fallback: () => void) {
     const options = { signal: this.abort.signal };
     document.addEventListener('keydown', event => {
-      if (!this.active || event.target instanceof HTMLInputElement || event.target instanceof HTMLSelectElement) return;
+      if (!this.active || this.frozen || event.target instanceof HTMLInputElement || event.target instanceof HTMLSelectElement) return;
       if (['KeyW', 'KeyA', 'KeyS', 'KeyD', 'ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight', 'ShiftLeft', 'ShiftRight'].includes(event.code)) { event.preventDefault(); this.keys.add(event.code); }
     }, options);
     document.addEventListener('keyup', event => this.keys.delete(event.code), options);
     document.addEventListener('mousemove', event => {
-      if (!this.active || (document.pointerLockElement !== canvas && !this.drag)) return;
+      if (!this.active || this.frozen || (document.pointerLockElement !== canvas && !this.drag)) return;
       this.yaw -= event.movementX * .0018 * this.sensitivity;
       this.pitch = THREE.MathUtils.clamp(this.pitch - event.movementY * .0018 * this.sensitivity, -1.2, 1.2);
       if (this.drag && Math.abs(event.movementX) + Math.abs(event.movementY) > 2) this.dragged = true;
@@ -48,6 +49,12 @@ export class FirstPersonController {
   release() {
     this.active = false; this.captured = false; this.keys.clear(); this.walker.stop(); this.drag = false;
     if (document.pointerLockElement === this.canvas) document.exitPointerLock();
+  }
+  freeze(frozen: boolean) {
+    this.frozen = frozen;
+    this.keys.clear();
+    this.walker.stop();
+    this.drag = false;
   }
   update(dt: number) {
     if (this.active) {

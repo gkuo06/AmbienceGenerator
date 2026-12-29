@@ -1,0 +1,38 @@
+{
+  "A": {
+    "pixels": 1296000,
+    "different": 256,
+    "meanAbsoluteError": 0.00008847736625514404,
+    "maximum": 6
+  },
+  "B": {
+    "pixels": 1296000,
+    "different": 332,
+    "meanAbsoluteError": 0.00011676954732510288,
+    "maximum": 3
+  },
+  "E": {
+    "pixels": 1296000,
+    "different": 70,
+    "meanAbsoluteError": 0.000028806584362139917,
+    "maximum": 3
+  },
+  "C": {
+    "pixels": 1296000,
+    "different": 111,
+    "meanAbsoluteError": 0.0000617283950617284,
+    "maximum": 7
+  },
+  "D": {
+    "pixels": 1296000,
+    "different": 10,
+    "meanAbsoluteError": 0.0000030864197530864196,
+    "maximum": 1
+  },
+  "F": {
+    "pixels": 1296000,
+    "different": 58,
+    "meanAbsoluteError": 0.000023148148148148147,
+    "maximum": 5
+  }
+}

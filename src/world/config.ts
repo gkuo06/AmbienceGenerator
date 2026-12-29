@@ -1,4 +1,7 @@
-export type Vec3 = [number, number, number];
+import type { Navigation, Vec3 } from '../engine/physics';
+export type { Vec3 };
+// Bump when scene geometry, lighting, or authored camera poses change.
+export const SCENE_REVISION = 'winter-cafe/105c306-rail1';
 
 export interface Seat {
   id: 'B' | 'C' | 'D' | 'E' | 'F';
@@ -25,6 +28,22 @@ export const ROOM = {
 } as const;
 
 export const SPAWN: Vec3 = [0, 0, 5];
+
+export const navigation: Navigation = {
+  spawn: SPAWN,
+  floorAt(x, z, currentY) {
+    const s = ROOM.stairs;
+    if (x >= s.minX && x <= s.maxX && z <= s.bottomZ && z >= s.topZ) {
+      return (s.bottomZ - z) / (s.bottomZ - s.topZ) * s.rise;
+    }
+    if (z <= ROOM.galleryEdgeZ && currentY >= ROOM.galleryY - 0.25) return ROOM.galleryY;
+    return 0;
+  },
+};
+
+export function floorName(y: number) {
+  return y > 3.1 ? 'READING GALLERY' : y > .3 ? 'THE STAIRCASE' : 'GROUND FLOOR';
+}
 
 // Keep the bar-side edge at X=-2.83 and the 1.20 m cross-aisle centred at Z=1.15.
 export const HALL_TABLES = [-.5, 2.8].flatMap(z =>

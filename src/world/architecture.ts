@@ -55,19 +55,23 @@ export function architecture(b: Builder, m: Materials, f: Furniture) {
   b.solid(railMid, 3.85, railZ, 7 + railEnd, 1.1, .12, 'gallery railing');
 
   const s = ROOM.stairs; const tread = (s.bottomZ - s.topZ) / s.count; const rise = s.rise / s.count;
+  const railBottom = { z: s.bottomZ + .02, y: 1 };
+  const railTop = { z: railZ, y: galleryY + 1 };
   for (let i = 0; i < s.count; i++) {
     const h = (i + 1) * rise; const z = s.bottomZ - (i + .5) * tread;
     b.box(m.walnut, (s.minX + s.maxX) / 2, h / 2, z, s.maxX - s.minX, h, tread);
     b.box(m.oak, (s.minX + s.maxX) / 2, h - .018, z + .012, s.maxX - s.minX + .03, .036, tread + .025);
     if (i % 2 === 0) {
-      b.rod(m.brass, [s.minX, h, z], [s.minX, h + 1, z], .019);
+      // End each baluster inside the sloping handrail at its exact tread position.
+      const railY = THREE.MathUtils.mapLinear(z, railBottom.z, railTop.z, railBottom.y, railTop.y);
+      b.rod(m.brass, [s.minX, h, z], [s.minX, railY, z], .019);
       b.solid(s.minX, (h + 1) / 2, z, .08, h + 1, tread * 2, 'stair railing');
     }
   }
-  for (const x of [s.minX, 6.92]) b.rod(m.walnut, [x, .96, s.bottomZ + .08], [x, 4.3, s.topZ - .08], .044);
+  for (const x of [s.minX, 6.92]) b.rod(m.walnut, [x, railBottom.y, railBottom.z], [x, railTop.y, railTop.z], .044);
   b.rod(m.brass, [s.minX, .17, s.bottomZ], [s.minX, 3.48, s.topZ], .022);
-  b.box(m.walnut, s.minX, .52, s.bottomZ + .02, .09, 1.04, .09);
-  b.sphere(m.brass, s.minX, 1.08, s.bottomZ + .02, .065);
+  b.box(m.walnut, s.minX, .52, railBottom.z, .09, 1.04, .09);
+  b.sphere(m.brass, s.minX, 1.08, railBottom.z, .065);
   // Ceiling coffers and perimeter cornice remain above the open hall.
   for (const z of [back + .2, edge, -1.55, 2.12, 5.8]) b.box(m.darkWood, 0, 6.91, z, 14, .18, .18);
   for (const x of [-6.8, -3.6, 0, 3.6, 6.8]) b.box(m.darkWood, x, 6.94, middle, .16, .12, depth);

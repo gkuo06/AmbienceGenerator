@@ -1,10 +1,10 @@
 import fs from 'node:fs';
 import { Walker, type Collider } from '../src/engine/physics';
-import type { Vec3 } from '../src/world/config';
+import { navigation, type Vec3 } from '../src/world/config';
 import { toWindow, toGreenLamp, toGallery, toHearth } from '../tests/routes';
 
-const colliders = JSON.parse(fs.readFileSync('artifacts/colliders.json', 'utf8')) as Collider[];
-const walker = new Walker(colliders);
+const colliders = JSON.parse(fs.readFileSync('artifacts/phase1/reports/colliders.json', 'utf8')) as Collider[];
+const walker = new Walker(colliders, navigation);
 function route(points: Vec3[]) {
   for (const goal of points) {
     let steps = 0;

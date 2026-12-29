@@ -20,7 +20,13 @@ npm run build
 npm run preview
 ```
 
-Preview URL: **http://localhost:4173**. Both servers bind only to this machine. Nothing is deployed.
+Open the [normal preview](http://127.0.0.1:4173/) or [local developer preview](http://127.0.0.1:4173/?dev=1). Both servers bind only to this machine. Nothing is deployed.
+
+### Phase 2A developer controls
+
+On the developer preview or the loopback Vite development server, press **F3** to toggle live diagnostics. **F4** saves a clean PNG. **F6** exports all five cameras. **F7** cycles seated rendering through 60, 30, 24, 15 FPS and automatic. **F8** suspends or resumes 3D. **F9** runs or cancels a benchmark with the application cap lifted. Browser refresh limits still apply.
+
+See [Phase 2A](PHASE2A.md) for the before-and-after measurements, batching experiment, camera conventions, asset workflow and console controls.
 
 If this PowerShell session has not picked up Node’s installation directory, first run:
 
@@ -48,6 +54,7 @@ $env:Path = 'C:\Program Files\nodejs;' + $env:Path
 | C | First gallery chair on the left at the top of the stairs | `(3.71, 3.3, -7.05)` | Along the railing toward the espresso bar and windows |
 | D | Left hearth armchair, accessible from the central aisle | `(-2.68, 0, -2.68)` | Fire, coffee mug and opposite armchair |
 | E | By the green lamp, opposite B with the front window behind you | `(-3.57, 0, 5.05)` | Northwest across the open book toward the espresso bar and snowy street |
+| F | Candlelit corner at the first right-hand table | `(2.7175, 0, 4.385)` | Diagonally across the hall toward the espresso bar |
 
 At the window table the prompt follows the nearer chair. Choose **Sit by the window** for B or **Sit facing the espresso bar** for E.
 
@@ -68,10 +75,13 @@ The original [brief](WinterCafe/AGENTS.md) and [floor plan](WinterCafe/Cafe-Plan
 
 | File | Responsibility |
 | --- | --- |
-| `src/main.ts` | App state, seat transitions, renderer lifecycle, settings, HUD |
+| `src/main.ts`, `src/hud.ts`, `src/settings.ts` | App modes, seat transitions, HUD and preferences |
+| `src/engine/renderer.ts`, `camera.ts`, `scheduler.ts` | Renderer lifecycle and sizing, seat transforms, exports and frame tasks |
+| `src/dev/` | Local diagnostics, benchmark and test bridge |
+| `src/assets/` | Lazy GLB, KTX2, PBR maps, physical texture scales and disposal |
 | `src/engine/controller.ts` | First-person input, pointer lock, mouse/keyboard look, focus release |
-| `src/engine/physics.ts` | Gravity, capsule-style collision, smooth stair ramp, floor selection |
-| `src/world/config.ts` | Dimensions, spawn, portable seat records |
+| `src/engine/physics.ts` | Gravity and capsule-style collision with a supplied floor query |
+| `src/world/config.ts` | Revision, dimensions, spawn, floor and stair queries, seat records |
 | `src/world/builder.ts` | Instanced primitive batching and box and cylinder collision bounds |
 | `src/world/architecture.ts` | Shell, windows, gallery, stair, hearth and plan-based arrangement |
 | `src/world/furniture.ts` | Reusable chairs, tables, shelves, lamps, cups, bar and plants |
@@ -97,13 +107,14 @@ npm run preview
 # In another terminal, once only:
 npx playwright install chromium
 npm run test:browser
+npm run benchmark
 ```
 
 Physics tests check normalized movement, camera-relative direction, collision/tunnelling, stair ascent/descent, side-entry prevention, separate gallery/ground levels, gravity, and rail blocking. Browser tests use an isolated Playwright Chromium profile and the production preview, never the user’s personal browser session.
 
-The circuit test advances the **production physics** at a fixed timestep through explicit waypoints, rather than teleporting between seats. Separate tests exercise live WASD input, mouse movement, Escape, blur, reduced motion, and scene furniture collision. Test instrumentation is available only with `?test=1` on localhost and does not add traversal shortcuts to the normal UI.
+The circuit test advances the **production physics** at a fixed timestep through explicit waypoints. Separate tests exercise live WASD input, mouse movement, Escape, blur, reduced motion, and scene furniture collision. Test instrumentation is available only with `?test=1` on localhost and does not add traversal shortcuts to the normal UI.
 
-See [VERIFICATION.md](VERIFICATION.md) for results, limitations and screenshots of the five viewpoints, the west windows, the street corner and the mezzanine.
+The browser and inspection scripts write Phase 1 [images](artifacts/phase1/images/) and [reports](artifacts/phase1/reports/). Benchmarks and clean camera captures live in [Phase 2A](artifacts/phase2a/). See [VERIFICATION.md](VERIFICATION.md) for results and limitations.
 
 ## Deliberately deferred
 

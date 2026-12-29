@@ -1,0 +1,56 @@
+import type { PerspectiveCamera, WebGLRenderer } from 'three';
+import type { FirstPersonController } from '../engine/controller';
+import type { Walker, Collider } from '../engine/physics';
+import type { Mode } from '../engine/scheduler';
+import type { AssetLibrary } from '../assets/library';
+import type { Seat, Vec3 } from '../world/config';
+
+interface TestContext {
+  assets: AssetLibrary;
+  camera: PerspectiveCamera;
+  renderer: WebGLRenderer;
+  controller: FirstPersonController;
+  walker: Walker;
+  canvas: HTMLCanvasElement;
+  seats: Seat[];
+  colliders: Collider[];
+  updateNearby(): void;
+  state(): { mode: Mode; nearby: Seat | null; currentSeat: Seat | null; quality: string; reducedMotion: boolean; fps: number };
+}
+
+/** Only installed on the explicit localhost test URL. Routes use real collision and gravity. */
+export function installTestBridge(ctx: TestContext) {
+  const { renderer, camera, controller, walker, canvas, seats, colliders, updateNearby } = ctx;
+  const context = renderer.getContext();
+  const rendererInfo = context.getExtension('WEBGL_debug_renderer_info');
+  const gpu = rendererInfo ? context.getParameter(rendererInfo.UNMASKED_RENDERER_WEBGL) : 'unavailable';
+  Object.assign(window, { __world: {
+    snapshot() {
+      const { mode, nearby, currentSeat, quality, reducedMotion, fps } = ctx.state();
+      return {
+        mode, position: [...walker.position], camera: camera.position.toArray(), yaw: controller.yaw, pitch: controller.pitch,
+        velocity: [...walker.velocity], keys: [...controller.keys], active: controller.active, seat: currentSeat?.id ?? null,
+        nearby: nearby?.id ?? null, colliding: walker.overlaps(...walker.position)?.label ?? null,
+        calls: renderer.info.render.calls, triangles: renderer.info.render.triangles, fps, reducedMotion, quality,
+        pixelRatio: renderer.getPixelRatio(), pointerLocked: document.pointerLockElement === canvas, gpu,
+      };
+    },
+    seats, colliders, assets: ctx.assets,
+    face: (yaw: number, pitch = 0) => { controller.yaw = yaw; controller.pitch = pitch; },
+    /** Advance the production physics over a route at a fixed timestep; never teleport. */
+    walkRoute: (route: Vec3[]) => {
+      const results = [];
+      for (const goal of route) {
+        let steps = 0;
+        while (Math.hypot(goal[0] - walker.position[0], goal[2] - walker.position[2]) > .055 && steps < 2400) {
+          const dx = goal[0] - walker.position[0], dz = goal[2] - walker.position[2];
+          controller.yaw = Math.atan2(-dx, -dz); walker.update(1 / 120, 1, 0, controller.yaw); steps++;
+        }
+        walker.stop(); results.push({ goal, position: [...walker.position], steps, reached: steps < 2400 && Math.abs(goal[1] - walker.position[1]) < .15 });
+        if (steps === 2400) break;
+      }
+      controller.update(0); updateNearby(); return results;
+    },
+  } });
+  return () => Reflect.deleteProperty(window, '__world');
+}

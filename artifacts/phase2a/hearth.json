@@ -1,0 +1,1865 @@
+{
+  "title": "Winter Café | Phase 2A | Fireplace audit",
+  "method": {
+    "page": "http://127.0.0.1:4173/?test=1",
+    "environment": "Optimized preview, headless Chromium on Windows with ANGLE Direct3D 11. One isolated browser page per section. Fire and snow animated. No diagnostics panel.",
+    "timestamps": "UTC. Each meta.at is the start of a fresh page. Route waypoints are in metres. The seat was reached with production collision and gravity and KeyE. Every seated world matrix was checked against artifacts/phase2a/cameras.json.",
+    "circuit": "A, B, E, C, D, F. Two uncapped runs at each location. The walking entrance A is the only unseated view.",
+    "paced": "Walk straight from A to the hearth and sit. Request 60, 30, 24, 15 in order. Two seconds of warm-up at each target rate. Restore auto. Suspend 5 s once and 0.5 s four times, resuming and standing between trials. Finally stand while suspended.",
+    "profiles": "Walk directly to D. The controls set quality while seated, at fixed device density 1. First pass of five viewport and quality combinations in recorded order, then repeat in reverse. Uncapped and warmed up before each capture.",
+    "followup": "Separate direct visit to D. Three additional capped trials at 24, then another at 60.",
+    "timing": {
+      "frameMs": "Interval between rendered browser requestAnimationFrame timestamps. FPS is 1000 divided by the mean interval. Uncapped only lifts the app cap.",
+      "cpuMs": "performance.now() main-thread wall duration through WebGL submission, including waits.",
+      "gpuMs": "EXT_disjoint_timer_query_webgl2 around renderer.render, in ms. Independent of CPU. Null if unsupported.",
+      "distribution": "Warmup draw count per record, one additional anchor draw. Median is the middle value or mean of the middle pair. p95 and p99 are nearest-rank. Each run is recorded separately.",
+      "resumeMs": "Main-thread time from resume to the next animation callback after one draw. Does not include display latency."
+    },
+    "unit": "Drawing buffer and viewport in pixels. Time in milliseconds except simulation clock in seconds. Memory counters count objects, not bytes."
+  },
+  "circuit": {
+    "meta": {
+      "at": "2026-12-29T19:26:54.436Z",
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x000024C9) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "browser": "161.0.8219.4",
+      "pixelRatio": 1,
+      "quality": "balanced",
+      "reducedMotion": false,
+      "revision": "winter-cafe/105c306",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "platform": "win32"
+    },
+    "route": {
+      "A": [],
+      "B": [
+        [
+          0,
+          0,
+          4.65
+        ],
+        [
+          -3.57,
+          0,
+          4.65
+        ],
+        [
+          -3.57,
+          0,
+          3.65
+        ]
+      ],
+      "E": [
+        [
+          -3.57,
+          0,
+          5.05
+        ]
+      ],
+      "C": [
+        [
+          -3.57,
+          0,
+          4.65
+        ],
+        [
+          6.05,
+          0,
+          4.65
+        ],
+        [
+          6.05,
+          3.3,
+          -5.8
+        ],
+        [
+          6.05,
+          3.3,
+          -7.05
+        ],
+        [
+          3.71,
+          3.3,
+          -7.05
+        ]
+      ],
+      "D": [
+        [
+          6.05,
+          3.3,
+          -7.05
+        ],
+        [
+          6.05,
+          3.3,
+          -5.8
+        ],
+        [
+          6.05,
+          0,
+          4.65
+        ],
+        [
+          0,
+          0,
+          4.65
+        ],
+        [
+          0,
+          0,
+          -2.35
+        ]
+      ],
+      "F": [
+        [
+          -3.3,
+          0,
+          -2.35
+        ],
+        [
+          -3.3,
+          0,
+          4.65
+        ],
+        [
+          2.72,
+          0,
+          4.45
+        ]
+      ]
+    },
+    "views": {
+      "A": [
+        {
+          "warmup": 120,
+          "uncapped": true,
+          "fps": 240.04800960192043,
+          "frameMs": {
+            "samples": 360,
+            "mean": 4.165833333333333,
+            "median": 4.199999999999818,
+            "p95": 4.200000000000728,
+            "p99": 4.300000000000182,
+            "max": 4.300000000000182
+          },
+          "cpuMs": {
+            "samples": 360,
+            "mean": 0.7533333321412404,
+            "median": 0.699999988079071,
+            "p95": 1.100000023841858,
+            "p99": 1.600000023841858,
+            "max": 2.099999964237213
+          },
+          "gpuMs": {
+            "samples": 360,
+            "mean": 2.756232533333334,
+            "median": 2.5728,
+            "p95": 3.44576,
+            "p99": 4.17792,
+            "max": 6.841344
+          },
+          "gpuUnavailable": null,
+          "drawCalls": 107,
+          "triangles": 229322,
+          "geometries": 47,
+          "textures": 15,
+          "width": 1440,
+          "height": 900,
+          "mode": "walking",
+          "view": "A",
+          "quality": "balanced",
+          "seatedRate": null
+        },
+        {
+          "warmup": 120,
+          "uncapped": true,
+          "fps": 240.04800960192028,
+          "frameMs": {
+            "samples": 360,
+            "mean": 4.165833333333335,
+            "median": 4.199999999999818,
+            "p95": 4.300000000000182,
+            "p99": 4.300000000000182,
+            "max": 4.300000000000182
+          },
+          "cpuMs": {
+            "samples": 360,
+            "mean": 0.8158333314789666,
+            "median": 0.800000011920929,
+            "p95": 1.199999988079071,
+            "p99": 1.300000011920929,
+            "max": 1.5
+          },
+          "gpuMs": {
+            "samples": 360,
+            "mean": 2.7295374222222235,
+            "median": 2.632192,
+            "p95": 3.40992,
+            "p99": 4.21376,
+            "max": 6.0672
+          },
+          "gpuUnavailable": null,
+          "drawCalls": 107,
+          "triangles": 229322,
+          "geometries": 47,
+          "textures": 15,
+          "width": 1440,
+          "height": 900,
+          "mode": "walking",
+          "view": "A",
+          "quality": "balanced",
+          "seatedRate": null
+        }
+      ],
+      "B": [
+        {
+          "warmup": 120,
+          "uncapped": true,
+          "fps": 240.04800960192028,
+          "frameMs": {
+            "samples": 360,
+            "mean": 4.165833333333335,
+            "median": 4.199999999998909,
+            "p95": 4.299999999999272,
+            "p99": 4.300000000001091,
+            "max": 4.300000000001091
+          },
+          "cpuMs": {
+            "samples": 360,
+            "mean": 0.6758333327041732,
+            "median": 0.6000000238418579,
+            "p95": 1.199999988079071,
+            "p99": 1.4000000357627869,
+            "max": 1.5
+          },
+          "gpuMs": {
+            "samples": 360,
+            "mean": 1.2031658666666676,
+            "median": 1.161216,
+            "p95": 1.45408,
+            "p99": 1.754112,
+            "max": 2.829312
+          },
+          "gpuUnavailable": null,
+          "drawCalls": 75,
+          "triangles": 203874,
+          "geometries": 54,
+          "textures": 18,
+          "width": 1440,
+          "height": 900,
+          "mode": "seated",
+          "view": "B",
+          "quality": "balanced",
+          "seatedRate": null
+        },
+        {
+          "warmup": 120,
+          "uncapped": true,
+          "fps": 240.04800960192057,
+          "frameMs": {
+            "samples": 360,
+            "mean": 4.16583333333333,
+            "median": 4.199999999998909,
+            "p95": 4.299999999999272,
+            "p99": 4.300000000001091,
+            "max": 4.300000000001091
+          },
+          "cpuMs": {
+            "samples": 360,
+            "mean": 0.5627777793341213,
+            "median": 0.5,
+            "p95": 1,
+            "p99": 1.199999988079071,
+            "max": 1.5
+          },
+          "gpuMs": {
+            "samples": 360,
+            "mean": 1.1718115555555542,
+            "median": 1.127424,
+            "p95": 1.404928,
+            "p99": 1.519616,
+            "max": 1.58208
+          },
+          "gpuUnavailable": null,
+          "drawCalls": 75,
+          "triangles": 203874,
+          "geometries": 54,
+          "textures": 18,
+          "width": 1440,
+          "height": 900,
+          "mode": "seated",
+          "view": "B",
+          "quality": "balanced",
+          "seatedRate": null
+        }
+      ],
+      "E": [
+        {
+          "warmup": 120,
+          "uncapped": true,
+          "fps": 240.04800960192057,
+          "frameMs": {
+            "samples": 360,
+            "mean": 4.16583333333333,
+            "median": 4.199999999998909,
+            "p95": 4.299999999999272,
+            "p99": 4.300000000001091,
+            "max": 4.300000000001091
+          },
+          "cpuMs": {
+            "samples": 360,
+            "mean": 0.6091666685210334,
+            "median": 0.5999999642372131,
+            "p95": 1,
+            "p99": 1.399999976158142,
+            "max": 1.5
+          },
+          "gpuMs": {
+            "samples": 360,
+            "mean": 1.1527708444444438,
+            "median": 1.129472,
+            "p95": 1.393664,
+            "p99": 1.559552,
+            "max": 2.17088
+          },
+          "gpuUnavailable": null,
+          "drawCalls": 93,
+          "triangles": 226260,
+          "geometries": 59,
+          "textures": 23,
+          "width": 1440,
+          "height": 900,
+          "mode": "seated",
+          "view": "E",
+          "quality": "balanced",
+          "seatedRate": null
+        },
+        {
+          "warmup": 120,
+          "uncapped": true,
+          "fps": 240.06401707121924,
+          "frameMs": {
+            "samples": 360,
+            "mean": 4.165555555555551,
+            "median": 4.199999999998909,
+            "p95": 4.299999999999272,
+            "p99": 4.300000000001091,
+            "max": 4.30000000000291
+          },
+          "cpuMs": {
+            "samples": 360,
+            "mean": 0.6080555553237598,
+            "median": 0.5999999642372131,
+            "p95": 1,
+            "p99": 1.300000011920929,
+            "max": 1.4000000357627869
+          },
+          "gpuMs": {
+            "samples": 360,
+            "mean": 1.4864241777777762,
+            "median": 1.200128,
+            "p95": 3.170304,
+            "p99": 3.774464,
+            "max": 4.140032
+          },
+          "gpuUnavailable": null,
+          "drawCalls": 93,
+          "triangles": 226260,
+          "geometries": 59,
+          "textures": 23,
+          "width": 1440,
+          "height": 900,
+          "mode": "seated",
+          "view": "E",
+          "quality": "balanced",
+          "seatedRate": null
+        }
+      ],
+      "C": [
+        {
+          "warmup": 120,
+          "uncapped": true,
+          "fps": 240.04800960192028,
+          "frameMs": {
+            "samples": 360,
+            "mean": 4.165833333333335,
+            "median": 4.19999999999709,
+            "p95": 4.299999999999272,
+            "p99": 4.30000000000291,
+            "max": 4.30000000000291
+          },
+          "cpuMs": {
+            "samples": 360,
+            "mean": 0.8175000005298191,
+            "median": 0.699999988079071,
+            "p95": 1.399999976158142,
+            "p99": 1.800000011920929,
+            "max": 2
+          },
+          "gpuMs": {
+            "samples": 360,
+            "mean": 1.4046037333333345,
+            "median": 1.253376,
+            "p95": 2.204672,
+            "p99": 2.494464,
+            "max": 7.353344
+          },
+          "gpuUnavailable": null,
+          "drawCalls": 127,
+          "triangles": 230074,
+          "geometries": 59,
+          "textures": 23,
+          "width": 1440,
+          "height": 900,
+          "mode": "seated",
+          "view": "C",
+          "quality": "balanced",
+          "seatedRate": null
+        },
+        {
+          "warmup": 120,
+          "uncapped": true,
+          "fps": 240.0800266755585,
+          "frameMs": {
+            "samples": 360,
+            "mean": 4.165277777777778,
+            "median": 4.19999999999709,
+            "p95": 4.299999999999272,
+            "p99": 4.30000000000291,
+            "max": 4.399999999997817
+          },
+          "cpuMs": {
+            "samples": 360,
+            "mean": 0.7272222227520413,
+            "median": 0.699999988079071,
+            "p95": 1.100000023841858,
+            "p99": 1.4000000357627869,
+            "max": 1.600000023841858
+          },
+          "gpuMs": {
+            "samples": 360,
+            "mean": 1.1936199111111112,
+            "median": 1.145856,
+            "p95": 1.420288,
+            "p99": 2.394112,
+            "max": 2.63168
+          },
+          "gpuUnavailable": null,
+          "drawCalls": 127,
+          "triangles": 230074,
+          "geometries": 59,
+          "textures": 23,
+          "width": 1440,
+          "height": 900,
+          "mode": "seated",
+          "view": "C",
+          "quality": "balanced",
+          "seatedRate": null
+        }
+      ],
+      "D": [
+        {
+          "warmup": 120,
+          "uncapped": true,
+          "fps": 240.06401707121924,
+          "frameMs": {
+            "samples": 360,
+            "mean": 4.165555555555551,
+            "median": 4.200000000000728,
+            "p95": 4.299999999999272,
+            "p99": 4.30000000000291,
+            "max": 4.30000000000291
+          },
+          "cpuMs": {
+            "samples": 360,
+            "mean": 0.5502777791685528,
+            "median": 0.5,
+            "p95": 0.800000011920929,
+            "p99": 1,
+            "max": 1.100000023841858
+          },
+          "gpuMs": {
+            "samples": 360,
+            "mean": 0.9855943111111112,
+            "median": 0.978432,
+            "p95": 1.230848,
+            "p99": 1.276928,
+            "max": 1.292288
+          },
+          "gpuUnavailable": null,
+          "drawCalls": 83,
+          "triangles": 223636,
+          "geometries": 62,
+          "textures": 26,
+          "width": 1440,
+          "height": 900,
+          "mode": "seated",
+          "view": "D",
+          "quality": "balanced",
+          "seatedRate": null
+        },
+        {
+          "warmup": 120,
+          "uncapped": true,
+          "fps": 240.06401707121924,
+          "frameMs": {
+            "samples": 360,
+            "mean": 4.165555555555551,
+            "median": 4.19999999999709,
+            "p95": 4.299999999999272,
+            "p99": 4.30000000000291,
+            "max": 4.30000000000291
+          },
+          "cpuMs": {
+            "samples": 360,
+            "mean": 0.4722222213943799,
+            "median": 0.40000003576278687,
+            "p95": 0.7000000476837158,
+            "p99": 0.8999999761581421,
+            "max": 0.9000000357627869
+          },
+          "gpuMs": {
+            "samples": 360,
+            "mean": 1.0297884444444445,
+            "median": 0.990208,
+            "p95": 1.181696,
+            "p99": 1.253376,
+            "max": 1.494016
+          },
+          "gpuUnavailable": null,
+          "drawCalls": 83,
+          "triangles": 223636,
+          "geometries": 62,
+          "textures": 26,
+          "width": 1440,
+          "height": 900,
+          "mode": "seated",
+          "view": "D",
+          "quality": "balanced",
+          "seatedRate": null
+        }
+      ],
+      "F": [
+        {
+          "warmup": 120,
+          "uncapped": true,
+          "fps": 240.06401707121924,
+          "frameMs": {
+            "samples": 360,
+            "mean": 4.165555555555551,
+            "median": 4.19999999999709,
+            "p95": 4.200000000000728,
+            "p99": 4.30000000000291,
+            "max": 4.30000000000291
+          },
+          "cpuMs": {
+            "samples": 360,
+            "mean": 0.8230555570787854,
+            "median": 0.7999999523162842,
+            "p95": 1.300000011920929,
+            "p99": 1.800000011920929,
+            "max": 1.899999976158142
+          },
+          "gpuMs": {
+            "samples": 360,
+            "mean": 1.1546254222222228,
+            "median": 1.104896,
+            "p95": 1.36192,
+            "p99": 1.596416,
+            "max": 2.787328
+          },
+          "gpuUnavailable": null,
+          "drawCalls": 121,
+          "triangles": 230062,
+          "geometries": 62,
+          "textures": 26,
+          "width": 1440,
+          "height": 900,
+          "mode": "seated",
+          "view": "F",
+          "quality": "balanced",
+          "seatedRate": null
+        },
+        {
+          "warmup": 120,
+          "uncapped": true,
+          "fps": 240.04800960192082,
+          "frameMs": {
+            "samples": 360,
+            "mean": 4.1658333333333255,
+            "median": 4.19999999999709,
+            "p95": 4.299999999999272,
+            "p99": 4.30000000000291,
+            "max": 4.30000000000291
+          },
+          "cpuMs": {
+            "samples": 360,
+            "mean": 0.7719444440470802,
+            "median": 0.699999988079071,
+            "p95": 1.199999988079071,
+            "p99": 1.5,
+            "max": 1.600000023841858
+          },
+          "gpuMs": {
+            "samples": 360,
+            "mean": 1.0650132444444447,
+            "median": 1.03424,
+            "p95": 1.266688,
+            "p99": 1.309696,
+            "max": 1.844224
+          },
+          "gpuUnavailable": null,
+          "drawCalls": 121,
+          "triangles": 230062,
+          "geometries": 62,
+          "textures": 26,
+          "width": 1440,
+          "height": 900,
+          "mode": "seated",
+          "view": "F",
+          "quality": "balanced",
+          "seatedRate": null
+        }
+      ]
+    },
+    "returns": {
+      "B": {
+        "position": [
+          -3.57,
+          0,
+          3.6499999999999995
+        ],
+        "colliding": null,
+        "active": true,
+        "mode": "walking"
+      },
+      "E": {
+        "position": [
+          -3.57,
+          0,
+          5.05
+        ],
+        "colliding": null,
+        "active": true,
+        "mode": "walking"
+      },
+      "C": {
+        "position": [
+          3.71,
+          3.3,
+          -7.050000000000001
+        ],
+        "colliding": null,
+        "active": true,
+        "mode": "walking"
+      },
+      "D": {
+        "position": [
+          -2.68,
+          0,
+          -2.68
+        ],
+        "colliding": null,
+        "active": true,
+        "mode": "walking"
+      },
+      "F": {
+        "position": [
+          2.7175,
+          0,
+          4.385
+        ],
+        "colliding": null,
+        "active": true,
+        "mode": "walking"
+      }
+    },
+    "errors": []
+  },
+  "paced": {
+    "meta": {
+      "at": "2026-12-29T19:27:24.198Z",
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x000024C9) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "browser": "161.0.8219.4",
+      "pixelRatio": 1,
+      "quality": "balanced",
+      "reducedMotion": false,
+      "revision": "winter-cafe/105c306",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "platform": "win32"
+    },
+    "route": [
+      [
+        0,
+        0,
+        -2.35
+      ]
+    ],
+    "pose": {
+      "id": "D",
+      "sceneRevision": "winter-cafe/105c306",
+      "position": [
+        -1.73,
+        1.14,
+        -3.45
+      ],
+      "quaternion": [
+        -0.015273525686811075,
+        -0.4252690293944799,
+        -0.007177907256568874,
+        0.9049096362059514
+      ],
+      "target": [
+        0.55,
+        1.04,
+        -5.34
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "worldUp": [
+        0.025981429777047205,
+        0.9994303941210209,
+        -0.021537237841499652
+      ],
+      "worldMatrix": [
+        0.6381894605705863,
+        3.469446951953614e-18,
+        0.7698793492597551,
+        0,
+        0.025981429777047198,
+        0.9994303941210209,
+        -0.02153723784149965,
+        0,
+        -0.769440821456312,
+        0.0337474044498382,
+        0.6378259441019428,
+        0,
+        -1.73,
+        1.14,
+        -3.45,
+        1
+      ],
+      "projectionMatrix": [
+        0.9442719960093131,
+        0,
+        0,
+        0,
+        0,
+        1.5108351936149012,
+        0,
+        0,
+        0,
+        0,
+        -1.001222969592529,
+        -1,
+        0,
+        0,
+        -0.1100672633275891,
+        0
+      ],
+      "verticalFov": 67,
+      "aspect": 1.6,
+      "resolution": {
+        "width": 1440,
+        "height": 900
+      },
+      "near": 0.055,
+      "far": 90,
+      "zoom": 1,
+      "exposure": 1.12
+    },
+    "rates": [
+      {
+        "warmup": 120,
+        "uncapped": false,
+        "fps": 60.001300028167286,
+        "frameMs": {
+          "samples": 3600,
+          "mean": 16.666305555555553,
+          "median": 16.69999999999709,
+          "p95": 16.80000000000291,
+          "p99": 17,
+          "max": 21
+        },
+        "cpuMs": {
+          "samples": 3600,
+          "mean": 0.6933333333830038,
+          "median": 0.6000000238418579,
+          "p95": 1.100000023841858,
+          "p99": 1.5,
+          "max": 3.900000035762787
+        },
+        "gpuMs": {
+          "samples": 3600,
+          "mean": 4.181787022222222,
+          "median": 2.802688,
+          "p95": 7.652352,
+          "p99": 8.334336,
+          "max": 13.832192
+        },
+        "gpuUnavailable": null,
+        "drawCalls": 83,
+        "triangles": 223636,
+        "geometries": 47,
+        "textures": 15,
+        "width": 1440,
+        "height": 900,
+        "mode": "seated",
+        "view": "D",
+        "quality": "balanced",
+        "seatedRate": 60
+      },
+      {
+        "warmup": 60,
+        "uncapped": false,
+        "fps": 29.99460097182506,
+        "frameMs": {
+          "samples": 300,
+          "mean": 33.33933333333334,
+          "median": 33.30000000000291,
+          "p95": 33.5,
+          "p99": 37.400000000001455,
+          "max": 37.599999999998545
+        },
+        "cpuMs": {
+          "samples": 300,
+          "mean": 0.7800000003973643,
+          "median": 0.7000000476837158,
+          "p95": 1.300000011920929,
+          "p99": 1.5,
+          "max": 2.200000047683716
+        },
+        "gpuMs": {
+          "samples": 300,
+          "mean": 4.011397119999999,
+          "median": 3.669504,
+          "p95": 5.707776,
+          "p99": 7.745536,
+          "max": 11.81696
+        },
+        "gpuUnavailable": null,
+        "drawCalls": 83,
+        "triangles": 223636,
+        "geometries": 47,
+        "textures": 15,
+        "width": 1440,
+        "height": 900,
+        "mode": "seated",
+        "view": "D",
+        "quality": "balanced",
+        "seatedRate": 30
+      },
+      {
+        "warmup": 48,
+        "uncapped": false,
+        "fps": 23.699490460955083,
+        "frameMs": {
+          "samples": 240,
+          "mean": 42.195000000000014,
+          "median": 41.69999999999709,
+          "p95": 41.80000000000291,
+          "p99": 45.80000000000291,
+          "max": 166.60000000000582
+        },
+        "cpuMs": {
+          "samples": 240,
+          "mean": 0.9825000005463759,
+          "median": 0.7999999523162842,
+          "p95": 2.100000023841858,
+          "p99": 3.399999976158142,
+          "max": 5.199999988079071
+        },
+        "gpuMs": {
+          "samples": 240,
+          "mean": 5.336789333333335,
+          "median": 4.647936,
+          "p95": 13.111296,
+          "p99": 15.88224,
+          "max": 18.22208
+        },
+        "gpuUnavailable": null,
+        "drawCalls": 83,
+        "triangles": 223636,
+        "geometries": 47,
+        "textures": 15,
+        "width": 1440,
+        "height": 900,
+        "mode": "seated",
+        "view": "D",
+        "quality": "balanced",
+        "seatedRate": 24
+      },
+      {
+        "warmup": 30,
+        "uncapped": false,
+        "fps": 15.003300726159752,
+        "frameMs": {
+          "samples": 150,
+          "mean": 66.65200000000002,
+          "median": 66.65000000000146,
+          "p95": 66.80000000000291,
+          "p99": 66.90000000000873,
+          "max": 67.10000000000582
+        },
+        "cpuMs": {
+          "samples": 150,
+          "mean": 0.8833333361148834,
+          "median": 0.6000000238418579,
+          "p95": 2.199999988079071,
+          "p99": 2.800000011920929,
+          "max": 3.600000023841858
+        },
+        "gpuMs": {
+          "samples": 150,
+          "mean": 10.277949439999997,
+          "median": 9.874944,
+          "p95": 17.133568,
+          "p99": 18.758656,
+          "max": 19.872768
+        },
+        "gpuUnavailable": null,
+        "drawCalls": 83,
+        "triangles": 223636,
+        "geometries": 47,
+        "textures": 15,
+        "width": 1440,
+        "height": 900,
+        "mode": "seated",
+        "view": "D",
+        "quality": "balanced",
+        "seatedRate": 15
+      }
+    ],
+    "cycles": [
+      {
+        "freeze": {
+          "elapsedMs": 5000.699999988079,
+          "drawDelta": 0,
+          "clockDelta": 0,
+          "resumeMs": 4.199999988079071,
+          "firstDraws": 1,
+          "firstClockDelta": 0,
+          "geometries": 47,
+          "textures": 15,
+          "seat": "D"
+        },
+        "stand": {
+          "control": "Escape",
+          "position": [
+            -2.68,
+            0,
+            -2.68
+          ],
+          "colliding": null,
+          "active": true,
+          "mode": "walking",
+          "velocity": [
+            0,
+            0,
+            0
+          ]
+        },
+        "resit": {
+          "geometries": 47,
+          "textures": 15,
+          "calls": 83,
+          "triangles": 223636
+        }
+      },
+      {
+        "freeze": {
+          "elapsedMs": 503,
+          "drawDelta": 0,
+          "clockDelta": 0,
+          "resumeMs": 5.100000023841858,
+          "firstDraws": 1,
+          "firstClockDelta": 0,
+          "geometries": 47,
+          "textures": 15,
+          "seat": "D"
+        },
+        "stand": {
+          "control": "button",
+          "position": [
+            -2.68,
+            0,
+            -2.68
+          ],
+          "colliding": null,
+          "active": true,
+          "mode": "walking",
+          "velocity": [
+            0,
+            0,
+            0
+          ]
+        },
+        "resit": {
+          "geometries": 47,
+          "textures": 15,
+          "calls": 83,
+          "triangles": 223636
+        }
+      },
+      {
+        "freeze": {
+          "elapsedMs": 500.19999998807907,
+          "drawDelta": 0,
+          "clockDelta": 0,
+          "resumeMs": 4.600000023841858,
+          "firstDraws": 1,
+          "firstClockDelta": 0,
+          "geometries": 47,
+          "textures": 15,
+          "seat": "D"
+        },
+        "stand": {
+          "control": "Escape",
+          "position": [
+            -2.68,
+            0,
+            -2.68
+          ],
+          "colliding": null,
+          "active": true,
+          "mode": "walking",
+          "velocity": [
+            0,
+            0,
+            0
+          ]
+        },
+        "resit": {
+          "geometries": 47,
+          "textures": 15,
+          "calls": 83,
+          "triangles": 223636
+        }
+      },
+      {
+        "freeze": {
+          "elapsedMs": 502.10000002384186,
+          "drawDelta": 0,
+          "clockDelta": 0,
+          "resumeMs": 0.800000011920929,
+          "firstDraws": 1,
+          "firstClockDelta": 0,
+          "geometries": 47,
+          "textures": 15,
+          "seat": "D"
+        },
+        "stand": {
+          "control": "button",
+          "position": [
+            -2.68,
+            0,
+            -2.68
+          ],
+          "colliding": null,
+          "active": true,
+          "mode": "walking",
+          "velocity": [
+            0,
+            0,
+            0
+          ]
+        },
+        "resit": {
+          "geometries": 47,
+          "textures": 15,
+          "calls": 83,
+          "triangles": 223636
+        }
+      },
+      {
+        "freeze": {
+          "elapsedMs": 503.69999998807907,
+          "drawDelta": 0,
+          "clockDelta": 0,
+          "resumeMs": 4.399999976158142,
+          "firstDraws": 1,
+          "firstClockDelta": 0,
+          "geometries": 47,
+          "textures": 15,
+          "seat": "D"
+        },
+        "stand": {
+          "control": "Escape",
+          "position": [
+            -2.68,
+            0,
+            -2.68
+          ],
+          "colliding": null,
+          "active": true,
+          "mode": "walking",
+          "velocity": [
+            0,
+            0,
+            0
+          ]
+        },
+        "resit": {
+          "geometries": 47,
+          "textures": 15,
+          "calls": 83,
+          "triangles": 223636
+        }
+      }
+    ],
+    "standFromSuspended": {
+      "state": {
+        "mode": "walking",
+        "position": [
+          -2.68,
+          0,
+          -2.68
+        ],
+        "camera": [
+          -2.68,
+          1.66,
+          -2.68
+        ],
+        "yaw": -0.8896697753251037,
+        "pitch": -0.02,
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "keys": [],
+        "active": true,
+        "seat": null,
+        "nearby": "D",
+        "colliding": null,
+        "calls": 88,
+        "triangles": 225752,
+        "fps": 0,
+        "reducedMotion": false,
+        "quality": "balanced",
+        "pixelRatio": 1,
+        "pointerLocked": true,
+        "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x000024C9) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      },
+      "rendering": true
+    },
+    "errors": []
+  },
+  "profiles": {
+    "meta": {
+      "at": "2026-12-29T19:29:16.106Z",
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x000024C9) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "browser": "161.0.8219.4",
+      "pixelRatio": 1,
+      "quality": "balanced",
+      "reducedMotion": false,
+      "revision": "winter-cafe/105c306",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "platform": "win32"
+    },
+    "route": [
+      [
+        0,
+        0,
+        -2.35
+      ]
+    ],
+    "runs": [
+      {
+        "viewport": [
+          1440,
+          900
+        ],
+        "warmup": 120,
+        "uncapped": true,
+        "fps": 240.06401707121898,
+        "frameMs": {
+          "samples": 360,
+          "mean": 4.165555555555556,
+          "median": 4.199999999999818,
+          "p95": 4.200000000000273,
+          "p99": 4.300000000000182,
+          "max": 4.300000000000182
+        },
+        "cpuMs": {
+          "samples": 360,
+          "mean": 0.5005555525422096,
+          "median": 0.5,
+          "p95": 0.7000000476837158,
+          "p99": 0.8999999761581421,
+          "max": 1
+        },
+        "gpuMs": {
+          "samples": 360,
+          "mean": 1.2230769777777786,
+          "median": 1.1453440000000001,
+          "p95": 1.502208,
+          "p99": 2.323456,
+          "max": 2.628608
+        },
+        "gpuUnavailable": null,
+        "drawCalls": 83,
+        "triangles": 223636,
+        "geometries": 47,
+        "textures": 15,
+        "width": 1440,
+        "height": 900,
+        "mode": "seated",
+        "view": "D",
+        "quality": "balanced",
+        "seatedRate": null
+      },
+      {
+        "viewport": [
+          1440,
+          900
+        ],
+        "warmup": 120,
+        "uncapped": true,
+        "fps": 240.0480096019203,
+        "frameMs": {
+          "samples": 360,
+          "mean": 4.165833333333334,
+          "median": 4.199999999999818,
+          "p95": 4.300000000000182,
+          "p99": 4.300000000000182,
+          "max": 4.300000000000182
+        },
+        "cpuMs": {
+          "samples": 360,
+          "mean": 0.5580555536680751,
+          "median": 0.5,
+          "p95": 0.8999999761581421,
+          "p99": 1.199999988079071,
+          "max": 1.2999999523162842
+        },
+        "gpuMs": {
+          "samples": 360,
+          "mean": 0.4853873777777781,
+          "median": 0.535552,
+          "p95": 0.96256,
+          "p99": 1.060864,
+          "max": 2.153472
+        },
+        "gpuUnavailable": null,
+        "drawCalls": 83,
+        "triangles": 223636,
+        "geometries": 47,
+        "textures": 13,
+        "width": 1152,
+        "height": 720,
+        "mode": "seated",
+        "view": "D",
+        "quality": "battery",
+        "seatedRate": null
+      },
+      {
+        "viewport": [
+          1440,
+          900
+        ],
+        "warmup": 120,
+        "uncapped": true,
+        "fps": 240.0640170712191,
+        "frameMs": {
+          "samples": 360,
+          "mean": 4.165555555555554,
+          "median": 4.199999999999818,
+          "p95": 4.200000000000728,
+          "p99": 4.300000000000182,
+          "max": 4.300000000000182
+        },
+        "cpuMs": {
+          "samples": 360,
+          "mean": 0.4447222198049227,
+          "median": 0.40000003576278687,
+          "p95": 0.6000000238418579,
+          "p99": 0.800000011920929,
+          "max": 1.199999988079071
+        },
+        "gpuMs": {
+          "samples": 360,
+          "mean": 0.9652821333333325,
+          "median": 0.956416,
+          "p95": 0.969728,
+          "p99": 1.204224,
+          "max": 1.21344
+        },
+        "gpuUnavailable": null,
+        "drawCalls": 83,
+        "triangles": 223636,
+        "geometries": 47,
+        "textures": 15,
+        "width": 1440,
+        "height": 900,
+        "mode": "seated",
+        "view": "D",
+        "quality": "high",
+        "seatedRate": null
+      },
+      {
+        "viewport": [
+          960,
+          729
+        ],
+        "warmup": 120,
+        "uncapped": true,
+        "fps": 240.04800960192043,
+        "frameMs": {
+          "samples": 360,
+          "mean": 4.165833333333333,
+          "median": 4.199999999998909,
+          "p95": 4.299999999999272,
+          "p99": 4.300000000001091,
+          "max": 4.300000000001091
+        },
+        "cpuMs": {
+          "samples": 360,
+          "mean": 0.44055555479394065,
+          "median": 0.40000003576278687,
+          "p95": 0.6000000238418579,
+          "p99": 0.9000000357627869,
+          "max": 1.199999988079071
+        },
+        "gpuMs": {
+          "samples": 360,
+          "mean": 0.8539619555555567,
+          "median": 0.836608,
+          "p95": 1.118208,
+          "p99": 1.224704,
+          "max": 1.928192
+        },
+        "gpuUnavailable": null,
+        "drawCalls": 83,
+        "triangles": 223636,
+        "geometries": 47,
+        "textures": 15,
+        "width": 960,
+        "height": 729,
+        "mode": "seated",
+        "view": "D",
+        "quality": "balanced",
+        "seatedRate": null
+      },
+      {
+        "viewport": [
+          1920,
+          1080
+        ],
+        "warmup": 120,
+        "uncapped": true,
+        "fps": 240.06401707121893,
+        "frameMs": {
+          "samples": 360,
+          "mean": 4.165555555555557,
+          "median": 4.199999999998909,
+          "p95": 4.299999999999272,
+          "p99": 4.300000000001091,
+          "max": 4.5
+        },
+        "cpuMs": {
+          "samples": 360,
+          "mean": 0.48749999950329465,
+          "median": 0.5,
+          "p95": 0.7999999523162842,
+          "p99": 1.0999999642372131,
+          "max": 1.5
+        },
+        "gpuMs": {
+          "samples": 360,
+          "mean": 2.555152266666668,
+          "median": 2.4192,
+          "p95": 3.545088,
+          "p99": 3.903488,
+          "max": 3.987456
+        },
+        "gpuUnavailable": null,
+        "drawCalls": 83,
+        "triangles": 223636,
+        "geometries": 47,
+        "textures": 15,
+        "width": 1920,
+        "height": 1080,
+        "mode": "seated",
+        "view": "D",
+        "quality": "balanced",
+        "seatedRate": null
+      },
+      {
+        "viewport": [
+          1920,
+          1080
+        ],
+        "warmup": 120,
+        "uncapped": true,
+        "fps": 240.06401707121893,
+        "frameMs": {
+          "samples": 360,
+          "mean": 4.165555555555557,
+          "median": 4.199999999998909,
+          "p95": 4.299999999999272,
+          "p99": 4.300000000001091,
+          "max": 4.300000000001091
+        },
+        "cpuMs": {
+          "samples": 360,
+          "mean": 0.525,
+          "median": 0.5,
+          "p95": 0.800000011920929,
+          "p99": 1.0999999642372131,
+          "max": 1.2999999523162842
+        },
+        "gpuMs": {
+          "samples": 360,
+          "mean": 1.3438606222222231,
+          "median": 1.3306879999999999,
+          "p95": 1.355776,
+          "p99": 1.586176,
+          "max": 1.71008
+        },
+        "gpuUnavailable": null,
+        "drawCalls": 83,
+        "triangles": 223636,
+        "geometries": 47,
+        "textures": 15,
+        "width": 1920,
+        "height": 1080,
+        "mode": "seated",
+        "view": "D",
+        "quality": "balanced",
+        "seatedRate": null
+      },
+      {
+        "viewport": [
+          960,
+          729
+        ],
+        "warmup": 120,
+        "uncapped": true,
+        "fps": 240.06401707121893,
+        "frameMs": {
+          "samples": 360,
+          "mean": 4.165555555555557,
+          "median": 4.199999999998909,
+          "p95": 4.200000000000728,
+          "p99": 4.300000000001091,
+          "max": 4.300000000001091
+        },
+        "cpuMs": {
+          "samples": 360,
+          "mean": 0.49083333098226123,
+          "median": 0.5,
+          "p95": 0.7000000476837158,
+          "p99": 1,
+          "max": 1
+        },
+        "gpuMs": {
+          "samples": 360,
+          "mean": 0.680737422222222,
+          "median": 0.720896,
+          "p95": 0.79872,
+          "p99": 1.028096,
+          "max": 2.06848
+        },
+        "gpuUnavailable": null,
+        "drawCalls": 83,
+        "triangles": 223636,
+        "geometries": 47,
+        "textures": 15,
+        "width": 960,
+        "height": 729,
+        "mode": "seated",
+        "view": "D",
+        "quality": "balanced",
+        "seatedRate": null
+      },
+      {
+        "viewport": [
+          1440,
+          900
+        ],
+        "warmup": 120,
+        "uncapped": true,
+        "fps": 240.06401707121893,
+        "frameMs": {
+          "samples": 360,
+          "mean": 4.165555555555557,
+          "median": 4.199999999998909,
+          "p95": 4.299999999999272,
+          "p99": 4.30000000000291,
+          "max": 4.400000000001455
+        },
+        "cpuMs": {
+          "samples": 360,
+          "mean": 0.4980555572443538,
+          "median": 0.5,
+          "p95": 0.800000011920929,
+          "p99": 1.300000011920929,
+          "max": 1.899999976158142
+        },
+        "gpuMs": {
+          "samples": 360,
+          "mean": 2.4772111111111133,
+          "median": 2.397184,
+          "p95": 3.493888,
+          "p99": 3.674112,
+          "max": 3.968704
+        },
+        "gpuUnavailable": null,
+        "drawCalls": 83,
+        "triangles": 223636,
+        "geometries": 47,
+        "textures": 15,
+        "width": 1440,
+        "height": 900,
+        "mode": "seated",
+        "view": "D",
+        "quality": "high",
+        "seatedRate": null
+      },
+      {
+        "viewport": [
+          1440,
+          900
+        ],
+        "warmup": 120,
+        "uncapped": true,
+        "fps": 240.04800960192028,
+        "frameMs": {
+          "samples": 360,
+          "mean": 4.165833333333335,
+          "median": 4.200000000000728,
+          "p95": 4.299999999999272,
+          "p99": 4.299999999999272,
+          "max": 4.399999999997817
+        },
+        "cpuMs": {
+          "samples": 360,
+          "mean": 0.45472222202354007,
+          "median": 0.40000003576278687,
+          "p95": 0.699999988079071,
+          "p99": 0.8999999761581421,
+          "max": 1
+        },
+        "gpuMs": {
+          "samples": 360,
+          "mean": 0.4191630222222222,
+          "median": 0.390144,
+          "p95": 0.468992,
+          "p99": 1.565696,
+          "max": 1.856512
+        },
+        "gpuUnavailable": null,
+        "drawCalls": 83,
+        "triangles": 223636,
+        "geometries": 47,
+        "textures": 13,
+        "width": 1152,
+        "height": 720,
+        "mode": "seated",
+        "view": "D",
+        "quality": "battery",
+        "seatedRate": null
+      },
+      {
+        "viewport": [
+          1440,
+          900
+        ],
+        "warmup": 120,
+        "uncapped": true,
+        "fps": 240.06401707121924,
+        "frameMs": {
+          "samples": 360,
+          "mean": 4.165555555555551,
+          "median": 4.200000000000728,
+          "p95": 4.299999999999272,
+          "p99": 4.30000000000291,
+          "max": 4.30000000000291
+        },
+        "cpuMs": {
+          "samples": 360,
+          "mean": 0.4661111114753617,
+          "median": 0.40000003576278687,
+          "p95": 0.699999988079071,
+          "p99": 0.8999999761581421,
+          "max": 1.100000023841858
+        },
+        "gpuMs": {
+          "samples": 360,
+          "mean": 1.2163612444444443,
+          "median": 1.155072,
+          "p95": 1.496064,
+          "p99": 2.188288,
+          "max": 2.280448
+        },
+        "gpuUnavailable": null,
+        "drawCalls": 83,
+        "triangles": 223636,
+        "geometries": 47,
+        "textures": 15,
+        "width": 1440,
+        "height": 900,
+        "mode": "seated",
+        "view": "D",
+        "quality": "balanced",
+        "seatedRate": null
+      }
+    ],
+    "errors": []
+  },
+  "followup": {
+    "meta": {
+      "at": "2026-12-29T19:30:00.003Z",
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x000024C9) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "browser": "161.0.8219.4",
+      "pixelRatio": 1,
+      "quality": "balanced",
+      "reducedMotion": false,
+      "revision": "winter-cafe/105c306",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "platform": "win32"
+    },
+    "route": [
+      [
+        0,
+        0,
+        -2.35
+      ]
+    ],
+    "runs": [
+      {
+        "warmup": 48,
+        "uncapped": false,
+        "fps": 23.99568077746006,
+        "frameMs": {
+          "samples": 240,
+          "mean": 41.674166666666665,
+          "median": 41.69999999999891,
+          "p95": 41.899999999999636,
+          "p99": 45.69999999999982,
+          "max": 45.899999999999636
+        },
+        "cpuMs": {
+          "samples": 240,
+          "mean": 0.9883333345254263,
+          "median": 0.9000000059604645,
+          "p95": 1.699999988079071,
+          "p99": 2.099999964237213,
+          "max": 3.600000023841858
+        },
+        "gpuMs": {
+          "samples": 240,
+          "mean": 6.0682794666666675,
+          "median": 4.79232,
+          "p95": 13.002752,
+          "p99": 15.89248,
+          "max": 17.403904
+        },
+        "gpuUnavailable": null,
+        "drawCalls": 83,
+        "triangles": 223636,
+        "geometries": 47,
+        "textures": 15,
+        "width": 1440,
+        "height": 900,
+        "mode": "seated",
+        "view": "D",
+        "quality": "balanced",
+        "seatedRate": 24
+      },
+      {
+        "warmup": 48,
+        "uncapped": false,
+        "fps": 24.00552126989207,
+        "frameMs": {
+          "samples": 240,
+          "mean": 41.65708333333334,
+          "median": 41.69999999999709,
+          "p95": 41.80000000000291,
+          "p99": 41.900000000001455,
+          "max": 42
+        },
+        "cpuMs": {
+          "samples": 240,
+          "mean": 0.8762500012914339,
+          "median": 0.800000011920929,
+          "p95": 1.5,
+          "p99": 2,
+          "max": 3.900000035762787
+        },
+        "gpuMs": {
+          "samples": 240,
+          "mean": 5.985198933333337,
+          "median": 4.6346240000000005,
+          "p95": 13.730816,
+          "p99": 16.371712,
+          "max": 19.103744
+        },
+        "gpuUnavailable": null,
+        "drawCalls": 83,
+        "triangles": 223636,
+        "geometries": 47,
+        "textures": 15,
+        "width": 1440,
+        "height": 900,
+        "mode": "seated",
+        "view": "D",
+        "quality": "balanced",
+        "seatedRate": 24
+      },
+      {
+        "warmup": 48,
+        "uncapped": false,
+        "fps": 24.005041058622307,
+        "frameMs": {
+          "samples": 240,
+          "mean": 41.65791666666667,
+          "median": 41.69999999999709,
+          "p95": 41.80000000000291,
+          "p99": 41.900000000001455,
+          "max": 42
+        },
+        "cpuMs": {
+          "samples": 240,
+          "mean": 0.8587499996026356,
+          "median": 0.6000000238418579,
+          "p95": 1.800000011920929,
+          "p99": 4.399999976158142,
+          "max": 6
+        },
+        "gpuMs": {
+          "samples": 240,
+          "mean": 3.827042133333334,
+          "median": 3.7739520000000004,
+          "p95": 8.190976,
+          "p99": 14.543872,
+          "max": 16.96256
+        },
+        "gpuUnavailable": null,
+        "drawCalls": 83,
+        "triangles": 223636,
+        "geometries": 47,
+        "textures": 15,
+        "width": 1440,
+        "height": 900,
+        "mode": "seated",
+        "view": "D",
+        "quality": "balanced",
+        "seatedRate": 24
+      },
+      {
+        "warmup": 120,
+        "uncapped": false,
+        "fps": 59.99740011266179,
+        "frameMs": {
+          "samples": 1800,
+          "mean": 16.667388888888887,
+          "median": 16.69999999999709,
+          "p95": 16.80000000000291,
+          "p99": 17,
+          "max": 20.900000000001455
+        },
+        "cpuMs": {
+          "samples": 1800,
+          "mean": 0.807944443722566,
+          "median": 0.699999988079071,
+          "p95": 1.5,
+          "p99": 2.900000035762787,
+          "max": 4.899999976158142
+        },
+        "gpuMs": {
+          "samples": 1800,
+          "mean": 2.9347202844444467,
+          "median": 2.916352,
+          "p95": 4.220928,
+          "p99": 5.322752,
+          "max": 7.463936
+        },
+        "gpuUnavailable": null,
+        "drawCalls": 83,
+        "triangles": 223636,
+        "geometries": 47,
+        "textures": 15,
+        "width": 1440,
+        "height": 900,
+        "mode": "seated",
+        "view": "D",
+        "quality": "balanced",
+        "seatedRate": 60
+      }
+    ],
+    "errors": []
+  },
+  "landmarks": {
+    "resolution": {
+      "width": 1440,
+      "height": 900
+    },
+    "unit": "Pixel centres projected from the Three.js pose. Origin top left, x right and y down. World positions from architecture.ts and furniture.ts.",
+    "points": [
+      {
+        "name": "Sign centre",
+        "world": [
+          0,
+          2.48,
+          -5.64
+        ],
+        "pixel": [
+          572.515,
+          87.26
+        ]
+      },
+      {
+        "name": "Left brass finial",
+        "world": [
+          -0.82,
+          0.43,
+          -5.18
+        ],
+        "pixel": [
+          440.571,
+          691.318
+        ]
+      },
+      {
+        "name": "Right brass finial",
+        "world": [
+          0.82,
+          0.43,
+          -5.18
+        ],
+        "pixel": [
+          785.027,
+          583.376
+        ]
+      },
+      {
+        "name": "Coffee surface",
+        "world": [
+          -0.23,
+          0.686,
+          -4.15
+        ],
+        "pixel": [
+          896.018,
+          618.161
+        ]
+      }
+    ]
+  }
+}

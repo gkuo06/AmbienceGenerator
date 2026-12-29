@@ -1,6 +1,6 @@
 # L’hiver — World 01 design
 
-Last updated: 28 December 2026. This describes the implemented first playable version and the decisions that should survive between Codex sessions.
+Updated 29 December 2026 for Phase 2A. This describes the implemented first playable version and the decisions that should survive between Codex sessions.
 
 ## How to use the project documents
 
@@ -13,7 +13,7 @@ The application source is at the repository root. Preserve the supplied referenc
 
 ## Experience and scope
 
-World 01 is a two-story European bookstore café on a snowy winter evening. The user enters, walks through a real 3D room, chooses one of four quiet places to sit, and leaves that view running while reading or studying. The implemented identity is **L’hiver**, with the subtitle **The winter bookshop**.
+World 01 is a two-story European bookstore café on a snowy winter evening. The user enters, walks through a real 3D room, chooses one of five quiet places to sit, and leaves that view running while reading or studying. The implemented identity is **L’hiver**, with the subtitle **The winter bookshop**.
 
 Visual quality, consistent proportions, comfortable traversal, reusable construction, and integrated-GPU performance are the priorities. The environment must remain genuine traversable geometry. Screenshots and other static images must never replace the room.
 
@@ -39,6 +39,8 @@ The [floor plan](Cafe-Plan.svg) establishes the ground-floor shell and orientati
 The five ground-floor café tables follow the revised circulation plan in `src/world/config.ts`. All four main-hall tables are 2.25 m wide and seat four each, two per long side. The left tables extend from X = −2.83 to −0.58, preserving the walkway by the bar. The right tables span X = 1.03 to 3.28. This leaves 1.61 m between tabletops down the central aisle. The rows at Z = −0.5 and 2.8 leave 1.20 m between chair backs across both columns. Pendants and contact shadows follow the table positions.
 
 Keep the southeast corner open for a direct approach to the foot of the stair. The southwest window table at Z = 4.35 leaves about 0.26 m between the south chair and the stone sill. B uses the north chair looking out. E uses the south chair looking northwest across the table. E’s camera sits higher and toward the aisle to frame the lamp and open book below the espresso bar, with the snowy street on the left as in the supplied screenshot.
+
+The walnut stair handrail ends inside the two end posts. Each of the nine brass balusters meets the centreline of that slope at its tread position. Derive their heights from the rail endpoints in [architecture.ts](../src/world/architecture.ts). The stair ramp and collision bounds are independent of this trim.
 
 The three round walnut gallery tables are 1.30 m across, centered at Z = −6.01. Each has a central pedestal, two opposing chairs facing along the railing, and a green reading lamp offset toward the bookcases to leave space for two cups and an open book. Keep the walkway behind them open along Z = −7.05. C is the first chair from the stair landing. Its view looks southwest along the rail toward the espresso bar and corner windows.
 
@@ -78,20 +80,29 @@ Input release clears held keys and velocity. Escape pauses while walking and sta
 | C | East gallery table overlooking the espresso bar | `(3.71, 3.3, -7.05)` | `(3.8, 4.78, -6.08)` | `(-5.05, 0.5, -0.11)` |
 | D | Left hearth armchair facing the fire and coffee table | `(-2.68, 0, -2.68)` | `(-1.73, 1.14, -3.45)` | `(0.55, 1.04, -5.34)` |
 | E | By the green lamp facing the espresso bar | `(-3.57, 0, 5.05)` | `(-4.043, 1.66, 5.36)` | `(-6.87, 1.7, 2.5)` |
+| F | Candlelit corner of the southeast table, facing across the hall | `(2.7175, 0, 4.385)` | `(3.2375, 1.6, 4.295)` | `(-2.7, 0.81, -0.93)` |
 
-Seats B and E each use a 0.95 m reach from the nearest edge of their own chair. The prompt and collision box share `chairFootprint`, including the curved back. When both are in range, `nearestSeat` selects the closer chair. Each returns to its own point in the aisle. Seat C uses 1.3 m from its approach point. Seat D uses 1.35 m from the left armchair’s footprint, reaching the central aisle and both sides of the chair. All prompts require walking and less than 0.35 m vertical separation from the approach. Press E or click to sit. Dragging to look must not trigger seating.
+Seats B, E and F each use a 0.95 m reach from the nearest edge of their own chair. The prompt and collision box share `chairFootprint`, including the curved back. When B and E are both in range, `nearestSeat` selects the closer chair. Each returns to its own point in the aisle. Seat C uses 1.3 m from its approach point. Seat D uses 1.35 m from the left armchair’s footprint, reaching the central aisle and both sides of the chair. All prompts require walking and less than 0.35 m vertical separation from the approach. Press E or click to sit. Dragging to look must not trigger seating.
 
 App modes are `welcome`, `walking`, `paused`, `transition`, and `seated`. Sitting releases input, applies a short fade, sets the fixed camera, and hides the exploration HUD. A minimal seat label and Stand button remain. Escape or **Stand up** restores the configured approach, clears velocity, and resumes `walking` with canvas focus and a new mouse capture request. WASD, drag and arrow keys work if capture fails. If the tab is hidden or unfocused when the fade completes, leave exploration paused.
 
-Seated views remain rendered 3D scenes. The first-person controller does not overwrite the seated camera, and mouse motion does not move it.
+By default, seated views remain rendered 3D scenes. The first-person controller does not overwrite the seated camera, and mouse motion does not move it.
 
 ## Accessibility, preferences, and lifecycle
 
 Respect `prefers-reduced-motion` by default, with an explicit setting. Reduced motion disables fades, head bob, snow drift, and fire animation; objects remain visible. Field-guide and settings dialogs are keyboard-operable, and controls have accessible labels and visible focus treatment.
 
-Quality, sensitivity, and reduced-motion preferences use the `lhiver-settings` localStorage key. Storage failures are tolerated. There are no saved accounts or progress data. Hidden tabs skip world updates and rendering; visible seated scenes continue rendering. Context loss shows a reload message. Resource disposal covers the world’s materials, geometry and textures and the controller’s event subscriptions.
+Quality, sensitivity, and reduced-motion preferences use the `lhiver-settings` localStorage key. Storage failures are tolerated. There are no saved accounts or progress data. Hidden tabs skip world updates and rendering. The seated developer overrides last only for the current page. Context loss shows a reload message. Resource disposal covers the world’s materials, geometry and textures and the controller’s event subscriptions.
 
 Desktop keyboard and mouse are the supported navigation devices. Responsive overlay styling does not constitute touch-navigation support.
+
+## Phase 2A infrastructure
+
+The current art, physical dimensions, seating records and public controls are frozen for this phase. Keep the live scene resident when drawing stops. The scheduler has independent switches for player simulation, environmental animation, WebGL drawing, proximity UI and an optional media callback. Motion and animation use bounded deltas and restart with zero elapsed time. Full 3D suspension freezes both and keeps the UI available. Standing restores drawing and the normal walking cap.
+
+The local [developer preview](http://127.0.0.1:4173/?dev=1) provides F3 diagnostics, F4 clean PNGs, F6 camera JSON, F7 seated cadence, F8 suspension and F9 timing. Keep those controls off the normal production URL. Seated framing and exports use the same Three.js pose function. Advance `SCENE_REVISION` when the visuals or cameras change. Preserve the [reference captures](../artifacts/phase2a/reference) and [report](../PHASE2A.md) for comparisons.
+
+Each world owns one asset library. Model hierarchies share cached GPU resources. Keep authored collision shapes independent of imported visuals. Use metres, glTF Y-up and physical texture dimensions. Color and emissive maps use sRGB. Scalar and normal maps use raw data. Baked linear lightmaps use non-overlapping UV1 with no tiling. The current café still uses its original procedural materials.
 
 ## Rendering and performance decisions
 
@@ -105,17 +116,20 @@ There is one cached directional shadow map using `PCFShadowMap`; `autoUpdate` is
 | Battery saver | 0.8× | Off | 700 drawn particles | 30 fps |
 | High detail | `min(devicePixelRatio, 1.75)` | 2048² cached map | 1,800 particles | 60 fps |
 
-Use measurements from a warmed-up browser and record GPU, viewport, quality, and camera. About 60 fps was observed on one Intel Arc integrated GPU at 1440 × 900, Balanced, 1×. That is evidence for this device, not a universal laptop guarantee. Draw-call and triangle counts vary with camera culling; preserve the batching strategy and compare like-for-like views.
+Use warmed-up, fixed cameras and log browser, GPU, render resolution, quality and the cap setting. A five-region experiment added draw calls in every measured view without a consistent frame-time benefit. Keep the shared global batches. The [Phase 2A report](../PHASE2A.md) separates frame cadence, main-thread submission and GPU query measurements.
 
 ## Code architecture
 
 | File | Responsibility |
 | --- | --- |
 | `index.html`, `src/style.css` | Canvas, welcome/HUD, seat controls, dialogs, overlays and styling |
-| `src/main.ts` | Renderer, app modes, seat transitions, proximity, preferences, frame loop and test hook |
+| `src/main.ts`, `src/hud.ts`, `src/settings.ts` | App modes and seat transitions, DOM controls, preferences |
+| `src/engine/renderer.ts`, `camera.ts`, `scheduler.ts` | WebGL settings, camera poses and matrices, independent frame tasks |
+| `src/dev/` | Diagnostics, asynchronous GPU queries and localhost test bridge |
+| `src/assets/` | World-owned GLB, PBR and KTX2 loaders, texture variants and resource cleanup |
 | `src/engine/controller.ts` | Input, pointer lock, fallback look, focus release and walking camera |
-| `src/engine/physics.ts` | Player state, gravity, collision, ramp and floor selection |
-| `src/world/config.ts` | Metres-based dimensions, spawn and seat records |
+| `src/engine/physics.ts` | Player state, gravity, collision and substeps using the world’s floor query |
+| `src/world/config.ts` | Metres-based dimensions, revision, spawn, stair and floor queries, and seat records |
 | `src/world/createWorld.ts` | Scene/environment construction, updates and disposal |
 | `src/world/builder.ts` | Primitive/geometry reuse, instancing and collision registration |
 | `src/world/architecture.ts` | Shell, gallery, stairs, arched frontage, fireplace and furniture placement |
@@ -126,18 +140,20 @@ Use measurements from a warmed-up browser and record GPU, viewport, quality, and
 | `tests/physics.test.ts` | Solver regression tests without a browser |
 | `tests/world.browser.ts`, `playwright.config.ts` | Production-preview traversal, input and seating checks, with screenshots |
 
-The app uses plain TypeScript and DOM controls; no UI framework or external physics engine was introduced. Current floor selection and parts of geometry placement are still specific to World 01. The data and components support future reuse, but a general multi-world controller/player has not been completed. Before another world, separate world-specific floor/geometry data deliberately rather than claiming the present engine is fully generic.
+The app uses plain TypeScript and DOM controls. The café supplies spawn, floor queries, floor names and seats in `src/world/config.ts`. The walker uses the supplied floor query for each substep. The gallery and stair remain specific to this café.
 
 ## Verification contract for future changes
 
 After meaningful implementation changes, run the checks appropriate to that change: type checking/build, physics regressions for movement changes, and the browser circuit for geometry, input or seating changes. Build before testing the production preview; preview does not serve unbuilt source edits.
 
-The required circuit in `tests/routes.ts` is A → B → E → east stair → C → down the same stair → D. Sit and stand at every seat and verify walking resumes directly. Cross both columns between the chair backs and walk through the former stair table location. Check safe return positions, rail/furniture collisions, camera clipping, Escape, focus loss, reduced motion, and console errors. Capture the standing entrance and four seat views when framing or visuals change.
+Keep browser screenshots and the floor-plan image in `artifacts/phase1/images/`. Browser and inspection reports, including the collision snapshot used by the route check, go in `artifacts/phase1/reports/`. Benchmark results and clean camera references stay in `artifacts/phase2a/`.
+
+The required circuit in `tests/routes.ts` is A → B → E → east stair → C → down the same stair → D. Sit and stand at every seat and verify walking resumes directly. Cross both columns between the chair backs and walk through the former stair table location. Check safe return positions, rail/furniture collisions, camera clipping, Escape, focus loss, reduced motion, and console errors. Check F from the entrance separately. Capture the standing entrance and five seat views when framing or visuals change.
 
 The opt-in `?test=1` hook on localhost exposes `window.__world` for snapshots, camera orientation and deterministic routes. `walkRoute` steps the production solver; it is not a teleport. The complete automated route is complemented by live keyboard/mouse tests. This instrumentation is not an exploration feature in the normal UI. Consult PROGRESS.md for coverage limits and artifact freshness.
 
 ## Reserved future media behavior
 
-The seat records reserve null fields for a muted looping video, separate music, and separate ambience. Mix records emphasize street sound at B, distant chatter at C, fireplace sound at D and a blend of street sound and chatter at E. Genre and shuffle remain undecided/null. No media is fetched, generated, sourced, mixed or played.
+The seat records reserve null fields for a muted looping video, separate music, and separate ambience. Mix records emphasize street sound at B, distant chatter at C, fireplace sound at D and a blend of street sound and chatter at E. F emphasizes chatter across the hall. Genre and shuffle remain undecided/null. No media is fetched, generated, sourced, mixed or played.
 
 If a later user request authorizes media work, extend the types and add a reusable player. Suspend the 3D renderer only once an opaque video fully covers it, restore rendering when it no longer does, and keep music/ambience independent. Do not implement this deferred scope as part of the current visual or traversal refinements.

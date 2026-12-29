@@ -4,13 +4,18 @@ import type { Collider } from '../src/engine/physics';
 import { SEATS } from '../src/world/config';
 import { toWindow, toGreenLamp, toGallery, toHearth } from './routes';
 
+const phase1 = 'artifacts/phase1';
+function screenshot(page: Page, name: string) {
+  return page.screenshot({ path: `${phase1}/images/${name}.png` });
+}
+
 async function snapshot(page: Page) { return page.evaluate(() => (window as any).__world.snapshot()); }
 async function capture(page: Page, name: string, yaw: number, pitch: number) {
   await page.evaluate(async ([yaw, pitch]) => {
     (window as any).__world.face(yaw, pitch);
     for (let i = 0; i < 3; i++) await new Promise(requestAnimationFrame);
   }, [yaw, pitch]);
-  await page.screenshot({ path: 'artifacts/' + name + '.png' });
+  await screenshot(page, name);
 }
 async function route(page: Page, waypoints: number[][]) {
   const result = await page.evaluate(points => (window as any).__world.walkRoute(points), waypoints);
@@ -37,17 +42,17 @@ test('complete A → B → E → upstairs C → downstairs D walk and seating ci
   page.on('pageerror', error => errors.push(error.message));
   page.on('console', msg => { if (msg.type() === 'error') errors.push(msg.text()); if (msg.type() === 'warning') warnings.push(msg.text()); });
   await page.goto('/?test=1'); await page.waitForFunction(() => Boolean((window as any).__world));
-  await page.screenshot({ path: 'artifacts/00-welcome.png' });
+  await screenshot(page, '00-welcome');
   await page.locator('#explore').click();
   await expect.poll(async () => (await snapshot(page)).mode).toBe('walking');
-  await page.screenshot({ path: 'artifacts/01-entrance-A.png' });
+  await screenshot(page, '01-entrance-A');
   await route(page, toWindow);
   await expect(page.locator('#sit-prompt')).toBeVisible();
   await page.keyboard.press('KeyE');
   await expect.poll(async () => (await snapshot(page)).seat).toBe('B');
   await expect(page.locator('.topbar')).not.toBeVisible();
   await expect(page.locator('#fade')).toHaveCSS('opacity', '0');
-  await page.screenshot({ path: 'artifacts/02-window-B.png' });
+  await screenshot(page, '02-window-B');
   await page.locator('#stand').click();
   await expectWalkingAt(page, 'B');
   await route(page, toGreenLamp);
@@ -56,14 +61,14 @@ test('complete A → B → E → upstairs C → downstairs D walk and seating ci
   await expect.poll(async () => (await snapshot(page)).seat).toBe('E');
   await expect(page.locator('#fade')).toHaveCSS('opacity', '0');
   await expect(page.locator('.topbar')).toBeHidden();
-  await page.screenshot({ path: 'artifacts/11-green-lamp-E.png' });
+  await screenshot(page, '11-green-lamp-E');
   await page.keyboard.press('Escape');
   await expectWalkingAt(page, 'E');
   await route(page, toGallery);
   let state = await snapshot(page); expect(state.position[1]).toBeCloseTo(3.3, 2); expect(state.nearby).toBe('C');
   await page.keyboard.press('KeyE'); await expect.poll(async () => (await snapshot(page)).seat).toBe('C');
   await expect(page.locator('#fade')).toHaveCSS('opacity', '0');
-  await page.screenshot({ path: 'artifacts/03-gallery-C.png' });
+  await screenshot(page, '03-gallery-C');
   // Escape should still work after the sit gesture's transient activation expires.
   await page.waitForFunction(() => !navigator.userActivation.isActive, null, { timeout: 15000 });
   await page.keyboard.press('Escape');
@@ -75,12 +80,15 @@ test('complete A → B → E → upstairs C → downstairs D walk and seating ci
   await page.locator('#world').click({ position: { x: 720, y: 400 }, force: true });
   await expect.poll(async () => (await snapshot(page)).seat).toBe('D');
   await expect(page.locator('#fade')).toHaveCSS('opacity', '0');
-  await page.screenshot({ path: 'artifacts/04-hearth-D.png' });
+  await screenshot(page, '04-hearth-D');
   await page.locator('#stand').click();
   await expectWalkingAt(page, 'D');
+  // The rolling FPS window restarts when a seat changes.
+  await expect.poll(async () => (await snapshot(page)).fps).toBeGreaterThan(0);
   state = await snapshot(page);
   expect(errors).toEqual([]);
-  fs.writeFileSync('artifacts/runtime-report.json', JSON.stringify({ circuit: 'A → B → E → C → D', state, errors, warnings }, null, 2));
+  fs.mkdirSync(`${phase1}/reports`, { recursive: true });
+  fs.writeFileSync(`${phase1}/reports/runtime-report.json`, JSON.stringify({ circuit: 'A → B → E → C → D', state, errors, warnings }, null, 2));
 });
 
 test('west windows wrap the corner around a solid espresso bar', async ({ page }) => {
@@ -143,14 +151,17 @@ test('green lamp view is reachable directly from the entrance and listed in the 
   expect(seated).toMatchObject({ mode: 'seated', seat: 'E', pointerLocked: false, active: false });
   await page.mouse.move(260, 220);
   expect((await snapshot(page)).camera).toEqual(seated.camera);
-  await page.screenshot({ path: 'artifacts/12-espresso-view.png' });
+  await screenshot(page, '12-espresso-view');
   await page.locator('#stand').click();
   await expectWalkingAt(page, 'E');
   await page.keyboard.press('Escape');
   await expect(page.locator('#resume')).toBeVisible();
   await page.locator('#guide-open').click();
   await expect(page.locator('#seat-guide h3')).toHaveText(SEATS.map(s => s.name));
-  await expect(page.locator('#seat-guide li').last()).toContainText('front window behind you');
+  const lamp = page.locator('#seat-guide li').filter({
+    has: page.getByRole('heading', { name: 'By the green lamp', exact: true }),
+  });
+  await expect(lamp).toContainText('front window behind you');
   await page.locator('#guide-dialog .close-action').click();
   await expect(page.locator('#guide-dialog')).toBeHidden();
 });
@@ -195,7 +206,7 @@ test('gallery tables have opposing chairs and an open walkway to the bar overloo
   await page.keyboard.press('KeyE');
   await expect.poll(async () => (await snapshot(page)).seat).toBe('C');
   await expect(page.locator('#fade')).toHaveCSS('opacity', '0');
-  await page.screenshot({ path: 'artifacts/06-gallery-overlook.png' });
+  await screenshot(page, '06-gallery-overlook');
 });
 
 test('the hearth is discoverable by walking straight ahead and from either side of the chair', async ({ page }) => {
@@ -209,7 +220,7 @@ test('the hearth is discoverable by walking straight ahead and from either side 
   await page.keyboard.press('KeyE');
   await expect.poll(async () => (await snapshot(page)).seat).toBe('D');
   await expect(page.locator('#fade')).toHaveCSS('opacity', '0');
-  await page.screenshot({ path: 'artifacts/07-hearth-coffee.png' });
+  await screenshot(page, '07-hearth-coffee');
   await page.keyboard.press('Escape');
   await expectWalkingAt(page, 'D');
   await expect(page.locator('#sit-prompt')).toBeVisible();
@@ -326,7 +337,7 @@ test('candlelit corner seat faces across the hall', async ({ page }) => {
   await page.keyboard.press('KeyE');
   await expect.poll(async () => (await snapshot(page)).seat).toBe('F');
   await expect(page.locator('#fade')).toHaveCSS('opacity', '0');
-  await page.screenshot({ path: 'artifacts/13-candlelit-F.png' });
+  await screenshot(page, '14-candlelit-F');
   await page.keyboard.press('Escape');
   await expectWalkingAt(page, 'F');
 });

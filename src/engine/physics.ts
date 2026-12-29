@@ -1,4 +1,8 @@
-import { ROOM, SPAWN, type Vec3 } from '../world/config';
+export type Vec3 = [number, number, number];
+export interface Navigation {
+  spawn: Vec3;
+  floorAt(x: number, z: number, currentY: number): number;
+}
 
 export interface Collider { minX: number; maxX: number; minY: number; maxY: number; minZ: number; maxZ: number; label: string; radius?: number }
 export function boxCollider(x: number, y: number, z: number, w: number, h: number, d: number, label: string): Collider {
@@ -13,21 +17,18 @@ export class Walker {
   readonly radius = 0.24;
   readonly height = 1.72;
   readonly eyeHeight = 1.66;
-  position: Vec3 = [...SPAWN];
+  position: Vec3;
   velocity: Vec3 = [0, 0, 0];
   grounded = true;
-  constructor(public colliders: Collider[]) {}
+  constructor(public colliders: Collider[], private navigation: Navigation) {
+    this.position = [...navigation.spawn];
+  }
 
   reset(position: Vec3) { this.position = [...position]; this.stop(); }
   stop() { this.velocity = [0, 0, 0]; }
 
   floorAt(x: number, z: number, currentY = this.position[1]): number {
-    const s = ROOM.stairs;
-    if (x >= s.minX && x <= s.maxX && z <= s.bottomZ && z >= s.topZ) {
-      return (s.bottomZ - z) / (s.bottomZ - s.topZ) * s.rise;
-    }
-    if (z <= ROOM.galleryEdgeZ && currentY >= ROOM.galleryY - 0.25) return ROOM.galleryY;
-    return 0;
+    return this.navigation.floorAt(x, z, currentY);
   }
 
   overlaps(x: number, y: number, z: number): Collider | undefined {
