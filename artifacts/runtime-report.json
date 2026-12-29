@@ -1,0 +1,40 @@
+{
+  "circuit": "A → B → C → D",
+  "state": {
+    "mode": "paused",
+    "position": [
+      -2.68,
+      0,
+      -2.68
+    ],
+    "camera": [
+      -2.68,
+      1.66,
+      -2.68
+    ],
+    "yaw": -0.8896697753251037,
+    "pitch": -0.02,
+    "velocity": [
+      0,
+      0,
+      0
+    ],
+    "keys": [],
+    "active": false,
+    "seat": null,
+    "nearby": null,
+    "colliding": null,
+    "calls": 60,
+    "triangles": 131904,
+    "fps": 59.99700014999244,
+    "reducedMotion": false,
+    "quality": "balanced",
+    "pixelRatio": 1,
+    "pointerLocked": false,
+    "gpu": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+  },
+  "errors": [],
+  "warnings": [
+    "THREE.WebGLProgram: Program Info Log: (210,66-102): warning X4122: sum of 0.996094 and -2.98545e-017 cannot be represented accurately in double precision\n(209,32-50): warning X4122: sum of 1 and -1.49272e-017 cannot be represented accurately in double precision\n(210,67-85): warning X4122: sum of 1 and -1.49272e-017 cannot be represented accurately in double precision\n(209,32-50): warning X4122: sum of 1 and -1.66644e-018 cannot be represented accurately in double precision\n(210,67-85): warning X4122: sum of 1 and -1.66644e-018 cannot be represented accurately in double precision"
+  ]
+}

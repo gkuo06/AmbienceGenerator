@@ -1,0 +1,40 @@
+{
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "warmupSeconds": 10,
+  "metrics": {
+    "mode": "welcome",
+    "position": [
+      0,
+      0,
+      5
+    ],
+    "camera": [
+      0,
+      1.66,
+      5
+    ],
+    "yaw": 0,
+    "pitch": 0.035,
+    "velocity": [
+      0,
+      0,
+      0
+    ],
+    "keys": [],
+    "active": false,
+    "seat": null,
+    "nearby": null,
+    "colliding": null,
+    "calls": 83,
+    "triangles": 137298,
+    "fps": 59.99999999999999,
+    "reducedMotion": false,
+    "quality": "balanced",
+    "pixelRatio": 1,
+    "pointerLocked": false,
+    "gpu": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+  }
+}

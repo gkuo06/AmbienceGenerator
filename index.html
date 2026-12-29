@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#28251e" />
+    <meta name="description" content="A quiet winter evening in a three-dimensional European bookshop café. Wander, find a seat, and stay a little longer." />
+    <title>L’hiver — The winter bookshop</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <canvas id="world" aria-label="Traversable 3D winter bookshop café" tabindex="0"></canvas>
+    <div class="vignette" aria-hidden="true"></div>
+    <header class="topbar hud">
+      <a class="brand" href="/" aria-label="L’hiver, return to entrance"><span class="brand-mark" aria-hidden="true">l’h</span><span>L’HIVER<small>PLACES TO LINGER</small></span></a>
+      <div class="world-label"><span class="small-dot"></span> WORLD 01 <i></i> THE WINTER BOOKSHOP</div>
+      <nav aria-label="World controls"><button id="guide-open" class="icon-button" title="Field guide" aria-label="Open field guide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M12 5v15M3 4c4-1 7 0 9 2 2-2 5-3 9-2v14c-4-1-7 0-9 2-2-2-5-3-9-2z"/></svg></button><button id="settings-open" class="icon-button" title="Settings" aria-label="Open settings"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="3" fill="#272720"/><circle cx="16" cy="17" r="3" fill="#272720"/></svg></button></nav>
+    </header>
+    <main id="welcome" class="welcome hud">
+      <p class="eyebrow">AN EVENING, UNHURRIED</p>
+      <h1>The winter<br><em>bookshop.</em></h1>
+      <p class="intro">Snow beyond the windows.<br>A little warmth between the pages.</p>
+      <button id="explore" class="explore-button">Come inside <span aria-hidden="true">↗</span></button>
+      <div class="welcome-meta"><span>2 FLOORS</span><span>3 QUIET CORNERS</span><span>YOURS TO EXPLORE</span></div>
+    </main>
+    <div id="resume" class="resume hud" hidden><button id="resume-button" class="explore-button">Continue wandering <span aria-hidden="true">↗</span></button><p>Click to look around · Esc to pause</p></div>
+    <div id="crosshair" aria-hidden="true" hidden></div>
+    <button id="sit-prompt" class="sit-prompt hud" hidden><kbd>E</kbd><span><small>A MOMENT FOR YOURSELF</small><strong id="prompt-title">Take a seat</strong></span><span aria-hidden="true">↗</span></button>
+    <footer class="bottom-bar hud"><div id="controls-hint"><span class="keys">W A S D</span> move <span class="divider">/</span> mouse look <span class="divider">/</span> <kbd>Esc</kbd> pause</div><div class="place-status"><span id="floor-label">GROUND FLOOR</span><span class="snowflake" aria-hidden="true">✳</span> SNOWFALL <span class="status-dot"></span></div></footer>
+    <div id="seat-bar" class="seat-bar" hidden><div><small>STAY AS LONG AS YOU LIKE</small><span id="seat-name"></span></div><button id="stand">Stand up <kbd>Esc</kbd></button></div>
+    <div id="fade" aria-hidden="true"></div>
+    <div id="notice" role="status" hidden></div>
+    <dialog id="guide-dialog"><button class="close-dialog" aria-label="Close field guide">×</button><p class="eyebrow">A SMALL FIELD GUIDE</p><h2>Find your quiet.</h2><p class="dialog-intro">Walk through the bookshop and choose a place to settle in.</p><ol class="seat-guide"><li><span>B</span><div><h3>The window table</h3><p>Turn left at the entrance. Watch the snow drift past the south windows.</p></div></li><li><span>C</span><div><h3>Above the pages</h3><p>Take the stairs on the right. The far-left gallery desk looks over the café.</p></div></li><li><span>D</span><div><h3>By the fire</h3><p>Follow the central aisle. The left armchair waits beside the hearth.</p></div></li></ol><p class="guide-note"><kbd>E</kbd> or click when nearby to sit. <kbd>Esc</kbd> or Stand up to return.<br>Use the arrow keys to look if you prefer a keyboard.</p><button class="secondary-button close-action">Back to the bookshop</button></dialog>
+    <dialog id="settings-dialog"><button class="close-dialog" aria-label="Close settings">×</button><p class="eyebrow">MAKE YOURSELF AT HOME</p><h2>A gentler pace.</h2><label class="setting">Visual quality<select id="quality"><option value="balanced">Balanced</option><option value="battery">Battery saver</option><option value="high">High detail</option></select></label><p class="setting-help">Balanced is designed for everyday laptops. Battery saver limits rendering to 30 frames per second.</p><label class="setting" for="sensitivity">Look sensitivity<input id="sensitivity" type="range" min="0.4" max="1.8" step="0.1" value="1" /></label><label class="setting">Reduce motion<input type="checkbox" id="reduced-motion" /></label><p class="setting-help">Disables fades, head movement, drifting snow and fire animation. Your system preference is used by default.</p><button class="secondary-button close-action">Back to the bookshop</button></dialog>
+    <div id="error-panel" hidden><p class="eyebrow">A LITTLE INTERRUPTION</p><h2>The bookshop couldn’t open.</h2><p id="error-message"></p><button onclick="location.reload()">Try again</button></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
