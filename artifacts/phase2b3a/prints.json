@@ -1,0 +1,20 @@
+[
+  {
+    "title": "Arrival of the Normandy Train, Gare Saint-Lazare",
+    "artist": "Claude Monet",
+    "date": "1877",
+    "source": "https://www.artic.edu/artworks/16571",
+    "url": "https://www.artic.edu/iiif/2/0f1cc0e0-e42e-be16-3f71-2022da38cb93/full/843,/0/default.jpg",
+    "sha256": "5e964f623c8160b802f1acea849536612b1835a4bcade7125419d227f4a67f25",
+    "license": "Public domain / Art Institute of Chicago CC0"
+  },
+  {
+    "title": "Stacks of Wheat (End of Day, Autumn)",
+    "artist": "Claude Monet",
+    "date": "1890\u201391",
+    "source": "https://www.artic.edu/artworks/14624",
+    "url": "https://www.artic.edu/iiif/2/4c364c64-2108-4e19-5fc5-1ab26ba924a7/full/843,/0/default.jpg",
+    "sha256": "947194e128cb8a84f149d37c2c11af58e03f145175aa3974edb4f9f46db820fe",
+    "license": "Public domain / Art Institute of Chicago CC0"
+  }
+]

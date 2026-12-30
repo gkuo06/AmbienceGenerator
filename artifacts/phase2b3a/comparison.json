@@ -1,0 +1,42 @@
+{
+  "A": {
+    "original": {
+      "file": "artifacts/phase2b2/cycles-A-1440x900.png",
+      "sha256": "29347aff9413eb2e5aeffe922173074809a72101cf76e9a4e34221091437d72c",
+      "p05_p50_p95": [
+        3.8,
+        47.5,
+        149.4
+      ]
+    },
+    "revised": {
+      "file": "artifacts/phase2b3a/cycles-A-1920x1080.png",
+      "sha256": "d53394a279552d8bba2f97c25236814ebd75e10a6296caf08732ebf8f3421a79",
+      "p05_p50_p95": [
+        5.8,
+        48.5,
+        156.7
+      ]
+    }
+  },
+  "D": {
+    "original": {
+      "file": "artifacts/phase2b2/cycles-D-1440x900.png",
+      "sha256": "3ea237027e5bbccd6b5b54b08f2ff12524ada6948382cdf33677c71b8d277fa9",
+      "p05_p50_p95": [
+        8.5,
+        64.9,
+        183.3
+      ]
+    },
+    "revised": {
+      "file": "artifacts/phase2b3a/cycles-D-1440x900.png",
+      "sha256": "76e9e41e31d324784744d51030da255e503b9c3c7c4dec91f1dc74a46e4f633e",
+      "p05_p50_p95": [
+        13.3,
+        74.4,
+        175.4
+      ]
+    }
+  }
+}

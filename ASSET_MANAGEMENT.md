@@ -1,0 +1,139 @@
+# Winter Café asset management
+
+**Start a new revision with Save As. Keep the two approved masters, their inputs and each completed backup unchanged.** A checkout at the recorded commit alone cannot recreate this milestone. The first preservation package contains the working files of 2B.3B.1, including the uncommitted 3A and 3B work, the earlier handoffs and the ignored assets.
+
+Use one computer at a time for authoring. Each computer should have an independent local workspace and a local package vault. Use Git for source history. Use a verified package for the matching asset and working-file snapshot. Keep a second, independently verified copy off the authoring computer, plus a disconnected or separately protected copy for recovery from account loss or synchronized damage.
+
+## Set up either Windows computer
+
+Use 64-bit Blender **5.3.1**. Python 3.11+ with its standard library is sufficient for preservation. The commands use Blender's bundled Python 3.13.13 because a Python launcher may exist without any registered interpreter. Set `BLENDER_PATH` to the full executable path for a nonstandard installation. Start PowerShell in the project root. For recovery without a project, start in any folder.
+
+```powershell
+$ErrorActionPreference = 'Stop'
+$blender = if ($env:BLENDER_PATH) { $env:BLENDER_PATH } else {
+    Join-Path $env:ProgramFiles 'Blender Foundation\Blender 5.3\blender.exe'
+}
+$python = Join-Path (Split-Path -Parent $blender) '5.3\python\bin\python.exe'
+$vault = Join-Path $HOME 'WinterCafe-Preservation'
+$work = Join-Path $HOME 'WinterCafe-Work'
+$tool = Join-Path (Get-Location) 'scripts\preservation\preserve.py'
+function Invoke-CafeCheck {
+    param([string]$Program, [Parameter(ValueFromRemainingArguments=$true)][string[]]$Arguments)
+    & $Program @Arguments
+    if ($LASTEXITCODE -ne 0) { throw "Check failed with exit code $LASTEXITCODE" }
+}
+Invoke-CafeCheck $blender '--version'
+Invoke-CafeCheck $python '--version'
+```
+
+Use Git for Windows for `inventory` and `create`. Check `manifest.json` under `environment` for the workstation versions. Blender and the included source files suffice to open and check the artwork offline. For the separate browser application the recorded environment used Node 26.15.1 and npm 11.21.3. In a **new** worktree with network access, `npm.cmd ci` installs the locked dependencies. Install the Playwright Chromium build separately with `npx.cmd playwright install chromium` if running browser tests. No browser installation is required for the recovery drill.
+
+## Close a milestone on the active computer
+
+1. Save and close the working copy. Keep Blender, export jobs and other writers idle. Confirm source control status, including untracked sources. Commit and push only reviewed source changes through your usual Git workflow when ready. An uncommitted package preserves working bytes but cannot restore staging, branches, reflogs or history.
+2. Compare with the previous package before switching computers. Preserve any new or changed artwork even if Git ignores it. Check `inventory` for skipped files, reviewed source credits and the required inputs. The inventory JSON below is optional and uses a unique filename.
+3. Create the version locally in a directory outside the checkout and OneDrive. Allow space for both the complete package and an extracted copy, about 3 GB combined at this milestone, plus working space.
+
+```powershell
+git status --short --branch
+$inventory = Join-Path $env:TEMP ("cafe-" + [guid]::NewGuid().ToString('N') + ".json")
+Invoke-CafeCheck $python '-B' $tool 'inventory' '--out' $inventory
+Invoke-CafeCheck $python '-B' $tool 'create' '--milestone' '2B.3B' '--out' $vault
+```
+
+The output names a new `WinterCafe-2B.3B-<UTC>-<Git prefix>-<unique suffix>` directory. Save its name, Git revision, `assets.zip` SHA-256 and `preserve.py` SHA-256 in a separate trusted record. Check the new package and test a restore before treating the milestone as protected. A failed run may leave an incomplete new folder. Ignore versions without a successful verification and a completion receipt. Rerun under a fresh version.
+
+The package has five files. Keep them together.
+
+| File | Purpose |
+| --- | --- |
+| `assets.zip` | Working tree under `project/`, including hidden paths and both original handoffs. Includes the exact UTF-8 manifest at ZIP root. |
+| `manifest.json` | Paths, bytes, SHA-256, Git state, provenance, versions, scene signatures, history gaps, inventory and storage totals. |
+| `SHA256SUMS.txt` | SHA-256 of the other four files. Written after verifying the archive and rechecking the source. |
+| `preserve.py` | Offline verification, comparison and restore tool. Matches the project copy in the archive. |
+| `ASSET_MANAGEMENT.md` | This guide. |
+
+`create` writes a full ZIP64-capable snapshot without recompressing already compressed archives and images. It validates the known 3B inputs, archived masters, runtime export and release evidence. It rejects drift at pinned release paths. For a later artistic revision keep the approved files, add new work under a new path, update the source and license records and extend `scripts/preservation/inventory.py` and the Blender check for the new baseline. `--milestone` changes only the package label. Verification of 3B does not certify new scenes.
+
+## Verify a received package
+
+Use the version **agreed on both machines**. Do not guess from modification times. Enter the folder name and independently retained ZIP digest when prompted. On a trusted checkout use the project tool. Without a checkout, authenticate the supplied bootstrap script with the independently recorded script digest before running it. The SHA-256 receipt in a folder can detect accidental damage but an attacker could replace the entire folder.
+
+```powershell
+$version = Read-Host 'Exact package folder name'
+$pkg = Join-Path $vault $version
+$pin = Read-Host 'Independent SHA-256 of assets.zip'
+if ($pin -notmatch '^[a-fA-F0-9]{64}$') { throw 'Invalid ZIP digest' }
+if (-not (Test-Path -LiteralPath $tool -PathType Leaf)) {
+    $tool = Join-Path $pkg 'preserve.py'
+    $toolPin = Read-Host 'Independent SHA-256 of preserve.py'
+    if ((Get-FileHash -LiteralPath $tool -Algorithm SHA256).Hash -ne $toolPin) { throw 'Untrusted tool' }
+}
+Invoke-CafeCheck $python '-B' $tool 'verify' $pkg '--sha256' $pin
+$manifest = Get-Content -Raw -Encoding UTF8 -LiteralPath (Join-Path $pkg 'manifest.json') | ConvertFrom-Json
+$manifest.git
+$manifest.environment
+$manifest.files | Where-Object { $_.knownCopiesBeforePackage -eq 1 } | Select-Object git,bytes,path
+```
+
+`verify` checks all four external hashes, member names, counts, lengths, embedded manifest equality and every decompressed file digest. Use only packages from a trusted source. The ZIP is unencrypted. Store privately. Do not publish the asset collection.
+
+## Switch from desktop to laptop or back
+
+1. On the outgoing machine run the milestone steps, verify and perform the isolated check below. Record the selected version and hashes. Do not start editing on the other machine yet.
+2. The desktop checkout is already beneath the OneDrive-backed Desktop. Plan a separate exchange path at `$env:OneDrive\WinterCafe-Assets\Milestones\<version>`. Check `Get-ChildItem Env:OneDrive*` and `Test-Path -LiteralPath $env:OneDrive` on each computer, and confirm the intended account. Keep both the Git directory and live Blender work outside this exchange. There is no need to move the current checkout to create a snapshot.
+3. **When ready to sync**, use File Explorer to **copy** the entire completed version folder there exactly once. Do not merge versions. The included source-assets tree, ignored recovery maps, scripts and approvals travel as a unit. Do not synchronize a second live copy of loose maps over a worktree. Wait for transfer completion and check for sync errors. On the receiving computer select **Always keep on this device** for that version, then wait for local availability as described in [Microsoft’s Files On-Demand guide](https://support.microsoft.com/en-us/onedrive/save-disk-space-with-onedrive-files-on-demand-for-windows).
+4. Copy the complete version folder to a new path under `$vault` on the recipient. Verify locally using the independent hash. If the destination exists, verify it and keep conflicts separate. An offline external drive can carry the same five files. A OneDrive folder or a green status icon alone does not prove backup integrity.
+5. Check any existing work before restoring. Use the project tool for `--extras`. An ordinary Git checkout may report missing ignored assets and newline differences. Be especially careful with the two camera JSON files whose exact bytes are pinned. Inspect differences and back up each divergent worktree separately before manual reconciliation.
+
+```powershell
+$existing = (Get-Location).Path
+& $python -B $tool missing $pkg --root $existing
+& $python -B $tool compare $pkg --root $existing --extras
+```
+
+`missing` checks expected paths only. `compare` also checks sizes and SHA-256. `--extras` includes new in-scope paths, including ignored scenes. Differences return a nonzero exit status. The standalone bootstrap supports `missing` and `compare` with explicit `--root` and without `--extras`. Neither mode copies files. Use a new restore directory for each incoming version.
+
+## Isolated drill or recovery after losing a computer
+
+On a fresh machine install the same Blender version, recover the five files from independent storage, run setup and verify above, then restore locally. A Git server, Node, network connection, Blender add-ons and old absolute texture paths are unnecessary for this standalone drill. Use `$env:TEMP` in place of `$work` for a disposable test. Do not use a temp folder for ongoing work.
+
+```powershell
+$dest = Join-Path $work ($version + '-' + [guid]::NewGuid().ToString('N').Substring(0,8))
+Invoke-CafeCheck $python '-B' $tool 'restore' $pkg '--to' $dest '--sha256' $pin
+$restoredTool = Join-Path $dest 'scripts\preservation\preserve.py'
+Invoke-CafeCheck $python '-B' $restoredTool 'compare' $pkg '--root' $dest '--extras'
+Invoke-CafeCheck $python '-B' (Join-Path $dest 'blender\phase2b3b\transfer.py') 'check'
+$sceneCheck = Join-Path $dest 'scripts\preservation\check_blender.py'
+$result = Join-Path (Split-Path -Parent $dest) ((Split-Path -Leaf $dest) + '-scene.json')
+Invoke-CafeCheck $blender '-b' '-t' '4' '--factory-startup' '--disable-autoexec' '--python-exit-code' '1' '-P' $sceneCheck '--' '--result' $result
+Invoke-CafeCheck $python '-B' $restoredTool 'compare' $pkg '--root' $dest '--extras'
+```
+
+`restore` requires a nonexistent destination and uses exclusive file creation. It refuses unsafe Windows paths, case collisions and unexpected ZIP members. If interrupted, keep the partial directory separate and use another new destination. The scene check captures the original verifier's result in memory, writes only a new external JSON and never saves either scene. It compares all saved verification fields, A–F camera exports, protected geometry, authored topology and placements, lighting, packed image data, linked libraries, glTF sidecars and the runtime GLB.
+
+Open `blender\authored\phase2b3b\Winter-Cafe-2B3B.blend` under the verified restore and save a new named edition. The standalone restore contains the actual working files but no `.git`. Preserve the standalone copy if the remote is unavailable.
+
+### Resume Git development
+
+For a normal Git-enabled workspace, obtain a separate trusted checkout at `$manifest.git.revision`. If needed use `git clone --no-checkout <your-remote> <new-local-clone>` and `git -C <new-local-clone> switch --detach <revision>` on that new clone only. Use a second unused destination. The optional local clone mode copies Git history from the supplied local repository, populates only the new index at that revision and writes the snapshot bytes directly, including uncommitted changes.
+
+```powershell
+$repo = Read-Host 'Path to trusted local Git checkout at the recorded revision'
+$dev = Join-Path $work ($version + '-dev')
+Invoke-CafeCheck $python '-B' $tool 'restore' $pkg '--to' $dev '--sha256' $pin '--git-from' $repo
+Invoke-CafeCheck $python '-B' (Join-Path $dev 'scripts\preservation\preserve.py') 'compare' $pkg '--root' $dev '--extras'
+git -C $dev status --short --branch
+git -C $dev remote -v
+```
+
+The new clone initially points at the local repository. Review the remote, branch and working changes before normal development. If the source was detached, create a new branch in the new workspace before committing. Never run a forced checkout or clean on the recovered work. Rerun the Blender check on this computer and confirm the digest before leaving the outgoing computer behind. If Git history was lost everywhere, the ZIP cannot recover it.
+
+## Scope and limits
+
+- The working tree inventory covers reviewed project directories, root project documents and configuration, Blender source formats, `.blend1` backups, reference captures, audit PDFs, provenance, runtime assets, the two handoffs and selected ignored `.local` recovery, reference and provider data. `inventory.py` contains the selection policy. Review it when introducing a new file type, root or source library. Never place credentials among project files. Filename filtering cannot detect arbitrary secrets embedded in an asset.
+- `knownCopiesBeforePackage` counts equal bytes in the selected tree and the handoff ZIPs. It does not count Git objects, packed subresources inside Blender scenes, caches or remote systems. Multiple paths on one drive are a single failure domain. Sizes are logical file lengths, so archives and copies count separately.
+- The `history` array identifies the missing original 2B.1 baseline and generated outputs, the two absent 2B.2 working scenes, loose bakes and recovered source paths. Preserve historical originals separately if found on the other computer. Compare with `artifacts/phase2b2/baseline-preservation.json` before calling them originals. The older unoptimized GLB and chat reference illustration are unavailable locally. The optimized GLB contains derivative textures. The 3B build uses the recovered lineage recorded in `artifacts/phase2b3b/asset-manifest.v1.json`.
+- Exclusions include Git internals, user settings, secrets, dependency and driver caches, logs, build and test outputs, scratch extracts and temporary review proofs. `artifacts/preservation/` holds post-package reports and is excluded to prevent recursive snapshots. Retain the version receipt separately. No credentials, Git LFS changes, installs or transfers are required by these tools.
+- The included generated surface plates and PDFs avoid optional regeneration dependencies. The desktop used NumPy 2.3.4, Pillow 13.0.0, ReportLab 5.2.0 and pypdfium2 5.16.1 for auxiliary production tasks. Fonts, application installers, drivers and those packages are outside the backup. Rebuilds, image pixels and render times can vary across systems. See `blender/phase2b3b/README.md` for independent rebuild steps in a separate copy.
+- Test a restore after each completed milestone and periodically from independent storage. Before retiring any copy, verify the replacement on another device and keep an earlier known-good version. For regression tests run `& $python -B scripts/preservation/test_preservation.py -v` in the project.

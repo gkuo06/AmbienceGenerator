@@ -4,11 +4,36 @@ Updated 29 December 2026, Pacific time. Read [AGENTS.md](AGENTS.md), [DESIGN.md]
 
 ## Start here
 
+**Phase 2B.3B is complete in a separate Blender scene.** Start from a named copy of the [furnished master](../blender/authored/phase2b3b/Winter-Cafe-2B3B.blend). The [visual index](../PHASE2B3B.md) links the [entrance comparison](../artifacts/phase2b3b/comparison-A.png), [hearth comparison](../artifacts/phase2b3b/comparison-D.png), [gallery](../artifacts/phase2b3b/cycles-C-1600x1000.png), six detail renders and [ten-page audit](../output/pdf/Winter-Cafe-Technical-Audit-Phase-2B.3B.pdf). The browser remains at `winter-cafe/hearth-2b2-v1`. The local Vite preview will show the older furniture.
+
+## Phase 2B.3B completed · 29 December 2026
+
+- **Preservation.** The original 3A master and its reconstructed baseline passed SHA-256 checks. The [3B handoff ZIP](../blender/authored/phase2b3b/Winter-Cafe-2B3B-handoff.zip) contains 102 verified members. Compare its [receipt](../artifacts/phase2b3b/handoff.json) after copying. Git excludes the archive, masters and sources. Follow the [sync guide](../blender/phase2b3b/README.md) and [manifest v1](../artifacts/phase2b3b/asset-manifest.v1.json). Keep the 3A ZIP separately.
+- **Art pass.** A pair of upholstered lounge chairs, 24 bentwood chairs, four stools and nine tables share the approved layout. Ten cases hold 1,321 books using 48 reusable bindings. Individual settings add original illustrated covers and page text, cups, foam, pastries, writing tools, spectacles, pottery and greenery. The new third-party assets are CC0 wool bouclé and a croissant scan.
+- **Verification.** The [saved scene](../artifacts/phase2b3b/master-check.json) contains 26 packed file-backed images. All six café cameras, the earlier detail camera, the lighting and 6,575 protected meshes matched 3A. [Rebuilding in isolation](../artifacts/phase2b3b/rebuild-check.json) reproduced the geometry and placements on the same host. Four rounds of previews and [nine final Cycles renders](../artifacts/phase2b3b/final.json) were inspected. Cross-machine results remain open.
+- **Next work.** Evaluate the 2B.3C palette, contrast and shadow distribution against the supplied reference at A, D and C before changing any camera. Recurring book titles, procedural foliage, the illustrative globe, static flames and the simple exterior remain visible. Any browser transfer needs lower-detail assets, material baking and renewed validation. The 2,647,846 placed triangles in the new collections are offline counts. No new runtime benchmark was taken.
+
+## Phase 2B.3A source and recovery
+
+**Phase 2B.3A is an offline Cycles lighting and materials study.** See the [audit](../Winter-Cafe-Technical-Audit-Phase-2B.3A.pdf), [rebuild guide](../blender/phase2b3a/README.md), [entrance comparison](../artifacts/phase2b3a/comparison-A.png) and [hearth comparison](../artifacts/phase2b3a/comparison-D.png). Six study pairs precede the final renders. The browser and its performance baseline remain at 2B.2.
+
+The 2B.1 and 2B.2 work is committed in `315dad7`. This checkout lacked the earlier ignored Blender files. A separate recovery used the exporter, checksum-verified textures and the existing authoring scripts. Treat that recovery as a reconstruction. Keep the [packed master](../blender/authored/phase2b3a/Winter-Cafe-2B3A.blend) and [handoff archive](../blender/authored/phase2b3a/Winter-Cafe-2B3A-handoff.zip) backed up independently of Git. The historical status below describes the previous session.
+
+## Phase 2B.3A completed · 29 December 2026
+
+- **Review the final renders.** [A · Entrance](../artifacts/phase2b3a/cycles-A-1920x1080.png) and [D · Hearth](../artifacts/phase2b3a/cycles-D-1440x900.png) are the 3A lighting references. The [milestone record](../PHASE2B3A.md) links the studies, sources and measurements.
+- **Visual development.** Six paired studies addressed bright tables, balcony floor overhang, glare in the aisle, opaque glass rims, porcelain facets and flame shape. The final pass added warmer embers and corrected the cup and saucer contact.
+- **Delivery.** The revised eight-page audit follows the Phase 2B.2 template. The verified 55-file ZIP includes the revised PDF, scripts, texture inputs, recovered scene, final master and renders. Git ignores the ZIP and both Blender files.
+- **Continuing the art pass.** Open a named copy of the final master. Running `studio.py -- final` rebuilds from the recovery and overwrites the scripted output. The earlier exporter starts from the procedural room. Keep both sets of reference renders intact.
+- **Open work.** The upholstery, repeated book rows, street detail and static flames still limit realism. Browser transfer remains a proposal. No new runtime performance measurements were taken.
+
+## Phase 2B.2 handoff
+
 **Phase 2B.2 fireplace reconstruction and the authored asset round trip are implemented and verified locally.** See the [milestone record](../PHASE2B2.md), [authoring pipeline](../blender/phase2b2/README.md), [evidence report](../artifacts/phase2b2/REPORT.md) and [technical audit](../Winter-Cafe-Technical-Audit-Phase-2B.2.pdf). Camera D, layout, navigation, seating and all 79 colliders remain fixed. Performance remains qualified: authored p99 is 25.2-37.4 ms on Intel Arc, above the 20 ms investigation target.
 
-- **Workspace.** Work at `C:\Users\garok\OneDrive\Desktop\ambienceGenerator`. At the start of Phase 2B.1, `main` and `origin/main` pointed to `2d61909`, which includes Phase 2A, the railing fix and previous reports. Phase 2B.1 and 2B.2 changes are in the working tree. Check `git status --short --branch` and include untracked files in your review. No commit or deployment was made.
+- **Workspace.** Phase 2B.1 began at `2d61909`. Commit `315dad7` contains both Phase 2B.1 and Phase 2B.2. Check `git status --short --branch` for later work.
 - **Live build.** The [production preview](http://127.0.0.1:4173/) serves the authored fireplace. Use the [developer preview](http://127.0.0.1:4173/?dev=1) for diagnostics. The scene revision is `winter-cafe/hearth-2b2-v1` in [config.ts](../src/world/config.ts). Advance it for future geometry, material, lighting or camera changes.
-- **Visual baseline.** Original procedural geometry remains intact as the failure fallback and Phase 2B.1 export source. Semantic labels now also support selective replacement inside shared runtime batches. The sign, camera poses and colliders remain unchanged. All 67 archived baseline/evidence files still match their recorded checksums.
+- **Visual baseline.** Original procedural geometry remains intact as the failure fallback and Phase 2B.1 export source. The original audit verified 67 files. This checkout lacked 14 generated or archived Blender pipeline files from that list. Keep the original checksum record separate from the reconstruction.
 - **Evidence.** Start with pages 4–8 of the [Phase 2A audit](../Winter-Cafe-Technical-Audit-Phase-2A.pdf), [hearth measurements](../artifacts/phase2a/hearth.json) and [developer guide](../PHASE2A.md). The [Phase 1 audit](../Winter-Cafe-Technical-Audit-Phase-1.pdf) describes an older three-seat layout. A is the standing entrance. B through F are the five current seats.
 
 ## Phase 2B.1 results and handoff
@@ -36,6 +61,8 @@ The commands `blender:probe`, `blender:export`, `blender:build`, `blender:camera
 
 | Scope | Latest evidence |
 | --- | --- |
+| Phase 2B.3B | [Preservation](../artifacts/phase2b3b/preflight.json), [reopened master](../artifacts/phase2b3b/master-check.json), [rebuild](../artifacts/phase2b3b/rebuild-check.json), [comparison plates](../artifacts/phase2b3b/comparison.json) and [handoff](../artifacts/phase2b3b/handoff.json). |
+| Phase 2B.3A | [Final Cycles runs](../artifacts/phase2b3a/final.json), [packed scene and pose checks](../artifacts/phase2b3a/master-check.json), [matched-frame measurements](../artifacts/phase2b3a/comparison.json) and [eight-page audit](../Winter-Cafe-Technical-Audit-Phase-2B.3A.pdf). |
 | Phase 2B.2 | [20 unit / 19 browser checks](../artifacts/phase2b2/verification.json), [five recovery cycles](../artifacts/phase2b2/recovery-five-cycles.json), [alignment](../artifacts/phase2b2/alignment.json), [six minute runs](../artifacts/phase2b2/performance/results.json) and [tail investigation](../artifacts/phase2b2/performance/assessment.json). |
 | After the stair fix | Production build, strict TypeScript and all 14 unit tests passed. A focused Chromium run walked A → B → upstairs C → downstairs D, checked standing, blur and all 79 colliders against the saved snapshot. Inspected the rail from the floor and landing. The local check and images are under `.local/rail/` and are ignored by Git. |
 | Before the stair fix | All 15 [browser tests](../artifacts/phase1/reports/browser-results.json), both benchmark and camera checks, and 14 standalone waypoints passed. The regular [circuit](../artifacts/phase1/reports/runtime-report.json) includes E between B and C. F has a separate test. The green-lamp assertion now finds E by heading. See [VERIFICATION.md](../VERIFICATION.md). |

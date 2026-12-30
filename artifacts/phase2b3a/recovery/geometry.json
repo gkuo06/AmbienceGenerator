@@ -1,0 +1,21 @@
+{
+  "revision": "winter-cafe/hearth-2b2-v1",
+  "meshes": 10216,
+  "collections": {
+    "Architecture": 621,
+    "Fireplace": 27,
+    "Furniture": 611,
+    "Bookshelves": 3620,
+    "Mezzanine": 134,
+    "Lighting": 39,
+    "Exterior": 5121,
+    "Decorations": 43
+  },
+  "triangles": 228685,
+  "maxTransformElementError": 7.5912754607943e-07,
+  "maxBoundsErrorMetres": 1.9818544387817383e-06,
+  "toleranceMetres": 0.0002,
+  "collidersExcluded": 79,
+  "errors": [],
+  "passed": true
+}

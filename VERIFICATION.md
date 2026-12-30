@@ -1,5 +1,28 @@
 # World 01 — verification record
 
+## Phase 2B.3B · 29 December 2026
+
+The [preflight](artifacts/phase2b3b/preflight.json) verified the 3A and recovery masters, 16 source images, the earlier ZIP, both camera exports and the reference frames. The [versioned manifest](artifacts/phase2b3b/asset-manifest.v1.json) covers 34 checked files. All 26 file-backed images in the [reopened edition](artifacts/phase2b3b/master-check.json) are packed. The scene has no external library links.
+
+- All six café camera transforms and the old detail camera matched the original. Maximum world matrix error against A–F exports was 1.94 × 10⁻⁷ rounded upward. The stored light records, 104 active lights, color settings and 6,575 protected mesh records matched. Chair origins and tabletop levels met a 0.01 mm tolerance. The geometry checks cover selected collections and supports. They do not establish that every smaller prop is intersection-free.
+- The [second build](artifacts/phase2b3b/rebuild-check.json) ran in a new directory and Blender process on the same computer. All 25 compared fields matched, including geometry, UVs, assignments and placements. Blender file bytes differed. Cross-device rendering remains unverified.
+- [Final runs](artifacts/phase2b3b/final.json) used Blender 5.3.1, OptiX on the RTX 3060 Ti and 16-bit PNG. A took 82.5 s at 1920 × 1080, D took 64.9 s at 1440 × 900 and C took 41.4 s at 1600 × 1000. Reviewed four preview rounds, six detail images, [matched comparisons](artifacts/phase2b3b/comparison.json) and all ten [audit pages](artifacts/phase2b3b/audit-check.json).
+
+No browser source or runtime assets changed. This phase used offline checks only. Browser results below remain historical.
+
+## Phase 2B.3A · 29 December 2026
+
+The [offline master](blender/authored/phase2b3a/Winter-Cafe-2B3A.blend) reopened in Blender 5.3.1 with Camera A active and all 16 file-backed images packed. All six camera world matrices matched their pre-edit values. The independent [reopen check](artifacts/phase2b3a/master-check.json) compared A and D against the archived Three.js matrices after coordinate conversion.
+
+| View | Final output | Render time | Maximum matrix element error |
+| --- | --- | ---: | ---: |
+| [A · Entrance](artifacts/phase2b3a/cycles-A-1920x1080.png) | 1920 × 1080 | 73.8 s | 1.30 × 10⁻⁷ |
+| [D · Hearth](artifacts/phase2b3a/cycles-D-1440x900.png) | 1440 × 900 | 60.7 s | 1.19 × 10⁻⁷ |
+
+The [final run](artifacts/phase2b3a/final.json) used OptiX on an RTX 3060 Ti with a 256-sample ceiling. Times exclude construction. The [comparison record](artifacts/phase2b3a/comparison.json) contains PNG hashes and display-luma percentiles. The [recovery checks](artifacts/phase2b3a/recovery/geometry.json) cover 10,216 exported meshes. The [reconstructed fireplace](artifacts/phase2b3a/recovery/authored-geometry.json) matches the original mesh and triangle counts. Binary identity with the unavailable master remains unverified.
+
+The [revised audit](Winter-Cafe-Technical-Audit-Phase-2B.3A.pdf) passed page-count, US Letter size and text-boundary checks. All eight pages were visually reviewed. The 55-file archive passed its ZIP integrity test and the bundled PDF matched the standalone copy. Browser results below remain the Phase 2B.2 measurements.
+
 ## Phase 2B.2 addendum - 29 December 2026
 
 The authored fireplace round trip is implemented. Final strict TypeScript and production build passed; **20 unit tests and 19 browser tests passed**, with no failed, skipped or flaky cases. Five additional motion-enabled Camera D sit/suspend/resume/stand cycles held the camera, produced zero suspended draws/animation advance, resumed with zero simulation delta, restored safe walking and kept resident resources stable. [Verification summary](artifacts/phase2b2/verification.json), [browser results](artifacts/phase2b2/browser/reports/browser-results.json), [five-cycle evidence](artifacts/phase2b2/recovery-five-cycles.json).

@@ -2,6 +2,16 @@
 
 A traversable winter bookshop café built with Three.js, TypeScript, and Vite, with a Blender-authored limestone fireplace and a procedural room. The reading gallery sits above and behind the fireplace. Arched windows along the entrance and espresso bar look onto two snowy streets that meet outside the southwest corner. All runtime assets are served locally; no external network services, audio or video are required.
 
+## Latest milestone · Phase 2B.3B
+
+The offline [furniture and environmental realism study](PHASE2B3B.md) includes the [authored scene](blender/authored/phase2b3b/Winter-Cafe-2B3B.blend), [ten-page audit](output/pdf/Winter-Cafe-Technical-Audit-Phase-2B.3B.pdf), entrance and hearth comparisons, gallery view and six details. See the [transfer guide](blender/phase2b3b/README.md) for ignored assets and the verified rebuild. The browser still displays the playable Phase 2B.2 scene.
+
+## Phase 2B.3A
+
+The [architectural lighting study](PHASE2B3A.md) is complete in Blender Cycles. Review the [entrance](artifacts/phase2b3a/cycles-A-1920x1080.png), [hearth](artifacts/phase2b3a/cycles-D-1440x900.png) and [eight-page technical audit](Winter-Cafe-Technical-Audit-Phase-2B.3A.pdf). The [Blender guide](blender/phase2b3a/README.md) covers the packed scene, source textures and reproduction steps.
+
+The local browser still displays Phase 2B.2. Running the preview below will show the playable café with the authored fireplace.
+
 ## Run locally
 
 Requires a current Node.js LTS installation (22.12+ or 24+) and a desktop browser with WebGL 2.
@@ -36,7 +46,7 @@ Phase 2B.1 commands retain the original procedural environment as the interopera
 
 ### Phase 2B.2 authored fireplace
 
-The live café loads a fireplace-only GLB through `AssetLibrary`, with the original procedural fireplace retained as a failure fallback. Camera D, the room layout and all collision shapes are preserved. The [milestone record](PHASE2B2.md), [authoring pipeline](blender/phase2b2/README.md) and [evidence report](artifacts/phase2b2/REPORT.md) cover the Blender scene, PBR bakes, Cycles references, alignment and matched performance runs. The source `.blend` files remain in `blender/authored/phase2b2/`; only the optimized GLB and attribution notice live in `public/assets/fireplace/`.
+The live café loads a fireplace-only GLB through `AssetLibrary`, with the original procedural fireplace retained as a failure fallback. Camera D, the room layout and all collision shapes are preserved. The [milestone record](PHASE2B2.md), [authoring pipeline](blender/phase2b2/README.md) and [evidence report](artifacts/phase2b2/REPORT.md) cover the Blender scene, PBR bakes, Cycles references, alignment and matched performance runs. The original ignored Blender masters were absent from this checkout. The [Phase 2B.3A guide](blender/phase2b3a/README.md) documents their scripted recovery. The optimized GLB and attribution notice remain in `public/assets/fireplace/`.
 
 If this PowerShell session has not picked up Node’s installation directory, first run:
 

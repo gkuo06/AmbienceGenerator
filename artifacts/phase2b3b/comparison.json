@@ -1,0 +1,22 @@
+{
+  "A": {
+    "before": "d53394a279552d8bba2f97c25236814ebd75e10a6296caf08732ebf8f3421a79",
+    "after": "78c7b573a0f2bf6c9164daa5e046e5a2958966cb4304921836936bce7a9c0575",
+    "plate": "750f44131adeed19c5a25ef01fa5cf03a36d3fe56c8fe30da745c9390d4723b4",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "crop": false
+  },
+  "D": {
+    "before": "76e9e41e31d324784744d51030da255e503b9c3c7c4dec91f1dc74a46e4f633e",
+    "after": "a44094e3a63a906ae4a1264d6c25156a314832ee481aff294ccc676cc42df448",
+    "plate": "abcc5d603de90f8a3ab7ad8322a5d2d45d929b08e0dcd92ac44ab7c92d242c43",
+    "resolution": [
+      1440,
+      900
+    ],
+    "crop": false
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "stage": "4",
+  "sourceSHA256": "3b5eb63f832029b7b1853ca3ab6cdd0e05e10c4effb75fadeb9b95d933ab3bfc",
+  "cameraErrors": {
+    "B": 8.940696716308594e-08,
+    "C": 1.7881393432617188e-07,
+    "D": 1.1920928955078125e-07,
+    "E": 5.960464477539063e-08,
+    "F": 1.9371509552001953e-07,
+    "A": 1.30385160446167e-07
+  },
+  "retired": 5422,
+  "elapsed": 13.374050855636597,
+  "groups": {
+    "01  Hearth seating": 2,
+    "03  Tables and pedestals": 9,
+    "02  Bentwood": 28,
+    "04  Salon / bay 01": 139,
+    "04  Salon / bay 02": 132,
+    "04  Salon / bay 03": 85,
+    "04  Salon / bay 04": 79,
+    "04  Galerie / bay 05": 155,
+    "04  Galerie / bay 06": 154,
+    "04  Galerie / bay 07": 148,
+    "04  Galerie / bay 08": 147,
+    "04  Galerie / bay 09": 148,
+    "04  Galerie / bay 10": 150,
+    "06  Foliage": 13,
+    "07  Cut flowers": 10,
+    "05  Service": 44,
+    "08  Inspection cameras": 6
+  },
+  "blender": "5.3.1",
+  "backend": "OPTIX",
+  "devices": [
+    "NVIDIA GeForce RTX 3060 Ti"
+  ],
+  "views": {
+    "D": {
+      "file": "v4-D.png",
+      "seconds": 10.151,
+      "samples": 16,
+      "threshold": 0.06499999761581421,
+      "resolution": [
+        720,
+        450
+      ],
+      "sha256": "b754f8aa5df738b3fb67f2c8010f9ecb7ee9c89de6980c21d152469ccc177dff"
+    },
+    "C": {
+      "file": "v4-C.png",
+      "seconds": 8.665,
+      "samples": 16,
+      "threshold": 0.06499999761581421,
+      "resolution": [
+        800,
+        500
+      ],
+      "sha256": "75164f9d69e63771418c8524deae050b3ebc94d7939b9355de8eea97e1cfc693"
+    },
+    "Lounge": {
+      "file": "v4-Lounge.png",
+      "seconds": 8.569,
+      "samples": 16,
+      "threshold": 0.06499999761581421,
+      "resolution": [
+        720,
+        540
+      ],
+      "sha256": "d2d62d159f1609a0fb600f156a6da7f65561d531f2c9e80e1d10bf17713bddc0"
+    },
+    "A": {
+      "file": "v4-A.png",
+      "seconds": 9.603,
+      "samples": 16,
+      "threshold": 0.06499999761581421,
+      "resolution": [
+        960,
+        540
+      ],
+      "sha256": "692f0da78318bd54d4e6132d61e753e6702892e7f2c3e2d86097e12f994da05c"
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "file": "Winter-Cafe-Technical-Audit-Phase-2B.3B.pdf",
+  "sha256": "0cd59cb8cefef5d59da7f52bbf86b565c5a2013beeb4546d866b128561e74833",
+  "letter": true,
+  "pages": [
+    {
+      "number": 1,
+      "characters": 1021,
+      "withinBounds": true
+    },
+    {
+      "number": 2,
+      "characters": 657,
+      "withinBounds": true
+    },
+    {
+      "number": 3,
+      "characters": 747,
+      "withinBounds": true
+    },
+    {
+      "number": 4,
+      "characters": 999,
+      "withinBounds": true
+    },
+    {
+      "number": 5,
+      "characters": 813,
+      "withinBounds": true
+    },
+    {
+      "number": 6,
+      "characters": 781,
+      "withinBounds": true
+    },
+    {
+      "number": 7,
+      "characters": 1222,
+      "withinBounds": true
+    },
+    {
+      "number": 8,
+      "characters": 1422,
+      "withinBounds": true
+    },
+    {
+      "number": 9,
+      "characters": 1534,
+      "withinBounds": true
+    },
+    {
+      "number": 10,
+      "characters": 1824,
+      "withinBounds": true
+    }
+  ]
+}

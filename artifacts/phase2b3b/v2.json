@@ -1,0 +1,139 @@
+{
+  "stage": "2",
+  "sourceSHA256": "3b5eb63f832029b7b1853ca3ab6cdd0e05e10c4effb75fadeb9b95d933ab3bfc",
+  "cameraErrors": {
+    "B": 8.940696716308594e-08,
+    "C": 1.7881393432617188e-07,
+    "D": 1.1920928955078125e-07,
+    "E": 5.960464477539063e-08,
+    "F": 1.9371509552001953e-07,
+    "A": 1.30385160446167e-07
+  },
+  "retired": 5423,
+  "elapsed": 13.612291812896729,
+  "groups": {
+    "01  Hearth seating": 2,
+    "03  Tables and pedestals": 9,
+    "02  Bentwood": 28,
+    "04  Salon / bay 01": 139,
+    "04  Salon / bay 02": 132,
+    "04  Salon / bay 03": 85,
+    "04  Salon / bay 04": 79,
+    "04  Galerie / bay 05": 155,
+    "04  Galerie / bay 06": 154,
+    "04  Galerie / bay 07": 148,
+    "04  Galerie / bay 08": 147,
+    "04  Galerie / bay 09": 148,
+    "04  Galerie / bay 10": 150,
+    "06  Foliage": 13,
+    "07  Cut flowers": 10,
+    "05  Service": 43,
+    "08  Inspection cameras": 6
+  },
+  "blender": "5.3.1",
+  "backend": "OPTIX",
+  "devices": [
+    "NVIDIA GeForce RTX 3060 Ti"
+  ],
+  "views": {
+    "A": {
+      "file": "v2-A.png",
+      "seconds": 11.509,
+      "samples": 16,
+      "threshold": 0.06499999761581421,
+      "resolution": [
+        960,
+        540
+      ],
+      "sha256": "aee6dbcb3d6ff5c1e3bdad5ed66fc9f32823d61264496f66b389958c7f7c0e05"
+    },
+    "D": {
+      "file": "v2-D.png",
+      "seconds": 8.17,
+      "samples": 16,
+      "threshold": 0.06499999761581421,
+      "resolution": [
+        720,
+        450
+      ],
+      "sha256": "910243f51f58ba422321b9244adf8e905bca33cb94c436fcf69687518bf21fad"
+    },
+    "C": {
+      "file": "v2-C.png",
+      "seconds": 8.296,
+      "samples": 16,
+      "threshold": 0.06499999761581421,
+      "resolution": [
+        800,
+        500
+      ],
+      "sha256": "8cc0378555d5219975b0b0534e14852a653e5db3091c99b201b12914aa368841"
+    },
+    "Lounge": {
+      "file": "v2-Lounge.png",
+      "seconds": 8.098,
+      "samples": 16,
+      "threshold": 0.06499999761581421,
+      "resolution": [
+        720,
+        540
+      ],
+      "sha256": "a4a2979440b6472d2d9640bf734a796fbdb168ad7204cc5c9f55e80788a7a38e"
+    },
+    "Library": {
+      "file": "v2-Library.png",
+      "seconds": 7.241,
+      "samples": 16,
+      "threshold": 0.06499999761581421,
+      "resolution": [
+        720,
+        540
+      ],
+      "sha256": "558ad2a25109f88d972e11e3b66fd4076ab2844dda074762a792e07f01096b7b"
+    },
+    "Cafe": {
+      "file": "v2-Cafe.png",
+      "seconds": 7.68,
+      "samples": 16,
+      "threshold": 0.06499999761581421,
+      "resolution": [
+        720,
+        540
+      ],
+      "sha256": "48f916fe2e47bbf30c4b3a5c07d39e02a203a088e2712dd33db78ef5c1302c04"
+    },
+    "Reading": {
+      "file": "v2-Reading.png",
+      "seconds": 7.883,
+      "samples": 16,
+      "threshold": 0.06499999761581421,
+      "resolution": [
+        720,
+        540
+      ],
+      "sha256": "440591e70b8314bcb35432ba9aa7b300a521b9bb87230703db2d1dc87667dab9"
+    },
+    "Bentwood": {
+      "file": "v2-Bentwood.png",
+      "seconds": 7.866,
+      "samples": 16,
+      "threshold": 0.06499999761581421,
+      "resolution": [
+        720,
+        540
+      ],
+      "sha256": "c9209261665cd2389cbd40de262a05a2b135b97ef3f0efc2a9a21f8057906a4e"
+    },
+    "Folio": {
+      "file": "v2-Folio.png",
+      "seconds": 8.203,
+      "samples": 16,
+      "threshold": 0.06499999761581421,
+      "resolution": [
+        720,
+        540
+      ],
+      "sha256": "6dcc070edd3589907c93078a05641d0386db534406f867cf5d4b9b889267b801"
+    }
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "version": "2B.3B.1",
+  "master": "Winter-Cafe-2B3B.blend",
+  "sha256": "d80ed63f71acff2456ed5c3a7ad5b5f908b619d8dc2d8860f35cd75532038a1b",
+  "bytes": 102006986,
+  "sourceSHA256": "3b5eb63f832029b7b1853ca3ab6cdd0e05e10c4effb75fadeb9b95d933ab3bfc",
+  "engine": "CYCLES",
+  "look": "AgX - Medium High Contrast",
+  "active": "Camera_A",
+  "cameraErrors": {
+    "B": 8.940696716308594e-08,
+    "C": 1.7881393432617188e-07,
+    "D": 1.1920928955078125e-07,
+    "E": 5.960464477539063e-08,
+    "F": 1.9371509552001953e-07,
+    "A": 1.30385160446167e-07
+  },
+  "preservedCameras": [
+    "Camera_A",
+    "Camera_B",
+    "Camera_C",
+    "Camera_D",
+    "Camera_Detail",
+    "Camera_E",
+    "Camera_F"
+  ],
+  "detailCameras": 6,
+  "colorAndLightRigEqual": true,
+  "lights": 104,
+  "fixedMeshes": 6575,
+  "fixedDigest": "cbfaefa753f5d03b6dc0ca3278db363c65d1d56f9c76583f9f464144b541c99c",
+  "packed": 26,
+  "externalImages": [],
+  "libraryLinks": 0,
+  "chairAndTableErrorsMetres": {
+    "chairAnchor": 2.7518751203144445e-07,
+    "feet": 0.0,
+    "lounge": 5.136420521071478e-08,
+    "tops": 2.505210944583763e-07
+  },
+  "editionMeshes": 137,
+  "rawTriangles": 1158420,
+  "placedTriangles": 2647846,
+  "groups": {
+    "3B | 01  Hearth seating": {
+      "placements": 2,
+      "meshes": 2,
+      "triangles": 163280
+    },
+    "3B | 03  Tables and pedestals": {
+      "placements": 9,
+      "meshes": 9,
+      "triangles": 78796
+    },
+    "3B | 02  Bentwood": {
+      "placements": 28,
+      "meshes": 6,
+      "triangles": 385536
+    },
+    "3B | 04  Salon / bay 01": {
+      "placements": 139,
+      "meshes": 44,
+      "triangles": 130562
+    },
+    "3B | 04  Salon / bay 02": {
+      "placements": 132,
+      "meshes": 48,
+      "triangles": 126442
+    },
+    "3B | 04  Salon / bay 03": {
+      "placements": 85,
+      "meshes": 40,
+      "triangles": 112364
+    },
+    "3B | 04  Salon / bay 04": {
+      "placements": 79,
+      "meshes": 36,
+      "triangles": 74126
+    },
+    "3B | 04  Galerie / bay 05": {
+      "placements": 155,
+      "meshes": 45,
+      "triangles": 142004
+    },
+    "3B | 04  Galerie / bay 06": {
+      "placements": 154,
+      "meshes": 47,
+      "triangles": 142330
+    },
+    "3B | 04  Galerie / bay 07": {
+      "placements": 148,
+      "meshes": 48,
+      "triangles": 136780
+    },
+    "3B | 04  Galerie / bay 08": {
+      "placements": 147,
+      "meshes": 47,
+      "triangles": 135162
+    },
+    "3B | 04  Galerie / bay 09": {
+      "placements": 148,
+      "meshes": 46,
+      "triangles": 138204
+    },
+    "3B | 04  Galerie / bay 10": {
+      "placements": 150,
+      "meshes": 44,
+      "triangles": 138184
+    },
+    "3B | 06  Foliage": {
+      "placements": 13,
+      "meshes": 13,
+      "triangles": 357296
+    },
+    "3B | 07  Cut flowers": {
+      "placements": 10,
+      "meshes": 10,
+      "triangles": 62028
+    },
+    "3B | 05  Service": {
+      "placements": 44,
+      "meshes": 42,
+      "triangles": 324752
+    },
+    "3B | 08  Inspection cameras": {
+      "placements": 0,
+      "meshes": 0,
+      "triangles": 0
+    }
+  },
+  "bindings": 48,
+  "books": 1321,
+  "arrangements": {
+    "Volume": 1188,
+    "Lean": 55,
+    "Flat / 1": 13,
+    "Flat / 3": 13,
+    "Flat / 0": 17,
+    "Flat / 2": 18,
+    "Flat / 4": 8,
+    "Flat / 5": 9
+  },
+  "authoredDigest": "dff3f865f4bb86bbb658baa3cde9a74a85df3a0717606df3aa1db44ceb6bc113"
+}

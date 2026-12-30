@@ -1,0 +1,60 @@
+{
+  "stage": "1",
+  "sourceSHA256": "3b5eb63f832029b7b1853ca3ab6cdd0e05e10c4effb75fadeb9b95d933ab3bfc",
+  "cameraErrors": {
+    "B": 8.940696716308594e-08,
+    "C": 1.7881393432617188e-07,
+    "D": 1.1920928955078125e-07,
+    "E": 5.960464477539063e-08,
+    "F": 1.9371509552001953e-07,
+    "A": 1.30385160446167e-07
+  },
+  "retired": 383,
+  "elapsed": 2.530860185623169,
+  "groups": {
+    "01  Hearth seating": 2,
+    "03  Tables and pedestals": 9,
+    "02  Bentwood": 28,
+    "08  Inspection cameras": 4
+  },
+  "blender": "5.3.1",
+  "backend": "OPTIX",
+  "devices": [
+    "NVIDIA GeForce RTX 3060 Ti"
+  ],
+  "views": {
+    "D": {
+      "file": "v1-D.png",
+      "seconds": 13.831,
+      "samples": 10,
+      "threshold": 0.06499999761581421,
+      "resolution": [
+        720,
+        450
+      ],
+      "sha256": "e5932ea8deb4e9b55cd288cdfe1f6996b9d5b83194dd416c37b67f134731682a"
+    },
+    "A": {
+      "file": "v1-A.png",
+      "seconds": 13.628,
+      "samples": 10,
+      "threshold": 0.06499999761581421,
+      "resolution": [
+        960,
+        540
+      ],
+      "sha256": "e7349f13acd5468958c9da54a19b2ce98b88baafb31464e3759e0a4e4555a7c6"
+    },
+    "C": {
+      "file": "v1-C.png",
+      "seconds": 11.15,
+      "samples": 10,
+      "threshold": 0.06499999761581421,
+      "resolution": [
+        800,
+        500
+      ],
+      "sha256": "ac70c82c46192b5c2857dec005ee7b84345f0286d9aa24d695e61a73ea138051"
+    }
+  }
+}

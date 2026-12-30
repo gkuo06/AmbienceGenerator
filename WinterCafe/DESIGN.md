@@ -1,6 +1,27 @@
 # L’hiver — World 01 design
 
-Updated 29 December 2026 for Phase 2B.2. This describes the implemented playable version, authored fireplace and decisions that should survive between Codex sessions.
+Updated 29 December 2026 for Phase 2B.3B. This describes the playable version, authored fireplace and separate offline art direction.
+
+## Phase 2B.3B furniture and environmental realism
+
+The [furnished edition](../PHASE2B3B.md) builds on a copy of the approved 2B.3A lighting study. Preserve the calibrated café cameras, existing lighting, seating anchors, table heights and architecture. Use [A](../artifacts/phase2b3b/cycles-A-1920x1080.png) for silhouettes and circulation, [D](../artifacts/phase2b3b/cycles-D-1440x900.png) for the upholstery and coffee, and [C](../artifacts/phase2b3b/cycles-C-1600x1000.png) for the reader’s table and sightline over the bar. The six additional inspection cameras do not define player seats.
+
+- The two lounge chairs use continuous upholstered backs, piping, compressed cushions and splayed legs on a woven rug. The bentwood backs stay low enough to keep the fireplace visible. Preserve physical grain direction around curved rims.
+- Keep negative space in the ten bookcases. Series, leaning volumes, horizontal stacks and display objects interrupt the upright rows. The gilt volume at D appears open at C. Leave space for a second reader across the gallery table.
+- The packed [3B master](../blender/authored/phase2b3b/Winter-Cafe-2B3B.blend) is an offline source. The 2B.2 browser revision, collision proxies, original playable furniture and all player mechanics remain in place. See the [source and synchronization guide](../blender/phase2b3b/README.md) before editing or exporting.
+
+## Phase 2B.3A offline design
+
+Use the [Cycles entrance](../artifacts/phase2b3a/cycles-A-1920x1080.png) and [hearth](../artifacts/phase2b3a/cycles-D-1440x900.png) as the lighting baseline. The palette combines oiled dark walnut and neutral plaster with amber local lighting and cool winter glazing. Keep pockets of shadow between tables, soft reflected firelight on the aisle, and distinct highlights on brass and glass. Preserve all six camera poses. The entrance uses vertical fit at 16:9.
+
+The [working master](../blender/authored/phase2b3a/Winter-Cafe-2B3A.blend) is separate from the browser. Its lights, board geometry, static flames, snow and presentation accents are offline assets. See the [authoring notes](../blender/phase2b3a/README.md) for preservation, licensing and reproducibility. The browser still uses the Phase 2B.2 asset, layout, shading and gameplay described below.
+
+### Decisions to preserve
+
+- **Lighting.** Four transparent amber pendants lead from the foreground tables toward the gallery. Keep the ceiling subdued, the plaster neutral and the windows cool. At D, separate the glow inside the firebox from the light falling on the mantel and aisle.
+- **Surfaces.** The walnut floor uses 810 × 135 mm boards with 1.1 mm joints and 0.65 mm bevels. Grain follows each board. Shelf trim, brushed brass and thin reflective glazing catch narrow highlights. The [material records](../artifacts/phase2b3a/sources.json) and [painting records](../artifacts/phase2b3a/prints.json) identify the source assets.
+- **Framing.** Keep the 24 mm vertical sensor and 18.130022 mm lens. A gains horizontal coverage at 1920 × 1080. D stays at 1440 × 900 with the sign, both finials and coffee surface as alignment landmarks. The entrance comparison alone crops the sides.
+- **Possible browser transfer.** Bake static indirect illumination and contact shadows into UV1. Keep grain and surface maps on UV0. Preserve live reflections, flame animation and snow. Evaluate each asset group against the existing browser measurements before adopting it.
 
 ## How to use the project documents
 
@@ -108,7 +129,7 @@ Each world owns one asset library. Model hierarchies share cached GPU resources.
 
 The [Blender development tools](../blender/README.md) export the existing procedural world to GLB, construct a packed master `.blend`, import B–F camera records, render D at three aspect ratios and verify alignment. They are separate from the production entry and browser assets. Generated binaries and high-resolution source assets belong in the ignored `blender/generated/` and `blender/source-assets/` directories. Evidence is saved separately in [artifacts/phase2b1](../artifacts/phase2b1/REPORT.md); preserve the Phase 1 and Phase 2A archives.
 
-`Builder.collection` adds optional per-instance semantic labels when `createWorld(renderer, true)` is used by the exporter. The normal app leaves this disabled. Static batching, geometry, material values, collision bounds and seat poses are unchanged. The exporter expands GPU instances to ordinary GLB nodes with shared geometry and cached material/color variants. The master groups Architecture, Fireplace, Furniture, Bookshelves, Mezzanine, Lighting, Exterior and Decorations, with a separate Cameras collection. Collision records are never exported as visible meshes.
+`Builder.collection` labels instances in both the exporter and the browser. The browser uses these labels to replace the fireplace within shared batches. The exporter calls `createWorld(renderer, true)` to retain the original procedural fireplace and expands GPU instances to ordinary GLB nodes with shared geometry and cached material/color variants. The master groups Architecture, Fireplace, Furniture, Bookshelves, Mezzanine, Lighting, Exterior and Decorations, with a separate Cameras collection. Collision records are never exported as visible meshes.
 
 The glTF importer converts geometry from `(x, y, z)` to `(x, -z, y)` once. The independently exported camera matrix is converted as `C × worldMatrix`, with no target-derived rotation or extra scene-parent transform. Source projection matrices determine the lens and clipping. Use vertical sensor fit, a 24 mm sensor height, and `lens = 12 × projectionMatrix[5]`; the present D lens is 18.130022 mm. Preserve square pixels, 100% resolution and the 1440 × 900, 1920 × 1080 and 2560 × 1080 reference profiles.
 

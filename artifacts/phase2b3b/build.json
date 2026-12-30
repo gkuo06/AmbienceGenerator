@@ -1,0 +1,35 @@
+{
+  "stage": "final",
+  "sourceSHA256": "3b5eb63f832029b7b1853ca3ab6cdd0e05e10c4effb75fadeb9b95d933ab3bfc",
+  "cameraErrors": {
+    "B": 8.940696716308594e-08,
+    "C": 1.7881393432617188e-07,
+    "D": 1.1920928955078125e-07,
+    "E": 5.960464477539063e-08,
+    "F": 1.9371509552001953e-07,
+    "A": 1.30385160446167e-07
+  },
+  "retired": 5422,
+  "elapsed": 14.478862047195435,
+  "groups": {
+    "01  Hearth seating": 2,
+    "03  Tables and pedestals": 9,
+    "02  Bentwood": 28,
+    "04  Salon / bay 01": 139,
+    "04  Salon / bay 02": 132,
+    "04  Salon / bay 03": 85,
+    "04  Salon / bay 04": 79,
+    "04  Galerie / bay 05": 155,
+    "04  Galerie / bay 06": 154,
+    "04  Galerie / bay 07": 148,
+    "04  Galerie / bay 08": 147,
+    "04  Galerie / bay 09": 148,
+    "04  Galerie / bay 10": 150,
+    "06  Foliage": 13,
+    "07  Cut flowers": 10,
+    "05  Service": 44,
+    "08  Inspection cameras": 6
+  },
+  "images": 26,
+  "editionSHA256": "d80ed63f71acff2456ed5c3a7ad5b5f908b619d8dc2d8860f35cd75532038a1b"
+}

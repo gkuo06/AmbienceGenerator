@@ -1,0 +1,13 @@
+{
+  "master": "Winter-Cafe-2B3A.blend",
+  "sha256": "3b5eb63f832029b7b1853ca3ab6cdd0e05e10c4effb75fadeb9b95d933ab3bfc",
+  "packedImages": 16,
+  "missing": [],
+  "cameraWorldMatrixMaxErrors": {
+    "A": 1.30385160446167e-07,
+    "D": 1.1920928955078125e-07
+  },
+  "active": "Camera_A",
+  "renderEngine": "CYCLES",
+  "look": "AgX - Medium High Contrast"
+}
