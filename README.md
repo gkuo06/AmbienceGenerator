@@ -1,6 +1,6 @@
 # L’hiver · World 01
 
-A fully procedural, traversable winter bookshop café built with Three.js, TypeScript, and Vite. The reading gallery sits above and behind the fireplace. Arched windows along the entrance and espresso bar look onto two snowy streets that meet outside the southwest corner. No external assets, network services, audio, or video are required at runtime.
+A traversable winter bookshop café built with Three.js, TypeScript, and Vite, with a Blender-authored limestone fireplace and a procedural room. The reading gallery sits above and behind the fireplace. Arched windows along the entrance and espresso bar look onto two snowy streets that meet outside the southwest corner. All runtime assets are served locally; no external network services, audio or video are required.
 
 ## Run locally
 
@@ -27,6 +27,16 @@ Open the [normal preview](http://127.0.0.1:4173/) or [local developer preview](h
 On the developer preview or the loopback Vite development server, press **F3** to toggle live diagnostics. **F4** saves a clean PNG. **F6** exports all five cameras. **F7** cycles seated rendering through 60, 30, 24, 15 FPS and automatic. **F8** suspends or resumes 3D. **F9** runs or cancels a benchmark with the application cap lifted. Browser refresh limits still apply.
 
 See [Phase 2A](PHASE2A.md) for the before-and-after measurements, batching experiment, camera conventions, asset workflow and console controls.
+
+### Phase 2B.1 Blender interoperability
+
+Run `npm.cmd run blender:pipeline` to export the existing world, construct the Blender master, render Camera D at three resolutions and verify alignment. Blender is discovered locally; `BLENDER_PATH` can select a specific executable. The [pipeline guide](blender/README.md) documents individual commands, coordinate conventions and transfer limitations. The [technical report](artifacts/phase2b1/REPORT.md) links the Three.js frames, Blender frames and overlays.
+
+Phase 2B.1 commands retain the original procedural environment as the interoperability baseline. Development scripts, master files and high-resolution source assets stay outside the browser bundle.
+
+### Phase 2B.2 authored fireplace
+
+The live café loads a fireplace-only GLB through `AssetLibrary`, with the original procedural fireplace retained as a failure fallback. Camera D, the room layout and all collision shapes are preserved. The [milestone record](PHASE2B2.md), [authoring pipeline](blender/phase2b2/README.md) and [evidence report](artifacts/phase2b2/REPORT.md) cover the Blender scene, PBR bakes, Cycles references, alignment and matched performance runs. The source `.blend` files remain in `blender/authored/phase2b2/`; only the optimized GLB and attribution notice live in `public/assets/fireplace/`.
 
 If this PowerShell session has not picked up Node’s installation directory, first run:
 

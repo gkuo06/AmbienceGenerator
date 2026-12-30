@@ -1,0 +1,82 @@
+﻿[
+    {
+        "asset":  "bark_brown_01",
+        "map":  "Diffuse",
+        "url":  "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/bark_brown_01/bark_brown_01_diff_2k.jpg",
+        "file":  "bark_brown_01_diff_2k.jpg",
+        "bytes":  2667267,
+        "sha256":  "0cdd066f34d357fdbf7eb99159e668a6dc346bb7fd093a9e27058eb827d09b9a",
+        "license":  "CC0-1.0",
+        "source":  "https://polyhaven.com/a/bark_brown_01"
+    },
+    {
+        "asset":  "bark_brown_01",
+        "map":  "nor_gl",
+        "url":  "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/bark_brown_01/bark_brown_01_nor_gl_2k.png",
+        "file":  "bark_brown_01_nor_gl_2k.png",
+        "bytes":  8953179,
+        "sha256":  "c5d2c162ee3e30a36dfb717fde6703e0202ab9c49fbfe205da521a48d7a5a595",
+        "license":  "CC0-1.0",
+        "source":  "https://polyhaven.com/a/bark_brown_01"
+    },
+    {
+        "asset":  "bark_brown_01",
+        "map":  "Rough",
+        "url":  "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/bark_brown_01/bark_brown_01_rough_2k.jpg",
+        "file":  "bark_brown_01_rough_2k.jpg",
+        "bytes":  812553,
+        "sha256":  "8ce13f1be85940fcb9a3dc78afd1529755c6aec6b52e683656bffa92820887d8",
+        "license":  "CC0-1.0",
+        "source":  "https://polyhaven.com/a/bark_brown_01"
+    },
+    {
+        "asset":  "bark_brown_01",
+        "map":  "Displacement",
+        "url":  "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/bark_brown_01/bark_brown_01_disp_2k.png",
+        "file":  "bark_brown_01_disp_2k.png",
+        "bytes":  7074420,
+        "sha256":  "7d2c56b93806701c4260e8d353949d01010301a6daa6e465d5e5e1a18d4b1465",
+        "license":  "CC0-1.0",
+        "source":  "https://polyhaven.com/a/bark_brown_01"
+    },
+    {
+        "asset":  "rough_wood",
+        "map":  "Diffuse",
+        "url":  "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rough_wood/rough_wood_diff_2k.jpg",
+        "file":  "rough_wood_diff_2k.jpg",
+        "bytes":  2223327,
+        "sha256":  "0bd2b3195db9b54d55aa0f842801220ec5e1d389f5fc1e670b378bdaca3f8e7b",
+        "license":  "CC0-1.0",
+        "source":  "https://polyhaven.com/a/rough_wood"
+    },
+    {
+        "asset":  "rough_wood",
+        "map":  "nor_gl",
+        "url":  "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/rough_wood/rough_wood_nor_gl_2k.png",
+        "file":  "rough_wood_nor_gl_2k.png",
+        "bytes":  6604342,
+        "sha256":  "5507853e98e893d739e77c7a1662bb28fb976fc450fb66715733e66f9b1d15f0",
+        "license":  "CC0-1.0",
+        "source":  "https://polyhaven.com/a/rough_wood"
+    },
+    {
+        "asset":  "rough_wood",
+        "map":  "Rough",
+        "url":  "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rough_wood/rough_wood_rough_2k.jpg",
+        "file":  "rough_wood_rough_2k.jpg",
+        "bytes":  810338,
+        "sha256":  "38343cb062e7fadcda513ded0b17271c9d7f1da56765d03508dc84c8ff1bd475",
+        "license":  "CC0-1.0",
+        "source":  "https://polyhaven.com/a/rough_wood"
+    },
+    {
+        "asset":  "rough_wood",
+        "map":  "Displacement",
+        "url":  "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/rough_wood/rough_wood_disp_2k.png",
+        "file":  "rough_wood_disp_2k.png",
+        "bytes":  7791679,
+        "sha256":  "11e031984e27ff58fa07b404e33ac9882b95f69b4686b7c8d352ff6f4bd4da2b",
+        "license":  "CC0-1.0",
+        "source":  "https://polyhaven.com/a/rough_wood"
+    }
+]

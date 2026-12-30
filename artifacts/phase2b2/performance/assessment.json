@@ -1,0 +1,44 @@
+{
+  "milestoneFinding": "The authored round trip is verified. Camera, collision, fallback and resource checks pass; frame-time tails remain above the investigation threshold.",
+  "performanceFinding": "The 20 ms p99 goal is not met on this Intel Arc run set. The authored fireplace increases GPU cost and tail latency; intermittent stalls need further profiling before claiming stable 60 FPS.",
+  "paragraphs": [
+    "Both versions exceed 20 ms p99. Authored runs record 82 gaps above 33.3 ms, versus 23 original; the worst authored frame is 616.1 ms.",
+    "Shadow-off profiling saves 0.73 ms median GPU time but still yields 29.2 ms p99. The sampled CPU is mostly idle; the long-stall cause remains unresolved."
+  ],
+  "timingRows": [
+    ["Original", "1.00-1.60 ms", "6.56-7.35 ms"],
+    ["Authored", "1.60-2.60 ms", "9.80-9.97 ms"]
+  ],
+  "remainingLimitations": "The 20 ms p99 goal is unmet on the tested Intel Arc WebGL device. Runtime lighting and fire remain approximate; surrounding room assets are unchanged. Mobile and other browsers are not performance-validated.",
+  "primaryRuns": {
+    "longTaskObserverScope": "Warmup plus the timed measurement; long-task counts are diagnostic context, not exact timed-frame attribution.",
+    "originalP99Ms": [25.6, 22.2, 20.7],
+    "authoredP99Ms": [29.0, 37.4, 25.2],
+    "originalGapsOver33_3ms": 23,
+    "authoredGapsOver33_3ms": 82,
+    "originalFrames": 10720,
+    "authoredFrames": 10434,
+    "addedDrawCalls": 9,
+    "addedSubmittedTriangles": 24022,
+    "authoredWorstFrameMs": 616.1,
+    "authoredWorstGpuQueryMs": 606.543853,
+    "originalLongTasks": 5,
+    "authoredLongTasks": 15
+  },
+  "diagnostic": {
+    "protocol": "Supplementary 30-second authored Camera D runs, CPU sampled every 10 ms. Warmup 180 frames; otherwise same viewport, quality, motion and cap. Results are not substituted for the unprofiled minute runs.",
+    "cachedShadowGpuMedianMs": 9.9988795,
+    "shadowDisabledGpuMedianMs": 9.2738795,
+    "cachedShadowP99Ms": 25.2,
+    "shadowDisabledP99Ms": 29.2,
+    "cachedShadowLongTasks": 2,
+    "shadowDisabledLongTasks": 3,
+    "interpretation": "The point-shadow sampler has a measurable cost, but disabling it did not eliminate frame-cadence spikes in this small comparison. Keep the shadow to prevent firelight leakage. Sampled CPU profiles are dominated by idle/program states rather than a clear runaway application function. These observations do not establish whether the remaining stalls originate in browser scheduling, driver/GPU contention, garbage collection, or other desktop activity.",
+    "files": ["diagnostics/cached-shadow.json", "diagnostics/shadow-disabled.json", "diagnostics/cached-shadow.cpuprofile", "diagnostics/shadow-disabled.cpuprofile"]
+  },
+  "nextSteps": [
+    "Capture a longer browser/OS/GPU trace around a reproduced stall on this device before assigning a root cause.",
+    "Evaluate material/texture consolidation and KTX2 with the same approved Camera D and image comparisons.",
+    "Repeat the matched protocol after a targeted optimization and on the intended deployment hardware. Do not compare these Intel Arc results directly with the historical RTX 3060 Ti audit."
+  ]
+}

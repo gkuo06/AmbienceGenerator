@@ -1,0 +1,304 @@
+{
+  "shadow": false,
+  "profileSamplingUs": 10000,
+  "condition": "Supplementary 30-second D run with CPU sampling; not a primary acceptance benchmark.",
+  "benchmark": {
+    "warmup": 180,
+    "uncapped": false,
+    "fps": 58.64223240316535,
+    "frameMs": {
+      "samples": 1760,
+      "mean": 17.052556818181817,
+      "median": 16.69999999999891,
+      "p95": 20.69999999999709,
+      "p99": 29.200000000004366,
+      "max": 120.29999999999927
+    },
+    "cpuMs": {
+      "samples": 1760,
+      "mean": 2.7023295454538045,
+      "median": 1.5,
+      "p95": 7.7999999998137355,
+      "p99": 18.5,
+      "max": 59.200000000186265
+    },
+    "gpuMs": {
+      "samples": 1760,
+      "mean": 9.819870068181837,
+      "median": 9.2738795,
+      "p95": 13.752343,
+      "p99": 20.183749,
+      "max": 29.39026
+    },
+    "gpuUnavailable": null,
+    "elapsedMs": 30012.5,
+    "gaps": {
+      "over20ms": 109,
+      "over33_3ms": 13,
+      "events": [
+        {
+          "frame": 14,
+          "ms": 70.59999999999945,
+          "cpuMs": 23.200000000186265,
+          "previousCpuMs": 52.799999999813735
+        },
+        {
+          "frame": 407,
+          "ms": 37.30000000000109,
+          "cpuMs": 7.6000000005587935,
+          "previousCpuMs": 26.200000000186265
+        },
+        {
+          "frame": 545,
+          "ms": 83.60000000000218,
+          "cpuMs": 3.7000000001862645,
+          "previousCpuMs": 46.700000000186265
+        },
+        {
+          "frame": 555,
+          "ms": 66.29999999999927,
+          "cpuMs": 1.2000000001862645,
+          "previousCpuMs": 58
+        },
+        {
+          "frame": 570,
+          "ms": 33.900000000001455,
+          "cpuMs": 9.5,
+          "previousCpuMs": 10.899999999441206
+        },
+        {
+          "frame": 598,
+          "ms": 37.29999999999927,
+          "cpuMs": 1.5,
+          "previousCpuMs": 1.7000000001862645
+        },
+        {
+          "frame": 670,
+          "ms": 112.39999999999782,
+          "cpuMs": 3,
+          "previousCpuMs": 1.400000000372529
+        },
+        {
+          "frame": 1081,
+          "ms": 38.80000000000291,
+          "cpuMs": 7,
+          "previousCpuMs": 1.7000000001862645
+        },
+        {
+          "frame": 1084,
+          "ms": 79.29999999999927,
+          "cpuMs": 3.5,
+          "previousCpuMs": 59.200000000186265
+        },
+        {
+          "frame": 1258,
+          "ms": 41.599999999998545,
+          "cpuMs": 17,
+          "previousCpuMs": 5.2000000001862645
+        },
+        {
+          "frame": 1354,
+          "ms": 37.29999999999927,
+          "cpuMs": 16.700000000186265,
+          "previousCpuMs": 2.8999999994412065
+        },
+        {
+          "frame": 1408,
+          "ms": 120.29999999999927,
+          "cpuMs": 3.8999999994412065,
+          "previousCpuMs": 1.2999999998137355
+        },
+        {
+          "frame": 1704,
+          "ms": 66.40000000000146,
+          "cpuMs": 3.900000000372529,
+          "previousCpuMs": 5.6000000005587935
+        }
+      ]
+    },
+    "drawCalls": 92,
+    "triangles": 247658,
+    "geometries": 58,
+    "textures": 50,
+    "width": 1440,
+    "height": 900,
+    "mode": "seated",
+    "view": "D",
+    "pose": {
+      "id": "D",
+      "sceneRevision": "winter-cafe/hearth-2b2-v1",
+      "position": [
+        -1.73,
+        1.14,
+        -3.45
+      ],
+      "quaternion": [
+        -0.015273525686811075,
+        -0.4252690293944799,
+        -0.007177907256568874,
+        0.9049096362059514
+      ],
+      "target": [
+        0.55,
+        1.04,
+        -5.34
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "worldUp": [
+        0.025981429777047205,
+        0.9994303941210209,
+        -0.021537237841499652
+      ],
+      "worldMatrix": [
+        0.6381894605705863,
+        3.469446951953614e-18,
+        0.7698793492597551,
+        0,
+        0.025981429777047198,
+        0.9994303941210209,
+        -0.02153723784149965,
+        0,
+        -0.769440821456312,
+        0.0337474044498382,
+        0.6378259441019428,
+        0,
+        -1.73,
+        1.14,
+        -3.45,
+        1
+      ],
+      "projectionMatrix": [
+        0.9442719960093131,
+        0,
+        0,
+        0,
+        0,
+        1.5108351936149012,
+        0,
+        0,
+        0,
+        0,
+        -1.001222969592529,
+        -1,
+        0,
+        0,
+        -0.1100672633275891,
+        0
+      ],
+      "verticalFov": 67,
+      "aspect": 1.6,
+      "resolution": {
+        "width": 1440,
+        "height": 900
+      },
+      "near": 0.055,
+      "far": 90,
+      "zoom": 1,
+      "exposure": 1.12
+    },
+    "batching": "global",
+    "revision": "winter-cafe/hearth-2b2-v1",
+    "quality": "balanced",
+    "seatedRate": null,
+    "timing": {
+      "frameMs": "Intervals between rendered requestAnimationFrame timestamps. Browser refresh limits apply.",
+      "cpuMs": "Main-thread wall time from frame tasks through WebGL submission, including any waits.",
+      "gpuMs": "EXT_disjoint_timer_query_webgl2 around renderer.render"
+    }
+  },
+  "longTasks": [
+    {
+      "start": 7932.700000000186,
+      "duration": 73
+    },
+    {
+      "start": 17102.799999999814,
+      "duration": 70
+    },
+    {
+      "start": 26207.39999999944,
+      "duration": 62
+    }
+  ],
+  "hotspots": [
+    {
+      "function": "(idle)",
+      "url": "",
+      "samples": 2031
+    },
+    {
+      "function": "(program)",
+      "url": "",
+      "samples": 155
+    },
+    {
+      "function": "$o",
+      "url": "http://127.0.0.1:4173/assets/three-CktXWhP3.js",
+      "samples": 18
+    },
+    {
+      "function": "bindTexture",
+      "url": "",
+      "samples": 14
+    },
+    {
+      "function": "toArray",
+      "url": "http://127.0.0.1:4173/assets/three-CktXWhP3.js",
+      "samples": 14
+    },
+    {
+      "function": "bindVertexArray",
+      "url": "",
+      "samples": 14
+    },
+    {
+      "function": "renderBufferDirect",
+      "url": "http://127.0.0.1:4173/assets/three-CktXWhP3.js",
+      "samples": 11
+    },
+    {
+      "function": "activeTexture",
+      "url": "",
+      "samples": 11
+    },
+    {
+      "function": "update",
+      "url": "http://127.0.0.1:4173/assets/index-CqVJJjJT.js",
+      "samples": 11
+    },
+    {
+      "function": "uniformMatrix4fv",
+      "url": "",
+      "samples": 10
+    },
+    {
+      "function": "requestAnimationFrame",
+      "url": "",
+      "samples": 10
+    },
+    {
+      "function": "s",
+      "url": "http://127.0.0.1:4173/assets/three-CktXWhP3.js",
+      "samples": 9
+    },
+    {
+      "function": "upload",
+      "url": "http://127.0.0.1:4173/assets/three-CktXWhP3.js",
+      "samples": 9
+    },
+    {
+      "function": "uniform3f",
+      "url": "",
+      "samples": 9
+    },
+    {
+      "function": "useProgram",
+      "url": "",
+      "samples": 9
+    }
+  ]
+}

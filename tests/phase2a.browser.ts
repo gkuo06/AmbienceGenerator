@@ -18,6 +18,7 @@ test('the normal production URL exposes no developer controls', async ({ page })
 test('F3 metrics, F4 canvas-only capture and F6 camera download work on the developer URL', async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.goto('/?dev=1');
+  await page.evaluate(() => (window as any).__cafe.assetsReady());
   const panel = page.locator('#diagnostics');
   await expect(panel).toBeHidden();
   await page.keyboard.press('F3');
@@ -55,6 +56,7 @@ test('F3 metrics, F4 canvas-only capture and F6 camera download work on the deve
 test('seated limiter, suspension, benchmark cancellation and standing restore the correct state', async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.goto('/?test=1');
+  await page.evaluate(() => (window as any).__cafe.assetsReady());
   await page.locator('#explore').click();
   await page.evaluate(path => (window as any).__world.walkRoute(path), toWindow);
   await page.keyboard.press('KeyE');

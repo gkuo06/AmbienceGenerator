@@ -4,3 +4,10 @@ test-results/
 playwright-report/
 .local/
 *.log
+blender/generated/
+blender/source-assets/
+blender/__pycache__/
+blender/baselines/
+blender/authored/
+blender/phase2b2/__pycache__/
+tmp/pdfs/

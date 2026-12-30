@@ -1,0 +1,10 @@
+{
+  "referenceResolution": [1440, 900],
+  "origin": "upper-left; continuous pixel coordinates, x right, y down",
+  "points": [
+    { "name": "Sign center", "world": [0, 2.48, -5.64], "referencePixel": [573, 87] },
+    { "name": "Left brass finial", "world": [-0.82, 0.43, -5.18], "referencePixel": [441, 691] },
+    { "name": "Right brass finial", "world": [0.82, 0.43, -5.18], "referencePixel": [785, 583] },
+    { "name": "Coffee surface", "world": [-0.23, 0.686, -4.15], "referencePixel": [896, 618] }
+  ]
+}

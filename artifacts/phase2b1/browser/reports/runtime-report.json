@@ -1,0 +1,38 @@
+{
+  "circuit": "A → B → E → C → D",
+  "state": {
+    "mode": "walking",
+    "position": [
+      -2.68,
+      0,
+      -2.68
+    ],
+    "camera": [
+      -2.68,
+      1.66,
+      -2.68
+    ],
+    "yaw": -0.8896697753251037,
+    "pitch": -0.02,
+    "velocity": [
+      0,
+      0,
+      0
+    ],
+    "keys": [],
+    "active": true,
+    "seat": null,
+    "nearby": "D",
+    "colliding": null,
+    "calls": 88,
+    "triangles": 225752,
+    "fps": 60,
+    "reducedMotion": false,
+    "quality": "balanced",
+    "pixelRatio": 1,
+    "pointerLocked": true,
+    "gpu": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+  },
+  "errors": [],
+  "warnings": []
+}

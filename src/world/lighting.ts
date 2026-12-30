@@ -36,9 +36,25 @@ export function lighting(b: Builder, m: Materials) {
   const alcove = new THREE.PointLight('#e7b887', 18, 7, 2); alcove.position.set(0, 2.6, -3.2); scene.add(alcove);
   const fire = makeFire(scene);
   addContactShadows(scene);
-  return { key, update(time: number, reduced: boolean) {
-    fire.uniforms.uTime.value = reduced ? 12 : time;
-    fireLight.intensity = reduced ? 16 : 16 + Math.sin(time * 7) * .7 + Math.sin(time * 11.3) * .4;
+  let authored = false, shadows = true;
+  fireLight.shadow.mapSize.set(512, 512);
+  fireLight.shadow.camera.near = .04; fireLight.shadow.camera.far = 3.5;
+  fireLight.shadow.bias = -.0015; fireLight.shadow.normalBias = .014;
+  function syncFire() {
+    fireLight.castShadow = authored && shadows;
+    fireLight.position.set(0, authored ? .67 : .9, authored ? -5.60 : -4.9);
+    fireLight.distance = authored ? 3.5 : 7;
+    fireLight.color.set(authored ? '#ffb16e' : '#ff9e46');
+    fire.flames.forEach((flame, i) => { flame.position.y = fire.heights[i] + (authored ? .055 : 0); });
+  }
+  return { key, fireShadow: fireLight.shadow,
+    setAuthoredFireplace(enabled: boolean) { authored = enabled; syncFire(); },
+    setQuality(quality: string) { shadows = quality !== 'battery'; syncFire(); },
+    update(time: number, reduced: boolean) {
+    fire.material.uniforms.uTime.value = reduced ? 12 : time;
+    const base = authored ? 2.8 : 16;
+    const flicker = Math.sin(time * 7) * .7 + Math.sin(time * 11.3) * .4;
+    fireLight.intensity = reduced ? base : base + flicker * (authored ? .3 : 1);
   } };
 }
 
@@ -57,13 +73,15 @@ function makeFire(scene: THREE.Scene) {
       vec3 col=mix(vec3(1.,.19,.015),vec3(1.,.8,.29),pow(edge,3.)*(1.-y));gl_FragColor=vec4(col*1.65,a*.82);}`,
   });
   const geo = new THREE.PlaneGeometry(1, 1);
+  const flames: THREE.Mesh[] = [], heights: number[] = [];
   for (let i = 0; i < 9; i++) {
     const flame = new THREE.Mesh(geo, material);
     const height = .57 + Math.sin(i * 23.7) * .18;
     flame.position.set(-.7 + i * .175, .28 + height / 2, -5.47 + Math.sin(i * 5) * .1);
     flame.scale.set(.3 + i % 3 * .045, height, 1); flame.rotation.y = Math.sin(i) * .2; scene.add(flame);
+    flames.push(flame); heights.push(flame.position.y);
   }
-  return material;
+  return { material, flames, heights };
 }
 
 function addContactShadows(scene: THREE.Scene) {

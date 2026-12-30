@@ -1,0 +1,45 @@
+{
+  "revision": "winter-cafe/105c306-rail1",
+  "browser": "161.0.8219.4",
+  "profiles": [
+    [
+      1440,
+      900
+    ],
+    [
+      1920,
+      1080
+    ],
+    [
+      2560,
+      1080
+    ]
+  ],
+  "objects": 10216,
+  "triangles": 228685,
+  "collidersExcluded": 79,
+  "excluded": [
+    {
+      "type": "Sprite",
+      "reason": "Camera-facing additive street-lamp halos have no direct glTF material equivalent.",
+      "count": 8
+    },
+    {
+      "type": "HemisphereLight",
+      "reason": "No equivalent in glTF punctual lights; sky/ground ambient fill is not transferred.",
+      "count": 1
+    },
+    {
+      "type": "ShaderMaterial",
+      "reason": "Nine procedural flame planes require the original GLSL; omitted from GLB.",
+      "count": 9
+    },
+    {
+      "type": "Points",
+      "reason": "Camera-sized snow particles and their animation are not surface geometry.",
+      "count": 1800
+    }
+  ],
+  "glbBytes": 7150944,
+  "errors": []
+}

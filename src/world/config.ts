@@ -1,7 +1,7 @@
 import type { Navigation, Vec3 } from '../engine/physics';
 export type { Vec3 };
 // Bump when scene geometry, lighting, or authored camera poses change.
-export const SCENE_REVISION = 'winter-cafe/105c306-rail1';
+export const SCENE_REVISION = 'winter-cafe/hearth-2b2-v1';
 
 export interface Seat {
   id: 'B' | 'C' | 'D' | 'E' | 'F';

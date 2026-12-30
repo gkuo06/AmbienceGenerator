@@ -1,0 +1,301 @@
+{
+  "pass": true,
+  "storedCameras": [
+    {
+      "view": "D",
+      "worldMatrixMaxError": 1.1920928955078125e-07,
+      "lensMm": 18.130022048950195,
+      "sensorHeightMm": 24.0,
+      "near": 0.054999999701976776,
+      "far": 90.0
+    },
+    {
+      "view": "A",
+      "worldMatrixMaxError": 1.30385160446167e-07,
+      "lensMm": 18.130022048950195,
+      "sensorHeightMm": 24.0,
+      "near": 0.054999999701976776,
+      "far": 90.0
+    }
+  ],
+  "profiles": [
+    {
+      "width": 1440,
+      "height": 900,
+      "landmarks": [
+        {
+          "name": "Sign center",
+          "object": "Fireplace_00011",
+          "threePixel": [
+            572.5147706786039,
+            87.25986646674187
+          ],
+          "blenderPixel": [
+            572.5148105621338,
+            87.25987672805786
+          ],
+          "errorPixels": 4.118240598469177e-05,
+          "world": [
+            0.0,
+            2.4800000190734863,
+            -5.639999866485596
+          ],
+          "worldErrorMetres": 0.0,
+          "inFrame": true,
+          "measuredReferenceErrorPixels": 0.5504041282575826
+        },
+        {
+          "name": "Left brass finial",
+          "object": "Landmark_LeftBrassFinial",
+          "threePixel": [
+            440.5713685964706,
+            691.3181125540749
+          ],
+          "blenderPixel": [
+            440.57145595550537,
+            691.3181439042091
+          ],
+          "errorPixels": 9.281396376219449e-05,
+          "world": [
+            -0.8199999928474426,
+            0.4300000071525574,
+            -5.179999828338623
+          ],
+          "worldErrorMetres": 0.0,
+          "inFrame": true,
+          "measuredReferenceErrorPixels": 0.5337279661562124
+        },
+        {
+          "name": "Right brass finial",
+          "object": "Landmark_RightBrassFinial",
+          "threePixel": [
+            785.026536156878,
+            583.3759675727231
+          ],
+          "blenderPixel": [
+            785.0266170501709,
+            583.3759546279907
+          ],
+          "errorPixels": 8.192246900607289e-05,
+          "world": [
+            0.8199999928474426,
+            0.4300000071525574,
+            -5.179999828338623
+          ],
+          "worldErrorMetres": 0.0,
+          "inFrame": true,
+          "measuredReferenceErrorPixels": 0.3768956747794312
+        },
+        {
+          "name": "Coffee surface",
+          "object": "Furniture_04925",
+          "threePixel": [
+            896.0183469176383,
+            618.16110575296
+          ],
+          "blenderPixel": [
+            896.0183143615723,
+            618.1610941886902
+          ],
+          "errorPixels": 3.45489474496576e-05,
+          "world": [
+            -0.23000000417232513,
+            0.6859999895095825,
+            -4.150000095367432
+          ],
+          "worldErrorMetres": 0.0,
+          "inFrame": true,
+          "measuredReferenceErrorPixels": 0.16213190145541617
+        }
+      ],
+      "maxErrorPixels": 9.281396376219449e-05
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "landmarks": [
+        {
+          "name": "Sign center",
+          "object": "Fireplace_00011",
+          "threePixel": [
+            783.0177248143248,
+            104.71183976009024
+          ],
+          "blenderPixel": [
+            783.0178070068359,
+            104.71185207366943
+          ],
+          "errorPixels": 8.31097655230287e-05,
+          "world": [
+            0.0,
+            2.4800000190734863,
+            -5.639999866485596
+          ],
+          "worldErrorMetres": 0.0,
+          "inFrame": true
+        },
+        {
+          "name": "Left brass finial",
+          "object": "Landmark_LeftBrassFinial",
+          "threePixel": [
+            624.6856423157648,
+            829.5817350648898
+          ],
+          "blenderPixel": [
+            624.6857643127441,
+            829.581772685051
+          ],
+          "errorPixels": 0.00012766573346593453,
+          "world": [
+            -0.8199999928474426,
+            0.4300000071525574,
+            -5.179999828338623
+          ],
+          "worldErrorMetres": 0.0,
+          "inFrame": true
+        },
+        {
+          "name": "Right brass finial",
+          "object": "Landmark_RightBrassFinial",
+          "threePixel": [
+            1038.0318433882535,
+            700.0511610872677
+          ],
+          "blenderPixel": [
+            1038.031883239746,
+            700.0511455535889
+          ],
+          "errorPixels": 4.277191415768538e-05,
+          "world": [
+            0.8199999928474426,
+            0.4300000071525574,
+            -5.179999828338623
+          ],
+          "worldErrorMetres": 0.0,
+          "inFrame": true
+        },
+        {
+          "name": "Coffee surface",
+          "object": "Furniture_04925",
+          "threePixel": [
+            1171.222016301166,
+            741.793326903552
+          ],
+          "blenderPixel": [
+            1171.2218856811523,
+            741.7933130264282
+          ],
+          "errorPixels": 0.00013135510082521153,
+          "world": [
+            -0.23000000417232513,
+            0.6859999895095825,
+            -4.150000095367432
+          ],
+          "worldErrorMetres": 0.0,
+          "inFrame": true
+        }
+      ],
+      "maxErrorPixels": 0.00013135510082521153
+    },
+    {
+      "width": 2560,
+      "height": 1080,
+      "landmarks": [
+        {
+          "name": "Sign center",
+          "object": "Fireplace_00011",
+          "threePixel": [
+            1103.0177248143245,
+            104.71183976009024
+          ],
+          "blenderPixel": [
+            1103.0177307128906,
+            104.71185207366943
+          ],
+          "errorPixels": 1.3653472612350634e-05,
+          "world": [
+            0.0,
+            2.4800000190734863,
+            -5.639999866485596
+          ],
+          "worldErrorMetres": 0.0,
+          "inFrame": true
+        },
+        {
+          "name": "Left brass finial",
+          "object": "Landmark_LeftBrassFinial",
+          "threePixel": [
+            944.6856423157647,
+            829.5817350648898
+          ],
+          "blenderPixel": [
+            944.6857452392578,
+            829.581772685051
+          ],
+          "errorPixels": 0.00010958340188728542,
+          "world": [
+            -0.8199999928474426,
+            0.4300000071525574,
+            -5.179999828338623
+          ],
+          "worldErrorMetres": 0.0,
+          "inFrame": true
+        },
+        {
+          "name": "Right brass finial",
+          "object": "Landmark_RightBrassFinial",
+          "threePixel": [
+            1358.0318433882535,
+            700.0511610872677
+          ],
+          "blenderPixel": [
+            1358.0319213867188,
+            700.0511455535889
+          ],
+          "errorPixels": 7.95302191669222e-05,
+          "world": [
+            0.8199999928474426,
+            0.4300000071525574,
+            -5.179999828338623
+          ],
+          "worldErrorMetres": 0.0,
+          "inFrame": true
+        },
+        {
+          "name": "Coffee surface",
+          "object": "Furniture_04925",
+          "threePixel": [
+            1491.222016301166,
+            741.793326903552
+          ],
+          "blenderPixel": [
+            1491.221923828125,
+            741.7933130264282
+          ],
+          "errorPixels": 9.350849086018647e-05,
+          "world": [
+            -0.23000000417232513,
+            0.6859999895095825,
+            -4.150000095367432
+          ],
+          "worldErrorMetres": 0.0,
+          "inFrame": true
+        }
+      ],
+      "maxErrorPixels": 0.00010958340188728542
+    }
+  ],
+  "runtimeAnchors": [
+    {
+      "name": "Landmark_LeftBrassFinial",
+      "roundTripErrorMetres": 0.0
+    },
+    {
+      "name": "Landmark_RightBrassFinial",
+      "roundTripErrorMetres": 0.0
+    }
+  ],
+  "maximumProjectionErrorPixels": 0.00013135510082521153,
+  "method": "Actual preserved sign/coffee and authored finial mesh origins; Blender camera projection compared with archived Three.js matrices. Runtime GLB anchors checked independently.",
+  "limitations": "Geometric projection verification, not automated perceptual feature detection; materials and lighting intentionally differ."
+}

@@ -1,0 +1,1147 @@
+{
+  "round": 1,
+  "variant": "authored",
+  "at": "2026-12-30T02:22:54.881Z",
+  "state": {
+    "mode": "seated",
+    "position": [
+      0,
+      0,
+      -2.2951789425375497
+    ],
+    "camera": [
+      -1.73,
+      1.14,
+      -3.45
+    ],
+    "yaw": 0,
+    "pitch": 0.035,
+    "velocity": [
+      0,
+      0,
+      0
+    ],
+    "keys": [],
+    "active": false,
+    "seat": "D",
+    "nearby": null,
+    "colliding": null,
+    "calls": 92,
+    "triangles": 247658,
+    "fps": 0,
+    "reducedMotion": false,
+    "quality": "balanced",
+    "pixelRatio": 1,
+    "pointerLocked": false,
+    "gpu": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+  },
+  "asset": {
+    "state": "authored",
+    "error": null,
+    "url": "/assets/fireplace/fireplace-v1.glb",
+    "removedOriginalMeshes": 26,
+    "metrics": {
+      "meshes": 11,
+      "triangles": 25798,
+      "geometries": 11,
+      "materials": 11,
+      "textures": 44,
+      "estimatedAllocations": 34,
+      "estimatedTextureBytes": 42292588,
+      "textureEstimate": "RGBA8 plus mip overhead, deduplicated by shared image source and upload/sampler state. Excludes driver allocations and render targets.",
+      "maps": [
+        {
+          "name": "limestone-basecolor",
+          "width": 1024,
+          "height": 1024,
+          "colorSpace": "srgb",
+          "estimatedBytes": 5592406
+        },
+        {
+          "name": "contact-occlusion",
+          "width": 1024,
+          "height": 1024,
+          "colorSpace": "",
+          "estimatedBytes": 5592406
+        },
+        {
+          "name": "limestone-normal",
+          "width": 512,
+          "height": 512,
+          "colorSpace": "",
+          "estimatedBytes": 1398102
+        },
+        {
+          "name": "Hearth_contact_occlusion-limestone-orm",
+          "width": 256,
+          "height": 256,
+          "colorSpace": "",
+          "estimatedBytes": 349526
+        },
+        {
+          "name": "mortar-basecolor",
+          "width": 256,
+          "height": 256,
+          "colorSpace": "srgb",
+          "estimatedBytes": 349526
+        },
+        {
+          "name": "contact-occlusion",
+          "width": 1024,
+          "height": 1024,
+          "colorSpace": "",
+          "estimatedBytes": 5592406
+        },
+        {
+          "name": "mortar-normal",
+          "width": 256,
+          "height": 256,
+          "colorSpace": "",
+          "estimatedBytes": 349526
+        },
+        {
+          "name": "mortar-orm",
+          "width": 256,
+          "height": 256,
+          "colorSpace": "",
+          "estimatedBytes": 349526
+        },
+        {
+          "name": "charcoal-basecolor",
+          "width": 512,
+          "height": 512,
+          "colorSpace": "srgb",
+          "estimatedBytes": 1398102
+        },
+        {
+          "name": "contact-occlusion",
+          "width": 1024,
+          "height": 1024,
+          "colorSpace": "",
+          "estimatedBytes": 5592406
+        },
+        {
+          "name": "charcoal-normal",
+          "width": 512,
+          "height": 512,
+          "colorSpace": "",
+          "estimatedBytes": 1398102
+        },
+        {
+          "name": "charcoal-orm",
+          "width": 256,
+          "height": 256,
+          "colorSpace": "",
+          "estimatedBytes": 349526
+        },
+        {
+          "name": "firebrick-basecolor",
+          "width": 512,
+          "height": 512,
+          "colorSpace": "srgb",
+          "estimatedBytes": 1398102
+        },
+        {
+          "name": "contact-occlusion",
+          "width": 1024,
+          "height": 1024,
+          "colorSpace": "",
+          "estimatedBytes": 5592406
+        },
+        {
+          "name": "firebrick-normal",
+          "width": 512,
+          "height": 512,
+          "colorSpace": "",
+          "estimatedBytes": 1398102
+        },
+        {
+          "name": "Hearth_contact_occlusion-firebrick-orm",
+          "width": 256,
+          "height": 256,
+          "colorSpace": "",
+          "estimatedBytes": 349526
+        },
+        {
+          "name": "iron-basecolor",
+          "width": 256,
+          "height": 256,
+          "colorSpace": "srgb",
+          "estimatedBytes": 349526
+        },
+        {
+          "name": "contact-occlusion",
+          "width": 1024,
+          "height": 1024,
+          "colorSpace": "",
+          "estimatedBytes": 5592406
+        },
+        {
+          "name": "iron-normal",
+          "width": 256,
+          "height": 256,
+          "colorSpace": "",
+          "estimatedBytes": 349526
+        },
+        {
+          "name": "iron-orm",
+          "width": 256,
+          "height": 256,
+          "colorSpace": "",
+          "estimatedBytes": 349526
+        },
+        {
+          "name": "brass-basecolor",
+          "width": 256,
+          "height": 256,
+          "colorSpace": "srgb",
+          "estimatedBytes": 349526
+        },
+        {
+          "name": "contact-occlusion",
+          "width": 1024,
+          "height": 1024,
+          "colorSpace": "",
+          "estimatedBytes": 5592406
+        },
+        {
+          "name": "brass-normal",
+          "width": 256,
+          "height": 256,
+          "colorSpace": "",
+          "estimatedBytes": 349526
+        },
+        {
+          "name": "brass-orm",
+          "width": 256,
+          "height": 256,
+          "colorSpace": "",
+          "estimatedBytes": 349526
+        },
+        {
+          "name": "splitoak-basecolor",
+          "width": 1024,
+          "height": 1024,
+          "colorSpace": "srgb",
+          "estimatedBytes": 5592406
+        },
+        {
+          "name": "contact-occlusion",
+          "width": 1024,
+          "height": 1024,
+          "colorSpace": "",
+          "estimatedBytes": 5592406
+        },
+        {
+          "name": "splitoak-normal",
+          "width": 512,
+          "height": 512,
+          "colorSpace": "",
+          "estimatedBytes": 1398102
+        },
+        {
+          "name": "Hearth_contact_occlusion-splitoak-orm",
+          "width": 256,
+          "height": 256,
+          "colorSpace": "",
+          "estimatedBytes": 349526
+        },
+        {
+          "name": "bark-basecolor",
+          "width": 1024,
+          "height": 1024,
+          "colorSpace": "srgb",
+          "estimatedBytes": 5592406
+        },
+        {
+          "name": "contact-occlusion",
+          "width": 1024,
+          "height": 1024,
+          "colorSpace": "",
+          "estimatedBytes": 5592406
+        },
+        {
+          "name": "bark-normal",
+          "width": 512,
+          "height": 512,
+          "colorSpace": "",
+          "estimatedBytes": 1398102
+        },
+        {
+          "name": "Hearth_contact_occlusion-bark-orm",
+          "width": 256,
+          "height": 256,
+          "colorSpace": "",
+          "estimatedBytes": 349526
+        },
+        {
+          "name": "endgrain-basecolor",
+          "width": 512,
+          "height": 512,
+          "colorSpace": "srgb",
+          "estimatedBytes": 1398102
+        },
+        {
+          "name": "contact-occlusion",
+          "width": 1024,
+          "height": 1024,
+          "colorSpace": "",
+          "estimatedBytes": 5592406
+        },
+        {
+          "name": "endgrain-normal",
+          "width": 512,
+          "height": 512,
+          "colorSpace": "",
+          "estimatedBytes": 1398102
+        },
+        {
+          "name": "endgrain-orm",
+          "width": 256,
+          "height": 256,
+          "colorSpace": "",
+          "estimatedBytes": 349526
+        },
+        {
+          "name": "ash-basecolor",
+          "width": 256,
+          "height": 256,
+          "colorSpace": "srgb",
+          "estimatedBytes": 349526
+        },
+        {
+          "name": "contact-occlusion",
+          "width": 1024,
+          "height": 1024,
+          "colorSpace": "",
+          "estimatedBytes": 5592406
+        },
+        {
+          "name": "ash-normal",
+          "width": 256,
+          "height": 256,
+          "colorSpace": "",
+          "estimatedBytes": 349526
+        },
+        {
+          "name": "ash-orm",
+          "width": 256,
+          "height": 256,
+          "colorSpace": "",
+          "estimatedBytes": 349526
+        },
+        {
+          "name": "ember-basecolor",
+          "width": 256,
+          "height": 256,
+          "colorSpace": "srgb",
+          "estimatedBytes": 349526
+        },
+        {
+          "name": "contact-occlusion",
+          "width": 1024,
+          "height": 1024,
+          "colorSpace": "",
+          "estimatedBytes": 5592406
+        },
+        {
+          "name": "ember-normal",
+          "width": 256,
+          "height": 256,
+          "colorSpace": "",
+          "estimatedBytes": 349526
+        },
+        {
+          "name": "ember-orm",
+          "width": 256,
+          "height": 256,
+          "colorSpace": "",
+          "estimatedBytes": 349526
+        }
+      ]
+    }
+  },
+  "scene": {
+    "landmarks": [
+      {
+        "name": "Sign center",
+        "world": [
+          0,
+          2.48,
+          -5.64
+        ],
+        "pixel": [
+          572.5147706786039,
+          87.25986646674187
+        ],
+        "source": "Fireplace"
+      },
+      {
+        "name": "Left brass finial",
+        "world": [
+          -0.8199999928474426,
+          0.4300000071525574,
+          -5.179999828338623
+        ],
+        "pixel": [
+          440.57140352253117,
+          691.3181249634483
+        ],
+        "source": "Authored GLB anchor: Landmark_LeftBrassFinial"
+      },
+      {
+        "name": "Right brass finial",
+        "world": [
+          0.8199999928474426,
+          0.4300000071525574,
+          -5.179999828338623
+        ],
+        "pixel": [
+          785.0265666608818,
+          583.3759718289208
+        ],
+        "source": "Authored GLB anchor: Landmark_RightBrassFinial"
+      },
+      {
+        "name": "Coffee surface",
+        "world": [
+          -0.23000000417232513,
+          0.6859999895095825,
+          -4.150000095367432
+        ],
+        "pixel": [
+          896.0183085925612,
+          618.1611033128254
+        ],
+        "source": "Instance 0 / Furniture"
+      }
+    ],
+    "originalVisible": 1,
+    "resources": {
+      "meshes": 128,
+      "triangles": 252725,
+      "geometries": 71,
+      "materials": 55,
+      "textures": 64,
+      "estimatedAllocations": 54,
+      "estimatedTextureBytes": 72024096,
+      "textureEstimate": "RGBA8 plus mip overhead, deduplicated by shared image source and upload/sampler state. Excludes driver allocations and render targets.",
+      "maps": [
+        {
+          "name": "",
+          "width": 256,
+          "height": 256,
+          "colorSpace": "srgb",
+          "estimatedBytes": 349526
+        },
+        {
+          "name": "",
+          "width": 1024,
+          "height": 512,
+          "colorSpace": "srgb",
+          "estimatedBytes": 2796203
+        },
+        {
+          "name": "",
+          "width": 1024,
+          "height": 512,
+          "colorSpace": "srgb",
+          "estimatedBytes": 2796203
+        },
+        {
+          "name": "",
+          "width": 1024,
+          "height": 512,
+          "colorSpace": "srgb",
+          "estimatedBytes": 2796203
+        },
+        {
+          "name": "",
+          "width": 1024,
+          "height": 512,
+          "colorSpace": "srgb",
+          "estimatedBytes": 2796203
+        },
+        {
+          "name": "",
+          "width": 1024,
+          "height": 512,
+          "colorSpace": "srgb",
+          "estimatedBytes": 2796203
+        },
+        {
+          "name": "",
+          "width": 1024,
+          "height": 128,
+          "colorSpace": "srgb",
+          "estimatedBytes": 699051
+        },
+        {
+          "name": "",
+          "width": 1024,
+          "height": 128,
+          "colorSpace": "srgb",
+          "estimatedBytes": 699051
+        },
+        {
+          "name": "",
+          "width": 1024,
+          "height": 128,
+          "colorSpace": "srgb",
+          "estimatedBytes": 699051
+        },
+        {
+          "name": "",
+          "width": 1024,
+          "height": 128,
+          "colorSpace": "srgb",
+          "estimatedBytes": 699051
+        },
+        {
+          "name": "",
+          "width": 1024,
+          "height": 128,
+          "colorSpace": "srgb",
+          "estimatedBytes": 699051
+        },
+        {
+          "name": "",
+          "width": 1024,
+          "height": 128,
+          "colorSpace": "srgb",
+          "estimatedBytes": 699051
+        },
+        {
+          "name": "",
+          "width": 1024,
+          "height": 128,
+          "colorSpace": "srgb",
+          "estimatedBytes": 699051
+        },
+        {
+          "name": "",
+          "width": 64,
+          "height": 64,
+          "colorSpace": "",
+          "estimatedBytes": 21846
+        },
+        {
+          "name": "",
+          "width": 1024,
+          "height": 1024,
+          "colorSpace": "srgb",
+          "estimatedBytes": 5592406
+        },
+        {
+          "name": "",
+          "width": 512,
+          "height": 512,
+          "colorSpace": "srgb",
+          "estimatedBytes": 1398102
+        },
+        {
+          "name": "",
+          "width": 512,
+          "height": 512,
+          "colorSpace": "srgb",
+          "estimatedBytes": 1398102
+        },
+        {
+          "name": "",
+          "width": 512,
+          "height": 512,
+          "colorSpace": "srgb",
+          "estimatedBytes": 1398102
+        },
+        {
+          "name": "",
+          "width": 256,
+          "height": 256,
+          "colorSpace": "srgb",
+          "estimatedBytes": 349526
+        },
+        {
+          "name": "",
+          "width": 256,
+          "height": 256,
+          "colorSpace": "srgb",
+          "estimatedBytes": 349526
+        },
+        {
+          "name": "limestone-basecolor",
+          "width": 1024,
+          "height": 1024,
+          "colorSpace": "srgb",
+          "estimatedBytes": 5592406
+        },
+        {
+          "name": "contact-occlusion",
+          "width": 1024,
+          "height": 1024,
+          "colorSpace": "",
+          "estimatedBytes": 5592406
+        },
+        {
+          "name": "limestone-normal",
+          "width": 512,
+          "height": 512,
+          "colorSpace": "",
+          "estimatedBytes": 1398102
+        },
+        {
+          "name": "Hearth_contact_occlusion-limestone-orm",
+          "width": 256,
+          "height": 256,
+          "colorSpace": "",
+          "estimatedBytes": 349526
+        },
+        {
+          "name": "mortar-basecolor",
+          "width": 256,
+          "height": 256,
+          "colorSpace": "srgb",
+          "estimatedBytes": 349526
+        },
+        {
+          "name": "contact-occlusion",
+          "width": 1024,
+          "height": 1024,
+          "colorSpace": "",
+          "estimatedBytes": 5592406
+        },
+        {
+          "name": "mortar-normal",
+          "width": 256,
+          "height": 256,
+          "colorSpace": "",
+          "estimatedBytes": 349526
+        },
+        {
+          "name": "mortar-orm",
+          "width": 256,
+          "height": 256,
+          "colorSpace": "",
+          "estimatedBytes": 349526
+        },
+        {
+          "name": "charcoal-basecolor",
+          "width": 512,
+          "height": 512,
+          "colorSpace": "srgb",
+          "estimatedBytes": 1398102
+        },
+        {
+          "name": "contact-occlusion",
+          "width": 1024,
+          "height": 1024,
+          "colorSpace": "",
+          "estimatedBytes": 5592406
+        },
+        {
+          "name": "charcoal-normal",
+          "width": 512,
+          "height": 512,
+          "colorSpace": "",
+          "estimatedBytes": 1398102
+        },
+        {
+          "name": "charcoal-orm",
+          "width": 256,
+          "height": 256,
+          "colorSpace": "",
+          "estimatedBytes": 349526
+        },
+        {
+          "name": "firebrick-basecolor",
+          "width": 512,
+          "height": 512,
+          "colorSpace": "srgb",
+          "estimatedBytes": 1398102
+        },
+        {
+          "name": "contact-occlusion",
+          "width": 1024,
+          "height": 1024,
+          "colorSpace": "",
+          "estimatedBytes": 5592406
+        },
+        {
+          "name": "firebrick-normal",
+          "width": 512,
+          "height": 512,
+          "colorSpace": "",
+          "estimatedBytes": 1398102
+        },
+        {
+          "name": "Hearth_contact_occlusion-firebrick-orm",
+          "width": 256,
+          "height": 256,
+          "colorSpace": "",
+          "estimatedBytes": 349526
+        },
+        {
+          "name": "iron-basecolor",
+          "width": 256,
+          "height": 256,
+          "colorSpace": "srgb",
+          "estimatedBytes": 349526
+        },
+        {
+          "name": "contact-occlusion",
+          "width": 1024,
+          "height": 1024,
+          "colorSpace": "",
+          "estimatedBytes": 5592406
+        },
+        {
+          "name": "iron-normal",
+          "width": 256,
+          "height": 256,
+          "colorSpace": "",
+          "estimatedBytes": 349526
+        },
+        {
+          "name": "iron-orm",
+          "width": 256,
+          "height": 256,
+          "colorSpace": "",
+          "estimatedBytes": 349526
+        },
+        {
+          "name": "brass-basecolor",
+          "width": 256,
+          "height": 256,
+          "colorSpace": "srgb",
+          "estimatedBytes": 349526
+        },
+        {
+          "name": "contact-occlusion",
+          "width": 1024,
+          "height": 1024,
+          "colorSpace": "",
+          "estimatedBytes": 5592406
+        },
+        {
+          "name": "brass-normal",
+          "width": 256,
+          "height": 256,
+          "colorSpace": "",
+          "estimatedBytes": 349526
+        },
+        {
+          "name": "brass-orm",
+          "width": 256,
+          "height": 256,
+          "colorSpace": "",
+          "estimatedBytes": 349526
+        },
+        {
+          "name": "splitoak-basecolor",
+          "width": 1024,
+          "height": 1024,
+          "colorSpace": "srgb",
+          "estimatedBytes": 5592406
+        },
+        {
+          "name": "contact-occlusion",
+          "width": 1024,
+          "height": 1024,
+          "colorSpace": "",
+          "estimatedBytes": 5592406
+        },
+        {
+          "name": "splitoak-normal",
+          "width": 512,
+          "height": 512,
+          "colorSpace": "",
+          "estimatedBytes": 1398102
+        },
+        {
+          "name": "Hearth_contact_occlusion-splitoak-orm",
+          "width": 256,
+          "height": 256,
+          "colorSpace": "",
+          "estimatedBytes": 349526
+        },
+        {
+          "name": "bark-basecolor",
+          "width": 1024,
+          "height": 1024,
+          "colorSpace": "srgb",
+          "estimatedBytes": 5592406
+        },
+        {
+          "name": "contact-occlusion",
+          "width": 1024,
+          "height": 1024,
+          "colorSpace": "",
+          "estimatedBytes": 5592406
+        },
+        {
+          "name": "bark-normal",
+          "width": 512,
+          "height": 512,
+          "colorSpace": "",
+          "estimatedBytes": 1398102
+        },
+        {
+          "name": "Hearth_contact_occlusion-bark-orm",
+          "width": 256,
+          "height": 256,
+          "colorSpace": "",
+          "estimatedBytes": 349526
+        },
+        {
+          "name": "endgrain-basecolor",
+          "width": 512,
+          "height": 512,
+          "colorSpace": "srgb",
+          "estimatedBytes": 1398102
+        },
+        {
+          "name": "contact-occlusion",
+          "width": 1024,
+          "height": 1024,
+          "colorSpace": "",
+          "estimatedBytes": 5592406
+        },
+        {
+          "name": "endgrain-normal",
+          "width": 512,
+          "height": 512,
+          "colorSpace": "",
+          "estimatedBytes": 1398102
+        },
+        {
+          "name": "endgrain-orm",
+          "width": 256,
+          "height": 256,
+          "colorSpace": "",
+          "estimatedBytes": 349526
+        },
+        {
+          "name": "ash-basecolor",
+          "width": 256,
+          "height": 256,
+          "colorSpace": "srgb",
+          "estimatedBytes": 349526
+        },
+        {
+          "name": "contact-occlusion",
+          "width": 1024,
+          "height": 1024,
+          "colorSpace": "",
+          "estimatedBytes": 5592406
+        },
+        {
+          "name": "ash-normal",
+          "width": 256,
+          "height": 256,
+          "colorSpace": "",
+          "estimatedBytes": 349526
+        },
+        {
+          "name": "ash-orm",
+          "width": 256,
+          "height": 256,
+          "colorSpace": "",
+          "estimatedBytes": 349526
+        },
+        {
+          "name": "ember-basecolor",
+          "width": 256,
+          "height": 256,
+          "colorSpace": "srgb",
+          "estimatedBytes": 349526
+        },
+        {
+          "name": "contact-occlusion",
+          "width": 1024,
+          "height": 1024,
+          "colorSpace": "",
+          "estimatedBytes": 5592406
+        },
+        {
+          "name": "ember-normal",
+          "width": 256,
+          "height": 256,
+          "colorSpace": "",
+          "estimatedBytes": 349526
+        },
+        {
+          "name": "ember-orm",
+          "width": 256,
+          "height": 256,
+          "colorSpace": "",
+          "estimatedBytes": 349526
+        }
+      ]
+    },
+    "resolution": [
+      1440,
+      900
+    ]
+  },
+  "benchmark": {
+    "warmup": 180,
+    "uncapped": false,
+    "fps": 58.31656947238421,
+    "frameMs": {
+      "samples": 3499,
+      "mean": 17.147785081451843,
+      "median": 16.69999999999709,
+      "p95": 20.900000000001455,
+      "p99": 29,
+      "max": 591.5
+    },
+    "cpuMs": {
+      "samples": 3499,
+      "mean": 4.4805944555607535,
+      "median": 2.599999999627471,
+      "p95": 13.400000000372529,
+      "p99": 20.40000000037253,
+      "max": 95
+    },
+    "gpuMs": {
+      "samples": 3499,
+      "mean": 10.280252111460385,
+      "median": 9.800468,
+      "p95": 12.948177,
+      "p99": 18.437812,
+      "max": 32.553177
+    },
+    "gpuUnavailable": null,
+    "elapsedMs": 60000.1,
+    "gaps": {
+      "over20ms": 374,
+      "over33_3ms": 19,
+      "events": [
+        {
+          "frame": 683,
+          "ms": 33.70000000000073,
+          "cpuMs": 4.7000000001862645,
+          "previousCpuMs": 31.300000000745058
+        },
+        {
+          "frame": 823,
+          "ms": 93.29999999999927,
+          "cpuMs": 6.2000000001862645,
+          "previousCpuMs": 95
+        },
+        {
+          "frame": 837,
+          "ms": 33.400000000001455,
+          "cpuMs": 23.600000000558794,
+          "previousCpuMs": 26.899999999441206
+        },
+        {
+          "frame": 838,
+          "ms": 50.79999999999927,
+          "cpuMs": 12.5,
+          "previousCpuMs": 23.600000000558794
+        },
+        {
+          "frame": 842,
+          "ms": 51.80000000000291,
+          "cpuMs": 3.5,
+          "previousCpuMs": 47.19999999925494
+        },
+        {
+          "frame": 1157,
+          "ms": 591.5,
+          "cpuMs": 1.2999999998137355,
+          "previousCpuMs": 1.5
+        },
+        {
+          "frame": 1170,
+          "ms": 83.90000000000146,
+          "cpuMs": 4.900000000372529,
+          "previousCpuMs": 2.900000000372529
+        },
+        {
+          "frame": 1998,
+          "ms": 54.700000000004366,
+          "cpuMs": 2.400000000372529,
+          "previousCpuMs": 1.7999999998137355
+        },
+        {
+          "frame": 2343,
+          "ms": 76.30000000000291,
+          "cpuMs": 5.2000000001862645,
+          "previousCpuMs": 1.2999999998137355
+        },
+        {
+          "frame": 2389,
+          "ms": 83.40000000000146,
+          "cpuMs": 8.800000000745058,
+          "previousCpuMs": 80.70000000018626
+        },
+        {
+          "frame": 2456,
+          "ms": 33.39999999999418,
+          "cpuMs": 8,
+          "previousCpuMs": 14.200000000186265
+        },
+        {
+          "frame": 2843,
+          "ms": 103.39999999999418,
+          "cpuMs": 37,
+          "previousCpuMs": 1.5
+        },
+        {
+          "frame": 2844,
+          "ms": 37.30000000000291,
+          "cpuMs": 4,
+          "previousCpuMs": 37
+        },
+        {
+          "frame": 2883,
+          "ms": 45.80000000000291,
+          "cpuMs": 13.400000000372529,
+          "previousCpuMs": 20.90000000037253
+        },
+        {
+          "frame": 2890,
+          "ms": 39.10000000000582,
+          "cpuMs": 3.900000000372529,
+          "previousCpuMs": 8.700000000186265
+        },
+        {
+          "frame": 3045,
+          "ms": 33.5,
+          "cpuMs": 17,
+          "previousCpuMs": 31
+        },
+        {
+          "frame": 3058,
+          "ms": 41.89999999999418,
+          "cpuMs": 15.899999999441206,
+          "previousCpuMs": 38
+        },
+        {
+          "frame": 3078,
+          "ms": 33.69999999999709,
+          "cpuMs": 16.399999999441206,
+          "previousCpuMs": 27.90000000037253
+        },
+        {
+          "frame": 3245,
+          "ms": 34.30000000000291,
+          "cpuMs": 14.099999999627471,
+          "previousCpuMs": 33.40000000037253
+        }
+      ]
+    },
+    "drawCalls": 92,
+    "triangles": 247658,
+    "geometries": 58,
+    "textures": 50,
+    "width": 1440,
+    "height": 900,
+    "mode": "seated",
+    "view": "D",
+    "pose": {
+      "id": "D",
+      "sceneRevision": "winter-cafe/hearth-2b2-v1",
+      "position": [
+        -1.73,
+        1.14,
+        -3.45
+      ],
+      "quaternion": [
+        -0.015273525686811075,
+        -0.4252690293944799,
+        -0.007177907256568874,
+        0.9049096362059514
+      ],
+      "target": [
+        0.55,
+        1.04,
+        -5.34
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "worldUp": [
+        0.025981429777047205,
+        0.9994303941210209,
+        -0.021537237841499652
+      ],
+      "worldMatrix": [
+        0.6381894605705863,
+        3.469446951953614e-18,
+        0.7698793492597551,
+        0,
+        0.025981429777047198,
+        0.9994303941210209,
+        -0.02153723784149965,
+        0,
+        -0.769440821456312,
+        0.0337474044498382,
+        0.6378259441019428,
+        0,
+        -1.73,
+        1.14,
+        -3.45,
+        1
+      ],
+      "projectionMatrix": [
+        0.9442719960093131,
+        0,
+        0,
+        0,
+        0,
+        1.5108351936149012,
+        0,
+        0,
+        0,
+        0,
+        -1.001222969592529,
+        -1,
+        0,
+        0,
+        -0.1100672633275891,
+        0
+      ],
+      "verticalFov": 67,
+      "aspect": 1.6,
+      "resolution": {
+        "width": 1440,
+        "height": 900
+      },
+      "near": 0.055,
+      "far": 90,
+      "zoom": 1,
+      "exposure": 1.12
+    },
+    "batching": "global",
+    "revision": "winter-cafe/hearth-2b2-v1",
+    "quality": "balanced",
+    "seatedRate": null,
+    "timing": {
+      "frameMs": "Intervals between rendered requestAnimationFrame timestamps. Browser refresh limits apply.",
+      "cpuMs": "Main-thread wall time from frame tasks through WebGL submission, including any waits.",
+      "gpuMs": "EXT_disjoint_timer_query_webgl2 around renderer.render"
+    }
+  },
+  "longTasks": [
+    {
+      "start": 28528.699999999255,
+      "duration": 95
+    },
+    {
+      "start": 54781,
+      "duration": 76
+    },
+    {
+      "start": 55610.5,
+      "duration": 85
+    },
+    {
+      "start": 63384.09999999963,
+      "duration": 52
+    }
+  ]
+}

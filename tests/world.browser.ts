@@ -4,7 +4,7 @@ import type { Collider } from '../src/engine/physics';
 import { SEATS } from '../src/world/config';
 import { toWindow, toGreenLamp, toGallery, toHearth } from './routes';
 
-const phase1 = 'artifacts/phase1';
+const phase1 = process.env.CAFE_TEST_OUTPUT ?? 'artifacts/phase1';
 function screenshot(page: Page, name: string) {
   return page.screenshot({ path: `${phase1}/images/${name}.png` });
 }
@@ -24,6 +24,7 @@ async function route(page: Page, waypoints: number[][]) {
 }
 async function enter(page: Page) {
   await page.goto('/?test=1'); await page.waitForFunction(() => Boolean((window as any).__world));
+  await page.evaluate(() => (window as any).__cafe.assetsReady());
   await page.locator('#explore').click();
   await expect.poll(async () => (await snapshot(page)).mode).toBe('walking');
 }
@@ -42,6 +43,7 @@ test('complete A → B → E → upstairs C → downstairs D walk and seating ci
   page.on('pageerror', error => errors.push(error.message));
   page.on('console', msg => { if (msg.type() === 'error') errors.push(msg.text()); if (msg.type() === 'warning') warnings.push(msg.text()); });
   await page.goto('/?test=1'); await page.waitForFunction(() => Boolean((window as any).__world));
+  await page.evaluate(() => (window as any).__cafe.assetsReady());
   await screenshot(page, '00-welcome');
   await page.locator('#explore').click();
   await expect.poll(async () => (await snapshot(page)).mode).toBe('walking');

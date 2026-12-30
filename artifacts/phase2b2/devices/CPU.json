@@ -1,0 +1,44 @@
+{
+  "version": "5.3.1",
+  "device": "CPU",
+  "resolution": [
+    480,
+    300
+  ],
+  "samples": 16,
+  "threads": 12,
+  "bounces": 6,
+  "devices": [
+    {
+      "name": "NVIDIA GeForce RTX 4080 Laptop GPU",
+      "type": "CUDA",
+      "enabled": false
+    },
+    {
+      "name": "Intel Core Ultra 9 185H",
+      "type": "CPU",
+      "enabled": true
+    },
+    {
+      "name": "NVIDIA GeForce RTX 4080 Laptop GPU",
+      "type": "OPTIX",
+      "enabled": false
+    },
+    {
+      "name": "Intel(R) Arc(TM) Graphics",
+      "type": "ONEAPI",
+      "enabled": false
+    }
+  ],
+  "renders": [
+    {
+      "run": 0,
+      "seconds": 4.44542169999977
+    },
+    {
+      "run": 1,
+      "seconds": 4.298187800000051
+    }
+  ],
+  "passed": true
+}

@@ -1,0 +1,46 @@
+{
+  "pass": true,
+  "fireplaceSha256": "99d4ae6fc1b5d726cbd7ec71123ad9f60e9326737bfce99bb1da1b1445124ed8",
+  "files": [
+    {
+      "file": "dist/assets/basis_transcoder-o4Hde_L7.js",
+      "bytes": 57529
+    },
+    {
+      "file": "dist/assets/basis_transcoder-VXdx5NbI.wasm",
+      "bytes": 527333
+    },
+    {
+      "file": "dist/assets/fireplace/fireplace-v1.glb",
+      "bytes": 4845056
+    },
+    {
+      "file": "dist/assets/fireplace/LICENSES.md",
+      "bytes": 869
+    },
+    {
+      "file": "dist/assets/index-B-ZoYBGt.css",
+      "bytes": 8195
+    },
+    {
+      "file": "dist/assets/index-CqVJJjJT.js",
+      "bytes": 73810
+    },
+    {
+      "file": "dist/assets/loaders-DRsvJwYu.js",
+      "bytes": 104611
+    },
+    {
+      "file": "dist/assets/three-CktXWhP3.js",
+      "bytes": 591227
+    },
+    {
+      "file": "dist/favicon.svg",
+      "bytes": 245
+    },
+    {
+      "file": "dist/index.html",
+      "bytes": 5242
+    }
+  ]
+}

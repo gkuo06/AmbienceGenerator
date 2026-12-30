@@ -4,25 +4,39 @@ Updated 29 December 2026, Pacific time. Read [AGENTS.md](AGENTS.md), [DESIGN.md]
 
 ## Start here
 
-**Phase 2A is complete locally. The next visual work starts at Camera D, the left fireplace armchair.** Finish and evaluate the hearth from that seat and the aisle before reusing improvements across the café. The art pass has not started. The café still uses procedural visuals. Preserve the existing layout, framing, navigation, seating and public UI.
+**Phase 2B.2 fireplace reconstruction and the authored asset round trip are implemented and verified locally.** See the [milestone record](../PHASE2B2.md), [authoring pipeline](../blender/phase2b2/README.md), [evidence report](../artifacts/phase2b2/REPORT.md) and [technical audit](../Winter-Cafe-Technical-Audit-Phase-2B.2.pdf). Camera D, layout, navigation, seating and all 79 colliders remain fixed. Performance remains qualified: authored p99 is 25.2-37.4 ms on Intel Arc, above the 20 ms investigation target.
 
-- **Workspace.** Work at `C:\Users\garok\OneDrive\Desktop\AmbienceGenerator`. At handoff, `main` and `origin/main` pointed to `105c306`. Phase 2A, the subsequent railing fix, reports and artifact moves are in the **uncommitted working tree**. Check `git status --short --branch` and include untracked files in your review. A checkout of the commit alone omits this work.
-- **Live build.** The [production preview](http://127.0.0.1:4173/) was listening at handoff. Use the [developer preview](http://127.0.0.1:4173/?dev=1) for diagnostics. The current scene revision is `winter-cafe/105c306-rail1` in [config.ts](../src/world/config.ts). Advance it for changes to geometry, materials, lighting or camera poses.
-- **Latest fix.** [architecture.ts](../src/world/architecture.ts) interpolates the top of each of the nine brass stair posts between the actual handrail endpoints. Both ends of the walnut rail now meet the end posts. The stair ramp, 79 collision shapes and all seat poses stayed unchanged.
+- **Workspace.** Work at `C:\Users\garok\OneDrive\Desktop\ambienceGenerator`. At the start of Phase 2B.1, `main` and `origin/main` pointed to `2d61909`, which includes Phase 2A, the railing fix and previous reports. Phase 2B.1 and 2B.2 changes are in the working tree. Check `git status --short --branch` and include untracked files in your review. No commit or deployment was made.
+- **Live build.** The [production preview](http://127.0.0.1:4173/) serves the authored fireplace. Use the [developer preview](http://127.0.0.1:4173/?dev=1) for diagnostics. The scene revision is `winter-cafe/hearth-2b2-v1` in [config.ts](../src/world/config.ts). Advance it for future geometry, material, lighting or camera changes.
+- **Visual baseline.** Original procedural geometry remains intact as the failure fallback and Phase 2B.1 export source. Semantic labels now also support selective replacement inside shared runtime batches. The sign, camera poses and colliders remain unchanged. All 67 archived baseline/evidence files still match their recorded checksums.
 - **Evidence.** Start with pages 4–8 of the [Phase 2A audit](../Winter-Cafe-Technical-Audit-Phase-2A.pdf), [hearth measurements](../artifacts/phase2a/hearth.json) and [developer guide](../PHASE2A.md). The [Phase 1 audit](../Winter-Cafe-Technical-Audit-Phase-1.pdf) describes an older three-seat layout. A is the standing entrance. B through F are the five current seats.
 
-## Next work at the fireplace
+## Phase 2B.1 results and handoff
 
-1. **Capture the current scene first.** At 1440 × 900, Balanced, 1×, walk straight from A until “Sink into the armchair” appears and press E. Confirm D in F3. Use reduced motion for stills, F4 for a clean PNG and F6 for all camera records. Save these under the current revision separately from the audit [D image](../artifacts/phase2a/reference/D.png) and [camera export](../artifacts/phase2a/cameras.json). Those predate the rail correction.
-2. **Lock the framing.** D’s eye is `(-1.73, 1.14, -3.45)` m, looking at `(0.55, 1.04, -5.34)`. Keep the slight upward adjustment, rightward framing, 67° vertical FOV and exposure 1.12. The coffee table stays at Z = −4.12. Keep the mug, fire and opposite chair visible. Audit page 6 and `hearth.json → landmarks` give four projected points. Use the exported Three.js matrices. Walking yaw and pitch are stale when seated.
-3. **Start with the firebox and surround.** The recess is a flat dark slab, the three logs are rods, and the stone shares a 256 × 256 plaster map. Test depth, charred log ends and distinct limestone at real scale. Preserve the opening and collision footprint. Then review indirect light, contact shadows, the nine flame planes and moving point light. Finish the mug, walnut edge and upholstery after the main forms read well. See [materials.ts](../src/world/materials.ts), [lighting.ts](../src/world/lighting.ts) and [furniture.ts](../src/world/furniture.ts).
-4. **Compare before expanding.** Check D at 960 × 729 and 1920 × 1080 as well. The audit proposes a two-pixel tolerance for unchanged landmarks at 1440 × 900, three one-minute 60 FPS trials, and investigation if frame p99 exceeds 20 ms or gaps over 33.3 ms recur. Repeat five sit, suspend, resume and stand cycles. These are proposed checks for this machine.
-5. **Reuse selectively.** Check the silhouette from A, the overhead view and staircase from C, and the diagonal view from F. Try shared wood and ceramics at B and E under both window and lamp light before applying them to the other tables. Keep the hearth’s baked lighting local.
+- Blender **5.3.1** was found at `C:\Program Files\Blender Foundation\Blender 5.3\blender.exe` and exercised with background Python. Cycles discovery reports the Intel Core Ultra 9 185H CPU and Intel Arc graphics through oneAPI. The reference renders use Eevee. This machine differs from the earlier RTX 3060 Ti audit machine.
+- The generated [master](../blender/generated/winter-cafe-master.blend) contains **10,216 mesh objects / 228,685 triangles** in the eight requested collections, plus the five cameras. The GLB is approximately 7.15 MB and the packed master 5.19 MB. These reproducible binaries are ignored by Git; run `npm.cmd run blender:pipeline` after a fresh checkout.
+- Every imported mesh passed transform/bounds checks; maximum world-bounds error was **0.000001982 m**. D uses a **24 mm vertical sensor / 18.130022 mm lens**, the exported world/projection matrices, and the original 0.055–90 m clipping interval. Coordinate conversion is applied once.
+- The largest discrepancy from the supplied rounded 1440 × 900 landmarks was **0.551 pixels** (rounded upward). Against exact source projections, the maximum across all three profiles was **0.000132 pixels** (rounded upward). All four landmarks remain in frame at 1440 × 900, 1920 × 1080 and 2560 × 1080. See [alignment.json](../artifacts/phase2b1/alignment.json).
+- Production build and strict TypeScript passed. **16 unit tests and 16 Chromium browser tests passed**, including the original circuit, production/exporter Camera D image parity and unchanged colliders. Fresh browser evidence is in [phase2b1/browser](../artifacts/phase2b1/browser/reports/browser-results.json), preserving the earlier audit files.
+- The reference Blender render omits unsupported shader flames, snow particles, halo sprites, hemisphere/PMREM fill and fog. The transferred material textures and light rig are a starting point; color/lighting equality is not claimed. No art pass, GI bake, revised furniture or media work was added.
+
+The commands `blender:probe`, `blender:export`, `blender:build`, `blender:cameras`, `blender:render` and `blender:verify` are available through npm. `blender:pipeline` runs the complete sequence. Rebuilding overwrites the generated master, so copy it to an authored source location before making artistic edits. Keep original geometry and cameras as the alignment reference.
+
+## Phase 2B.2 results and next work
+
+- The separate authored master has 413 fireplace meshes / 49,876 triangles. The optimized GLB has 25,798 triangles, 11 material primitives and a 4.85 MB download. It includes limestone molding, individual firebricks, soot, grate/brass, split timber, bark, end grain, checks, char, embers and ash. Photographed bark/timber maps are CC0; sources and checksums are documented.
+- Cycles 5.3.1 device trials selected CUDA on the RTX 4080 Laptop GPU. Final D 1440 x 900, D 1920 x 1080, detail 1600 x 1200, A and ultrawide references are saved. The browser uses Intel Arc through ANGLE D3D11. Do not compare its timings directly with the historical RTX 3060 Ti audit.
+- D's actual exported pose and projection remain unchanged. All four rounded reference landmarks meet 2 px; the maximum exact Blender/Three.js difference is 0.000132 px rounded upward. Verify the actual source matrices rather than seated walking yaw/pitch.
+- Final TypeScript/build, 20 unit tests and 19 browser tests passed. Five extra motion-enabled D recovery cycles passed with stable resident resources and zero first-resume simulation delta. Missing GLB fallback and real authored-resource disposal are tested.
+- Three matched one-minute runs per variant show 83 -> 92 draw calls and 223,636 -> 247,658 submitted triangles at D. Authored p99 is 29.0, 37.4 and 25.2 ms; original p99 is 25.6, 22.2 and 20.7 ms. Tail spikes remain unresolved. A profiled shadow-off check saved 0.73 ms median GPU time but did not remove them. Keep the raw results and investigate browser/OS/GPU stalls before claiming stable 60 FPS.
+- Preserve `blender/baselines/phase2b1/` and named backups of `blender/authored/phase2b2/`. Phase 2B.1 regeneration cannot write to the authored path. The explicit Phase 2B.2 author command rebuilds its scripted master, so save manual revisions separately first.
+- Further furniture/ceramic work belongs to the next artistic phase. No unrelated furnishings, room redesign, music, video or new world was added here. Use `fireplace:benchmark` for current comparisons; historical benchmark commands can overwrite old evidence unless explicitly isolated.
 
 ## Verification and open issues
 
 | Scope | Latest evidence |
 | --- | --- |
+| Phase 2B.2 | [20 unit / 19 browser checks](../artifacts/phase2b2/verification.json), [five recovery cycles](../artifacts/phase2b2/recovery-five-cycles.json), [alignment](../artifacts/phase2b2/alignment.json), [six minute runs](../artifacts/phase2b2/performance/results.json) and [tail investigation](../artifacts/phase2b2/performance/assessment.json). |
 | After the stair fix | Production build, strict TypeScript and all 14 unit tests passed. A focused Chromium run walked A → B → upstairs C → downstairs D, checked standing, blur and all 79 colliders against the saved snapshot. Inspected the rail from the floor and landing. The local check and images are under `.local/rail/` and are ignored by Git. |
 | Before the stair fix | All 15 [browser tests](../artifacts/phase1/reports/browser-results.json), both benchmark and camera checks, and 14 standalone waypoints passed. The regular [circuit](../artifacts/phase1/reports/runtime-report.json) includes E between B and C. F has a separate test. The green-lamp assertion now finds E by heading. See [VERIFICATION.md](../VERIFICATION.md). |
 | Audit baseline | Windows, headless Chromium, RTX 3060 Ti, ANGLE D3D11, Balanced at 1440 × 900. The audit covered six views and 30 runs, 20 at D. The one-minute seated run averaged 60.00 FPS, median 16.7 ms, p99 17.0 ms and maximum 21.0 ms. D submitted 83 calls and 223,636 triangles. The standing return near D has different counters. |
@@ -30,7 +44,7 @@ Updated 29 December 2026, Pacific time. Read [AGENTS.md](AGENTS.md), [DESIGN.md]
 
 - **Pacing.** One 24 FPS trial had a 166.6 ms interval. Three repeats peaked at 45.9, 42.0 and 42.0 ms. The cause remains unknown. Preserve the outlier and watch for recurrence. Chromium also logged Direct3D shader precision warning `X4122` without application errors.
 - **Performance limits.** Uncapped runs reached the browser’s apparent 240 Hz ceiling. CPU time includes submission waits. GPU time comes from asynchronous WebGL queries and varied with test order. Neither establishes spare capacity on slower machines. Check an integrated GPU, Firefox, Safari and a long seated session before setting wider budgets.
-- **Assets.** The loader tests use a tiny GLB and a 4 × 4 compressed texture. A production Blender asset, bake calibration, load time and sustained memory use still need validation. Media fields are placeholders. No playback, new world, backend or deployment has been implemented.
+- **Assets.** Tests now cover both the fixture GLB/KTX2 paths and the authored fireplace's actual PBR textures, cache reuse, failure fallback and disposal. Multi-hour memory behavior and low-end/mobile hardware remain unverified. Media fields are placeholders; no playback, new world, backend or deployment was added.
 
 ## Implementation decisions
 
@@ -79,7 +93,7 @@ On the developer preview, F3 toggles diagnostics, F4 saves a UI-free PNG, F6 exp
 
 ```js
 window.__cafe.setSeatedRate(60)
-await window.__cafe.benchmark({ warmup: 120, samples: 3600, uncapped: false })
+await window.__cafe.benchmark({ warmup: 180, durationMs: 60000, uncapped: false })
 window.__cafe.setSeatedRate(null)
 ```
 

@@ -1,0 +1,314 @@
+{
+  "device": "CUDA",
+  "source": "Editable Blender graphs including CC0 Poly Haven bark/timber maps",
+  "bakes": [
+    {
+      "material": "Limestone",
+      "tileMetres": 1.0,
+      "seconds": 3.0333996999997908,
+      "maps": {
+        "basecolor": {
+          "path": "textures/limestone-basecolor.png",
+          "bytes": 598856,
+          "width": 1024,
+          "height": 1024,
+          "colorSpace": "sRGB"
+        },
+        "normal": {
+          "path": "textures/limestone-normal.png",
+          "bytes": 1860520,
+          "width": 1024,
+          "height": 1024,
+          "colorSpace": "Non-Color"
+        },
+        "orm": {
+          "path": "textures/limestone-orm.png",
+          "bytes": 810489,
+          "width": 1024,
+          "height": 1024,
+          "colorSpace": "Non-Color"
+        }
+      }
+    },
+    {
+      "material": "Firebrick",
+      "tileMetres": 0.5,
+      "seconds": 1.9970120999996652,
+      "maps": {
+        "basecolor": {
+          "path": "textures/firebrick-basecolor.png",
+          "bytes": 652662,
+          "width": 1024,
+          "height": 1024,
+          "colorSpace": "sRGB"
+        },
+        "normal": {
+          "path": "textures/firebrick-normal.png",
+          "bytes": 2372945,
+          "width": 1024,
+          "height": 1024,
+          "colorSpace": "Non-Color"
+        },
+        "orm": {
+          "path": "textures/firebrick-orm.png",
+          "bytes": 813738,
+          "width": 1024,
+          "height": 1024,
+          "colorSpace": "Non-Color"
+        }
+      }
+    },
+    {
+      "material": "Mortar",
+      "tileMetres": 0.35,
+      "seconds": 1.2295280999996976,
+      "maps": {
+        "basecolor": {
+          "path": "textures/mortar-basecolor.png",
+          "bytes": 289350,
+          "width": 512,
+          "height": 512,
+          "colorSpace": "sRGB"
+        },
+        "normal": {
+          "path": "textures/mortar-normal.png",
+          "bytes": 499793,
+          "width": 512,
+          "height": 512,
+          "colorSpace": "Non-Color"
+        },
+        "orm": {
+          "path": "textures/mortar-orm.png",
+          "bytes": 211377,
+          "width": 512,
+          "height": 512,
+          "colorSpace": "Non-Color"
+        }
+      }
+    },
+    {
+      "material": "SplitOak",
+      "tileMetres": 0.65,
+      "seconds": 2.2152521000007255,
+      "maps": {
+        "basecolor": {
+          "path": "textures/splitoak-basecolor.png",
+          "bytes": 1795793,
+          "width": 1024,
+          "height": 1024,
+          "colorSpace": "sRGB"
+        },
+        "normal": {
+          "path": "textures/splitoak-normal.png",
+          "bytes": 1908166,
+          "width": 1024,
+          "height": 1024,
+          "colorSpace": "Non-Color"
+        },
+        "orm": {
+          "path": "textures/splitoak-orm.png",
+          "bytes": 15960,
+          "width": 1024,
+          "height": 1024,
+          "colorSpace": "Non-Color"
+        }
+      }
+    },
+    {
+      "material": "EndGrain",
+      "tileMetres": 0.3,
+      "seconds": 3.1867019999999684,
+      "maps": {
+        "basecolor": {
+          "path": "textures/endgrain-basecolor.png",
+          "bytes": 327401,
+          "width": 512,
+          "height": 512,
+          "colorSpace": "sRGB"
+        },
+        "normal": {
+          "path": "textures/endgrain-normal.png",
+          "bytes": 359411,
+          "width": 512,
+          "height": 512,
+          "colorSpace": "Non-Color"
+        },
+        "orm": {
+          "path": "textures/endgrain-orm.png",
+          "bytes": 212417,
+          "width": 512,
+          "height": 512,
+          "colorSpace": "Non-Color"
+        }
+      }
+    },
+    {
+      "material": "Bark",
+      "tileMetres": 0.65,
+      "seconds": 10.621563300000162,
+      "maps": {
+        "basecolor": {
+          "path": "textures/bark-basecolor.png",
+          "bytes": 1898982,
+          "width": 1024,
+          "height": 1024,
+          "colorSpace": "sRGB"
+        },
+        "normal": {
+          "path": "textures/bark-normal.png",
+          "bytes": 2304132,
+          "width": 1024,
+          "height": 1024,
+          "colorSpace": "Non-Color"
+        },
+        "orm": {
+          "path": "textures/bark-orm.png",
+          "bytes": 830415,
+          "width": 1024,
+          "height": 1024,
+          "colorSpace": "Non-Color"
+        }
+      }
+    },
+    {
+      "material": "Charcoal",
+      "tileMetres": 0.3,
+      "seconds": 12.09476259999974,
+      "maps": {
+        "basecolor": {
+          "path": "textures/charcoal-basecolor.png",
+          "bytes": 289697,
+          "width": 512,
+          "height": 512,
+          "colorSpace": "sRGB"
+        },
+        "normal": {
+          "path": "textures/charcoal-normal.png",
+          "bytes": 463702,
+          "width": 512,
+          "height": 512,
+          "colorSpace": "Non-Color"
+        },
+        "orm": {
+          "path": "textures/charcoal-orm.png",
+          "bytes": 211798,
+          "width": 512,
+          "height": 512,
+          "colorSpace": "Non-Color"
+        }
+      }
+    },
+    {
+      "material": "Ash",
+      "tileMetres": 0.3,
+      "seconds": 6.425654800000302,
+      "maps": {
+        "basecolor": {
+          "path": "textures/ash-basecolor.png",
+          "bytes": 326021,
+          "width": 512,
+          "height": 512,
+          "colorSpace": "sRGB"
+        },
+        "normal": {
+          "path": "textures/ash-normal.png",
+          "bytes": 494585,
+          "width": 512,
+          "height": 512,
+          "colorSpace": "Non-Color"
+        },
+        "orm": {
+          "path": "textures/ash-orm.png",
+          "bytes": 211202,
+          "width": 512,
+          "height": 512,
+          "colorSpace": "Non-Color"
+        }
+      }
+    },
+    {
+      "material": "Iron",
+      "tileMetres": 0.4,
+      "seconds": 5.1501712999997835,
+      "maps": {
+        "basecolor": {
+          "path": "textures/iron-basecolor.png",
+          "bytes": 187144,
+          "width": 512,
+          "height": 512,
+          "colorSpace": "sRGB"
+        },
+        "normal": {
+          "path": "textures/iron-normal.png",
+          "bytes": 396921,
+          "width": 512,
+          "height": 512,
+          "colorSpace": "Non-Color"
+        },
+        "orm": {
+          "path": "textures/iron-orm.png",
+          "bytes": 213122,
+          "width": 512,
+          "height": 512,
+          "colorSpace": "Non-Color"
+        }
+      }
+    },
+    {
+      "material": "Brass",
+      "tileMetres": 0.3,
+      "seconds": 3.605125400000361,
+      "maps": {
+        "basecolor": {
+          "path": "textures/brass-basecolor.png",
+          "bytes": 203224,
+          "width": 512,
+          "height": 512,
+          "colorSpace": "sRGB"
+        },
+        "normal": {
+          "path": "textures/brass-normal.png",
+          "bytes": 326604,
+          "width": 512,
+          "height": 512,
+          "colorSpace": "Non-Color"
+        },
+        "orm": {
+          "path": "textures/brass-orm.png",
+          "bytes": 212893,
+          "width": 512,
+          "height": 512,
+          "colorSpace": "Non-Color"
+        }
+      }
+    },
+    {
+      "material": "Ember",
+      "tileMetres": 0.3,
+      "seconds": 1.9314876999997068,
+      "maps": {
+        "basecolor": {
+          "path": "textures/ember-basecolor.png",
+          "bytes": 316147,
+          "width": 512,
+          "height": 512,
+          "colorSpace": "sRGB"
+        },
+        "normal": {
+          "path": "textures/ember-normal.png",
+          "bytes": 463703,
+          "width": 512,
+          "height": 512,
+          "colorSpace": "Non-Color"
+        },
+        "orm": {
+          "path": "textures/ember-orm.png",
+          "bytes": 211710,
+          "width": 512,
+          "height": 512,
+          "colorSpace": "Non-Color"
+        }
+      }
+    }
+  ]
+}

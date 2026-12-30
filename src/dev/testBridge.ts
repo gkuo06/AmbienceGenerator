@@ -1,4 +1,7 @@
-import type { PerspectiveCamera, WebGLRenderer } from 'three';
+import type { PerspectiveCamera, WebGLRenderer, Scene } from 'three';
+import { Vector2 } from 'three';
+import { cameraRecord } from '../engine/camera';
+import { fireplaceProbe } from './fireplaceProbe';
 import type { FirstPersonController } from '../engine/controller';
 import type { Walker, Collider } from '../engine/physics';
 import type { Mode } from '../engine/scheduler';
@@ -7,6 +10,7 @@ import type { Seat, Vec3 } from '../world/config';
 
 interface TestContext {
   assets: AssetLibrary;
+  scene: Scene;
   camera: PerspectiveCamera;
   renderer: WebGLRenderer;
   controller: FirstPersonController;
@@ -15,6 +19,7 @@ interface TestContext {
   seats: Seat[];
   colliders: Collider[];
   updateNearby(): void;
+  capture(): string;
   state(): { mode: Mode; nearby: Seat | null; currentSeat: Seat | null; quality: string; reducedMotion: boolean; fps: number };
 }
 
@@ -35,7 +40,21 @@ export function installTestBridge(ctx: TestContext) {
         pixelRatio: renderer.getPixelRatio(), pointerLocked: document.pointerLockElement === canvas, gpu,
       };
     },
-    seats, colliders, assets: ctx.assets,
+    seats, colliders, assets: ctx.assets, scene: ctx.scene,
+    fireplace: () => fireplaceProbe(ctx.scene, camera, renderer),
+    reference(width: number, height: number) {
+      if(!Number.isInteger(width)||!Number.isInteger(height)||width<320||height<240||width>3840||height>2160)
+        throw new RangeError('Reference dimensions outside the supported range');
+      const size=renderer.getSize(new Vector2()),ratio=renderer.getPixelRatio(),aspect=camera.aspect;
+      try {
+        renderer.setPixelRatio(1);renderer.setSize(width,height,false);camera.aspect=width/height;camera.updateProjectionMatrix();
+        const png=ctx.capture();
+        return {png,camera:cameraRecord(camera,renderer,'winter-cafe/hearth-2b2-v1',ctx.state().currentSeat??undefined),
+          scene:fireplaceProbe(ctx.scene,camera,renderer)};
+      } finally {
+        renderer.setPixelRatio(ratio);renderer.setSize(size.x,size.y,false);camera.aspect=aspect;camera.updateProjectionMatrix();
+      }
+    },
     face: (yaw: number, pitch = 0) => { controller.yaw = yaw; controller.pitch = pitch; },
     /** Advance the production physics over a route at a fixed timestep; never teleport. */
     walkRoute: (route: Vec3[]) => {

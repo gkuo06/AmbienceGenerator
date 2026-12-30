@@ -1,0 +1,70 @@
+[
+  {
+    "name": "Sign center",
+    "world": [
+      0,
+      2.48,
+      -5.64
+    ],
+    "referencePixel": [
+      573,
+      87
+    ],
+    "pixel": [
+      783.0177248143248,
+      104.71183976009024
+    ],
+    "inFrame": true
+  },
+  {
+    "name": "Left brass finial",
+    "world": [
+      -0.82,
+      0.43,
+      -5.18
+    ],
+    "referencePixel": [
+      441,
+      691
+    ],
+    "pixel": [
+      624.6856423157648,
+      829.5817350648898
+    ],
+    "inFrame": true
+  },
+  {
+    "name": "Right brass finial",
+    "world": [
+      0.82,
+      0.43,
+      -5.18
+    ],
+    "referencePixel": [
+      785,
+      583
+    ],
+    "pixel": [
+      1038.0318433882535,
+      700.0511610872677
+    ],
+    "inFrame": true
+  },
+  {
+    "name": "Coffee surface",
+    "world": [
+      -0.23,
+      0.686,
+      -4.15
+    ],
+    "referencePixel": [
+      896,
+      618
+    ],
+    "pixel": [
+      1171.222016301166,
+      741.793326903552
+    ],
+    "inFrame": true
+  }
+]

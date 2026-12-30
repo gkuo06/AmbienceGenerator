@@ -129,6 +129,21 @@ test('a disjoint GPU clock discards previously returned timings and cleans up qu
   assert.equal(deleted, 3);
 });
 
+test('duration benchmarks exclude warmup and measure elapsed rendered time despite slow frames', async () => {
+  const bench = new Benchmark({getContext: () => ({getExtension: () => null}),
+    info: {render: {}, memory: {}}, domElement: {}} as unknown as WebGLRenderer);
+  await assert.rejects(bench.measure({durationMs: 0}), RangeError);
+  const run=bench.measure({durationMs:1000,warmup:1,samples:1,uncapped:false});
+  for(const time of [0,5000,5200,5500,5990]){bench.beforeDraw();bench.afterDraw(time,2);}
+  assert.ok(bench.active);
+  bench.beforeDraw();bench.afterDraw(6020,2);
+  const result=await run;
+  assert.equal(result.elapsedMs,1020);
+  assert.equal(result.frameMs.samples,4);
+  assert.equal(result.gaps.over33_3ms,3);
+  assert.equal(bench.active,false);
+});
+
 test('physical texture size and shared resource disposal include instance buffers', () => {
   assert.deepEqual(textureRepeat({ surfaceMetres: [3, 1], tileMetres: [.5, 2] }), [6, .5]);
   assert.throws(() => textureRepeat({ surfaceMetres: [0, 1], tileMetres: [1, 1] }), RangeError);

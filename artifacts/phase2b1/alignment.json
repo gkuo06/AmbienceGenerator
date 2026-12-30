@@ -1,0 +1,253 @@
+{
+  "revision": "winter-cafe/105c306-rail1",
+  "origin": "upper-left, continuous pixel coordinates",
+  "tolerancePixels": 2,
+  "profiles": [
+    {
+      "width": 1440,
+      "height": 900,
+      "sensorFit": "VERTICAL",
+      "sensorHeightMm": 24.0,
+      "focalLengthMm": 18.130022048950195,
+      "verticalFovDegrees": 67.00000079832509,
+      "near": 0.054999999701976776,
+      "far": 90.0,
+      "projectionMatrixMaxError": 1.1920928955078125e-07,
+      "landmarks": [
+        {
+          "name": "Sign center",
+          "object": "Fireplace_00011",
+          "threePixel": [
+            572.5147706786039,
+            87.25986646674187
+          ],
+          "blenderPixel": [
+            572.5148105621338,
+            87.25987672805786
+          ],
+          "errorPixels": 4.118240598469177e-05,
+          "givenReferencePixel": [
+            573,
+            87
+          ],
+          "givenReferenceErrorPixels": 0.5504041282575826,
+          "inFrame": true
+        },
+        {
+          "name": "Left brass finial",
+          "object": "Fireplace_04656",
+          "threePixel": [
+            440.5713685964706,
+            691.3181125540749
+          ],
+          "blenderPixel": [
+            440.57145595550537,
+            691.3181439042091
+          ],
+          "errorPixels": 9.281396376219449e-05,
+          "givenReferencePixel": [
+            441,
+            691
+          ],
+          "givenReferenceErrorPixels": 0.5337279661562124,
+          "inFrame": true
+        },
+        {
+          "name": "Right brass finial",
+          "object": "Fireplace_04657",
+          "threePixel": [
+            785.026536156878,
+            583.3759675727231
+          ],
+          "blenderPixel": [
+            785.0266170501709,
+            583.3759546279907
+          ],
+          "errorPixels": 8.192246900607289e-05,
+          "givenReferencePixel": [
+            785,
+            583
+          ],
+          "givenReferenceErrorPixels": 0.3768956747794312,
+          "inFrame": true
+        },
+        {
+          "name": "Coffee surface",
+          "object": "Furniture_04925",
+          "threePixel": [
+            896.0183469176383,
+            618.16110575296
+          ],
+          "blenderPixel": [
+            896.0183143615723,
+            618.1610941886902
+          ],
+          "errorPixels": 3.45489474496576e-05,
+          "givenReferencePixel": [
+            896,
+            618
+          ],
+          "givenReferenceErrorPixels": 0.16213190145541617,
+          "inFrame": true
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "sensorFit": "VERTICAL",
+      "sensorHeightMm": 24.0,
+      "focalLengthMm": 18.130022048950195,
+      "verticalFovDegrees": 67.00000079832509,
+      "near": 0.054999999701976776,
+      "far": 90.0,
+      "projectionMatrixMaxError": 1.1920928955078125e-07,
+      "landmarks": [
+        {
+          "name": "Sign center",
+          "object": "Fireplace_00011",
+          "threePixel": [
+            783.0177248143248,
+            104.71183976009024
+          ],
+          "blenderPixel": [
+            783.0178070068359,
+            104.71185207366943
+          ],
+          "errorPixels": 8.31097655230287e-05,
+          "givenReferencePixel": null,
+          "givenReferenceErrorPixels": null,
+          "inFrame": true
+        },
+        {
+          "name": "Left brass finial",
+          "object": "Fireplace_04656",
+          "threePixel": [
+            624.6856423157648,
+            829.5817350648898
+          ],
+          "blenderPixel": [
+            624.6857643127441,
+            829.581772685051
+          ],
+          "errorPixels": 0.00012766573346593453,
+          "givenReferencePixel": null,
+          "givenReferenceErrorPixels": null,
+          "inFrame": true
+        },
+        {
+          "name": "Right brass finial",
+          "object": "Fireplace_04657",
+          "threePixel": [
+            1038.0318433882535,
+            700.0511610872677
+          ],
+          "blenderPixel": [
+            1038.031883239746,
+            700.0511455535889
+          ],
+          "errorPixels": 4.277191415768538e-05,
+          "givenReferencePixel": null,
+          "givenReferenceErrorPixels": null,
+          "inFrame": true
+        },
+        {
+          "name": "Coffee surface",
+          "object": "Furniture_04925",
+          "threePixel": [
+            1171.222016301166,
+            741.793326903552
+          ],
+          "blenderPixel": [
+            1171.2218856811523,
+            741.7933130264282
+          ],
+          "errorPixels": 0.00013135510082521153,
+          "givenReferencePixel": null,
+          "givenReferenceErrorPixels": null,
+          "inFrame": true
+        }
+      ]
+    },
+    {
+      "width": 2560,
+      "height": 1080,
+      "sensorFit": "VERTICAL",
+      "sensorHeightMm": 24.0,
+      "focalLengthMm": 18.130022048950195,
+      "verticalFovDegrees": 67.00000079832509,
+      "near": 0.054999999701976776,
+      "far": 90.0,
+      "projectionMatrixMaxError": 1.1920928955078125e-07,
+      "landmarks": [
+        {
+          "name": "Sign center",
+          "object": "Fireplace_00011",
+          "threePixel": [
+            1103.0177248143245,
+            104.71183976009024
+          ],
+          "blenderPixel": [
+            1103.0177307128906,
+            104.71185207366943
+          ],
+          "errorPixels": 1.3653472612350634e-05,
+          "givenReferencePixel": null,
+          "givenReferenceErrorPixels": null,
+          "inFrame": true
+        },
+        {
+          "name": "Left brass finial",
+          "object": "Fireplace_04656",
+          "threePixel": [
+            944.6856423157647,
+            829.5817350648898
+          ],
+          "blenderPixel": [
+            944.6857452392578,
+            829.581772685051
+          ],
+          "errorPixels": 0.00010958340188728542,
+          "givenReferencePixel": null,
+          "givenReferenceErrorPixels": null,
+          "inFrame": true
+        },
+        {
+          "name": "Right brass finial",
+          "object": "Fireplace_04657",
+          "threePixel": [
+            1358.0318433882535,
+            700.0511610872677
+          ],
+          "blenderPixel": [
+            1358.0319213867188,
+            700.0511455535889
+          ],
+          "errorPixels": 7.95302191669222e-05,
+          "givenReferencePixel": null,
+          "givenReferenceErrorPixels": null,
+          "inFrame": true
+        },
+        {
+          "name": "Coffee surface",
+          "object": "Furniture_04925",
+          "threePixel": [
+            1491.222016301166,
+            741.793326903552
+          ],
+          "blenderPixel": [
+            1491.221923828125,
+            741.7933130264282
+          ],
+          "errorPixels": 9.350849086018647e-05,
+          "givenReferencePixel": null,
+          "givenReferenceErrorPixels": null,
+          "inFrame": true
+        }
+      ]
+    }
+  ],
+  "geometryPassed": true,
+  "failures": [],
+  "passed": true
+}

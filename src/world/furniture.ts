@@ -167,6 +167,7 @@ export class Furniture {
     const material = new THREE.MeshStandardMaterial({ map: labelTexture(text, subtitle), roughness: .9 });
     const mesh = new THREE.Mesh(new THREE.PlaneGeometry(w, h), material);
     mesh.position.set(x, y, z); mesh.rotation.y = ry; this.b.scene.add(mesh);
+    return mesh;
   }
 
   bar() {

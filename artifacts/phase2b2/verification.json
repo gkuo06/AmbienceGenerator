@@ -1,0 +1,19 @@
+{
+  "phase": "2B.2",
+  "unitTests": 20,
+  "browserTests": 19,
+  "typescript": "passed via npm run build",
+  "productionBuild": "passed",
+  "preservedBaselineFiles": 67,
+  "unitEvidence": "artifacts/phase2b2/unit-tests.txt",
+  "browserEvidence": "artifacts/phase2b2/browser/reports/browser-results.json",
+  "interactionEvidence": "artifacts/phase2b2/browser-verification.json",
+  "supplementaryRecoveryCycles": 5,
+  "recoveryEvidence": "artifacts/phase2b2/recovery-five-cycles.json",
+  "alignmentEvidence": "artifacts/phase2b2/alignment.json",
+  "notes": [
+    "Final browser tests ran against the production build and final optimized GLB.",
+    "The local preview serves dist on port 4173; development Blender files are not part of that directory.",
+    "Missing-asset fallback, retained colliders, exact camera matrices, actual projected anchors, suspend/resume/stand and real shared-resource disposal passed."
+  ]
+}

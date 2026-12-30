@@ -1,0 +1,286 @@
+{
+  "beforeBytes": 27738296,
+  "glbBytes": 4845056,
+  "embeddedTextureBytes": 2652374,
+  "imageCount": 34,
+  "estimatedImageRgbaMipBytes": 42292588,
+  "maps": [
+    {
+      "name": "limestone-normal",
+      "bytes": 67039,
+      "width": 512,
+      "height": 512,
+      "mimeType": "image/jpeg",
+      "estimatedRgbaMipBytes": 1398102
+    },
+    {
+      "name": "Hearth_contact_occlusion-limestone-orm",
+      "bytes": 1666,
+      "width": 256,
+      "height": 256,
+      "mimeType": "image/jpeg",
+      "estimatedRgbaMipBytes": 349526
+    },
+    {
+      "name": "limestone-basecolor",
+      "bytes": 51137,
+      "width": 1024,
+      "height": 1024,
+      "mimeType": "image/jpeg",
+      "estimatedRgbaMipBytes": 5592406
+    },
+    {
+      "name": "mortar-normal",
+      "bytes": 22097,
+      "width": 256,
+      "height": 256,
+      "mimeType": "image/jpeg",
+      "estimatedRgbaMipBytes": 349526
+    },
+    {
+      "name": "contact-occlusion",
+      "bytes": 335648,
+      "width": 1024,
+      "height": 1024,
+      "mimeType": "image/jpeg",
+      "estimatedRgbaMipBytes": 5592406
+    },
+    {
+      "name": "mortar-basecolor",
+      "bytes": 5723,
+      "width": 256,
+      "height": 256,
+      "mimeType": "image/jpeg",
+      "estimatedRgbaMipBytes": 349526
+    },
+    {
+      "name": "mortar-orm",
+      "bytes": 2778,
+      "width": 256,
+      "height": 256,
+      "mimeType": "image/jpeg",
+      "estimatedRgbaMipBytes": 349526
+    },
+    {
+      "name": "charcoal-normal",
+      "bytes": 173491,
+      "width": 512,
+      "height": 512,
+      "mimeType": "image/jpeg",
+      "estimatedRgbaMipBytes": 1398102
+    },
+    {
+      "name": "charcoal-basecolor",
+      "bytes": 79003,
+      "width": 512,
+      "height": 512,
+      "mimeType": "image/jpeg",
+      "estimatedRgbaMipBytes": 1398102
+    },
+    {
+      "name": "charcoal-orm",
+      "bytes": 2217,
+      "width": 256,
+      "height": 256,
+      "mimeType": "image/jpeg",
+      "estimatedRgbaMipBytes": 349526
+    },
+    {
+      "name": "firebrick-normal",
+      "bytes": 189844,
+      "width": 512,
+      "height": 512,
+      "mimeType": "image/jpeg",
+      "estimatedRgbaMipBytes": 1398102
+    },
+    {
+      "name": "Hearth_contact_occlusion-firebrick-orm",
+      "bytes": 1583,
+      "width": 256,
+      "height": 256,
+      "mimeType": "image/jpeg",
+      "estimatedRgbaMipBytes": 349526
+    },
+    {
+      "name": "firebrick-basecolor",
+      "bytes": 22125,
+      "width": 512,
+      "height": 512,
+      "mimeType": "image/jpeg",
+      "estimatedRgbaMipBytes": 1398102
+    },
+    {
+      "name": "iron-normal",
+      "bytes": 10554,
+      "width": 256,
+      "height": 256,
+      "mimeType": "image/jpeg",
+      "estimatedRgbaMipBytes": 349526
+    },
+    {
+      "name": "iron-basecolor",
+      "bytes": 6615,
+      "width": 256,
+      "height": 256,
+      "mimeType": "image/jpeg",
+      "estimatedRgbaMipBytes": 349526
+    },
+    {
+      "name": "iron-orm",
+      "bytes": 1781,
+      "width": 256,
+      "height": 256,
+      "mimeType": "image/jpeg",
+      "estimatedRgbaMipBytes": 349526
+    },
+    {
+      "name": "brass-normal",
+      "bytes": 5826,
+      "width": 256,
+      "height": 256,
+      "mimeType": "image/jpeg",
+      "estimatedRgbaMipBytes": 349526
+    },
+    {
+      "name": "brass-basecolor",
+      "bytes": 8428,
+      "width": 256,
+      "height": 256,
+      "mimeType": "image/jpeg",
+      "estimatedRgbaMipBytes": 349526
+    },
+    {
+      "name": "brass-orm",
+      "bytes": 2118,
+      "width": 256,
+      "height": 256,
+      "mimeType": "image/jpeg",
+      "estimatedRgbaMipBytes": 349526
+    },
+    {
+      "name": "splitoak-normal",
+      "bytes": 171002,
+      "width": 512,
+      "height": 512,
+      "mimeType": "image/jpeg",
+      "estimatedRgbaMipBytes": 1398102
+    },
+    {
+      "name": "Hearth_contact_occlusion-splitoak-orm",
+      "bytes": 1038,
+      "width": 256,
+      "height": 256,
+      "mimeType": "image/jpeg",
+      "estimatedRgbaMipBytes": 349526
+    },
+    {
+      "name": "splitoak-basecolor",
+      "bytes": 369917,
+      "width": 1024,
+      "height": 1024,
+      "mimeType": "image/jpeg",
+      "estimatedRgbaMipBytes": 5592406
+    },
+    {
+      "name": "bark-normal",
+      "bytes": 322492,
+      "width": 512,
+      "height": 512,
+      "mimeType": "image/jpeg",
+      "estimatedRgbaMipBytes": 1398102
+    },
+    {
+      "name": "Hearth_contact_occlusion-bark-orm",
+      "bytes": 13833,
+      "width": 256,
+      "height": 256,
+      "mimeType": "image/jpeg",
+      "estimatedRgbaMipBytes": 349526
+    },
+    {
+      "name": "bark-basecolor",
+      "bytes": 468124,
+      "width": 1024,
+      "height": 1024,
+      "mimeType": "image/jpeg",
+      "estimatedRgbaMipBytes": 5592406
+    },
+    {
+      "name": "endgrain-normal",
+      "bytes": 94674,
+      "width": 512,
+      "height": 512,
+      "mimeType": "image/jpeg",
+      "estimatedRgbaMipBytes": 1398102
+    },
+    {
+      "name": "endgrain-basecolor",
+      "bytes": 71316,
+      "width": 512,
+      "height": 512,
+      "mimeType": "image/jpeg",
+      "estimatedRgbaMipBytes": 1398102
+    },
+    {
+      "name": "endgrain-orm",
+      "bytes": 3069,
+      "width": 256,
+      "height": 256,
+      "mimeType": "image/jpeg",
+      "estimatedRgbaMipBytes": 349526
+    },
+    {
+      "name": "ash-normal",
+      "bytes": 21070,
+      "width": 256,
+      "height": 256,
+      "mimeType": "image/jpeg",
+      "estimatedRgbaMipBytes": 349526
+    },
+    {
+      "name": "ash-basecolor",
+      "bytes": 9889,
+      "width": 256,
+      "height": 256,
+      "mimeType": "image/jpeg",
+      "estimatedRgbaMipBytes": 349526
+    },
+    {
+      "name": "ash-orm",
+      "bytes": 2800,
+      "width": 256,
+      "height": 256,
+      "mimeType": "image/jpeg",
+      "estimatedRgbaMipBytes": 349526
+    },
+    {
+      "name": "ember-basecolor",
+      "bytes": 78328,
+      "width": 256,
+      "height": 256,
+      "mimeType": "image/jpeg",
+      "estimatedRgbaMipBytes": 349526
+    },
+    {
+      "name": "ember-normal",
+      "bytes": 33041,
+      "width": 256,
+      "height": 256,
+      "mimeType": "image/jpeg",
+      "estimatedRgbaMipBytes": 349526
+    },
+    {
+      "name": "ember-orm",
+      "bytes": 2108,
+      "width": 256,
+      "height": 256,
+      "mimeType": "image/jpeg",
+      "estimatedRgbaMipBytes": 349526
+    }
+  ],
+  "triangles": 25798,
+  "primitives": 11,
+  "materials": 11,
+  "scenes": 1,
+  "notes": "RGBA8 plus full mip-chain estimate; GPU allocations can differ. Texture coordinate channels and vertex tints preserved."
+}

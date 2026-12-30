@@ -72,7 +72,7 @@ class GpuTimer {
   }
 }
 
-export interface SampleOptions { samples?: number; warmup?: number; uncapped?: boolean }
+export interface SampleOptions { samples?: number; warmup?: number; uncapped?: boolean; durationMs?: number }
 
 function report(frames: number[], cpu: number[], gpu: GpuTimer, renderer: WebGLRenderer, warmup: number, uncapped: boolean) {
   const { render, memory } = renderer.info;
@@ -81,6 +81,9 @@ function report(frames: number[], cpu: number[], gpu: GpuTimer, renderer: WebGLR
   return {
     warmup, uncapped, fps: 1000 / frameMs.mean, frameMs, cpuMs: distribution(cpu)!, gpuMs,
     gpuUnavailable: gpuMs ? null : gpu.unavailable ?? 'No valid timer results returned',
+    elapsedMs: frames.reduce((sum, ms) => sum + ms, 0),
+    gaps: { over20ms: frames.filter(ms => ms > 20).length, over33_3ms: frames.filter(ms => ms > 33.3).length,
+      events: frames.flatMap((ms, frame) => ms > 33.3 ? [{ frame, ms, cpuMs: cpu[frame], previousCpuMs: cpu[frame - 1] ?? null }] : []) },
     drawCalls: render.calls, triangles: render.triangles, geometries: memory.geometries,
     textures: memory.textures, width: renderer.domElement.width, height: renderer.domElement.height,
   };
@@ -91,26 +94,29 @@ export class Benchmark {
   private run?: {
     warmup: number; remaining: number; uncapped: boolean; samples: number;
     frames: number[]; cpu: number[]; gpu: GpuTimer; previous: number; drain: number;
+    durationMs?: number; elapsed: number; done: boolean;
     resolve: (result: BenchmarkResult) => void; reject: (error: Error) => void;
   };
   constructor(private renderer: WebGLRenderer) {}
   get active() { return !!this.run; }
   get uncapped() { return this.run?.uncapped ?? false; }
 
-  measure({ samples = 240, warmup = 60, uncapped = true }: SampleOptions = {}) {
+  measure({ samples = 240, warmup = 60, uncapped = true, durationMs }: SampleOptions = {}) {
     return new Promise<BenchmarkResult>((resolve, reject) => {
       if (this.run) throw new Error('A benchmark is already running');
       if (![samples, warmup].every(Number.isInteger) || samples < 1 || samples > 10000 || warmup < 0 || warmup > 10000) {
         throw new RangeError('Use 1–10000 samples and 0–10000 warm-up frames');
       }
+      if (durationMs !== undefined && (!Number.isFinite(durationMs) || durationMs < 1000 || durationMs > 120000))
+        throw new RangeError('Use a duration between 1000 and 120000 milliseconds');
       this.run = { warmup, remaining: warmup, samples, uncapped, frames: [], cpu: [], previous: NaN, drain: 0,
-        gpu: new GpuTimer(this.renderer.getContext() as WebGL2RenderingContext), resolve, reject };
+        durationMs, elapsed: 0, done: false, gpu: new GpuTimer(this.renderer.getContext() as WebGL2RenderingContext), resolve, reject };
     });
   }
 
   beforeDraw() {
     const r = this.run;
-    if (r && r.remaining === 0 && Number.isFinite(r.previous) && r.frames.length < r.samples) r.gpu.begin();
+    if (r && r.remaining === 0 && Number.isFinite(r.previous) && !r.done) r.gpu.begin();
   }
 
   afterDraw(timestamp: number, cpuMs: number) {
@@ -119,14 +125,16 @@ export class Benchmark {
     r.gpu.end();
     if (r.remaining > 0) { r.remaining--; return; }
     // One anchor timestamp eliminates any interval spanning a seat change or warmup.
-    if (Number.isFinite(r.previous) && r.frames.length < r.samples) {
+    if (Number.isFinite(r.previous) && !r.done) {
       r.frames.push(timestamp - r.previous);
       r.cpu.push(cpuMs);
+      r.elapsed += timestamp - r.previous;
+      r.done = r.durationMs === undefined ? r.frames.length >= r.samples : r.elapsed >= r.durationMs || r.frames.length >= 10000;
     }
     r.previous = timestamp;
-    if (r.frames.length < r.samples) return;
+    if (!r.done) return;
     r.gpu.poll();
-    if (!r.gpu.unavailable && r.gpu.times.length < r.samples && ++r.drain < 8) return;
+    if (!r.gpu.unavailable && r.gpu.times.length < r.frames.length && ++r.drain < 8) return;
     this.run = undefined;
     r.gpu.dispose();
     r.resolve(report(r.frames, r.cpu, r.gpu, this.renderer, r.warmup, r.uncapped));

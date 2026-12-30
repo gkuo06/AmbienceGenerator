@@ -26,7 +26,7 @@ function start() {
   const testing = local && params.get('test') === '1';
   const developer = testing || (local && (import.meta.env.DEV || params.get('dev') === '1'));
   const renderer = createRenderer(canvas);
-  const world = createWorld(renderer);
+  const world = createWorld(renderer, false, developer && params.get('fireplace') === 'original');
   const camera = createCamera();
   const walker = new Walker(world.colliders, navigation);
   let mode: Mode = 'welcome';
@@ -162,9 +162,13 @@ function start() {
     freeze: frozen => controller.freeze(frozen),
     // Read back immediately, before WebGL discards the drawing buffer. DOM overlays stay out.
     capture() { draw(); return canvas.toDataURL('image/png'); },
+    asset: () => world.fireplace.snapshot(),
+    assetsReady: () => world.fireplace.ready,
   });
+  void world.fireplace.ready.then(() => { if (!signal.aborted) dev?.interrupt('Fireplace asset settled'); });
   const removeBridge = testing && installTestBridge({
-    renderer, controller, walker, camera, canvas, seats: SEATS, colliders: world.colliders, assets: world.assets, updateNearby,
+    renderer, controller, walker, camera, canvas, scene: world.scene, seats: SEATS, colliders: world.colliders, assets: world.assets, updateNearby,
+    capture: () => { draw(); return canvas.toDataURL('image/png'); },
     state: () => ({ mode, nearby, currentSeat, ...settings, fps: dev?.api.stats().fps ?? 0 }),
   });
   scheduler.start(() => ({ mode, defaultRate: settings.quality === 'battery' ? 30 : 60, uncapped: !!dev?.benchmark.uncapped }));

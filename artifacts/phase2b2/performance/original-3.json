@@ -1,0 +1,401 @@
+{
+  "round": 3,
+  "variant": "original",
+  "at": "2026-12-30T02:26:20.294Z",
+  "state": {
+    "mode": "seated",
+    "position": [
+      0,
+      0,
+      -2.2951789425375497
+    ],
+    "camera": [
+      -1.73,
+      1.14,
+      -3.45
+    ],
+    "yaw": 0,
+    "pitch": 0.035,
+    "velocity": [
+      0,
+      0,
+      0
+    ],
+    "keys": [],
+    "active": false,
+    "seat": "D",
+    "nearby": null,
+    "colliding": null,
+    "calls": 83,
+    "triangles": 223636,
+    "fps": 0,
+    "reducedMotion": false,
+    "quality": "balanced",
+    "pixelRatio": 1,
+    "pointerLocked": false,
+    "gpu": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+  },
+  "asset": {
+    "state": "original",
+    "error": null,
+    "url": null,
+    "removedOriginalMeshes": 0,
+    "metrics": null
+  },
+  "scene": {
+    "landmarks": [
+      {
+        "name": "Sign center",
+        "world": [
+          0,
+          2.48,
+          -5.64
+        ],
+        "pixel": [
+          572.5147706786039,
+          87.25986646674187
+        ],
+        "source": "Fireplace"
+      },
+      {
+        "name": "Left brass finial",
+        "world": [
+          -0.8199999928474426,
+          0.4300000071525574,
+          -5.179999828338623
+        ],
+        "pixel": [
+          440.57140352253117,
+          691.3181249634483
+        ],
+        "source": "Instance 12 / Fireplace"
+      },
+      {
+        "name": "Right brass finial",
+        "world": [
+          0.8199999928474426,
+          0.4300000071525574,
+          -5.179999828338623
+        ],
+        "pixel": [
+          785.0265666608818,
+          583.3759718289208
+        ],
+        "source": "Instance 13 / Fireplace"
+      },
+      {
+        "name": "Coffee surface",
+        "world": [
+          -0.23000000417232513,
+          0.6859999895095825,
+          -4.150000095367432
+        ],
+        "pixel": [
+          896.0183085925612,
+          618.1611033128254
+        ],
+        "source": "Instance 0 / Furniture"
+      }
+    ],
+    "originalVisible": 27,
+    "resources": {
+      "meshes": 117,
+      "triangles": 228703,
+      "geometries": 60,
+      "materials": 44,
+      "textures": 20,
+      "estimatedAllocations": 20,
+      "estimatedTextureBytes": 29731508,
+      "textureEstimate": "RGBA8 plus mip overhead, deduplicated by shared image source and upload/sampler state. Excludes driver allocations and render targets.",
+      "maps": [
+        {
+          "name": "",
+          "width": 256,
+          "height": 256,
+          "colorSpace": "srgb",
+          "estimatedBytes": 349526
+        },
+        {
+          "name": "",
+          "width": 1024,
+          "height": 512,
+          "colorSpace": "srgb",
+          "estimatedBytes": 2796203
+        },
+        {
+          "name": "",
+          "width": 1024,
+          "height": 512,
+          "colorSpace": "srgb",
+          "estimatedBytes": 2796203
+        },
+        {
+          "name": "",
+          "width": 1024,
+          "height": 512,
+          "colorSpace": "srgb",
+          "estimatedBytes": 2796203
+        },
+        {
+          "name": "",
+          "width": 1024,
+          "height": 512,
+          "colorSpace": "srgb",
+          "estimatedBytes": 2796203
+        },
+        {
+          "name": "",
+          "width": 1024,
+          "height": 512,
+          "colorSpace": "srgb",
+          "estimatedBytes": 2796203
+        },
+        {
+          "name": "",
+          "width": 1024,
+          "height": 128,
+          "colorSpace": "srgb",
+          "estimatedBytes": 699051
+        },
+        {
+          "name": "",
+          "width": 1024,
+          "height": 128,
+          "colorSpace": "srgb",
+          "estimatedBytes": 699051
+        },
+        {
+          "name": "",
+          "width": 1024,
+          "height": 128,
+          "colorSpace": "srgb",
+          "estimatedBytes": 699051
+        },
+        {
+          "name": "",
+          "width": 1024,
+          "height": 128,
+          "colorSpace": "srgb",
+          "estimatedBytes": 699051
+        },
+        {
+          "name": "",
+          "width": 1024,
+          "height": 128,
+          "colorSpace": "srgb",
+          "estimatedBytes": 699051
+        },
+        {
+          "name": "",
+          "width": 1024,
+          "height": 128,
+          "colorSpace": "srgb",
+          "estimatedBytes": 699051
+        },
+        {
+          "name": "",
+          "width": 1024,
+          "height": 128,
+          "colorSpace": "srgb",
+          "estimatedBytes": 699051
+        },
+        {
+          "name": "",
+          "width": 64,
+          "height": 64,
+          "colorSpace": "",
+          "estimatedBytes": 21846
+        },
+        {
+          "name": "",
+          "width": 1024,
+          "height": 1024,
+          "colorSpace": "srgb",
+          "estimatedBytes": 5592406
+        },
+        {
+          "name": "",
+          "width": 512,
+          "height": 512,
+          "colorSpace": "srgb",
+          "estimatedBytes": 1398102
+        },
+        {
+          "name": "",
+          "width": 512,
+          "height": 512,
+          "colorSpace": "srgb",
+          "estimatedBytes": 1398102
+        },
+        {
+          "name": "",
+          "width": 512,
+          "height": 512,
+          "colorSpace": "srgb",
+          "estimatedBytes": 1398102
+        },
+        {
+          "name": "",
+          "width": 256,
+          "height": 256,
+          "colorSpace": "srgb",
+          "estimatedBytes": 349526
+        },
+        {
+          "name": "",
+          "width": 256,
+          "height": 256,
+          "colorSpace": "srgb",
+          "estimatedBytes": 349526
+        }
+      ]
+    },
+    "resolution": [
+      1440,
+      900
+    ]
+  },
+  "benchmark": {
+    "warmup": 180,
+    "uncapped": false,
+    "fps": 59.90498519455372,
+    "frameMs": {
+      "samples": 3595,
+      "mean": 16.693101529902645,
+      "median": 16.69999999999709,
+      "p95": 17,
+      "p99": 20.700000000004366,
+      "max": 50.400000000001455
+    },
+    "cpuMs": {
+      "samples": 3595,
+      "mean": 1.315187760792486,
+      "median": 1,
+      "p95": 2.400000000372529,
+      "p99": 6.900000000372529,
+      "max": 29
+    },
+    "gpuMs": {
+      "samples": 3595,
+      "mean": 7.204891057301816,
+      "median": 6.863489,
+      "p95": 8.99,
+      "p99": 11.670885,
+      "max": 28.011614
+    },
+    "gpuUnavailable": null,
+    "elapsedMs": 60011.700000000004,
+    "gaps": {
+      "over20ms": 115,
+      "over33_3ms": 2,
+      "events": [
+        {
+          "frame": 1241,
+          "ms": 42.10000000000218,
+          "cpuMs": 1.3999999994412065,
+          "previousCpuMs": 1
+        },
+        {
+          "frame": 1245,
+          "ms": 50.400000000001455,
+          "cpuMs": 3.6000000005587935,
+          "previousCpuMs": 1.099999999627471
+        }
+      ]
+    },
+    "drawCalls": 83,
+    "triangles": 223636,
+    "geometries": 47,
+    "textures": 15,
+    "width": 1440,
+    "height": 900,
+    "mode": "seated",
+    "view": "D",
+    "pose": {
+      "id": "D",
+      "sceneRevision": "winter-cafe/hearth-2b2-v1",
+      "position": [
+        -1.73,
+        1.14,
+        -3.45
+      ],
+      "quaternion": [
+        -0.015273525686811075,
+        -0.4252690293944799,
+        -0.007177907256568874,
+        0.9049096362059514
+      ],
+      "target": [
+        0.55,
+        1.04,
+        -5.34
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "worldUp": [
+        0.025981429777047205,
+        0.9994303941210209,
+        -0.021537237841499652
+      ],
+      "worldMatrix": [
+        0.6381894605705863,
+        3.469446951953614e-18,
+        0.7698793492597551,
+        0,
+        0.025981429777047198,
+        0.9994303941210209,
+        -0.02153723784149965,
+        0,
+        -0.769440821456312,
+        0.0337474044498382,
+        0.6378259441019428,
+        0,
+        -1.73,
+        1.14,
+        -3.45,
+        1
+      ],
+      "projectionMatrix": [
+        0.9442719960093131,
+        0,
+        0,
+        0,
+        0,
+        1.5108351936149012,
+        0,
+        0,
+        0,
+        0,
+        -1.001222969592529,
+        -1,
+        0,
+        0,
+        -0.1100672633275891,
+        0
+      ],
+      "verticalFov": 67,
+      "aspect": 1.6,
+      "resolution": {
+        "width": 1440,
+        "height": 900
+      },
+      "near": 0.055,
+      "far": 90,
+      "zoom": 1,
+      "exposure": 1.12
+    },
+    "batching": "global",
+    "revision": "winter-cafe/hearth-2b2-v1",
+    "quality": "balanced",
+    "seatedRate": null,
+    "timing": {
+      "frameMs": "Intervals between rendered requestAnimationFrame timestamps. Browser refresh limits apply.",
+      "cpuMs": "Main-thread wall time from frame tasks through WebGL submission, including any waits.",
+      "gpuMs": "EXT_disjoint_timer_query_webgl2 around renderer.render"
+    }
+  },
+  "longTasks": []
+}

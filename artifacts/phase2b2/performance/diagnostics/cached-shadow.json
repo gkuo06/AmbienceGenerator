@@ -1,0 +1,282 @@
+{
+  "shadow": true,
+  "profileSamplingUs": 10000,
+  "condition": "Supplementary 30-second D run with CPU sampling; not a primary acceptance benchmark.",
+  "benchmark": {
+    "warmup": 180,
+    "uncapped": false,
+    "fps": 58.98368118153977,
+    "frameMs": {
+      "samples": 1770,
+      "mean": 16.953841807909605,
+      "median": 16.69999999999709,
+      "p95": 20.69999999999709,
+      "p99": 25.200000000000728,
+      "max": 107.79999999999927
+    },
+    "cpuMs": {
+      "samples": 1770,
+      "mean": 2.5600564971855593,
+      "median": 1.7000000001862645,
+      "p95": 6.5,
+      "p99": 17.299999999813735,
+      "max": 55
+    },
+    "gpuMs": {
+      "samples": 1770,
+      "mean": 10.721439475706186,
+      "median": 9.998879500000001,
+      "p95": 13.37052,
+      "p99": 20.408437,
+      "max": 40.193333
+    },
+    "gpuUnavailable": null,
+    "elapsedMs": 30008.300000000003,
+    "gaps": {
+      "over20ms": 117,
+      "over33_3ms": 10,
+      "events": [
+        {
+          "frame": 38,
+          "ms": 41.400000000001455,
+          "cpuMs": 3.7999999998137355,
+          "previousCpuMs": 1.400000000372529
+        },
+        {
+          "frame": 174,
+          "ms": 36.70000000000073,
+          "cpuMs": 7.7000000001862645,
+          "previousCpuMs": 36.90000000037253
+        },
+        {
+          "frame": 349,
+          "ms": 107.79999999999927,
+          "cpuMs": 3.7999999998137355,
+          "previousCpuMs": 1.2000000001862645
+        },
+        {
+          "frame": 1408,
+          "ms": 46.19999999999709,
+          "cpuMs": 18.800000000745058,
+          "previousCpuMs": 45.80000000074506
+        },
+        {
+          "frame": 1426,
+          "ms": 53.400000000001455,
+          "cpuMs": 17.299999999813735,
+          "previousCpuMs": 2.7000000001862645
+        },
+        {
+          "frame": 1435,
+          "ms": 74.90000000000146,
+          "cpuMs": 5.7000000001862645,
+          "previousCpuMs": 3
+        },
+        {
+          "frame": 1509,
+          "ms": 59.19999999999709,
+          "cpuMs": 42.799999999813735,
+          "previousCpuMs": 55
+        },
+        {
+          "frame": 1510,
+          "ms": 49.80000000000291,
+          "cpuMs": 1.400000000372529,
+          "previousCpuMs": 42.799999999813735
+        },
+        {
+          "frame": 1520,
+          "ms": 37.69999999999709,
+          "cpuMs": 12.700000000186265,
+          "previousCpuMs": 4.5
+        },
+        {
+          "frame": 1521,
+          "ms": 54.80000000000291,
+          "cpuMs": 15.200000000186265,
+          "previousCpuMs": 12.700000000186265
+        }
+      ]
+    },
+    "drawCalls": 92,
+    "triangles": 247658,
+    "geometries": 58,
+    "textures": 50,
+    "width": 1440,
+    "height": 900,
+    "mode": "seated",
+    "view": "D",
+    "pose": {
+      "id": "D",
+      "sceneRevision": "winter-cafe/hearth-2b2-v1",
+      "position": [
+        -1.73,
+        1.14,
+        -3.45
+      ],
+      "quaternion": [
+        -0.015273525686811075,
+        -0.4252690293944799,
+        -0.007177907256568874,
+        0.9049096362059514
+      ],
+      "target": [
+        0.55,
+        1.04,
+        -5.34
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "worldUp": [
+        0.025981429777047205,
+        0.9994303941210209,
+        -0.021537237841499652
+      ],
+      "worldMatrix": [
+        0.6381894605705863,
+        3.469446951953614e-18,
+        0.7698793492597551,
+        0,
+        0.025981429777047198,
+        0.9994303941210209,
+        -0.02153723784149965,
+        0,
+        -0.769440821456312,
+        0.0337474044498382,
+        0.6378259441019428,
+        0,
+        -1.73,
+        1.14,
+        -3.45,
+        1
+      ],
+      "projectionMatrix": [
+        0.9442719960093131,
+        0,
+        0,
+        0,
+        0,
+        1.5108351936149012,
+        0,
+        0,
+        0,
+        0,
+        -1.001222969592529,
+        -1,
+        0,
+        0,
+        -0.1100672633275891,
+        0
+      ],
+      "verticalFov": 67,
+      "aspect": 1.6,
+      "resolution": {
+        "width": 1440,
+        "height": 900
+      },
+      "near": 0.055,
+      "far": 90,
+      "zoom": 1,
+      "exposure": 1.12
+    },
+    "batching": "global",
+    "revision": "winter-cafe/hearth-2b2-v1",
+    "quality": "balanced",
+    "seatedRate": null,
+    "timing": {
+      "frameMs": "Intervals between rendered requestAnimationFrame timestamps. Browser refresh limits apply.",
+      "cpuMs": "Main-thread wall time from frame tasks through WebGL submission, including any waits.",
+      "gpuMs": "EXT_disjoint_timer_query_webgl2 around renderer.render"
+    }
+  },
+  "longTasks": [
+    {
+      "start": 50453.299999999814,
+      "duration": 75
+    },
+    {
+      "start": 51763.200000000186,
+      "duration": 55
+    }
+  ],
+  "hotspots": [
+    {
+      "function": "(idle)",
+      "url": "",
+      "samples": 2074
+    },
+    {
+      "function": "(program)",
+      "url": "",
+      "samples": 142
+    },
+    {
+      "function": "requestAnimationFrame",
+      "url": "",
+      "samples": 23
+    },
+    {
+      "function": "renderBufferDirect",
+      "url": "http://127.0.0.1:4173/assets/three-CktXWhP3.js",
+      "samples": 18
+    },
+    {
+      "function": "$o",
+      "url": "http://127.0.0.1:4173/assets/three-CktXWhP3.js",
+      "samples": 16
+    },
+    {
+      "function": "toArray",
+      "url": "http://127.0.0.1:4173/assets/three-CktXWhP3.js",
+      "samples": 13
+    },
+    {
+      "function": "uniformMatrix4fv",
+      "url": "",
+      "samples": 12
+    },
+    {
+      "function": "drawElementsInstanced",
+      "url": "",
+      "samples": 12
+    },
+    {
+      "function": "ci",
+      "url": "http://127.0.0.1:4173/assets/three-CktXWhP3.js",
+      "samples": 9
+    },
+    {
+      "function": "bindTexture",
+      "url": "",
+      "samples": 9
+    },
+    {
+      "function": "bindVertexArray",
+      "url": "",
+      "samples": 9
+    },
+    {
+      "function": "f",
+      "url": "http://127.0.0.1:4173/assets/three-CktXWhP3.js",
+      "samples": 9
+    },
+    {
+      "function": "clear",
+      "url": "",
+      "samples": 9
+    },
+    {
+      "function": "activeTexture",
+      "url": "",
+      "samples": 8
+    },
+    {
+      "function": "s",
+      "url": "http://127.0.0.1:4173/assets/three-CktXWhP3.js",
+      "samples": 7
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "view": "Detail",
+  "width": 800,
+  "height": 600,
+  "samples": 64,
+  "adaptiveThreshold": 0.014999999664723873,
+  "denoising": true,
+  "device": "CUDA",
+  "engine": "CYCLES",
+  "seconds": 24.460810800000218,
+  "viewTransform": "AgX",
+  "look": "AgX - Medium High Contrast",
+  "exposure": 0.30000001192092896,
+  "source": "C:\\Users\\garok\\OneDrive\\Desktop\\ambienceGenerator\\blender\\authored\\phase2b2\\fireplace-authored.blend",
+  "image": "C:\\Users\\garok\\OneDrive\\Desktop\\ambienceGenerator\\artifacts\\phase2b2\\cycles-detail-preview-v2.png"
+}

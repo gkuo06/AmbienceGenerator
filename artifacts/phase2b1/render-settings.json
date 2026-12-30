@@ -1,0 +1,22 @@
+{
+  "blenderVersion": "5.3.1",
+  "engine": "BLENDER_EEVEE",
+  "viewTransform": "Standard",
+  "look": "None",
+  "exposure": 0.0,
+  "profiles": [
+    [
+      1440,
+      900
+    ],
+    [
+      1920,
+      1080
+    ],
+    [
+      2560,
+      1080
+    ]
+  ],
+  "lighting": "Original punctual lights, glTF COMPAT convention (sun=I, point=4*pi*I); source shadow flags. No added lights. Unsupported ambient environment omitted."
+}

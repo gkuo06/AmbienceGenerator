@@ -1,0 +1,71 @@
+{
+  "pages": [
+    {
+      "page": 1,
+      "characters": 1134,
+      "size": [
+        612,
+        792
+      ]
+    },
+    {
+      "page": 2,
+      "characters": 1312,
+      "size": [
+        612,
+        792
+      ]
+    },
+    {
+      "page": 3,
+      "characters": 1967,
+      "size": [
+        612,
+        792
+      ]
+    },
+    {
+      "page": 4,
+      "characters": 1055,
+      "size": [
+        612,
+        792
+      ]
+    },
+    {
+      "page": 5,
+      "characters": 920,
+      "size": [
+        612,
+        792
+      ]
+    },
+    {
+      "page": 6,
+      "characters": 1263,
+      "size": [
+        612,
+        792
+      ]
+    },
+    {
+      "page": 7,
+      "characters": 1454,
+      "size": [
+        612,
+        792
+      ]
+    },
+    {
+      "page": 8,
+      "characters": 1977,
+      "size": [
+        612,
+        792
+      ]
+    }
+  ],
+  "textBoundViolations": [],
+  "renderer": "PDFium, already installed with PDF tooling",
+  "manualReview": "All eight rendered pages were visually inspected. Revised pages 2 and 8 and the final contact sheet were rechecked after regeneration; no clipping, overlap or unreadable content was found."
+}

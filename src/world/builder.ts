@@ -1,7 +1,8 @@
 import * as THREE from 'three';
 import { boxCollider, type Collider } from '../engine/physics';
 
-type Batch = { geometry: THREE.BufferGeometry; material: THREE.Material; matrices: THREE.Matrix4[]; colors: THREE.Color[] };
+export type Collection = 'Architecture' | 'Fireplace' | 'Furniture' | 'Bookshelves' | 'Mezzanine' | 'Lighting' | 'Exterior' | 'Decorations';
+type Batch = { geometry: THREE.BufferGeometry; material: THREE.Material; matrices: THREE.Matrix4[]; colors: THREE.Color[]; collections: Collection[] };
 
 /** Small procedural parts share geometry/material and are emitted as instanced batches.
  * Books, balusters, table legs and wall mouldings cost a batch, not a draw per object.
@@ -11,15 +12,32 @@ export class Builder {
   private batches = new Map<string, Batch>();
   private geometries = new Map<string, THREE.BufferGeometry>();
   private dummy = new THREE.Object3D();
-  constructor(public scene: THREE.Scene) {}
+  private currentCollection: Collection = 'Architecture';
+  constructor(public scene: THREE.Scene, private exportMetadata = false) {}
+
+  /** Semantic labels support export and selective authored replacements; batches remain global. */
+  collection<T>(name: Collection, build: () => T): T {
+    if (!this.exportMetadata) return build();
+    const previous = this.currentCollection;
+    const children = new Set(this.scene.children);
+    this.currentCollection = name;
+    try { return build(); }
+    finally {
+      for (const child of this.scene.children) {
+        if (!children.has(child) && !child.userData.sourceCollection) child.userData.sourceCollection = name;
+      }
+      this.currentCollection = previous;
+    }
+  }
 
   add(geometry: THREE.BufferGeometry, material: THREE.Material, position: number[], scale: number[], rotation: number[] = [0, 0, 0], color?: THREE.ColorRepresentation) {
     const key = geometry.uuid + material.uuid;
-    if (!this.batches.has(key)) this.batches.set(key, { geometry, material, matrices: [], colors: [] });
+    if (!this.batches.has(key)) this.batches.set(key, { geometry, material, matrices: [], colors: [], collections: [] });
     const batch = this.batches.get(key)!;
     this.dummy.position.set(position[0], position[1], position[2]);
     this.dummy.rotation.set(rotation[0], rotation[1], rotation[2]); this.dummy.scale.set(scale[0], scale[1], scale[2]); this.dummy.updateMatrix();
     batch.matrices.push(this.dummy.matrix.clone()); batch.colors.push(new THREE.Color(color ?? '#ffffff'));
+    if (this.exportMetadata) batch.collections.push(this.currentCollection);
   }
   geometry(key: string, make: () => THREE.BufferGeometry) {
     if (!this.geometries.has(key)) this.geometries.set(key, make());
@@ -47,11 +65,12 @@ export class Builder {
     this.colliders.push({ ...boxCollider(x, y, z, radius * 2, h, radius * 2, label), radius });
   }
   flush() {
-    for (const { geometry, material, matrices, colors } of this.batches.values()) {
+    for (const { geometry, material, matrices, colors, collections } of this.batches.values()) {
       const mesh = new THREE.InstancedMesh(geometry, material, matrices.length);
       matrices.forEach((matrix, i) => { mesh.setMatrixAt(i, matrix); mesh.setColorAt(i, colors[i]); });
       mesh.castShadow = !material.transparent && !(material instanceof THREE.MeshBasicMaterial);
       mesh.receiveShadow = true; mesh.computeBoundingSphere(); mesh.matrixAutoUpdate = false;
+      if (this.exportMetadata) mesh.userData.sourceCollections = collections;
       this.scene.add(mesh);
     }
     this.batches.clear();

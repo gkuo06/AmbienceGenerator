@@ -1,6 +1,6 @@
 # L’hiver — World 01 design
 
-Updated 29 December 2026 for Phase 2A. This describes the implemented first playable version and the decisions that should survive between Codex sessions.
+Updated 29 December 2026 for Phase 2B.2. This describes the implemented playable version, authored fireplace and decisions that should survive between Codex sessions.
 
 ## How to use the project documents
 
@@ -104,11 +104,23 @@ The local [developer preview](http://127.0.0.1:4173/?dev=1) provides F3 diagnost
 
 Each world owns one asset library. Model hierarchies share cached GPU resources. Keep authored collision shapes independent of imported visuals. Use metres, glTF Y-up and physical texture dimensions. Color and emissive maps use sRGB. Scalar and normal maps use raw data. Baked linear lightmaps use non-overlapping UV1 with no tiling. The current café still uses its original procedural materials.
 
+## Phase 2B.1 Blender pipeline
+
+The [Blender development tools](../blender/README.md) export the existing procedural world to GLB, construct a packed master `.blend`, import B–F camera records, render D at three aspect ratios and verify alignment. They are separate from the production entry and browser assets. Generated binaries and high-resolution source assets belong in the ignored `blender/generated/` and `blender/source-assets/` directories. Evidence is saved separately in [artifacts/phase2b1](../artifacts/phase2b1/REPORT.md); preserve the Phase 1 and Phase 2A archives.
+
+`Builder.collection` adds optional per-instance semantic labels when `createWorld(renderer, true)` is used by the exporter. The normal app leaves this disabled. Static batching, geometry, material values, collision bounds and seat poses are unchanged. The exporter expands GPU instances to ordinary GLB nodes with shared geometry and cached material/color variants. The master groups Architecture, Fireplace, Furniture, Bookshelves, Mezzanine, Lighting, Exterior and Decorations, with a separate Cameras collection. Collision records are never exported as visible meshes.
+
+The glTF importer converts geometry from `(x, y, z)` to `(x, -z, y)` once. The independently exported camera matrix is converted as `C × worldMatrix`, with no target-derived rotation or extra scene-parent transform. Source projection matrices determine the lens and clipping. Use vertical sensor fit, a 24 mm sensor height, and `lens = 12 × projectionMatrix[5]`; the present D lens is 18.130022 mm. Preserve square pixels, 100% resolution and the 1440 × 900, 1920 × 1080 and 2560 × 1080 reference profiles.
+
+Verification compares every imported mesh's transform and bounds, and projects four bound landmark objects with Blender's camera API. The upper-left-origin pixel tolerance is two pixels; source floating-point projections and supplied rounded coordinates are reported separately. The current original geometry passes at all three resolutions. A production browser regression checks that the isolated exporter capture matches the live seated D view and that all 79 collision shapes still match the saved baseline.
+
+This is a geometry/camera milestone. The Eevee reference uses transferred punctual lights under Blender's unitless glTF compatibility convention, with no aesthetic adjustments. GLSL flame planes, snow particles, halo sprites, hemisphere fill, PMREM and fog are documented exclusions. Shadows, transparency and tone mapping differ between renderers. No artistic reconstruction, GI bake, furniture replacement or media implementation has started. Use a copy of the master for the next art phase and keep this alignment baseline intact.
+
 ## Rendering and performance decisions
 
 `Builder` batches static primitives into `InstancedMesh` objects keyed by shared geometry/material. Books, trim, balusters, chair parts, and table legs share batches; individual books must not become individual draw calls. Curved parts use reused tube, lathe, sphere, or rounded-box geometries. Collision boxes remain independent of instancing.
 
-There is one cached directional shadow map using `PCFShadowMap`; `autoUpdate` is disabled. Request a shadow refresh after changes that affect it. Animated fire and snow do not cast dynamic shadows. Soft contact-shadow textures anchor furniture. There are no post-processing passes or real-time reflection captures.
+There is a cached directional shadow map using `PCFShadowMap` and, when the authored fireplace is loaded, a cached 512-square-per-face point-light shadow inside the firebox. `autoUpdate` is disabled. Request a shadow refresh after geometry or quality changes. Animated fire and snow do not cast dynamic shadows. Soft contact-shadow textures anchor furniture; the fireplace also has a local UV1 occlusion bake. There are no post-processing passes or real-time reflection captures.
 
 | Setting | Render scale | Shadows | Snow | Frame cap |
 | --- | --- | --- | --- | --- |
@@ -137,10 +149,17 @@ Use warmed-up, fixed cameras and log browser, GPU, render resolution, quality an
 | `src/world/materials.ts` | Material palette and deterministic generated textures |
 | `src/world/exterior.ts` | Snowy street geometry and particle system |
 | `src/world/lighting.ts` | Interior/exterior lighting, fire shader and contact shadows |
+| `blender/` | Development-only scene export, master construction, camera import, reference renders and alignment verification |
 | `tests/physics.test.ts` | Solver regression tests without a browser |
 | `tests/world.browser.ts`, `playwright.config.ts` | Production-preview traversal, input and seating checks, with screenshots |
 
 The app uses plain TypeScript and DOM controls. The café supplies spawn, floor queries, floor names and seats in `src/world/config.ts`. The walker uses the supplied floor query for each substep. The gallery and stair remain specific to this café.
+
+## Phase 2B.2 fireplace contract
+
+Only the fireplace is reconstructed. The 3.15 x 0.96 m hearth, original sign, finial centres, Camera D and surrounding architectural/furniture positions remain fixed. The authored stonework, individual refractory bricks, grate, brass, split timber, char and ash are maintained in a separate Blender master. The Phase 2B.1 master and its comparison artifacts are checksum-preserved.
+
+The runtime asset uses `AssetLibrary` and replaces 26 labelled visible source meshes while retaining the sign and all collision proxies. Global batches remain shared with the room; replacement compacts only Fireplace instances. Invalid or missing assets leave the original fireplace visible. Source geometry is retained for restoration. See [the authoring pipeline](../blender/phase2b2/README.md) for UV, material, coordinate and ownership conventions. Use `CAFE_TEST_OUTPUT=artifacts/phase2b2/browser` for current browser evidence so historical images remain intact.
 
 ## Verification contract for future changes
 

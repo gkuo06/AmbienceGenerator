@@ -1,0 +1,156 @@
+{
+  "sourceTriangles": 49876,
+  "runtimeTriangles": 25798,
+  "materials": 11,
+  "meshObjects": 1,
+  "glbBytes": 27738296,
+  "glb": "public/assets/fireplace/fireplace-v1.glb",
+  "textureFiles": [
+    {
+      "file": "ash-basecolor.png",
+      "bytes": 326021
+    },
+    {
+      "file": "ash-normal.png",
+      "bytes": 494585
+    },
+    {
+      "file": "ash-orm.png",
+      "bytes": 211202
+    },
+    {
+      "file": "bark-basecolor.png",
+      "bytes": 1898982
+    },
+    {
+      "file": "bark-normal.png",
+      "bytes": 2304132
+    },
+    {
+      "file": "bark-orm.png",
+      "bytes": 830415
+    },
+    {
+      "file": "brass-basecolor.png",
+      "bytes": 203224
+    },
+    {
+      "file": "brass-normal.png",
+      "bytes": 326604
+    },
+    {
+      "file": "brass-orm.png",
+      "bytes": 212893
+    },
+    {
+      "file": "charcoal-basecolor.png",
+      "bytes": 289697
+    },
+    {
+      "file": "charcoal-normal.png",
+      "bytes": 463702
+    },
+    {
+      "file": "charcoal-orm.png",
+      "bytes": 211798
+    },
+    {
+      "file": "contact-occlusion.png",
+      "bytes": 795419
+    },
+    {
+      "file": "ember-basecolor.png",
+      "bytes": 316147
+    },
+    {
+      "file": "ember-normal.png",
+      "bytes": 463703
+    },
+    {
+      "file": "ember-orm.png",
+      "bytes": 211710
+    },
+    {
+      "file": "endgrain-basecolor.png",
+      "bytes": 327401
+    },
+    {
+      "file": "endgrain-normal.png",
+      "bytes": 359411
+    },
+    {
+      "file": "endgrain-orm.png",
+      "bytes": 212417
+    },
+    {
+      "file": "firebrick-basecolor.png",
+      "bytes": 652662
+    },
+    {
+      "file": "firebrick-normal.png",
+      "bytes": 2372945
+    },
+    {
+      "file": "firebrick-orm.png",
+      "bytes": 813738
+    },
+    {
+      "file": "iron-basecolor.png",
+      "bytes": 187144
+    },
+    {
+      "file": "iron-normal.png",
+      "bytes": 396921
+    },
+    {
+      "file": "iron-orm.png",
+      "bytes": 213122
+    },
+    {
+      "file": "limestone-basecolor.png",
+      "bytes": 598856
+    },
+    {
+      "file": "limestone-normal.png",
+      "bytes": 1860520
+    },
+    {
+      "file": "limestone-orm.png",
+      "bytes": 810489
+    },
+    {
+      "file": "mortar-basecolor.png",
+      "bytes": 289350
+    },
+    {
+      "file": "mortar-normal.png",
+      "bytes": 499793
+    },
+    {
+      "file": "mortar-orm.png",
+      "bytes": 211377
+    },
+    {
+      "file": "splitoak-basecolor.png",
+      "bytes": 1795793
+    },
+    {
+      "file": "splitoak-normal.png",
+      "bytes": 1908166
+    },
+    {
+      "file": "splitoak-orm.png",
+      "bytes": 15960
+    }
+  ],
+  "contactOcclusion": {
+    "resolution": [
+      1024,
+      1024
+    ],
+    "distanceMetres": 0.18,
+    "uv": "ContactUV"
+  },
+  "coordinates": "Blender Z-up to glTF Y-up once, world-origin pivot in metres",
+  "excluded": "Caf\u00e9 shell, furnishings, original sign, collision proxies, lights and static study flames"
+}

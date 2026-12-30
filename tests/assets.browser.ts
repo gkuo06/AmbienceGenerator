@@ -41,6 +41,7 @@ test('lazy GLB, PBR maps, KTX2 transcoding, cache reuse and disposal leave colli
   await page.route('**/tile.ktx2', route => route.fulfill({ contentType: 'image/ktx2', body: compressedTexture() }));
   await page.route('**/triangle.glb', route => route.fulfill({ contentType: 'model/gltf-binary', body: triangle() }));
   await page.goto('/?test=1');
+  await page.evaluate(() => (window as any).__cafe.assetsReady());
   expect(requests.some(url => url.includes('basis_transcoder'))).toBeFalsy();
   const result = await page.evaluate(async () => {
     const { assets, colliders } = (window as any).__world;

@@ -15,6 +15,8 @@ export type DeveloperContext = {
   seat(): CameraPose | null;
   freeze(frozen: boolean): void;
   capture(): string;
+  asset?(): unknown;
+  assetsReady?(): Promise<void>;
 };
 
 function download(href: string, name: string) {
@@ -46,6 +48,8 @@ export function diagnostics(ctx: DeveloperContext) {
   const reset = () => { first = undefined; frames = total = cpu = fps = 0; lastRefresh = -Infinity; };
   const api = {
     revision, batching,
+    asset: () => ctx.asset?.() ?? null,
+    assetsReady: () => ctx.assetsReady?.() ?? Promise.resolve(),
     stats: () => ({
       mode: ctx.mode(), seat: ctx.seat()?.id ?? null, quality: ctx.quality(), active: scheduler.active, seatedRate: scheduler.rate,
       benchmark: benchmark.active, uncapped: benchmark.uncapped,

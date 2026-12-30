@@ -1,0 +1,25 @@
+{
+  "version": "5.3.1",
+  "buildHash": "6dba84d904e6",
+  "background": true,
+  "python": "3.13.13 (main, Sep 28 2026, 06:58:05) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "executable": "C:\\Program Files\\Blender Foundation\\Blender 5.3\\blender.exe",
+  "cyclesDevices": [
+    {
+      "name": "Intel Core Ultra 9 185H",
+      "type": "CPU",
+      "id": "CPU"
+    },
+    {
+      "name": "Intel(R) Arc(TM) Graphics",
+      "type": "ONEAPI",
+      "id": "ONEAPI_Intel(R) oneAPI Unified Runtime over Level-Zero V2_Intel(R) Arc(TM) Graphics_0000:00:02.0"
+    }
+  ],
+  "referenceEngine": "BLENDER_EEVEE",
+  "notes": [
+    "Device discovery is not a Cycles performance certification. Reference frames use Eevee.",
+    "Factory startup is isolated; no user preferences are saved."
+  ]
+}

@@ -33,6 +33,7 @@ export function architecture(b: Builder, m: Materials, f: Furniture) {
   b.box(m.plaster, 0, 5, back - .13, 14.5, 4, .26);
   b.solid(0, 5, back - .13, 14.5, 4, .26, 'gallery wall');
   b.solid(0, 3.5, 6.13, 14.5, 7, .26, 'front glazing');
+  b.collection('Mezzanine', () => {
   b.box(m.floor, 0, galleryY - .12, (edge + back) / 2, 14, .24, edge - back);
   const railEnd = ROOM.stairs.minX;
   const railMid = (railEnd - 7) / 2;
@@ -72,6 +73,7 @@ export function architecture(b: Builder, m: Materials, f: Furniture) {
   b.rod(m.brass, [s.minX, .17, s.bottomZ], [s.minX, 3.48, s.topZ], .022);
   b.box(m.walnut, s.minX, .52, railBottom.z, .09, 1.04, .09);
   b.sphere(m.brass, s.minX, 1.08, railBottom.z, .065);
+  });
   // Ceiling coffers and perimeter cornice remain above the open hall.
   for (const z of [back + .2, edge, -1.55, 2.12, 5.8]) b.box(m.darkWood, 0, 6.91, z, 14, .18, .18);
   for (const x of [-6.8, -3.6, 0, 3.6, 6.8]) b.box(m.darkWood, x, 6.94, middle, .16, .12, depth);
@@ -79,6 +81,7 @@ export function architecture(b: Builder, m: Materials, f: Furniture) {
   southWindows(b, m);
 
   // Hearth sits on the north wall under the gallery, never mirrored.
+  b.collection('Fireplace', () => {
   b.box(m.soot, 0, .86, -5.92, 2.25, 1.65, .08);
   b.box(m.stone, 0, .105, -5.49, 3.15, .21, .96);
   for (const x of [-1.18, 1.18]) {
@@ -90,13 +93,15 @@ export function architecture(b: Builder, m: Materials, f: Furniture) {
   b.box(m.stone, 0, 1.99, -5.6, 2.99, .1, .79);
   b.box(m.stone, 0, 2.5, -5.81, 2.17, 1, .3);
   b.box(m.stone, 0, 2.94, -5.61, 2.53, .14, .82);
-  f.sign('L’HIVER', 'LIVRES · CAFÉ · TRANQUILLITÉ', 0, 2.48, -5.64, 1.55, .52);
+  f.sign('L’HIVER', 'LIVRES · CAFÉ · TRANQUILLITÉ', 0, 2.48, -5.64, 1.55, .52).userData.keepWithFireplace = true;
   b.solid(0, 1.43, -5.58, 3.15, 2.86, 1.04, 'fireplace');
   b.rod(m.darkWood, [-.68, .29, -5.32], [.65, .3, -5.64], .085);
   b.rod(m.darkWood, [-.59, .37, -5.65], [.58, .39, -5.31], .08);
   b.rod(m.darkWood, [-.45, .48, -5.48], [.47, .46, -5.44], .07);
   for (let i = 0; i < 7; i++) b.sphere(m.ember, -.54 + i * .18, .255, -5.45 + Math.sin(i * 3) * .09, .035, .018, .028);
   for (const x of [-.82, .82]) { b.box(m.black, x, .24, -5.32, .06, .32, .42); b.sphere(m.brass, x, .43, -5.18, .04); }
+  });
+  b.collection('Furniture', () => {
   b.box(m.rug, 0, .014, -3.46, 4.93, .028, 2.04);
   f.armchair(HEARTH_CHAIR.x, HEARTH_CHAIR.z, -.53);
   f.armchair(-HEARTH_CHAIR.x, HEARTH_CHAIR.z, .53);
@@ -106,20 +111,27 @@ export function architecture(b: Builder, m: Materials, f: Furniture) {
   b.cylinder(m.darkWood, 0, .035, coffeeZ, .3, .06);
   b.solid(0, .28, coffeeZ, .94, .56, .94, 'hearth table');
   f.book(.19, .555, coffeeZ + .08); f.cup(-.23, .555, coffeeZ - .03, -1.3);
+  });
+  b.collection('Bookshelves', () => {
   for (const x of [-5.35, -2.95]) f.bookshelf(x, 0, -5.72, 2.33, 2.88, 5);
   for (const x of [2.57, 4.22]) f.bookshelf(x, 0, -5.72, 1.59, 2.88, 5);
   b.box(m.walnut, 5.23, 1.51, -5.55, .13, 3.02, .84);
   for (let x = -5.55; x <= 5.6; x += 2.22) f.bookshelf(x, galleryY, back + .28, 2.14, 3.1, 6);
+  });
+  b.collection('Furniture', () => {
   for (const table of GALLERY_TABLES) f.galleryTable(table);
   f.bar();
   for (const table of [...HALL_TABLES, WINDOW_TABLE]) f.table(table.x, table.z, table);
+  });
+  b.collection('Decorations', () => {
   f.plant(-6.35, 0, 4.7, 1.1); f.plant(6.35, galleryY, back + 1.1, 1.2);
   // Side-wall prints, skirting and framed quiet details.
   for (const z of [-.3, 2.2]) {
     b.box(m.walnut, 6.95, 3.8, z, .1, 1.15, .82);
     f.sign('BOTANIQUE', 'ÉTUDES D’HIVER', 6.89, 3.8, z, .7, 1.02, -Math.PI / 2);
   }
-  f.sign('LA GALERIE', 'PRENEZ VOTRE TEMPS', 6.88, 2.1, s.bottomZ + .65, .68, .36, -Math.PI / 2);
+  f.sign('LA GALERIE', 'PRENEZ VOTRE TEMPS', 6.88, 2.1, ROOM.stairs.bottomZ + .65, .68, .36, -Math.PI / 2);
+  });
 }
 
 function westWindows(b: Builder, m: Materials) {

@@ -1,5 +1,23 @@
 # World 01 — verification record
 
+## Phase 2B.2 addendum - 29 December 2026
+
+The authored fireplace round trip is implemented. Final strict TypeScript and production build passed; **20 unit tests and 19 browser tests passed**, with no failed, skipped or flaky cases. Five additional motion-enabled Camera D sit/suspend/resume/stand cycles held the camera, produced zero suspended draws/animation advance, resumed with zero simulation delta, restored safe walking and kept resident resources stable. [Verification summary](artifacts/phase2b2/verification.json), [browser results](artifacts/phase2b2/browser/reports/browser-results.json), [five-cycle evidence](artifacts/phase2b2/recovery-five-cycles.json).
+
+All 67 recorded original baseline/evidence files retain their SHA-256 values. The separate authored master contains 413 fireplace meshes / 49,876 triangles; the runtime GLB contains 25,798 triangles and is approximately 4.85 MB. Original source geometry and all 79 colliders remain intact. The original visible fireplace is restored if loading fails. Actual resource disposal, material channels and unchanged matrices are covered by browser tests.
+
+Camera D alignment remains below 0.000132 pixels, rounded upward, against exact source projection across 1440 x 900, 1920 x 1080 and 2560 x 1080. All four rounded landmarks meet the two-pixel requirement. Cycles D comparison/cinematic, detail, entrance A and ultrawide renders were inspected, with previews and refinements recorded. [Complete report and artifacts](artifacts/phase2b2/REPORT.md).
+
+Performance is qualified: three one-minute original runs measured p99 25.6 / 22.2 / 20.7 ms; three authored runs measured 29.0 / 37.4 / 25.2 ms on Intel Arc. D increases from 83 to 92 calls and 223,636 to 247,658 triangles. A supplementary shadow-off profile reduced median GPU work by 0.73 ms but did not eliminate tail spikes. The 20 ms p99 target is not met; the intermittent stall cause remains unresolved. [Raw runs](artifacts/phase2b2/performance/results.json), [investigation](artifacts/phase2b2/performance/assessment.json). The records below remain historical.
+
+## Phase 2B.1 addendum — 29 December 2026
+
+Strict TypeScript and the production build passed after adding export-only collection metadata and separate Blender development tools. All **16 unit tests and 16 Chromium browser tests passed**. The added browser check compares the actual seated production Camera D frame to the isolated exporter and checks all 79 colliders against the Phase 1 snapshot. The original navigation, focus-release, seating, scheduler and asset-loading tests remain included. New [browser evidence](artifacts/phase2b1/browser/reports/browser-results.json) and [runtime circuit](artifacts/phase2b1/browser/reports/runtime-report.json) are stored separately; the records below remain the historical Phase 2A results.
+
+Blender 5.3.1 background import, camera construction and Eevee rendering succeeded. All 10,216 imported mesh transforms/bounds and 228,685 triangles passed validation. Camera D passed the two-pixel landmark threshold at 1440 × 900, 1920 × 1080 and 2560 × 1080. See the [Phase 2B.1 report](artifacts/phase2b1/REPORT.md), [geometry check](artifacts/phase2b1/geometry.json) and [camera check](artifacts/phase2b1/alignment.json). These are geometry/projection checks; supported light/material rendering differs from the Three.js reference as documented.
+
+## Phase 2A record
+
 Verified locally on 29 December 2026 against the optimized production build.
 
 **Running preview:** http://localhost:4173/  
