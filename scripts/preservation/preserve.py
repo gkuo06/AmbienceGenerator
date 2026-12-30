@@ -138,9 +138,9 @@ def version(cmd):
         return None
 
 
-def inspect(root):
+def inspect(root, additional=()):
     from inventory import inventory
-    inv = inventory(root)
+    inv = inventory(root, additional)
     tool = os.getenv('BLENDER_PATH') or shutil.which('blender')
     if not tool and os.name == 'nt':
         series = '.'.join(inv['blender'].split('.')[:2])
@@ -152,14 +152,16 @@ def inspect(root):
                 environment=env, **inv)
 
 
-def create(root, out, label):
+def create(root, out, label, additional=(), check_paths=None):
     require(not out.is_relative_to(root), 'Select local storage outside the project')
     for key in ('OneDrive', 'OneDriveConsumer', 'OneDriveCommercial'):
         if os.getenv(key):
             require(not out.is_relative_to(Path(os.environ[key]).resolve()),
                     'Create locally outside OneDrive first')
     require(re.fullmatch(r'[a-zA-Z0-9][a-zA-Z0-9._-]{0,39}', label), 'Invalid milestone')
-    manifest = inspect(root)
+    manifest = inspect(root, additional)
+    if check_paths:
+        check_paths(manifest)
     require(not manifest['checks'], 'Preservation checks failed: ' + str(manifest['checks']))
     clock = datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%SZ')
     tag = f"WinterCafe-{label}-{clock}-{manifest['git']['revision'][:8]}-{uuid.uuid4().hex[:6]}"
@@ -181,13 +183,14 @@ def create(root, out, label):
     from inventory import git, walk
     changes = compare(manifest, root)
     require(not changes['missing'] and not changes['changed'] and
-            set(walk(root)[0]) == set(entries) and
+            set(walk(root, additional)[0]) == set(entries) and
             git(root, 'rev-parse', 'HEAD') == manifest['git']['revision'],
             f'Source changed. Start a new snapshot: {changes}')
     sums = {part: digest(folder / part) for part in COMPONENTS}
     new_file(folder / RECEIPT, ''.join(f'{sha}  {name}\n' for name, sha in sums.items()).encode())
     print(json.dumps(dict(folder=str(folder), files=len(entries), bytes=(folder / ZIP).stat().st_size,
                           sha256=sums[ZIP], complete=True), indent=2))
+    return folder
 
 
 def restore(folder, dest, pinned=None, checkout=None):

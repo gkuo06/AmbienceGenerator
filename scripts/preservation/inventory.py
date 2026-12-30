@@ -13,12 +13,12 @@ MASTER = 'blender/authored/phase2b3b/Winter-Cafe-2B3B.blend'
 PRIOR = 'blender/authored/phase2b3a/Winter-Cafe-2B3A.blend'
 RUNTIME = 'public/assets/fireplace/fireplace-v1.glb'
 HANDOFFS = [p.replace('.blend', '-handoff.zip') for p in (PRIOR, MASTER)]
-PROJECT_DIRS = {'artifacts', 'blender', 'output', 'public', 'scripts', 'src', 'tests', 'WinterCafe'}
+PROJECT_DIRS = {'artistic-assets', 'artifacts', 'blender', 'output', 'public', 'scripts', 'src', 'tests', 'WinterCafe'}
 LOCAL_DIRS = {'before', 'phase1-routing-check', 'rail', 'recover'}
 METADATA = {'art.json', 'wood-meta.json', 'wool_boucle-info.json', 'wool_boucle.json',
             'croissant-info.json', 'croissant.json'}
 SWATCHES = {'fibre.jpg', 'w.jpg'}
-ROOT_FILES = {'.gitignore', 'index.html', 'package.json', 'package-lock.json',
+ROOT_FILES = {'.gitignore', '.gitattributes', 'index.html', 'package.json', 'package-lock.json',
               'tsconfig.json', 'vite.config.ts', 'playwright.config.ts', 'playwright.bench.ts'}
 SKIP = {'.git', '.svn', 'node_modules', '__pycache__', '.cache', '.venv', '.pytest_cache',
         '.idea', '.vscode', '.agents', '.codex', '.aws', '.ssh', 'venv', '.npm'}
@@ -69,7 +69,7 @@ def selected(path):
     return known and (suffix in SOURCE | MEDIA or name.startswith('LICENSE'))
 
 
-def walk(root):
+def walk(root, additional=()):
     """Classify local files independently of Git, including explicitly scoped ignored roots."""
     paths, temporary, skipped = {}, {}, Counter()
 
@@ -82,7 +82,8 @@ def walk(root):
             sub = folder / name
             if (name.lower() in SKIP or SENSITIVE.search(name) or linked(sub)
                     or sub.relative_to(root).as_posix() in {
-                        '.local/pdf', '.local/pdf3', '.local/wheels', 'artifacts/preservation'}):
+                        '.local/3b-isolated', '.local/stage3-validation', '.local/pdf',
+                        '.local/pdf3', '.local/wheels', 'artifacts/preservation'}):
                 dirs.remove(name)
                 skipped['excludedDirectories'] += 1
         for name in names:
@@ -95,7 +96,7 @@ def walk(root):
             if (top in {'dist', 'tmp', 'test-results', 'playwright-report'}
                     or 'test-out' in p.parts or p.suffix in {'.log', '.tmp', '.pyc'}):
                 group = 'build and test outputs' if p.suffix != '.log' else 'logs'
-            elif selected(p):
+            elif p.as_posix() in additional or selected(p):
                 paths[p.as_posix()] = full
                 continue
             elif top == '.local' and len(p.parts) == 2 and p.suffix in {'.jpg', '.png', '.tsv', '.txt'}:
@@ -213,7 +214,9 @@ def required(root, assets):
     for key, data in read(root / PHASE / 'comparison.json').items():
         wanted[PHASE + f'comparison-{key}.png'] = data['plate']
     audit = read(root / PHASE / 'audit-check.json')
-    wanted['output/pdf/' + audit['file']] = audit['sha256']
+    # The published audit moved to the repository root. Both layouts share its pin.
+    name = audit['file']
+    wanted[name if (root / name).is_file() else 'output/pdf/' + name] = audit['sha256']
     for name in [HANDOFFS[0], 'public/assets/fireplace/LICENSES.md', 'package-lock.json',
                  'ASSET_MANAGEMENT.md', 'scripts/preservation/preserve.py',
                  'scripts/preservation/check_blender.py', 'scripts/preservation/inventory.py',
@@ -223,13 +226,13 @@ def required(root, assets):
     return wanted
 
 
-def inventory(root):
+def inventory(root, additional=()):
     if Path(git(root, 'rev-parse', '--show-toplevel')).resolve() != root:
         raise ValueError('Use the Git project root')
     tracked = set(git(root, 'ls-files', '-z').split('\0')) - {''}
     modified = set(git(root, 'diff', '--name-only', '-z', 'HEAD', '--').split('\0')) - {''}
     untracked = set(git(root, 'ls-files', '--others', '--exclude-standard', '-z').split('\0')) - {''}
-    paths, temporary, skipped = walk(root)
+    paths, temporary, skipped = walk(root, additional)
     assets = read(root / PHASE / 'asset-manifest.v1.json')
     licenses = {r['sha256']: r for r in assets['inherited'] + assets['inputs']}
     counts = Counter()
@@ -280,8 +283,15 @@ def inventory(root):
     archive_info = {p: dict(members=len(members), differentOrAbsentLocally=[
         name for name, sha in members.items() if files.get(name, {}).get('sha256') != sha])
         for p, members in archives.items()}
-    for name in set().union(*(members.keys() for members in archives.values())):
-        if name not in files:
+    # A retired duplicate inside an old handoff may now live at the repository root.
+    # Accept that relocation only for the audit and only with identical archived bytes.
+    for members in archives.values():
+        for name, sha in members.items():
+            if name in files:
+                continue
+            if (name.startswith('output/pdf/Winter-Cafe-Technical-Audit-') and
+                    files.get(Path(name).name, {}).get('sha256') == sha):
+                continue
             problems.append('missing handoff member ' + name)
     scene = read(root / PHASE / 'master-check.json')
     if (scene['sha256'] != read(root / PHASE / 'build.json')['editionSHA256'] or

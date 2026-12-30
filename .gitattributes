@@ -1,0 +1,3 @@
+# Preserve the exact camera exports pinned by the Blender asset manifest.
+artifacts/phase2a/cameras.json text eol=lf
+artifacts/phase2b2/original-cameras.json text eol=crlf
