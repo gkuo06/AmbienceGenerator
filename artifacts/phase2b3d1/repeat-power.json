@@ -1,0 +1,42 @@
+{
+  "processStart": "Online",
+  "transitions": [],
+  "conditions": {
+    "B-D-1": {
+      "power": "Online",
+      "events": [],
+      "timingUTC": "2026-12-31T22:25:29.326000+00:00",
+      "approxEndUTC": "2026-12-31T22:26:32.565500+00:00"
+    },
+    "B-Walk-1": {
+      "power": "Online",
+      "events": [],
+      "timingUTC": "2026-12-31T22:26:34.472000+00:00",
+      "approxEndUTC": "2026-12-31T22:27:37.701500+00:00"
+    },
+    "H-D-1": {
+      "power": "Online",
+      "events": [],
+      "timingUTC": "2026-12-31T22:27:41.936000+00:00",
+      "approxEndUTC": "2026-12-31T22:28:45.176900+00:00"
+    },
+    "H-Walk-1": {
+      "power": "Online",
+      "events": [],
+      "timingUTC": "2026-12-31T22:28:47.729000+00:00",
+      "approxEndUTC": "2026-12-31T22:29:50.966800+00:00"
+    },
+    "A-D-1": {
+      "power": "Online",
+      "events": [],
+      "timingUTC": "2026-12-31T22:29:53.093000+00:00",
+      "approxEndUTC": "2026-12-31T22:30:56.323000+00:00"
+    },
+    "A-Walk-1": {
+      "power": "Online",
+      "events": [],
+      "timingUTC": "2026-12-31T22:30:58.023000+00:00",
+      "approxEndUTC": "2026-12-31T22:32:01.268400+00:00"
+    }
+  }
+}

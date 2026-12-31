@@ -1,0 +1,96 @@
+{
+  "phase": "2B.3C.1",
+  "source": "191e04bcbd71febfe1d084bd5e4073c6ab5893034cfa75914cecd3b678f9d085",
+  "blender": "5.3.1",
+  "cameraErrors": {
+    "B": 8.940696716308594e-08,
+    "C": 1.7881393432617188e-07,
+    "D": 1.1920928955078125e-07,
+    "E": 5.960464477539063e-08,
+    "F": 1.9371509552001953e-07,
+    "A": 1.30385160446167e-07
+  },
+  "backend": "ONEAPI",
+  "devices": [
+    "Intel(R) Arc(TM) Graphics"
+  ],
+  "views": {
+    "Machine": {
+      "filename": "cycles-Machine-1620x1080.png",
+      "seconds": 80.78,
+      "resolution": [
+        1620,
+        1080
+      ],
+      "sha256": "bb5a3f0665badbc549d1721666754e4065f5b2f04b21645d68abcc5208434794",
+      "samples": 48,
+      "threshold": 0.026000000536441803
+    },
+    "Pastry": {
+      "filename": "cycles-Pastry-1620x1080.png",
+      "seconds": 94.33,
+      "resolution": [
+        1620,
+        1080
+      ],
+      "sha256": "6846418a07ef7cfcf97d67b8f07b1394040f60c3cfd4cba489575400249594af",
+      "samples": 48,
+      "threshold": 0.026000000536441803
+    },
+    "Station": {
+      "filename": "cycles-Station-1920x1080.png",
+      "seconds": 70.51,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "sha256": "b6ec5d003c08a1c3002cfdd11d1c552f1aa77f93b4031d85b7318e16dc8cdc26",
+      "samples": 32,
+      "threshold": 0.026000000536441803
+    },
+    "Stool": {
+      "filename": "cycles-Stool-1600x1000.png",
+      "seconds": 59.91,
+      "resolution": [
+        1600,
+        1000
+      ],
+      "sha256": "f8f9124c1a7c32e874ca3e612cfb98aaea06d9b3b56fe33eb02679599db00580",
+      "samples": 32,
+      "threshold": 0.026000000536441803
+    },
+    "F": {
+      "filename": "cycles-F-1600x1000.png",
+      "seconds": 50.87,
+      "resolution": [
+        1600,
+        1000
+      ],
+      "sha256": "cd814c2d2ff35b254690668f9fdd446e308d005f4f8072b8b0a1f134a44540fc",
+      "samples": 32,
+      "threshold": 0.026000000536441803
+    },
+    "C": {
+      "filename": "cycles-C-1600x1000.png",
+      "seconds": 49.37,
+      "resolution": [
+        1600,
+        1000
+      ],
+      "sha256": "03bde6066cba282192c517133936804c1ab6ca7b613be7425d40bf77d0599afa",
+      "samples": 32,
+      "threshold": 0.026000000536441803
+    },
+    "A": {
+      "filename": "cycles-A-1920x1080.png",
+      "seconds": 122.43,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "sha256": "f7749c2bd2da79d76990d8bdff74a2d4667e200143ba79d3e5d69a0d41012b97",
+      "samples": 32,
+      "threshold": 0.026000000536441803
+    }
+  }
+}

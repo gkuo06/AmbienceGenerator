@@ -1,0 +1,2211 @@
+{
+  "commit": "099f7f4af0bf56813ac51078b6e942c368416e99",
+  "power": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)",
+  "createdUTC": "2026-12-31T22:43:07.544Z",
+  "powerSupply": "Online",
+  "system": "10.0.26300",
+  "logicalCores": 22,
+  "ram": 33736097792,
+  "sourceDirty": true,
+  "assetVersion": "hearth v2 / 2B.3D.1 v1",
+  "release": "1855f61e3ff26436def8decc090d28d5d064142173b4d0bc54c79681e6dbe7b7",
+  "headless": false,
+  "backgroundDesktop": true,
+  "platform": "win32",
+  "cpu": "Intel(R) Core(TM) Ultra 9 185H",
+  "browser": "161.0.8219.4",
+  "size": {
+    "width": 1280,
+    "height": 720
+  },
+  "ratio": 1,
+  "productionHash": "07dda386662ffb46d7b0a440b74ec7864f3fedfcc9a4430f771752d6199ad84d",
+  "duration": 12000,
+  "rounds": 1,
+  "variants": "CDE",
+  "variant": "E",
+  "round": 1,
+  "mode": "D",
+  "info": {
+    "gpu": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "dpr": 1.0000000298023224,
+    "quality": "balanced",
+    "ratio": 1.0000000298023224,
+    "visibility": "visible",
+    "readyDraw": 2521.699999988079,
+    "fireplace": "authored",
+    "hearth": {
+      "state": "expanded",
+      "error": null,
+      "loading": {
+        "codec": "ktx2",
+        "decoderMs": 714.9000000059605,
+        "surfacesMs": 1343.5999999940395,
+        "installMs": 1348.3999999761581
+      },
+      "removed": 490,
+      "metrics": {
+        "meshes": 4,
+        "triangles": 35658,
+        "geometries": 3,
+        "materials": 3,
+        "textures": 7,
+        "estimatedAllocations": 7,
+        "estimatedTextureBytes": 14068507,
+        "textureEstimate": "Block payloads or RGBA8 plus mip overhead, deduplicated by shared image source and upload/sampler state. Excludes driver allocations and render targets.",
+        "maps": [
+          {
+            "name": "",
+            "width": 2048,
+            "height": 1024,
+            "colorSpace": "srgb",
+            "format": 36492,
+            "levels": 12,
+            "estimatedBytes": 2796240
+          },
+          {
+            "name": "",
+            "width": 768,
+            "height": 768,
+            "colorSpace": "srgb-linear",
+            "format": 1023,
+            "levels": 1,
+            "estimatedBytes": 2359296
+          },
+          {
+            "name": "",
+            "width": 512,
+            "height": 256,
+            "colorSpace": "srgb",
+            "format": 1023,
+            "levels": 10,
+            "estimatedBytes": 699051
+          },
+          {
+            "name": "",
+            "width": 2048,
+            "height": 1024,
+            "colorSpace": "",
+            "format": 36492,
+            "levels": 12,
+            "estimatedBytes": 2796240
+          },
+          {
+            "name": "",
+            "width": 1024,
+            "height": 512,
+            "colorSpace": "",
+            "format": 36492,
+            "levels": 11,
+            "estimatedBytes": 699088
+          },
+          {
+            "name": "",
+            "width": 768,
+            "height": 768,
+            "colorSpace": "srgb-linear",
+            "format": 1023,
+            "levels": 1,
+            "estimatedBytes": 2359296
+          },
+          {
+            "name": "",
+            "width": 768,
+            "height": 768,
+            "colorSpace": "srgb-linear",
+            "format": 1023,
+            "levels": 1,
+            "estimatedBytes": 2359296
+          }
+        ]
+      }
+    },
+    "resources": [
+      {
+        "name": "/",
+        "bytes": 2164,
+        "transfer": 2464,
+        "duration": 1665.5
+      },
+      {
+        "name": "/assets/index-DCBvZSXf.js",
+        "bytes": 31878,
+        "transfer": 32178,
+        "duration": 17.80000001192093
+      },
+      {
+        "name": "/assets/three-a-Pn4W8Z.js",
+        "bytes": 151227,
+        "transfer": 151527,
+        "duration": 50.5
+      },
+      {
+        "name": "/assets/index-B-ZoYBGt.css",
+        "bytes": 2660,
+        "transfer": 2960,
+        "duration": 19.400000005960464
+      },
+      {
+        "name": "/assets/loaders-COc8qHHr.js",
+        "bytes": 38098,
+        "transfer": 38398,
+        "duration": 9.799999982118607
+      },
+      {
+        "name": "/assets/hearth/phase2b3d1/v1/silk.webp",
+        "bytes": 1982,
+        "transfer": 2282,
+        "duration": 12.199999988079071
+      },
+      {
+        "name": "/assets/hearth/phase2b3d1/v1/lighting/indirect.png",
+        "bytes": 385984,
+        "transfer": 386284,
+        "duration": 14.400000005960464
+      },
+      {
+        "name": "/assets/hearth/phase2b3d/v2/contact.png",
+        "bytes": 10176,
+        "transfer": 10476,
+        "duration": 17
+      },
+      {
+        "name": "/assets/hearth/phase2b3d1/v1/lighting/fen.png",
+        "bytes": 123006,
+        "transfer": 123306,
+        "duration": 12.400000005960464
+      },
+      {
+        "name": "/assets/hearth/phase2b3d1/v1/extension/fen-contact.png",
+        "bytes": 10280,
+        "transfer": 10580,
+        "duration": 20.099999994039536
+      },
+      {
+        "name": "/assets/hearth/phase2b3d1/v1/extension/east.png",
+        "bytes": 347669,
+        "transfer": 347969,
+        "duration": 27.599999994039536
+      },
+      {
+        "name": "/assets/fireplace/fireplace-v1.glb",
+        "bytes": 4845056,
+        "transfer": 4845356,
+        "duration": 62.30000001192093
+      },
+      {
+        "name": "/assets/hearth/phase2b3d1/v1/pair.glb",
+        "bytes": 585036,
+        "transfer": 585336,
+        "duration": 21.30000001192093
+      },
+      {
+        "name": "/assets/hearth/phase2b3d1/v1/extension/east.glb",
+        "bytes": 263188,
+        "transfer": 263488,
+        "duration": 17.400000005960464
+      },
+      {
+        "name": "/assets/basis_transcoder-o4Hde_L7.js",
+        "bytes": 15169,
+        "transfer": 15469,
+        "duration": 21.5
+      },
+      {
+        "name": "/assets/basis_transcoder-VXdx5NbI.wasm",
+        "bytes": 527333,
+        "transfer": 527633,
+        "duration": 22.19999998807907
+      },
+      {
+        "name": "/favicon.svg",
+        "bytes": 246,
+        "transfer": 546,
+        "duration": 14.400000005960464
+      },
+      {
+        "name": "/assets/hearth/phase2b3d1/v1/oak.ktx2",
+        "bytes": 2172666,
+        "transfer": 2172966,
+        "duration": 120.59999999403954
+      },
+      {
+        "name": "/assets/hearth/phase2b3d1/v1/normal.ktx2",
+        "bytes": 1452366,
+        "transfer": 1452666,
+        "duration": 30.19999998807907
+      },
+      {
+        "name": "/assets/hearth/phase2b3d1/v1/finish.ktx2",
+        "bytes": 264156,
+        "transfer": 264456,
+        "duration": 11.900000005960464
+      }
+    ],
+    "bodyBytes": 11230340,
+    "transferBytes": 11236340,
+    "assetBytes": 10988898,
+    "inventory": {
+      "parts": [
+        {
+          "name": "Fauteuil",
+          "geometry": 163,
+          "material": 154,
+          "bindings": {
+            "map": 153,
+            "lightMap": 156,
+            "emissiveMap": 158,
+            "normalMap": 160,
+            "roughnessMap": 162,
+            "metalnessMap": 162
+          },
+          "triangles": 11856,
+          "world": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "name": "Rayon",
+          "geometry": 164,
+          "material": 154,
+          "bindings": {
+            "map": 153,
+            "lightMap": 156,
+            "emissiveMap": 158,
+            "normalMap": 160,
+            "roughnessMap": 162,
+            "metalnessMap": 162
+          },
+          "triangles": 6434,
+          "world": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "name": "Fen",
+          "geometry": 163,
+          "material": 165,
+          "bindings": {
+            "map": 153,
+            "lightMap": 167,
+            "emissiveMap": 158,
+            "normalMap": 160,
+            "roughnessMap": 162,
+            "metalnessMap": 162
+          },
+          "triangles": 11856,
+          "world": [
+            0.48887208186052755,
+            0,
+            0.8723554823449863,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -0.8723554823449863,
+            0,
+            0.48887208186052755,
+            0,
+            -5.585375115708915,
+            0,
+            -3.272566302038006,
+            1
+          ]
+        },
+        {
+          "name": "Est",
+          "geometry": 171,
+          "material": 168,
+          "bindings": {
+            "map": 153,
+            "lightMap": 170,
+            "emissiveMap": 158,
+            "normalMap": 160,
+            "roughnessMap": 162,
+            "metalnessMap": 162
+          },
+          "triangles": 5512,
+          "world": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "maps": [
+        {
+          "key": 2,
+          "image": 1,
+          "name": "generated",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/3/map",
+            "MeshStandardMaterial/55/map"
+          ]
+        },
+        {
+          "key": 5,
+          "image": 4,
+          "name": "generated",
+          "width": 1024,
+          "height": 512,
+          "levels": 11,
+          "bytes": 2796204,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/6/map"
+          ]
+        },
+        {
+          "key": 8,
+          "image": 7,
+          "name": "generated",
+          "width": 1024,
+          "height": 512,
+          "levels": 11,
+          "bytes": 2796204,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/9/map"
+          ]
+        },
+        {
+          "key": 11,
+          "image": 10,
+          "name": "generated",
+          "width": 1024,
+          "height": 512,
+          "levels": 11,
+          "bytes": 2796204,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/12/map"
+          ]
+        },
+        {
+          "key": 14,
+          "image": 13,
+          "name": "generated",
+          "width": 1024,
+          "height": 512,
+          "levels": 11,
+          "bytes": 2796204,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/15/map"
+          ]
+        },
+        {
+          "key": 17,
+          "image": 16,
+          "name": "generated",
+          "width": 1024,
+          "height": 512,
+          "levels": 11,
+          "bytes": 2796204,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/18/map"
+          ]
+        },
+        {
+          "key": 20,
+          "image": 19,
+          "name": "generated",
+          "width": 1024,
+          "height": 128,
+          "levels": 11,
+          "bytes": 699068,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/21/map"
+          ]
+        },
+        {
+          "key": 23,
+          "image": 22,
+          "name": "generated",
+          "width": 1024,
+          "height": 128,
+          "levels": 11,
+          "bytes": 699068,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/24/map"
+          ]
+        },
+        {
+          "key": 26,
+          "image": 25,
+          "name": "generated",
+          "width": 1024,
+          "height": 128,
+          "levels": 11,
+          "bytes": 699068,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/27/map"
+          ]
+        },
+        {
+          "key": 29,
+          "image": 28,
+          "name": "generated",
+          "width": 1024,
+          "height": 128,
+          "levels": 11,
+          "bytes": 699068,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/30/map"
+          ]
+        },
+        {
+          "key": 32,
+          "image": 31,
+          "name": "generated",
+          "width": 1024,
+          "height": 128,
+          "levels": 11,
+          "bytes": 699068,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/33/map"
+          ]
+        },
+        {
+          "key": 35,
+          "image": 34,
+          "name": "generated",
+          "width": 1024,
+          "height": 128,
+          "levels": 11,
+          "bytes": 699068,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/36/map"
+          ]
+        },
+        {
+          "key": 38,
+          "image": 37,
+          "name": "generated",
+          "width": 1024,
+          "height": 128,
+          "levels": 11,
+          "bytes": 699068,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/39/map"
+          ]
+        },
+        {
+          "key": 41,
+          "image": 40,
+          "name": "generated",
+          "width": 64,
+          "height": 64,
+          "levels": 7,
+          "bytes": 21844,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "MeshBasicMaterial/42/map"
+          ]
+        },
+        {
+          "key": 44,
+          "image": 43,
+          "name": "fen-contact.png",
+          "width": 192,
+          "height": 192,
+          "levels": 8,
+          "bytes": 196600,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "MeshBasicMaterial/45/alphaMap"
+          ]
+        },
+        {
+          "key": 47,
+          "image": 46,
+          "name": "contact.png",
+          "width": 192,
+          "height": 192,
+          "levels": 8,
+          "bytes": 196600,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "MeshBasicMaterial/48/alphaMap"
+          ]
+        },
+        {
+          "key": 50,
+          "image": 49,
+          "name": "generated",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "bytes": 5592404,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/51/map"
+          ]
+        },
+        {
+          "key": 53,
+          "image": 52,
+          "name": "generated",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "bytes": 1398100,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/54/map",
+            "MeshStandardMaterial/56/map",
+            "MeshStandardMaterial/57/map"
+          ]
+        },
+        {
+          "key": 59,
+          "image": 58,
+          "name": "generated",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "bytes": 1398100,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/60/map"
+          ]
+        },
+        {
+          "key": 62,
+          "image": 61,
+          "name": "generated",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "bytes": 1398100,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshLambertMaterial/63/map"
+          ]
+        },
+        {
+          "key": 65,
+          "image": 64,
+          "name": "generated",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshBasicMaterial/66/map"
+          ]
+        },
+        {
+          "key": 68,
+          "image": 67,
+          "name": "generated",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshBasicMaterial/69/map"
+          ]
+        },
+        {
+          "key": 71,
+          "image": 70,
+          "name": "generated",
+          "width": 32,
+          "height": 32,
+          "levels": 6,
+          "bytes": 5460,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "PointsMaterial/72/map"
+          ]
+        },
+        {
+          "key": 74,
+          "image": 73,
+          "name": "limestone-basecolor",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "bytes": 5592404,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "Runtime_Limestone/75/map"
+          ]
+        },
+        {
+          "key": 77,
+          "image": 76,
+          "name": "contact-occlusion",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "bytes": 5592404,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Limestone/75/aoMap",
+            "Runtime_Mortar/84/aoMap",
+            "Runtime_Charcoal/91/aoMap",
+            "Runtime_Firebrick/98/aoMap",
+            "Runtime_Iron/105/aoMap",
+            "Runtime_Brass/112/aoMap",
+            "Runtime_SplitOak/119/aoMap",
+            "Runtime_Bark/126/aoMap",
+            "Runtime_EndGrain/133/aoMap",
+            "Runtime_Ash/140/aoMap",
+            "Runtime_Ember/147/aoMap"
+          ]
+        },
+        {
+          "key": 79,
+          "image": 78,
+          "name": "limestone-normal",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "bytes": 1398100,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Limestone/75/normalMap"
+          ]
+        },
+        {
+          "key": 81,
+          "image": 80,
+          "name": "Hearth_contact_occlusion-limestone-orm",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Limestone/75/roughnessMap",
+            "Runtime_Limestone/75/metalnessMap"
+          ]
+        },
+        {
+          "key": 83,
+          "image": 82,
+          "name": "mortar-basecolor",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "Runtime_Mortar/84/map"
+          ]
+        },
+        {
+          "key": 86,
+          "image": 85,
+          "name": "mortar-normal",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Mortar/84/normalMap"
+          ]
+        },
+        {
+          "key": 88,
+          "image": 87,
+          "name": "mortar-orm",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Mortar/84/roughnessMap",
+            "Runtime_Mortar/84/metalnessMap"
+          ]
+        },
+        {
+          "key": 90,
+          "image": 89,
+          "name": "charcoal-basecolor",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "bytes": 1398100,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "Runtime_Charcoal/91/map"
+          ]
+        },
+        {
+          "key": 93,
+          "image": 92,
+          "name": "charcoal-normal",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "bytes": 1398100,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Charcoal/91/normalMap"
+          ]
+        },
+        {
+          "key": 95,
+          "image": 94,
+          "name": "charcoal-orm",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Charcoal/91/roughnessMap",
+            "Runtime_Charcoal/91/metalnessMap"
+          ]
+        },
+        {
+          "key": 97,
+          "image": 96,
+          "name": "firebrick-basecolor",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "bytes": 1398100,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "Runtime_Firebrick/98/map"
+          ]
+        },
+        {
+          "key": 100,
+          "image": 99,
+          "name": "firebrick-normal",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "bytes": 1398100,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Firebrick/98/normalMap"
+          ]
+        },
+        {
+          "key": 102,
+          "image": 101,
+          "name": "Hearth_contact_occlusion-firebrick-orm",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Firebrick/98/roughnessMap",
+            "Runtime_Firebrick/98/metalnessMap"
+          ]
+        },
+        {
+          "key": 104,
+          "image": 103,
+          "name": "iron-basecolor",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "Runtime_Iron/105/map"
+          ]
+        },
+        {
+          "key": 107,
+          "image": 106,
+          "name": "iron-normal",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Iron/105/normalMap"
+          ]
+        },
+        {
+          "key": 109,
+          "image": 108,
+          "name": "iron-orm",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Iron/105/roughnessMap",
+            "Runtime_Iron/105/metalnessMap"
+          ]
+        },
+        {
+          "key": 111,
+          "image": 110,
+          "name": "brass-basecolor",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "Runtime_Brass/112/map"
+          ]
+        },
+        {
+          "key": 114,
+          "image": 113,
+          "name": "brass-normal",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Brass/112/normalMap"
+          ]
+        },
+        {
+          "key": 116,
+          "image": 115,
+          "name": "brass-orm",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Brass/112/roughnessMap",
+            "Runtime_Brass/112/metalnessMap"
+          ]
+        },
+        {
+          "key": 118,
+          "image": 117,
+          "name": "splitoak-basecolor",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "bytes": 5592404,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "Runtime_SplitOak/119/map"
+          ]
+        },
+        {
+          "key": 121,
+          "image": 120,
+          "name": "splitoak-normal",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "bytes": 1398100,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_SplitOak/119/normalMap"
+          ]
+        },
+        {
+          "key": 123,
+          "image": 122,
+          "name": "Hearth_contact_occlusion-splitoak-orm",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_SplitOak/119/roughnessMap",
+            "Runtime_SplitOak/119/metalnessMap"
+          ]
+        },
+        {
+          "key": 125,
+          "image": 124,
+          "name": "bark-basecolor",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "bytes": 5592404,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "Runtime_Bark/126/map"
+          ]
+        },
+        {
+          "key": 128,
+          "image": 127,
+          "name": "bark-normal",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "bytes": 1398100,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Bark/126/normalMap"
+          ]
+        },
+        {
+          "key": 130,
+          "image": 129,
+          "name": "Hearth_contact_occlusion-bark-orm",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Bark/126/roughnessMap",
+            "Runtime_Bark/126/metalnessMap"
+          ]
+        },
+        {
+          "key": 132,
+          "image": 131,
+          "name": "endgrain-basecolor",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "bytes": 1398100,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "Runtime_EndGrain/133/map"
+          ]
+        },
+        {
+          "key": 135,
+          "image": 134,
+          "name": "endgrain-normal",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "bytes": 1398100,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_EndGrain/133/normalMap"
+          ]
+        },
+        {
+          "key": 137,
+          "image": 136,
+          "name": "endgrain-orm",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_EndGrain/133/roughnessMap",
+            "Runtime_EndGrain/133/metalnessMap"
+          ]
+        },
+        {
+          "key": 139,
+          "image": 138,
+          "name": "ash-basecolor",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "Runtime_Ash/140/map"
+          ]
+        },
+        {
+          "key": 142,
+          "image": 141,
+          "name": "ash-normal",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Ash/140/normalMap"
+          ]
+        },
+        {
+          "key": 144,
+          "image": 143,
+          "name": "ash-orm",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Ash/140/roughnessMap",
+            "Runtime_Ash/140/metalnessMap"
+          ]
+        },
+        {
+          "key": 146,
+          "image": 145,
+          "name": "ember-basecolor",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "Runtime_Ember/147/map",
+            "Runtime_Ember/147/emissiveMap"
+          ]
+        },
+        {
+          "key": 149,
+          "image": 148,
+          "name": "ember-normal",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Ember/147/normalMap"
+          ]
+        },
+        {
+          "key": 151,
+          "image": 150,
+          "name": "ember-orm",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Ember/147/roughnessMap",
+            "Runtime_Ember/147/metalnessMap"
+          ]
+        },
+        {
+          "key": 153,
+          "image": 152,
+          "name": "generated",
+          "width": 2048,
+          "height": 1024,
+          "levels": 12,
+          "bytes": 2796240,
+          "format": "BC7",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/154/map",
+            "MeshStandardMaterial/165/map",
+            "MeshStandardMaterial/168/map"
+          ]
+        },
+        {
+          "key": 156,
+          "image": 155,
+          "name": "indirect.png",
+          "width": 768,
+          "height": 768,
+          "levels": 1,
+          "bytes": 2359296,
+          "format": "RGBA8",
+          "space": "srgb-linear",
+          "refs": [
+            "MeshStandardMaterial/154/lightMap"
+          ]
+        },
+        {
+          "key": 158,
+          "image": 157,
+          "name": "silk.webp",
+          "width": 512,
+          "height": 256,
+          "levels": 10,
+          "bytes": 699052,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/154/emissiveMap",
+            "MeshStandardMaterial/165/emissiveMap",
+            "MeshStandardMaterial/168/emissiveMap"
+          ]
+        },
+        {
+          "key": 160,
+          "image": 159,
+          "name": "generated",
+          "width": 2048,
+          "height": 1024,
+          "levels": 12,
+          "bytes": 2796240,
+          "format": "BC7",
+          "space": "data",
+          "refs": [
+            "MeshStandardMaterial/154/normalMap",
+            "MeshStandardMaterial/165/normalMap",
+            "MeshStandardMaterial/168/normalMap"
+          ]
+        },
+        {
+          "key": 162,
+          "image": 161,
+          "name": "generated",
+          "width": 1024,
+          "height": 512,
+          "levels": 11,
+          "bytes": 699088,
+          "format": "BC7",
+          "space": "data",
+          "refs": [
+            "MeshStandardMaterial/154/roughnessMap",
+            "MeshStandardMaterial/154/metalnessMap",
+            "MeshStandardMaterial/165/roughnessMap",
+            "MeshStandardMaterial/165/metalnessMap",
+            "MeshStandardMaterial/168/roughnessMap",
+            "MeshStandardMaterial/168/metalnessMap"
+          ]
+        },
+        {
+          "key": 167,
+          "image": 166,
+          "name": "fen.png",
+          "width": 768,
+          "height": 768,
+          "levels": 1,
+          "bytes": 2359296,
+          "format": "RGBA8",
+          "space": "srgb-linear",
+          "refs": [
+            "MeshStandardMaterial/165/lightMap"
+          ]
+        },
+        {
+          "key": 170,
+          "image": 169,
+          "name": "east.png",
+          "width": 768,
+          "height": 768,
+          "levels": 1,
+          "bytes": 2359296,
+          "format": "RGBA8",
+          "space": "srgb-linear",
+          "refs": [
+            "MeshStandardMaterial/168/lightMap"
+          ]
+        }
+      ],
+      "bytes": 86491304,
+      "extensions": [
+        "EXT_disjoint_timer_query_webgl2",
+        "EXT_texture_compression_bptc",
+        "EXT_texture_compression_rgtc",
+        "WEBGL_compressed_texture_s3tc",
+        "WEBGL_compressed_texture_s3tc_srgb",
+        "WEBGL_lose_context"
+      ],
+      "gpuUploads": [],
+      "sceneRevision": "winter-cafe/hearth-2b3d1-v1-expanded"
+    }
+  },
+  "before": {
+    "mode": "seated",
+    "position": [
+      0,
+      0,
+      -2.2951789425375497
+    ],
+    "camera": [
+      -1.73,
+      1.14,
+      -3.45
+    ],
+    "yaw": 0,
+    "pitch": 0.035,
+    "velocity": [
+      0,
+      0,
+      0
+    ],
+    "keys": [],
+    "active": false,
+    "seat": "D",
+    "nearby": null,
+    "colliding": null,
+    "calls": 96,
+    "triangles": 273620,
+    "fps": 0,
+    "reducedMotion": false,
+    "quality": "balanced",
+    "pixelRatio": 1.0000000298023224,
+    "pointerLocked": false,
+    "gpu": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+  },
+  "probe": {
+    "meshes": 132,
+    "triangles": 278687,
+    "geometries": 74,
+    "materials": 60,
+    "textures": 73,
+    "estimatedAllocations": 63,
+    "estimatedTextureBytes": 86485819,
+    "textureEstimate": "Block payloads or RGBA8 plus mip overhead, deduplicated by shared image source and upload/sampler state. Excludes driver allocations and render targets.",
+    "maps": [
+      {
+        "name": "",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "",
+        "width": 1024,
+        "height": 512,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 2796203
+      },
+      {
+        "name": "",
+        "width": 1024,
+        "height": 512,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 2796203
+      },
+      {
+        "name": "",
+        "width": 1024,
+        "height": 512,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 2796203
+      },
+      {
+        "name": "",
+        "width": 1024,
+        "height": 512,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 2796203
+      },
+      {
+        "name": "",
+        "width": 1024,
+        "height": 512,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 2796203
+      },
+      {
+        "name": "",
+        "width": 1024,
+        "height": 128,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 699051
+      },
+      {
+        "name": "",
+        "width": 1024,
+        "height": 128,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 699051
+      },
+      {
+        "name": "",
+        "width": 1024,
+        "height": 128,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 699051
+      },
+      {
+        "name": "",
+        "width": 1024,
+        "height": 128,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 699051
+      },
+      {
+        "name": "",
+        "width": 1024,
+        "height": 128,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 699051
+      },
+      {
+        "name": "",
+        "width": 1024,
+        "height": 128,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 699051
+      },
+      {
+        "name": "",
+        "width": 1024,
+        "height": 128,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 699051
+      },
+      {
+        "name": "",
+        "width": 64,
+        "height": 64,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 7,
+        "estimatedBytes": 21846
+      },
+      {
+        "name": "",
+        "width": 192,
+        "height": 192,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 8,
+        "estimatedBytes": 196608
+      },
+      {
+        "name": "",
+        "width": 192,
+        "height": 192,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 8,
+        "estimatedBytes": 196608
+      },
+      {
+        "name": "",
+        "width": 1024,
+        "height": 1024,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 5592406
+      },
+      {
+        "name": "",
+        "width": 512,
+        "height": 512,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 10,
+        "estimatedBytes": 1398102
+      },
+      {
+        "name": "",
+        "width": 512,
+        "height": 512,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 10,
+        "estimatedBytes": 1398102
+      },
+      {
+        "name": "",
+        "width": 512,
+        "height": 512,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 10,
+        "estimatedBytes": 1398102
+      },
+      {
+        "name": "",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "limestone-basecolor",
+        "width": 1024,
+        "height": 1024,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 5592406
+      },
+      {
+        "name": "contact-occlusion",
+        "width": 1024,
+        "height": 1024,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 5592406
+      },
+      {
+        "name": "limestone-normal",
+        "width": 512,
+        "height": 512,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 10,
+        "estimatedBytes": 1398102
+      },
+      {
+        "name": "Hearth_contact_occlusion-limestone-orm",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "mortar-basecolor",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "contact-occlusion",
+        "width": 1024,
+        "height": 1024,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 5592406
+      },
+      {
+        "name": "mortar-normal",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "mortar-orm",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "charcoal-basecolor",
+        "width": 512,
+        "height": 512,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 10,
+        "estimatedBytes": 1398102
+      },
+      {
+        "name": "contact-occlusion",
+        "width": 1024,
+        "height": 1024,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 5592406
+      },
+      {
+        "name": "charcoal-normal",
+        "width": 512,
+        "height": 512,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 10,
+        "estimatedBytes": 1398102
+      },
+      {
+        "name": "charcoal-orm",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "firebrick-basecolor",
+        "width": 512,
+        "height": 512,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 10,
+        "estimatedBytes": 1398102
+      },
+      {
+        "name": "contact-occlusion",
+        "width": 1024,
+        "height": 1024,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 5592406
+      },
+      {
+        "name": "firebrick-normal",
+        "width": 512,
+        "height": 512,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 10,
+        "estimatedBytes": 1398102
+      },
+      {
+        "name": "Hearth_contact_occlusion-firebrick-orm",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "iron-basecolor",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "contact-occlusion",
+        "width": 1024,
+        "height": 1024,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 5592406
+      },
+      {
+        "name": "iron-normal",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "iron-orm",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "brass-basecolor",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "contact-occlusion",
+        "width": 1024,
+        "height": 1024,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 5592406
+      },
+      {
+        "name": "brass-normal",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "brass-orm",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "splitoak-basecolor",
+        "width": 1024,
+        "height": 1024,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 5592406
+      },
+      {
+        "name": "contact-occlusion",
+        "width": 1024,
+        "height": 1024,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 5592406
+      },
+      {
+        "name": "splitoak-normal",
+        "width": 512,
+        "height": 512,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 10,
+        "estimatedBytes": 1398102
+      },
+      {
+        "name": "Hearth_contact_occlusion-splitoak-orm",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "bark-basecolor",
+        "width": 1024,
+        "height": 1024,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 5592406
+      },
+      {
+        "name": "contact-occlusion",
+        "width": 1024,
+        "height": 1024,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 5592406
+      },
+      {
+        "name": "bark-normal",
+        "width": 512,
+        "height": 512,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 10,
+        "estimatedBytes": 1398102
+      },
+      {
+        "name": "Hearth_contact_occlusion-bark-orm",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "endgrain-basecolor",
+        "width": 512,
+        "height": 512,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 10,
+        "estimatedBytes": 1398102
+      },
+      {
+        "name": "contact-occlusion",
+        "width": 1024,
+        "height": 1024,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 5592406
+      },
+      {
+        "name": "endgrain-normal",
+        "width": 512,
+        "height": 512,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 10,
+        "estimatedBytes": 1398102
+      },
+      {
+        "name": "endgrain-orm",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "ash-basecolor",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "contact-occlusion",
+        "width": 1024,
+        "height": 1024,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 5592406
+      },
+      {
+        "name": "ash-normal",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "ash-orm",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "ember-basecolor",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "contact-occlusion",
+        "width": 1024,
+        "height": 1024,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 5592406
+      },
+      {
+        "name": "ember-normal",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "ember-orm",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "",
+        "width": 2048,
+        "height": 1024,
+        "colorSpace": "srgb",
+        "format": 36492,
+        "levels": 12,
+        "estimatedBytes": 2796240
+      },
+      {
+        "name": "",
+        "width": 768,
+        "height": 768,
+        "colorSpace": "srgb-linear",
+        "format": 1023,
+        "levels": 1,
+        "estimatedBytes": 2359296
+      },
+      {
+        "name": "",
+        "width": 512,
+        "height": 256,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 10,
+        "estimatedBytes": 699051
+      },
+      {
+        "name": "",
+        "width": 2048,
+        "height": 1024,
+        "colorSpace": "",
+        "format": 36492,
+        "levels": 12,
+        "estimatedBytes": 2796240
+      },
+      {
+        "name": "",
+        "width": 1024,
+        "height": 512,
+        "colorSpace": "",
+        "format": 36492,
+        "levels": 11,
+        "estimatedBytes": 699088
+      },
+      {
+        "name": "",
+        "width": 768,
+        "height": 768,
+        "colorSpace": "srgb-linear",
+        "format": 1023,
+        "levels": 1,
+        "estimatedBytes": 2359296
+      },
+      {
+        "name": "",
+        "width": 768,
+        "height": 768,
+        "colorSpace": "srgb-linear",
+        "format": 1023,
+        "levels": 1,
+        "estimatedBytes": 2359296
+      }
+    ]
+  },
+  "benchmark": {
+    "warmup": 180,
+    "uncapped": false,
+    "fps": 60.00033287285922,
+    "frameMs": {
+      "samples": 721,
+      "mean": 16.66657420249653,
+      "median": 16.69999999999891,
+      "p95": 16.80000000000109,
+      "p99": 17.200000000000728,
+      "max": 25.399999999999636
+    },
+    "cpuMs": {
+      "samples": 721,
+      "mean": 1.9554785022953842,
+      "median": 1.7999999821186066,
+      "p95": 3,
+      "p99": 4.700000017881393,
+      "max": 20.69999998807907
+    },
+    "gpuMs": {
+      "samples": 721,
+      "mean": 8.241584090152566,
+      "median": 7.734062,
+      "p95": 11.361666,
+      "p99": 12.563229,
+      "max": 16.508437
+    },
+    "gpuUnavailable": null,
+    "elapsedMs": 12016.599999999999,
+    "gaps": {
+      "over20ms": 4,
+      "over33_3ms": 0,
+      "firstTimestamp": 6126.7,
+      "events": []
+    },
+    "drawCalls": 96,
+    "triangles": 273620,
+    "geometries": 63,
+    "textures": 60,
+    "width": 1280,
+    "height": 720,
+    "mode": "seated",
+    "view": "D",
+    "pose": {
+      "id": "D",
+      "sceneRevision": "winter-cafe/hearth-2b3d1-v1-expanded",
+      "position": [
+        -1.73,
+        1.14,
+        -3.45
+      ],
+      "quaternion": [
+        -0.015273525686811075,
+        -0.4252690293944799,
+        -0.007177907256568874,
+        0.9049096362059514
+      ],
+      "target": [
+        0.55,
+        1.04,
+        -5.34
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "worldUp": [
+        0.025981429777047205,
+        0.9994303941210209,
+        -0.021537237841499652
+      ],
+      "worldMatrix": [
+        0.6381894605705863,
+        3.469446951953614e-18,
+        0.7698793492597551,
+        0,
+        0.025981429777047198,
+        0.9994303941210209,
+        -0.02153723784149965,
+        0,
+        -0.769440821456312,
+        0.0337474044498382,
+        0.6378259441019428,
+        0,
+        -1.73,
+        1.14,
+        -3.45,
+        1
+      ],
+      "projectionMatrix": [
+        0.8498447964083818,
+        0,
+        0,
+        0,
+        0,
+        1.5108351936149012,
+        0,
+        0,
+        0,
+        0,
+        -1.001222969592529,
+        -1,
+        0,
+        0,
+        -0.1100672633275891,
+        0
+      ],
+      "verticalFov": 67,
+      "aspect": 1.7777777777777777,
+      "resolution": {
+        "width": 1280,
+        "height": 720
+      },
+      "near": 0.055,
+      "far": 90,
+      "zoom": 1,
+      "exposure": 1.12
+    },
+    "batching": "global",
+    "revision": "winter-cafe/hearth-2b3d1-v1-expanded",
+    "quality": "balanced",
+    "seatedRate": null,
+    "timing": {
+      "frameMs": "Intervals between rendered requestAnimationFrame timestamps. Browser refresh limits apply.",
+      "cpuMs": "Main-thread wall time from frame tasks through WebGL submission, including any waits.",
+      "gpuMs": "EXT_disjoint_timer_query_webgl2 around renderer.render"
+    }
+  },
+  "longTasks": [],
+  "turns": 0,
+  "collisions": 0,
+  "minZ": null,
+  "maxZ": null,
+  "calls": {
+    "min": 96,
+    "max": 96,
+    "mean": 96
+  },
+  "triangles": {
+    "min": 273620,
+    "max": 273620,
+    "mean": 273620
+  },
+  "end": {
+    "now": 18167.59999999404,
+    "resources": 19,
+    "heap": 35840336,
+    "snapshot": {
+      "mode": "seated",
+      "position": [
+        0,
+        0,
+        -2.2951789425375497
+      ],
+      "camera": [
+        -1.73,
+        1.14,
+        -3.45
+      ],
+      "yaw": 0,
+      "pitch": 0.035,
+      "velocity": [
+        0,
+        0,
+        0
+      ],
+      "keys": [],
+      "active": false,
+      "seat": "D",
+      "nearby": null,
+      "colliding": null,
+      "calls": 96,
+      "triangles": 273620,
+      "fps": 0,
+      "reducedMotion": false,
+      "quality": "balanced",
+      "pixelRatio": 1.0000000298023224,
+      "pointerLocked": false,
+      "gpu": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    }
+  }
+}

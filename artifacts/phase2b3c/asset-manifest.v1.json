@@ -1,0 +1,185 @@
+{
+  "version": "2B.3C.1",
+  "blender": "5.3.1",
+  "seed": 310121,
+  "master": {
+    "file": "blender/authored/phase2b3c/Winter-Cafe-2B3C.blend",
+    "bytes": 110516242,
+    "sha256": "191e04bcbd71febfe1d084bd5e4073c6ab5893034cfa75914cecd3b678f9d085",
+    "license": "Project scene. Preserve all embedded credits."
+  },
+  "base": {
+    "blender/authored/phase2b3b/Winter-Cafe-2B3B.blend": "d80ed63f71acff2456ed5c3a7ad5b5f908b619d8dc2d8860f35cd75532038a1b",
+    "artifacts/phase2a/cameras.json": "82fe5598b85a79900ca4d39ff34db4c578f5fe8e6a0b3531b9312f2908757b67",
+    "artifacts/phase2b2/original-cameras.json": "934ab3ed88b6d9b954650821276e108e83d11acaec2bb0a14c98c39568e1a037"
+  },
+  "authored": "Original machine, grinders, preparation tools, display, pastry models except the scanned croissants, stone and cabinetry, drawings, local lights and review cameras. No new third-party model, texture or font file distributed with this edition.",
+  "reference": "Approved packed 2B.3B master, prior audit and Camera A image. No new reference image was available in this session.",
+  "inputs": [
+    {
+      "file": "blender/source-assets/phase2b3c/bar.png",
+      "sha256": "0ffbda98ac998f1fd5470b3f1b2225d771c0430830ff2d1b5b0f37f1a7296aee",
+      "bytes": 6956,
+      "license": "Original project work",
+      "source": "blender/phase2b3c/press.py",
+      "role": "Required raster artwork. Original layout set locally in Georgia and Segoe UI."
+    },
+    {
+      "file": "blender/source-assets/phase2b3c/card0.png",
+      "sha256": "610f16a61d76f129ca828557f69a836fbb7368ad2cd683c8f37bbf82e339d0e7",
+      "bytes": 6526,
+      "license": "Original project work",
+      "source": "blender/phase2b3c/press.py",
+      "role": "Required raster artwork. Original layout set locally in Georgia and Segoe UI."
+    },
+    {
+      "file": "blender/source-assets/phase2b3c/card1.png",
+      "sha256": "549733d69d7c75a59c1e9f1284ed532882bf96da534c69edb4ac873bb19916d6",
+      "bytes": 6016,
+      "license": "Original project work",
+      "source": "blender/phase2b3c/press.py",
+      "role": "Required raster artwork. Original layout set locally in Georgia and Segoe UI."
+    },
+    {
+      "file": "blender/source-assets/phase2b3c/card2.png",
+      "sha256": "2522770a0485e98c85955451065f46289644beca69aa62ff399dc4091f79fd6d",
+      "bytes": 4466,
+      "license": "Original project work",
+      "source": "blender/phase2b3c/press.py",
+      "role": "Required raster artwork. Original layout set locally in Georgia and Segoe UI."
+    },
+    {
+      "file": "blender/source-assets/phase2b3c/card3.png",
+      "sha256": "1c260e95ed0f727196457cac632e95d757144509c91b7f0fe5e57ebf00a43c68",
+      "bytes": 5722,
+      "license": "Original project work",
+      "source": "blender/phase2b3c/press.py",
+      "role": "Required raster artwork. Original layout set locally in Georgia and Segoe UI."
+    },
+    {
+      "file": "blender/source-assets/phase2b3c/carte.png",
+      "sha256": "c1a3e9be3c8bf61f0d82f7061dbb1f96c4e38695fb8821684dbbd2754fa02b5c",
+      "bytes": 90937,
+      "license": "Original project work",
+      "source": "blender/phase2b3c/press.py",
+      "role": "Required raster artwork. Original layout set locally in Georgia and Segoe UI."
+    },
+    {
+      "file": "blender/source-assets/phase2b3c/origin0.png",
+      "sha256": "9087b3d135d7d85c231d81e6fa08321413fcf9ede10d06ae1c61442065cfac4c",
+      "bytes": 23998,
+      "license": "Original project work",
+      "source": "blender/phase2b3c/press.py",
+      "role": "Required raster artwork. Original layout set locally in Georgia and Segoe UI."
+    },
+    {
+      "file": "blender/source-assets/phase2b3c/origin1.png",
+      "sha256": "28cd571b453feb7552d24f23c77dd89cc8b835daadba6a3a10bb1c695a964eb9",
+      "bytes": 23867,
+      "license": "Original project work",
+      "source": "blender/phase2b3c/press.py",
+      "role": "Required raster artwork. Original layout set locally in Georgia and Segoe UI."
+    },
+    {
+      "file": "blender/source-assets/phase2b3c/plaque.png",
+      "sha256": "611619dcf55d0cd47a45e6b52975cc8f02891664aee1f60e439bd22aea5f87e2",
+      "bytes": 16503,
+      "license": "Original project work",
+      "source": "blender/phase2b3c/press.py",
+      "role": "Required raster artwork. Original layout set locally in Georgia and Segoe UI."
+    },
+    {
+      "file": "blender/source-assets/phase2b3c/steam.png",
+      "sha256": "dc922ae30bdde6e68c82732d7a18a3b92a851600322805be703f0437799d73c2",
+      "bytes": 7250,
+      "license": "Original project work",
+      "source": "blender/phase2b3c/press.py",
+      "role": "Required raster artwork. Original layout set locally in Georgia and Segoe UI."
+    }
+  ],
+  "inherited": [
+    {
+      "file": "blender/source-assets/phase2b3b/croissant_2k.gltf",
+      "sha256": "568ead4f5e173198f4c7650b51d6e5ebf0b9df64d58f413400647c3935a74407",
+      "bytes": 2680,
+      "source": "https://polyhaven.com/a/croissant",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/croissant/croissant_2k.gltf",
+      "author": {
+        "Greg Zaal": "Processing",
+        "Dario Barresi": "Scanning"
+      },
+      "providerDigest": "10a51b2b36f47e9291b2c51a4dfc7a32",
+      "license": "CC0-1.0",
+      "licenseURL": "https://polyhaven.com/license",
+      "attribution": "None required. Retain credits for provenance."
+    },
+    {
+      "file": "blender/source-assets/phase2b3b/textures/croissant_diff_2k.jpg",
+      "sha256": "b7965b3b90b7885cb6117b0f70139cfcae3edce7a17200b7cbd06e7724030263",
+      "bytes": 1825723,
+      "source": "https://polyhaven.com/a/croissant",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/croissant/croissant_diff_2k.jpg",
+      "author": {
+        "Greg Zaal": "Processing",
+        "Dario Barresi": "Scanning"
+      },
+      "providerDigest": "ee68d4ad86fc74b0c4c372e969a66e28",
+      "license": "CC0-1.0",
+      "licenseURL": "https://polyhaven.com/license",
+      "attribution": "None required. Retain credits for provenance."
+    },
+    {
+      "file": "blender/source-assets/phase2b3b/croissant.bin",
+      "sha256": "d770a5ab7e3bcf3572343d74c7941e87eda87349fe414dd4ab206fa5e1e1524a",
+      "bytes": 44932,
+      "source": "https://polyhaven.com/a/croissant",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/croissant/croissant.bin",
+      "author": {
+        "Greg Zaal": "Processing",
+        "Dario Barresi": "Scanning"
+      },
+      "providerDigest": "8d343f5c5ea635334c05bd74a7f13fab",
+      "license": "CC0-1.0",
+      "licenseURL": "https://polyhaven.com/license",
+      "attribution": "None required. Retain credits for provenance."
+    },
+    {
+      "file": "blender/source-assets/phase2b3b/textures/croissant_nor_gl_2k.jpg",
+      "sha256": "2a25fbd103c703797a05b48357fabafe7e865b29d3767431be1b545260e28c6f",
+      "bytes": 2925439,
+      "source": "https://polyhaven.com/a/croissant",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/croissant/croissant_nor_gl_2k.jpg",
+      "author": {
+        "Greg Zaal": "Processing",
+        "Dario Barresi": "Scanning"
+      },
+      "providerDigest": "3b6dfa99a60aa83a0869c491eb47885b",
+      "license": "CC0-1.0",
+      "licenseURL": "https://polyhaven.com/license",
+      "attribution": "None required. Retain credits for provenance."
+    },
+    {
+      "file": "blender/source-assets/phase2b3b/textures/croissant_arm_2k.jpg",
+      "sha256": "12ff3af92f3716f285771b58aded8d0dd5a417bdea49c433c58144596ad6380c",
+      "bytes": 2133588,
+      "source": "https://polyhaven.com/a/croissant",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/croissant/croissant_arm_2k.jpg",
+      "author": {
+        "Greg Zaal": "Processing",
+        "Dario Barresi": "Scanning"
+      },
+      "providerDigest": "f04f5a228304357276ba0e36fc7b808d",
+      "license": "CC0-1.0",
+      "licenseURL": "https://polyhaven.com/license",
+      "attribution": "None required. Retain credits for provenance."
+    }
+  ],
+  "credits": [
+    "artifacts/phase2b3b/asset-manifest.v1.json",
+    "artifacts/phase2b3a/sources.json",
+    "artifacts/phase2b3a/prints.json",
+    "artifacts/phase2b2/external-sources.json",
+    "public/assets/fireplace/LICENSES.md"
+  ],
+  "reuse": "The Poly Haven croissant scan by Dario Barresi and Greg Zaal is instanced directly from 3B. See inherited for the CC0 files. Inherited walnut, wool, prints, timber, plaster and embedded older data remain covered by the referenced project records."
+}

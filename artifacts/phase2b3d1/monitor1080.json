@@ -1,0 +1,803 @@
+[
+    {
+        "utc":  "2026-12-31T23:18:22.3232677Z",
+        "load":  [
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  3
+                     },
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  1
+                     }
+                 ]
+    },
+    {
+        "utc":  "2026-12-31T23:18:26.6343543Z",
+        "load":  [
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  3
+                     },
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  1
+                     }
+                 ]
+    },
+    {
+        "utc":  "2026-12-31T23:18:30.1084098Z",
+        "load":  [
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  9
+                     },
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  1
+                     }
+                 ]
+    },
+    {
+        "utc":  "2026-12-31T23:18:33.6221450Z",
+        "load":  [
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  7
+                     },
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  1
+                     }
+                 ]
+    },
+    {
+        "utc":  "2026-12-31T23:18:37.0885327Z",
+        "load":  [
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  2
+                     },
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  1
+                     }
+                 ]
+    },
+    {
+        "utc":  "2026-12-31T23:18:40.9308733Z",
+        "load":  [
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  2
+                     },
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  1
+                     }
+                 ]
+    },
+    {
+        "utc":  "2026-12-31T23:18:45.0216401Z",
+        "load":  [
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  6
+                     },
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  1
+                     }
+                 ]
+    },
+    {
+        "utc":  "2026-12-31T23:18:48.5617402Z",
+        "load":  [
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  1
+                     },
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  7
+                     },
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  1
+                     }
+                 ]
+    },
+    {
+        "utc":  "2026-12-31T23:18:52.1099341Z",
+        "load":  [
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  2
+                     },
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  1
+                     }
+                 ]
+    },
+    {
+        "utc":  "2026-12-31T23:18:55.5697566Z",
+        "load":  [
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  3
+                     },
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  1
+                     }
+                 ]
+    },
+    {
+        "utc":  "2026-12-31T23:18:59.0360720Z",
+        "load":  [
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  1
+                     },
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  2
+                     },
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  true,
+                         "percent":  76
+                     }
+                 ]
+    },
+    {
+        "utc":  "2026-12-31T23:19:02.5620114Z",
+        "load":  [
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  1
+                     },
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  true,
+                         "percent":  95
+                     }
+                 ]
+    },
+    {
+        "utc":  "2026-12-31T23:19:13.2969582Z",
+        "load":  [
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  1
+                     },
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  true,
+                         "percent":  95
+                     }
+                 ]
+    },
+    {
+        "utc":  "2026-12-31T23:19:25.9476610Z",
+        "load":  [
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  1
+                     },
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  true,
+                         "percent":  87
+                     }
+                 ]
+    },
+    {
+        "utc":  "2026-12-31T23:19:29.4640926Z",
+        "load":  [
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  1
+                     },
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  true,
+                         "percent":  99
+                     }
+                 ]
+    },
+    {
+        "utc":  "2026-12-31T23:19:33.0229327Z",
+        "load":  [
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  1
+                     },
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  1
+                     },
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  true,
+                         "percent":  84
+                     }
+                 ]
+    },
+    {
+        "utc":  "2026-12-31T23:19:36.6672767Z",
+        "load":  [
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  1
+                     },
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  1
+                     },
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  true,
+                         "percent":  96
+                     }
+                 ]
+    },
+    {
+        "utc":  "2026-12-31T23:19:41.5020519Z",
+        "load":  [
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  5
+                     },
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  4
+                     },
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  1
+                     },
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  true,
+                         "percent":  15
+                     }
+                 ]
+    },
+    {
+        "utc":  "2026-12-31T23:19:45.8364230Z",
+        "load":  [
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  1
+                     },
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  1
+                     },
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  true,
+                         "percent":  95
+                     }
+                 ]
+    },
+    {
+        "utc":  "2026-12-31T23:19:49.4918570Z",
+        "load":  [
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  1
+                     },
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  true,
+                         "percent":  96
+                     }
+                 ]
+    },
+    {
+        "utc":  "2026-12-31T23:19:53.1069713Z",
+        "load":  [
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  1
+                     },
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  true,
+                         "percent":  95
+                     }
+                 ]
+    },
+    {
+        "utc":  "2026-12-31T23:19:56.7788572Z",
+        "load":  [
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  1
+                     },
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  true,
+                         "percent":  96
+                     }
+                 ]
+    },
+    {
+        "utc":  "2026-12-31T23:20:00.3702252Z",
+        "load":  [
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  3
+                     },
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  3
+                     },
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  true,
+                         "percent":  17
+                     }
+                 ]
+    },
+    {
+        "utc":  "2026-12-31T23:20:04.2530149Z",
+        "load":  [
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  1
+                     },
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  1
+                     },
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  true,
+                         "percent":  81
+                     }
+                 ]
+    },
+    {
+        "utc":  "2026-12-31T23:20:07.8065651Z",
+        "load":  [
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  1
+                     },
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  true,
+                         "percent":  96
+                     }
+                 ]
+    },
+    {
+        "utc":  "2026-12-31T23:20:11.3601116Z",
+        "load":  [
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  1
+                     },
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  true,
+                         "percent":  79
+                     }
+                 ]
+    },
+    {
+        "utc":  "2026-12-31T23:20:14.9200942Z",
+        "load":  [
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  1
+                     },
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  true,
+                         "percent":  99
+                     }
+                 ]
+    },
+    {
+        "utc":  "2026-12-31T23:20:18.4284224Z",
+        "load":  [
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  1
+                     },
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  1
+                     },
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  true,
+                         "percent":  85
+                     }
+                 ]
+    },
+    {
+        "utc":  "2026-12-31T23:20:22.0299483Z",
+        "load":  [
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  6
+                     },
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  true,
+                         "percent":  19
+                     }
+                 ]
+    },
+    {
+        "utc":  "2026-12-31T23:20:25.6989711Z",
+        "load":  [
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  1
+                     },
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  true,
+                         "percent":  98
+                     }
+                 ]
+    },
+    {
+        "utc":  "2026-12-31T23:20:29.1636873Z",
+        "load":  [
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  1
+                     },
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  true,
+                         "percent":  95
+                     }
+                 ]
+    },
+    {
+        "utc":  "2026-12-31T23:20:32.6618743Z",
+        "load":  [
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  1
+                     },
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  true,
+                         "percent":  97
+                     }
+                 ]
+    },
+    {
+        "utc":  "2026-12-31T23:20:36.1603133Z",
+        "load":  [
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  1
+                     },
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  true,
+                         "percent":  97
+                     }
+                 ]
+    },
+    {
+        "utc":  "2026-12-31T23:20:39.6819943Z",
+        "load":  [
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  3
+                     },
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  4
+                     },
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  true,
+                         "percent":  16
+                     }
+                 ]
+    },
+    {
+        "utc":  "2026-12-31T23:20:43.3233061Z",
+        "load":  [
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  1
+                     },
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  1
+                     },
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  true,
+                         "percent":  86
+                     }
+                 ]
+    },
+    {
+        "utc":  "2026-12-31T23:20:46.7782223Z",
+        "load":  [
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  1
+                     },
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  true,
+                         "percent":  96
+                     }
+                 ]
+    },
+    {
+        "utc":  "2026-12-31T23:20:50.2705101Z",
+        "load":  [
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  1
+                     },
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  true,
+                         "percent":  85
+                     }
+                 ]
+    },
+    {
+        "utc":  "2026-12-31T23:20:53.7477209Z",
+        "load":  [
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  1
+                     },
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  true,
+                         "percent":  97
+                     }
+                 ]
+    },
+    {
+        "utc":  "2026-12-31T23:20:57.2454722Z",
+        "load":  [
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  2
+                     },
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  true,
+                         "percent":  83
+                     }
+                 ]
+    },
+    {
+        "utc":  "2026-12-31T23:21:00.8095966Z",
+        "load":  [
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  7
+                     }
+                 ]
+    },
+    {
+        "utc":  "2026-12-31T23:21:04.2898432Z",
+        "load":  [
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  5
+                     }
+                 ]
+    },
+    {
+        "utc":  "2026-12-31T23:21:07.7260556Z",
+        "load":  [
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  2
+                     }
+                 ]
+    },
+    {
+        "utc":  "2026-12-31T23:21:11.1619032Z",
+        "load":  [
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  2
+                     }
+                 ]
+    },
+    {
+        "utc":  "2026-12-31T23:21:14.6303295Z",
+        "load":  [
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  2
+                     }
+                 ]
+    },
+    {
+        "utc":  "2026-12-31T23:21:18.0645501Z",
+        "load":  [
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  2
+                     }
+                 ]
+    }
+]

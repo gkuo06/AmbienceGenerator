@@ -4,18 +4,22 @@ import type { AssetLibrary } from '../assets/library';
 /** Compact only the labelled instances, keeping all unrelated global batches intact.
  * The saved arrays also make fallback restoration lossless. Colliders are independent. */
 export function fireplaceVisibility(scene: Scene) {
+  return collectionVisibility(scene, 'Fireplace');
+}
+
+export function collectionVisibility(scene: Scene, target: 'Fireplace' | 'HearthStudy') {
   const batches: { mesh: InstancedMesh; matrices: Float32Array; colors?: Float32Array; labels: string[]; keep: number[] }[] = [];
   const standalone: { object: Object3D; visible: boolean }[] = [];
   let removed = 0;
   scene.traverse(object => {
     if (object instanceof InstancedMesh) {
       const labels = object.userData.sourceCollections as string[] | undefined;
-      if (!labels?.includes('Fireplace')) return;
-      const keep = labels.flatMap((label, i) => label === 'Fireplace' ? [] : [i]);
+      if (!labels?.includes(target)) return;
+      const keep = labels.flatMap((label, i) => label === target ? [] : [i]);
       removed += labels.length - keep.length;
       batches.push({ mesh: object, matrices: new Float32Array(object.instanceMatrix.array),
         colors: object.instanceColor ? new Float32Array(object.instanceColor.array) : undefined, labels: labels.slice(), keep });
-    } else if (object.userData.sourceCollection === 'Fireplace' && !object.userData.keepWithFireplace) {
+    } else if (object.userData.sourceCollection === target && !object.userData.keepWithFireplace) {
       standalone.push({ object, visible: object.visible });
       if (object instanceof Mesh) removed++;
     }
@@ -62,14 +66,17 @@ export function modelMetrics(root: Object3D) {
     const width = image?.width ?? 0, height = image?.height ?? 0;
     const key=[texture.source.uuid,texture.wrapS,texture.wrapT,texture.minFilter,texture.magFilter,texture.anisotropy,
       texture.format,texture.type,texture.generateMipmaps,texture.premultiplyAlpha,texture.flipY,texture.unpackAlignment,texture.colorSpace].join('/');
-    const estimatedBytes=Math.ceil(width * height * 4 * (texture.generateMipmaps ? 4 / 3 : 1));
+    const blocks = 'isCompressedTexture' in texture && texture.mipmaps?.length;
+    const estimatedBytes = blocks ? texture.mipmaps!.reduce((n, level) => n + ('data' in level ? level.data.byteLength : 0), 0)
+      : Math.ceil(width * height * 4 * (texture.generateMipmaps ? 4 / 3 : 1));
     allocations.set(key,estimatedBytes);
-    return { name: texture.name, width, height, colorSpace: texture.colorSpace,estimatedBytes };
+    return { name: texture.name, width, height, colorSpace: texture.colorSpace, format: texture.format,
+      levels: blocks || (texture.generateMipmaps ? 1 + Math.floor(Math.log2(Math.max(width, height))) : 1), estimatedBytes };
   });
   return { meshes, triangles, geometries: geometries.size, materials: materials.size, textures: maps.length,
     estimatedAllocations: allocations.size,
     estimatedTextureBytes: [...allocations.values()].reduce((n, bytes) => n + bytes, 0),
-    textureEstimate: 'RGBA8 plus mip overhead, deduplicated by shared image source and upload/sampler state. Excludes driver allocations and render targets.', maps };
+    textureEstimate: 'Block payloads or RGBA8 plus mip overhead, deduplicated by shared image source and upload/sampler state. Excludes driver allocations and render targets.', maps };
 }
 
 export function authoredFireplace(scene: Scene, assets: Pick<AssetLibrary, 'loadModel' | 'release'>,

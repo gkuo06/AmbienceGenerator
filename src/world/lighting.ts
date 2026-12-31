@@ -35,7 +35,7 @@ export function lighting(b: Builder, m: Materials) {
   // Warm light below the gallery balances the naturally shadowed alcove.
   const alcove = new THREE.PointLight('#e7b887', 18, 7, 2); alcove.position.set(0, 2.6, -3.2); scene.add(alcove);
   const fire = makeFire(scene);
-  addContactShadows(scene);
+  const chairContact = addContactShadows(scene);
   let authored = false, shadows = true;
   fireLight.shadow.mapSize.set(512, 512);
   fireLight.shadow.camera.near = .04; fireLight.shadow.camera.far = 3.5;
@@ -47,7 +47,7 @@ export function lighting(b: Builder, m: Materials) {
     fireLight.color.set(authored ? '#ffb16e' : '#ff9e46');
     fire.flames.forEach((flame, i) => { flame.position.y = fire.heights[i] + (authored ? .055 : 0); });
   }
-  return { key, fireShadow: fireLight.shadow,
+  return { key, chairContact, fireShadow: fireLight.shadow,
     setAuthoredFireplace(enabled: boolean) { authored = enabled; syncFire(); },
     setQuality(quality: string) { shadows = quality !== 'battery'; syncFire(); },
     update(time: number, reduced: boolean) {
@@ -95,7 +95,12 @@ function addContactShadows(scene: THREE.Scene) {
     ...[HEARTH_CHAIR.x, -HEARTH_CHAIR.x].map(x => [x, .03, HEARTH_CHAIR.z, 1.7, 1.7]),
     ...GALLERY_TABLES.map(({ x, floor, z, radius }) => [x, floor, z, radius * 3.2, radius * 3.2]),
   ];
+  let contact: THREE.Mesh | undefined;
   for (const [x, y, z, w, d] of shadows) {
     const mesh = new THREE.Mesh(geometry, mat); mesh.rotation.x = -Math.PI / 2; mesh.position.set(x, y + .006, z); mesh.scale.set(w, d, 1); scene.add(mesh);
+    if (x === HEARTH_CHAIR.x && z === HEARTH_CHAIR.z) mesh.name = 'FenContact';
+    if (x === -HEARTH_CHAIR.x && z === HEARTH_CHAIR.z) contact = mesh;
   }
+  if (!contact) throw new Error('Missing chair shadow');
+  return contact;
 }

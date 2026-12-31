@@ -1,8 +1,28 @@
 # Winter Café asset management
 
-**Start a new revision with Save As. Keep the two approved masters, their inputs and each completed backup unchanged.** A checkout at the recorded commit alone cannot recreate this milestone. The first preservation package contains the working files of 2B.3B.1, including the uncommitted 3A and 3B work, the earlier handoffs and the ignored assets.
+**Start a new revision with Save As. Keep all protected masters, their inputs and each completed backup unchanged.** A checkout at the recorded commit alone cannot recreate this milestone. The first preservation package contains the working files of 2B.3B.1, including the uncommitted 3A and 3B work, the earlier handoffs and the ignored assets.
 
 Use one computer at a time for authoring. Each computer should have an independent local workspace and a local package vault. Use Git for source history. Use a verified package for the matching asset and working-file snapshot. Keep a second, independently verified copy off the authoring computer, plus a disconnected or separately protected copy for recovery from account loss or synchronized damage.
+
+## Phase 2B.3D.1 · Shared browser resources
+
+The [derived release](artifacts/phase2b3d1/release.json) depends on the existing 3C master, corrected 3D v2 assets, seven texture inputs and the already pinned 3A landscape. Its new GLBs, lightmaps, WebP alternatives and KTX2 files live in `public/assets/hearth/phase2b3d1/v1/` with Git source. The original contact mask remains at its v2 URL. No new protected Blender master, untracked artistic dependency or exchange rule is required. Keep the development encoder and its comparison variants outside the checkout. [Rebuild and verify](blender/phase2b3d1/README.md).
+
+## Phase 2B.3D · Derived browser study
+
+The active B and C models use [v2](public/assets/hearth/phase2b3d/v2/inventory.json). Keep [Hearth-study-v2.blend](blender/authored/phase2b3d/Hearth-study-v2.blend) and its [opening record](artifacts/phase2b3d/v2/working-edition.json) alongside v1. Both packed studies are required by the existing inventory rules.
+
+Keep [Hearth-study-v1.blend](blender/authored/phase2b3d/Hearth-study-v1.blend) as a separate packed working edition. It has two meshes, UV0, UV1 and the baked data for the right chair and adjacent bay. Its [opening record](artifacts/phase2b3d/working-edition.json) records the file hash and source. Verify with the [study procedure](blender/phase2b3d/README.md) before authoring. Use Save As under a fresh name for edits.
+
+The existing ignored `blender/authored/` rule includes this working edition as required. The protected 3C, 3B, 3A and historical pins remain unchanged. The [seven plate checksums](public/assets/hearth/phase2b3d/v1/inventory.json) already match the existing catalog. Git carries `blender/phase2b3d/`, the evidence, [credits](blender/phase2b3d/SOURCES.md), the GLB, light and contact maps and their inventory. Keep development and high-resolution inputs out of `public/`.
+
+The study did not publish a handoff or replace a milestone backup. The earlier full backups predate the experiment. For recovery, retain the new Git files and the packed study together. A clean clone with restored 3C inputs can also regenerate the derivative. Preserve the first file's hash independently of any regenerated Blender container.
+
+## Phase 2B.3C.1 · Espresso edition
+
+Preserve [the 3C master](blender/authored/phase2b3c/Winter-Cafe-2B3C.blend), all ten files in `blender/source-assets/phase2b3c/` and the full earlier inventory. The [source manifest](artifacts/phase2b3c/asset-manifest.v1.json) records the artwork and credits. The 3C scene has 56 packed image blocks including the ten new raster plates. Preserve the exact master SHA-256 `191e04bcbd71febfe1d084bd5e4073c6ab5893034cfa75914cecd3b678f9d085`. A rebuild can reproduce geometry yet have different serialized bytes.
+
+The [new guide](blender/phase2b3c/README.md) covers the build and verification. The deep check reopens the earlier editions and compares 3C against 3B. For an older package use the verifier from that release. A 3B-only package cannot supply the later artwork. The new milestone uses the existing five-file backup format, with the espresso checks recorded under `scene.espresso`. Keep the package SHA-256 receipt outside its archive. A local backup still needs a separate off-device copy.
 
 ## Daily handoffs and complete backups
 
@@ -49,10 +69,10 @@ Use Git for Windows for `inventory` and `create`. Check `manifest.json` under `e
 git status --short --branch
 $inventory = Join-Path $env:TEMP ("cafe-" + [guid]::NewGuid().ToString('N') + ".json")
 Invoke-CafeCheck $python '-B' $tool 'inventory' '--out' $inventory
-Invoke-CafeCheck $python '-B' $tool 'create' '--milestone' '2B.3B' '--out' $vault
+Invoke-CafeCheck $python '-B' $tool 'create' '--milestone' '2B.3C.1' '--out' $vault
 ```
 
-The output names a new `WinterCafe-2B.3B-<UTC>-<Git prefix>-<unique suffix>` directory. Save its name, Git revision, `assets.zip` SHA-256 and `preserve.py` SHA-256 in a separate trusted record. Check the new package and test a restore before treating the milestone as protected. A failed run may leave an incomplete new folder. Ignore versions without a successful verification and a completion receipt. Rerun under a fresh version.
+The output names a new `WinterCafe-2B.3C.1-<UTC>-<Git prefix>-<unique suffix>` directory. Save its name, Git revision, `assets.zip` SHA-256 and `preserve.py` SHA-256 in a separate trusted record. Check the new package and test a restore before treating the milestone as protected. A failed run may leave an incomplete new folder. Ignore versions without a successful verification and a completion receipt. Rerun under a fresh version.
 
 The package has five files. Keep them together.
 
@@ -123,7 +143,7 @@ Invoke-CafeCheck $python '-B' $restoredTool 'compare' $pkg '--root' $dest '--ext
 
 `restore` requires a nonexistent destination and uses exclusive file creation. It refuses unsafe Windows paths, case collisions and unexpected ZIP members. If interrupted, keep the partial directory separate and use another new destination. The scene check captures the original verifier's result in memory, writes only a new external JSON and never saves either scene. It compares all saved verification fields, A–F camera exports, protected geometry, authored topology and placements, lighting, packed image data, linked libraries, glTF sidecars and the runtime GLB.
 
-Open `blender\authored\phase2b3b\Winter-Cafe-2B3B.blend` under the verified restore and save a new named edition. The standalone restore contains the actual working files but no `.git`. Preserve the standalone copy if the remote is unavailable.
+Open `blender\authored\phase2b3c\Winter-Cafe-2B3C.blend` under a verified 3C restore and save a new named edition. The standalone restore contains the actual working files but no `.git`. Preserve the standalone copy if the remote is unavailable.
 
 ### Resume Git development
 

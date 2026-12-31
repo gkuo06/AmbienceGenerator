@@ -1,0 +1,2219 @@
+{
+  "commit": "099f7f4af0bf56813ac51078b6e942c368416e99",
+  "power": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)",
+  "createdUTC": "2026-12-31T22:39:46.998Z",
+  "powerSupply": "Online",
+  "system": "10.0.26300",
+  "logicalCores": 22,
+  "ram": 33736097792,
+  "sourceDirty": true,
+  "assetVersion": "hearth v2 / 2B.3D.1 v1",
+  "release": "1855f61e3ff26436def8decc090d28d5d064142173b4d0bc54c79681e6dbe7b7",
+  "headless": false,
+  "backgroundDesktop": true,
+  "platform": "win32",
+  "cpu": "Intel(R) Core(TM) Ultra 9 185H",
+  "browser": "161.0.8219.4",
+  "size": {
+    "width": 1440,
+    "height": 900
+  },
+  "ratio": 1,
+  "productionHash": "07dda386662ffb46d7b0a440b74ec7864f3fedfcc9a4430f771752d6199ad84d",
+  "duration": 60000,
+  "rounds": 2,
+  "variants": "A",
+  "variant": "A",
+  "round": 2,
+  "mode": "D",
+  "info": {
+    "gpu": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "dpr": 1.0000000298023224,
+    "quality": "balanced",
+    "ratio": 1.0000000298023224,
+    "visibility": "visible",
+    "readyDraw": 1673.5999999940395,
+    "fireplace": "authored",
+    "hearth": {
+      "state": "original",
+      "error": null,
+      "removed": 0,
+      "metrics": null
+    },
+    "resources": [
+      {
+        "name": "/",
+        "bytes": 2164,
+        "transfer": 2464,
+        "duration": 611.5
+      },
+      {
+        "name": "/assets/index-DCBvZSXf.js",
+        "bytes": 31878,
+        "transfer": 32178,
+        "duration": 112.69999998807907
+      },
+      {
+        "name": "/assets/index-B-ZoYBGt.css",
+        "bytes": 2660,
+        "transfer": 2960,
+        "duration": 96.5
+      },
+      {
+        "name": "/assets/three-a-Pn4W8Z.js",
+        "bytes": 151227,
+        "transfer": 151527,
+        "duration": 158.10000002384186
+      },
+      {
+        "name": "/assets/loaders-COc8qHHr.js",
+        "bytes": 38098,
+        "transfer": 38398,
+        "duration": 20.900000005960464
+      },
+      {
+        "name": "/favicon.svg",
+        "bytes": 246,
+        "transfer": 546,
+        "duration": 9.099999994039536
+      },
+      {
+        "name": "/assets/fireplace/fireplace-v1.glb",
+        "bytes": 4845056,
+        "transfer": 4845356,
+        "duration": 98.5
+      }
+    ],
+    "bodyBytes": 5071329,
+    "transferBytes": 5073429,
+    "assetBytes": 4845056,
+    "inventory": {
+      "parts": [],
+      "maps": [
+        {
+          "key": 2,
+          "image": 1,
+          "name": "generated",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/3/map",
+            "MeshStandardMaterial/49/map"
+          ]
+        },
+        {
+          "key": 5,
+          "image": 4,
+          "name": "generated",
+          "width": 1024,
+          "height": 512,
+          "levels": 11,
+          "bytes": 2796204,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/6/map"
+          ]
+        },
+        {
+          "key": 8,
+          "image": 7,
+          "name": "generated",
+          "width": 1024,
+          "height": 512,
+          "levels": 11,
+          "bytes": 2796204,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/9/map"
+          ]
+        },
+        {
+          "key": 11,
+          "image": 10,
+          "name": "generated",
+          "width": 1024,
+          "height": 512,
+          "levels": 11,
+          "bytes": 2796204,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/12/map"
+          ]
+        },
+        {
+          "key": 14,
+          "image": 13,
+          "name": "generated",
+          "width": 1024,
+          "height": 512,
+          "levels": 11,
+          "bytes": 2796204,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/15/map"
+          ]
+        },
+        {
+          "key": 17,
+          "image": 16,
+          "name": "generated",
+          "width": 1024,
+          "height": 512,
+          "levels": 11,
+          "bytes": 2796204,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/18/map"
+          ]
+        },
+        {
+          "key": 20,
+          "image": 19,
+          "name": "generated",
+          "width": 1024,
+          "height": 128,
+          "levels": 11,
+          "bytes": 699068,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/21/map"
+          ]
+        },
+        {
+          "key": 23,
+          "image": 22,
+          "name": "generated",
+          "width": 1024,
+          "height": 128,
+          "levels": 11,
+          "bytes": 699068,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/24/map"
+          ]
+        },
+        {
+          "key": 26,
+          "image": 25,
+          "name": "generated",
+          "width": 1024,
+          "height": 128,
+          "levels": 11,
+          "bytes": 699068,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/27/map"
+          ]
+        },
+        {
+          "key": 29,
+          "image": 28,
+          "name": "generated",
+          "width": 1024,
+          "height": 128,
+          "levels": 11,
+          "bytes": 699068,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/30/map"
+          ]
+        },
+        {
+          "key": 32,
+          "image": 31,
+          "name": "generated",
+          "width": 1024,
+          "height": 128,
+          "levels": 11,
+          "bytes": 699068,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/33/map"
+          ]
+        },
+        {
+          "key": 35,
+          "image": 34,
+          "name": "generated",
+          "width": 1024,
+          "height": 128,
+          "levels": 11,
+          "bytes": 699068,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/36/map"
+          ]
+        },
+        {
+          "key": 38,
+          "image": 37,
+          "name": "generated",
+          "width": 1024,
+          "height": 128,
+          "levels": 11,
+          "bytes": 699068,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/39/map"
+          ]
+        },
+        {
+          "key": 41,
+          "image": 40,
+          "name": "generated",
+          "width": 64,
+          "height": 64,
+          "levels": 7,
+          "bytes": 21844,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "MeshBasicMaterial/42/map"
+          ]
+        },
+        {
+          "key": 44,
+          "image": 43,
+          "name": "generated",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "bytes": 5592404,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/45/map"
+          ]
+        },
+        {
+          "key": 47,
+          "image": 46,
+          "name": "generated",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "bytes": 1398100,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/48/map",
+            "MeshStandardMaterial/50/map",
+            "MeshStandardMaterial/51/map"
+          ]
+        },
+        {
+          "key": 53,
+          "image": 52,
+          "name": "generated",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "bytes": 1398100,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/54/map"
+          ]
+        },
+        {
+          "key": 56,
+          "image": 55,
+          "name": "generated",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "bytes": 1398100,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshLambertMaterial/57/map"
+          ]
+        },
+        {
+          "key": 59,
+          "image": 58,
+          "name": "generated",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshBasicMaterial/60/map"
+          ]
+        },
+        {
+          "key": 62,
+          "image": 61,
+          "name": "generated",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshBasicMaterial/63/map"
+          ]
+        },
+        {
+          "key": 65,
+          "image": 64,
+          "name": "generated",
+          "width": 32,
+          "height": 32,
+          "levels": 6,
+          "bytes": 5460,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "PointsMaterial/66/map"
+          ]
+        },
+        {
+          "key": 68,
+          "image": 67,
+          "name": "limestone-basecolor",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "bytes": 5592404,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "Runtime_Limestone/69/map"
+          ]
+        },
+        {
+          "key": 71,
+          "image": 70,
+          "name": "contact-occlusion",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "bytes": 5592404,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Limestone/69/aoMap",
+            "Runtime_Mortar/78/aoMap",
+            "Runtime_Charcoal/85/aoMap",
+            "Runtime_Firebrick/92/aoMap",
+            "Runtime_Iron/99/aoMap",
+            "Runtime_Brass/106/aoMap",
+            "Runtime_SplitOak/113/aoMap",
+            "Runtime_Bark/120/aoMap",
+            "Runtime_EndGrain/127/aoMap",
+            "Runtime_Ash/134/aoMap",
+            "Runtime_Ember/141/aoMap"
+          ]
+        },
+        {
+          "key": 73,
+          "image": 72,
+          "name": "limestone-normal",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "bytes": 1398100,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Limestone/69/normalMap"
+          ]
+        },
+        {
+          "key": 75,
+          "image": 74,
+          "name": "Hearth_contact_occlusion-limestone-orm",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Limestone/69/roughnessMap",
+            "Runtime_Limestone/69/metalnessMap"
+          ]
+        },
+        {
+          "key": 77,
+          "image": 76,
+          "name": "mortar-basecolor",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "Runtime_Mortar/78/map"
+          ]
+        },
+        {
+          "key": 80,
+          "image": 79,
+          "name": "mortar-normal",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Mortar/78/normalMap"
+          ]
+        },
+        {
+          "key": 82,
+          "image": 81,
+          "name": "mortar-orm",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Mortar/78/roughnessMap",
+            "Runtime_Mortar/78/metalnessMap"
+          ]
+        },
+        {
+          "key": 84,
+          "image": 83,
+          "name": "charcoal-basecolor",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "bytes": 1398100,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "Runtime_Charcoal/85/map"
+          ]
+        },
+        {
+          "key": 87,
+          "image": 86,
+          "name": "charcoal-normal",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "bytes": 1398100,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Charcoal/85/normalMap"
+          ]
+        },
+        {
+          "key": 89,
+          "image": 88,
+          "name": "charcoal-orm",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Charcoal/85/roughnessMap",
+            "Runtime_Charcoal/85/metalnessMap"
+          ]
+        },
+        {
+          "key": 91,
+          "image": 90,
+          "name": "firebrick-basecolor",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "bytes": 1398100,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "Runtime_Firebrick/92/map"
+          ]
+        },
+        {
+          "key": 94,
+          "image": 93,
+          "name": "firebrick-normal",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "bytes": 1398100,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Firebrick/92/normalMap"
+          ]
+        },
+        {
+          "key": 96,
+          "image": 95,
+          "name": "Hearth_contact_occlusion-firebrick-orm",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Firebrick/92/roughnessMap",
+            "Runtime_Firebrick/92/metalnessMap"
+          ]
+        },
+        {
+          "key": 98,
+          "image": 97,
+          "name": "iron-basecolor",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "Runtime_Iron/99/map"
+          ]
+        },
+        {
+          "key": 101,
+          "image": 100,
+          "name": "iron-normal",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Iron/99/normalMap"
+          ]
+        },
+        {
+          "key": 103,
+          "image": 102,
+          "name": "iron-orm",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Iron/99/roughnessMap",
+            "Runtime_Iron/99/metalnessMap"
+          ]
+        },
+        {
+          "key": 105,
+          "image": 104,
+          "name": "brass-basecolor",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "Runtime_Brass/106/map"
+          ]
+        },
+        {
+          "key": 108,
+          "image": 107,
+          "name": "brass-normal",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Brass/106/normalMap"
+          ]
+        },
+        {
+          "key": 110,
+          "image": 109,
+          "name": "brass-orm",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Brass/106/roughnessMap",
+            "Runtime_Brass/106/metalnessMap"
+          ]
+        },
+        {
+          "key": 112,
+          "image": 111,
+          "name": "splitoak-basecolor",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "bytes": 5592404,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "Runtime_SplitOak/113/map"
+          ]
+        },
+        {
+          "key": 115,
+          "image": 114,
+          "name": "splitoak-normal",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "bytes": 1398100,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_SplitOak/113/normalMap"
+          ]
+        },
+        {
+          "key": 117,
+          "image": 116,
+          "name": "Hearth_contact_occlusion-splitoak-orm",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_SplitOak/113/roughnessMap",
+            "Runtime_SplitOak/113/metalnessMap"
+          ]
+        },
+        {
+          "key": 119,
+          "image": 118,
+          "name": "bark-basecolor",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "bytes": 5592404,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "Runtime_Bark/120/map"
+          ]
+        },
+        {
+          "key": 122,
+          "image": 121,
+          "name": "bark-normal",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "bytes": 1398100,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Bark/120/normalMap"
+          ]
+        },
+        {
+          "key": 124,
+          "image": 123,
+          "name": "Hearth_contact_occlusion-bark-orm",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Bark/120/roughnessMap",
+            "Runtime_Bark/120/metalnessMap"
+          ]
+        },
+        {
+          "key": 126,
+          "image": 125,
+          "name": "endgrain-basecolor",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "bytes": 1398100,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "Runtime_EndGrain/127/map"
+          ]
+        },
+        {
+          "key": 129,
+          "image": 128,
+          "name": "endgrain-normal",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "bytes": 1398100,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_EndGrain/127/normalMap"
+          ]
+        },
+        {
+          "key": 131,
+          "image": 130,
+          "name": "endgrain-orm",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_EndGrain/127/roughnessMap",
+            "Runtime_EndGrain/127/metalnessMap"
+          ]
+        },
+        {
+          "key": 133,
+          "image": 132,
+          "name": "ash-basecolor",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "Runtime_Ash/134/map"
+          ]
+        },
+        {
+          "key": 136,
+          "image": 135,
+          "name": "ash-normal",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Ash/134/normalMap"
+          ]
+        },
+        {
+          "key": 138,
+          "image": 137,
+          "name": "ash-orm",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Ash/134/roughnessMap",
+            "Runtime_Ash/134/metalnessMap"
+          ]
+        },
+        {
+          "key": 140,
+          "image": 139,
+          "name": "ember-basecolor",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "Runtime_Ember/141/map",
+            "Runtime_Ember/141/emissiveMap"
+          ]
+        },
+        {
+          "key": 143,
+          "image": 142,
+          "name": "ember-normal",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Ember/141/normalMap"
+          ]
+        },
+        {
+          "key": 145,
+          "image": 144,
+          "name": "ember-orm",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Ember/141/roughnessMap",
+            "Runtime_Ember/141/metalnessMap"
+          ]
+        }
+      ],
+      "bytes": 72029596,
+      "extensions": [
+        "EXT_disjoint_timer_query_webgl2",
+        "EXT_texture_compression_bptc",
+        "EXT_texture_compression_rgtc",
+        "WEBGL_compressed_texture_s3tc",
+        "WEBGL_compressed_texture_s3tc_srgb",
+        "WEBGL_lose_context"
+      ],
+      "gpuUploads": [],
+      "sceneRevision": "winter-cafe/hearth-2b2-v1"
+    }
+  },
+  "before": {
+    "mode": "seated",
+    "position": [
+      0,
+      0,
+      -2.2951789425375497
+    ],
+    "camera": [
+      -1.73,
+      1.14,
+      -3.45
+    ],
+    "yaw": 0,
+    "pitch": 0.035,
+    "velocity": [
+      0,
+      0,
+      0
+    ],
+    "keys": [],
+    "active": false,
+    "seat": "D",
+    "nearby": null,
+    "colliding": null,
+    "calls": 92,
+    "triangles": 247658,
+    "fps": 0,
+    "reducedMotion": false,
+    "quality": "balanced",
+    "pixelRatio": 1.0000000298023224,
+    "pointerLocked": false,
+    "gpu": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+  },
+  "probe": {
+    "meshes": 128,
+    "triangles": 252725,
+    "geometries": 71,
+    "materials": 55,
+    "textures": 64,
+    "estimatedAllocations": 54,
+    "estimatedTextureBytes": 72024096,
+    "textureEstimate": "Block payloads or RGBA8 plus mip overhead, deduplicated by shared image source and upload/sampler state. Excludes driver allocations and render targets.",
+    "maps": [
+      {
+        "name": "",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "",
+        "width": 1024,
+        "height": 512,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 2796203
+      },
+      {
+        "name": "",
+        "width": 1024,
+        "height": 512,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 2796203
+      },
+      {
+        "name": "",
+        "width": 1024,
+        "height": 512,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 2796203
+      },
+      {
+        "name": "",
+        "width": 1024,
+        "height": 512,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 2796203
+      },
+      {
+        "name": "",
+        "width": 1024,
+        "height": 512,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 2796203
+      },
+      {
+        "name": "",
+        "width": 1024,
+        "height": 128,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 699051
+      },
+      {
+        "name": "",
+        "width": 1024,
+        "height": 128,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 699051
+      },
+      {
+        "name": "",
+        "width": 1024,
+        "height": 128,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 699051
+      },
+      {
+        "name": "",
+        "width": 1024,
+        "height": 128,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 699051
+      },
+      {
+        "name": "",
+        "width": 1024,
+        "height": 128,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 699051
+      },
+      {
+        "name": "",
+        "width": 1024,
+        "height": 128,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 699051
+      },
+      {
+        "name": "",
+        "width": 1024,
+        "height": 128,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 699051
+      },
+      {
+        "name": "",
+        "width": 64,
+        "height": 64,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 7,
+        "estimatedBytes": 21846
+      },
+      {
+        "name": "",
+        "width": 1024,
+        "height": 1024,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 5592406
+      },
+      {
+        "name": "",
+        "width": 512,
+        "height": 512,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 10,
+        "estimatedBytes": 1398102
+      },
+      {
+        "name": "",
+        "width": 512,
+        "height": 512,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 10,
+        "estimatedBytes": 1398102
+      },
+      {
+        "name": "",
+        "width": 512,
+        "height": 512,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 10,
+        "estimatedBytes": 1398102
+      },
+      {
+        "name": "",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "limestone-basecolor",
+        "width": 1024,
+        "height": 1024,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 5592406
+      },
+      {
+        "name": "contact-occlusion",
+        "width": 1024,
+        "height": 1024,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 5592406
+      },
+      {
+        "name": "limestone-normal",
+        "width": 512,
+        "height": 512,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 10,
+        "estimatedBytes": 1398102
+      },
+      {
+        "name": "Hearth_contact_occlusion-limestone-orm",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "mortar-basecolor",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "contact-occlusion",
+        "width": 1024,
+        "height": 1024,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 5592406
+      },
+      {
+        "name": "mortar-normal",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "mortar-orm",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "charcoal-basecolor",
+        "width": 512,
+        "height": 512,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 10,
+        "estimatedBytes": 1398102
+      },
+      {
+        "name": "contact-occlusion",
+        "width": 1024,
+        "height": 1024,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 5592406
+      },
+      {
+        "name": "charcoal-normal",
+        "width": 512,
+        "height": 512,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 10,
+        "estimatedBytes": 1398102
+      },
+      {
+        "name": "charcoal-orm",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "firebrick-basecolor",
+        "width": 512,
+        "height": 512,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 10,
+        "estimatedBytes": 1398102
+      },
+      {
+        "name": "contact-occlusion",
+        "width": 1024,
+        "height": 1024,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 5592406
+      },
+      {
+        "name": "firebrick-normal",
+        "width": 512,
+        "height": 512,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 10,
+        "estimatedBytes": 1398102
+      },
+      {
+        "name": "Hearth_contact_occlusion-firebrick-orm",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "iron-basecolor",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "contact-occlusion",
+        "width": 1024,
+        "height": 1024,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 5592406
+      },
+      {
+        "name": "iron-normal",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "iron-orm",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "brass-basecolor",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "contact-occlusion",
+        "width": 1024,
+        "height": 1024,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 5592406
+      },
+      {
+        "name": "brass-normal",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "brass-orm",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "splitoak-basecolor",
+        "width": 1024,
+        "height": 1024,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 5592406
+      },
+      {
+        "name": "contact-occlusion",
+        "width": 1024,
+        "height": 1024,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 5592406
+      },
+      {
+        "name": "splitoak-normal",
+        "width": 512,
+        "height": 512,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 10,
+        "estimatedBytes": 1398102
+      },
+      {
+        "name": "Hearth_contact_occlusion-splitoak-orm",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "bark-basecolor",
+        "width": 1024,
+        "height": 1024,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 5592406
+      },
+      {
+        "name": "contact-occlusion",
+        "width": 1024,
+        "height": 1024,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 5592406
+      },
+      {
+        "name": "bark-normal",
+        "width": 512,
+        "height": 512,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 10,
+        "estimatedBytes": 1398102
+      },
+      {
+        "name": "Hearth_contact_occlusion-bark-orm",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "endgrain-basecolor",
+        "width": 512,
+        "height": 512,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 10,
+        "estimatedBytes": 1398102
+      },
+      {
+        "name": "contact-occlusion",
+        "width": 1024,
+        "height": 1024,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 5592406
+      },
+      {
+        "name": "endgrain-normal",
+        "width": 512,
+        "height": 512,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 10,
+        "estimatedBytes": 1398102
+      },
+      {
+        "name": "endgrain-orm",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "ash-basecolor",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "contact-occlusion",
+        "width": 1024,
+        "height": 1024,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 5592406
+      },
+      {
+        "name": "ash-normal",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "ash-orm",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "ember-basecolor",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "contact-occlusion",
+        "width": 1024,
+        "height": 1024,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 5592406
+      },
+      {
+        "name": "ember-normal",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "ember-orm",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      }
+    ]
+  },
+  "benchmark": {
+    "warmup": 180,
+    "uncapped": false,
+    "fps": 59.42511285938778,
+    "frameMs": {
+      "samples": 3566,
+      "mean": 16.827902411665733,
+      "median": 16.69999999999709,
+      "p95": 16.80000000000109,
+      "p99": 16.900000000001455,
+      "max": 591.8000000000029
+    },
+    "cpuMs": {
+      "samples": 3566,
+      "mean": 1.9753224901683666,
+      "median": 1.7999999821186066,
+      "p95": 3.399999976158142,
+      "p99": 4.9000000059604645,
+      "max": 9.900000005960464
+    },
+    "gpuMs": {
+      "samples": 3566,
+      "mean": 11.047216687885584,
+      "median": 10.382394999999999,
+      "p95": 14.015156,
+      "p99": 15.802708,
+      "max": 22.562708
+    },
+    "gpuUnavailable": null,
+    "elapsedMs": 60008.3,
+    "gaps": {
+      "over20ms": 3,
+      "over33_3ms": 1,
+      "firstTimestamp": 5312.1,
+      "events": [
+        {
+          "frame": 1473,
+          "ms": 591.8000000000029,
+          "timestamp": 30453.9,
+          "previousGpuMs": 18.749791,
+          "cpuMs": 2.699999988079071,
+          "previousCpuMs": 3.300000011920929
+        }
+      ]
+    },
+    "drawCalls": 92,
+    "triangles": 247658,
+    "geometries": 58,
+    "textures": 50,
+    "width": 1440,
+    "height": 900,
+    "mode": "seated",
+    "view": "D",
+    "pose": {
+      "id": "D",
+      "sceneRevision": "winter-cafe/hearth-2b2-v1",
+      "position": [
+        -1.73,
+        1.14,
+        -3.45
+      ],
+      "quaternion": [
+        -0.015273525686811075,
+        -0.4252690293944799,
+        -0.007177907256568874,
+        0.9049096362059514
+      ],
+      "target": [
+        0.55,
+        1.04,
+        -5.34
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "worldUp": [
+        0.025981429777047205,
+        0.9994303941210209,
+        -0.021537237841499652
+      ],
+      "worldMatrix": [
+        0.6381894605705863,
+        3.469446951953614e-18,
+        0.7698793492597551,
+        0,
+        0.025981429777047198,
+        0.9994303941210209,
+        -0.02153723784149965,
+        0,
+        -0.769440821456312,
+        0.0337474044498382,
+        0.6378259441019428,
+        0,
+        -1.73,
+        1.14,
+        -3.45,
+        1
+      ],
+      "projectionMatrix": [
+        0.9442719960093131,
+        0,
+        0,
+        0,
+        0,
+        1.5108351936149012,
+        0,
+        0,
+        0,
+        0,
+        -1.001222969592529,
+        -1,
+        0,
+        0,
+        -0.1100672633275891,
+        0
+      ],
+      "verticalFov": 67,
+      "aspect": 1.6,
+      "resolution": {
+        "width": 1440,
+        "height": 900
+      },
+      "near": 0.055,
+      "far": 90,
+      "zoom": 1,
+      "exposure": 1.12
+    },
+    "batching": "global",
+    "revision": "winter-cafe/hearth-2b2-v1",
+    "quality": "balanced",
+    "seatedRate": null,
+    "timing": {
+      "frameMs": "Intervals between rendered requestAnimationFrame timestamps. Browser refresh limits apply.",
+      "cpuMs": "Main-thread wall time from frame tasks through WebGL submission, including any waits.",
+      "gpuMs": "EXT_disjoint_timer_query_webgl2 around renderer.render"
+    }
+  },
+  "longTasks": [],
+  "turns": 0,
+  "collisions": 0,
+  "minZ": null,
+  "maxZ": null,
+  "calls": {
+    "min": 92,
+    "max": 92,
+    "mean": 92
+  },
+  "triangles": {
+    "min": 247658,
+    "max": 247658,
+    "mean": 247658
+  },
+  "trace": {
+    "received": 2178765,
+    "lost": false,
+    "calibrated": true,
+    "anchor": 167149105281,
+    "anchorThread": "37452/23028",
+    "start": 2307.7000000178814,
+    "driftMs": 0.03600004315376282,
+    "threads": {
+      "0/0": "swapper",
+      "37452/23028": "CrRendererMain",
+      "37452/8176": "Compositor",
+      "37960/34096": "PerfettoTrace",
+      "37960/24628": "Chrome_ChildIOThread",
+      "37756/32740": "PerfettoTrace",
+      "37756/36728": "CrBrowserMain",
+      "37756/37232": "Chrome_IOThread",
+      "37452/15588": "PerfettoTrace",
+      "37452/29064": "Chrome_ChildIOThread",
+      "37756/31980": "ThreadPoolBackgroundWorker",
+      "37960/5340": "VizCompositorThread",
+      "37960/5424": "GpuVSyncThread",
+      "37756/18540": "DevToolsPipeHandlerWriteThread",
+      "37960/18384": "CrGpuMain",
+      "37452/32612": "ThreadPoolForegroundWorker",
+      "37452/25148": "ThreadPoolForegroundWorker",
+      "37452/23928": "ThreadPoolForegroundWorker",
+      "37452/37996": "ThreadPoolServiceThread",
+      "37756/32736": "ThreadPoolServiceThread",
+      "37756/4672": "ThreadPoolForegroundWorker",
+      "37756/26448": "MemoryInfra",
+      "37756/20700": "ThreadPoolBackgroundWorker",
+      "37452/26720": "ThreadPoolForegroundWorker",
+      "37452/28940": "ThreadPoolForegroundWorker",
+      "37452/8080": "ThreadPoolForegroundWorker",
+      "37452/7852": "ThreadPoolForegroundWorker",
+      "37452/11632": "ThreadPoolForegroundWorker",
+      "37452/31064": "ThreadPoolForegroundWorker",
+      "37452/11244": "ThreadPoolForegroundWorker",
+      "37452/27764": "ThreadPoolForegroundWorker",
+      "37452/32808": "ThreadPoolForegroundWorker",
+      "37756/40468": "ThreadPoolForegroundWorker",
+      "37960/40516": "GpuWatchdog",
+      "37756/24612": "ThreadPoolSingleThreadForegroundBlocking",
+      "37756/38224": "ThreadPoolSingleThreadForegroundBlocking",
+      "37756/23736": "CacheThread_BlockFile",
+      "37452/31704": "MemoryInfra"
+    },
+    "counts": {
+      "thread_name": 38,
+      "process_name": 3,
+      "process_uptime_seconds": 3,
+      "IOHandler::OnIOCompleted": 108678,
+      "ThreadControllerImpl::RunTask": 278013,
+      "Receive mojo message": 51890,
+      "SimpleWatcher::OnHandleReady": 52788,
+      "BlinkScheduler_PerformMicrotaskCheckpoint": 45394,
+      "ThreadPool_RunTask": 744,
+      "BeginFrame": 15117,
+      "ExternalBeginFrameSource::OnBeginFrame": 29938,
+      "Graphics.Pipeline": 86112,
+      "SendBeginFrameDecision": 14969,
+      "WinVSyncProvider::GetVSyncIntervalIfAvailable": 15131,
+      "DisplayScheduler::BeginFrame": 11165,
+      "DisplayScheduler::OnBeginFrameDeadline": 11165,
+      "DisplayScheduler::ScheduleBeginFrameDeadline": 26077,
+      "Using new deadline": 11159,
+      "CommandBufferHelper::Flush": 17226,
+      "CommandBufferProxyImpl::Flush": 9884,
+      "cc::TaskGraphWorkQueue::ScheduleTasks": 7481,
+      "DCompPresenter::CheckPendingFrames": 3749,
+      "WidgetBase::WillBeginMainFrame": 14951,
+      "FireAnimationFrame": 44847,
+      "ExternalBeginFrameSourceWin::SetPreferredInterval": 3749,
+      "v8.callFunction": 44847,
+      "FunctionCall": 44847,
+      "PrePaint": 14951,
+      "Layerize": 14951,
+      "Receive mojo reply": 778,
+      "HearthClockStart": 1,
+      "v8.newInstance": 3,
+      "DroppedFrame": 568,
+      "CommandBuffer::OrderingBarrier": 26030,
+      "GpuChannel::Flush": 9911,
+      "GpuChannelMessageFilter::FlushDeferredRequests": 13343,
+      "Scheduler::ScheduleTask": 19952,
+      "Scheduler::RunTask": 20877,
+      "GpuChannel::ExecuteDeferredRequest": 13379,
+      "GLContextEGL::MakeCurrent": 7542,
+      "WebGL": 13349,
+      "CommandBuffer::Flush": 13351,
+      "CommandBufferStub::OnAsyncFlush": 13351,
+      "CommandBufferService:PutChanged": 13351,
+      "CommandBuffer::FlushComplete": 12845,
+      "Scheduler::FinishTask": 18825,
+      "CommandBufferProxyImpl::OrderingBarrier": 3752,
+      "GpuChannelHost::VerifyFlush": 557,
+      "DrawFrame": 3748,
+      "WidgetBase::DidCommitAndDrawCompositorFrame": 3448,
+      "Surface::CommitFrame": 3748,
+      "Surface::ActivateFrame": 3748,
+      "Waiting for next BeginFrame": 5009,
+      "DisplayScheduler::DrawAndSwap": 3748,
+      "Display::DrawAndSwap": 3748,
+      "auto viz::ClientResourceProvider::ReceiveReturnsFromParent(std::vector<ReturnedResource>)::(lambda)::operator()()::(lambda)::operator()(uint32_t) const": 7434,
+      "DirectRenderer::DrawFrame": 3748,
+      "SkiaRenderer::BeginDrawingFrame": 3425,
+      "DirectRenderer::DrawFrame ProcessForOverlays": 3748,
+      "OverlayProcessorWin::ProcessForOverlays": 3748,
+      "DirectRenderer::DrawRenderPass": 3748,
+      "SkiaRenderer::FinishDrawingFrame": 3748,
+      "SkiaRenderer::SwapBuffers": 3748,
+      "auto viz::SkiaRenderer::FlushOutputSurface()::(lambda)::operator()()::(lambda)::operator()(uint32_t) const": 3748,
+      "SkiaOutputSurfaceImpl::FlushGpuTasks": 7496,
+      "SyncToken::Wait": 522,
+      "SurfaceManager::GarbageCollectSurfaces": 3486,
+      "SyncToken::Release": 528,
+      "Scheduler::SequenceUnblocked": 511,
+      "SkiaOutputSurfaceImplOnGpu::FinishPaintRenderPass": 3748,
+      "SkiaOutputSurfaceImplOnGpu::BeginAccessImages": 3748,
+      "SkiaOutputSurfaceImplOnGpu::SwapBuffers": 3748,
+      "SkiaOutputSurfaceImplOnGpu::EndAccessImages": 3748,
+      "SkiaOutputDevice->ScheduleOverlays()": 3748,
+      "DXGISwapChainImageBacking::Present": 3748,
+      "DCompPresenter::Present": 3748,
+      "DCLayerTree::CommitAndClearPendingOverlays": 3748,
+      "V8.GC_HEAP_EXTERNAL_PROLOGUE": 22,
+      "MinorGC": 20,
+      "V8.GC_HEAP_PROLOGUE": 22,
+      "V8.GCScavenger": 20,
+      "V8.GC_TIME_TO_SAFEPOINT": 23,
+      "V8.GC_SCAVENGER": 20,
+      "V8.GC_HEAP_PROLOGUE_SAFEPOINT": 22,
+      "V8.GC_SCAVENGER_SCAVENGE": 20,
+      "V8.GC_SCAVENGER_SCAVENGE_WEAK_GLOBAL_HANDLES_IDENTIFY": 20,
+      "ComputeWeaknessProcessor start": 20,
+      "V8.GC_SCAVENGER_TRACED_HANDLES_COMPUTE_WEAKNESS_PARALLEL": 20,
+      "V8.GC_SCAVENGER_SCAVENGE_COLLECT_OLD_TO_NEW_PAGES": 20,
+      "V8.GC_SCAVENGER_SCAVENGE_PARALLEL_PHASE": 20,
+      "Parallel scavenge started": 20,
+      "V8.GC_SCAVENGER_SCAVENGE_ROOTS": 20,
+      "V8.GC_SCAVENGER_SCAVENGE_PARALLEL": 19,
+      "V8.GC_SCAVENGER_BACKGROUND_SCAVENGE_PARALLEL": 28,
+      "V8.GC_SCAVENGER_SCAVENGE_WEAK_GLOBAL_HANDLES_PROCESS": 20,
+      "ClearWeaknessProcessor start": 20,
+      "V8.GC_SCAVENGER_TRACED_HANDLES_RESET_PARALLEL": 20,
+      "V8.GC_SCAVENGER_BACKGROUND_TRACED_HANDLES_RESET_PARALLEL": 10,
+      "V8.GC_SCAVENGER_SCAVENGE_FINALIZE": 20,
+      "V8.GC_SCAVENGER_SCAVENGE_RESTORE_AND_QUARANTINE_PINNED": 20,
+      "V8.GC_SCAVENGER_FREE_REMEMBERED_SET": 20,
+      "V8.GC_SCAVENGER_RESIZE_NEW_SPACE": 20,
+      "V8.GC_HEAP_EPILOGUE_SAFEPOINT": 22,
+      "V8.GC_HEAP_EPILOGUE": 22,
+      "V8.GC_HEAP_EXTERNAL_EPILOGUE": 22,
+      "HitTest": 62,
+      "RasterImplementation::SetAggressivelyFreeResources": 6,
+      "TransferBuffer::Free": 2,
+      "RendererRasterWorker": 4,
+      "CommandBufferStub::OnDestroyTransferBuffer": 6,
+      "CommandBufferStub::SetGetBuffer": 2,
+      "BrowserRasterWorker": 4,
+      "V8.DeoptimizeCode": 16,
+      "GLES2Implementation::GetBooleanv": 3568,
+      "CommandBufferStub::PerformWork": 19065,
+      "SharedImageStub::OnDestroySharedImage": 21,
+      "UkmRecorderImpl::NotifyObserversWithNewEntry": 5,
+      "V8.GCIncrementalMarkingStart": 2,
+      "V8.GC_HEAP_ENSURE_SWEEPING_COMPLETED": 4,
+      "V8.GC_MC_INCREMENTAL_START": 2,
+      "V8.GC_MC_INCREMENTAL_EXTERNAL_PROLOGUE": 2,
+      "V8.GC_MC_MARK_EMBEDDER_PROLOGUE": 4,
+      "V8.GC_MC_MARK_ROOTS": 6,
+      "Concurrent marking started": 3,
+      "V8.GC_MC_INCREMENTAL_EXTERNAL_EPILOGUE": 2,
+      "V8.GC_MC_BACKGROUND_MARKING": 10,
+      "V8.GCIncrementalMarking": 126,
+      "V8.GC_MC_INCREMENTAL": 126,
+      "V8.GC_MC_INCREMENTAL_EMBEDDER_TRACING": 124,
+      "Concurrent marking rescheduled": 101,
+      "ConcurrentMarking::Run Finished": 10,
+      "MajorGC": 2,
+      "V8.GCFinalizeMC": 2,
+      "V8.GC_MARK_COMPACTOR": 2,
+      "V8.GC_MC_PROLOGUE": 2,
+      "V8.GC_MC_MARK": 2,
+      "V8.GC_MC_MARK_FINISH_INCREMENTAL": 2,
+      "V8.GC_MC_MARK_CLIENT_HEAPS": 2,
+      "V8.GC_MC_MARK_RETAIN_MAPS": 2,
+      "V8.GC_MC_MARK_FULL_CLOSURE_PARALLEL": 2,
+      "V8.GC_MC_MARK_WEAK_CLOSURE_EPHEMERON_MARKING": 7,
+      "V8.GC_MC_MARK_EMBEDDER_TRACING": 7,
+      "V8.GC_CONSERVATIVE_STACK_SCANNING": 2,
+      "V8.GC_MC_MARK_FULL_CLOSURE_SERIAL": 2,
+      "V8.GC_MC_CLEAR": 2,
+      "ClearStringTableJob started": 14,
+      "ClearTrivialWeakRefJob started": 2,
+      "ClearTrustedWeakRefJob started": 2,
+      "ClearNonTrivialWeakRefs started": 2,
+      "V8.GC_MC_CLEAR_JOIN_JOB": 2,
+      "V8.GC_MC_CLEAR_WEAK_COLLECTIONS": 2,
+      "V8.GC_MC_CLEAR_SWEEP_WASM_CODE_POINTER_TABLE": 2,
+      "V8.GC_MC_CLEAR_MAPS": 2,
+      "V8.GC_MC_CLEAR_WEAK_LISTS": 2,
+      "V8.GC_MC_CLEAR_FLUSHED_JS_FUNCTIONS": 1,
+      "V8.GC_MC_CLEAR_JS_WEAK_REFERENCES": 2,
+      "V8.GC_MC_CLEAR_WEAK_GLOBAL_HANDLES": 2,
+      "V8.GC_MC_CLEAR_SWEEP_JS_DISPATCH_TABLE": 2,
+      "V8.GC_MC_CLEAR_FLUSHABLE_BYTECODE": 2,
+      "V8.GC_MC_CLEAR_SWEEP_TRUSTED_POINTER_TABLE": 2,
+      "V8.GC_MC_CLEAR_WEAK_REFERENCES_NON_TRIVIAL": 2,
+      "V8.GC_MC_CLEAR_WEAK_REFERENCES_TRUSTED": 2,
+      "V8.GC_MC_CLEAR_WEAK_REFERENCES_TRIVIAL": 2,
+      "V8.GC_MC_CLEAR_EXTERNAL_STRING_TABLE": 2,
+      "V8.GC_MC_CLEAR_SWEEP_EXTERNAL_POINTER_TABLE": 2,
+      "V8.GC_MC_CLEAR_STRING_TABLE": 16,
+      "V8.GC_MC_SWEEP": 9,
+      "V8.GC_MC_EVACUATE": 4,
+      "V8.GC_MC_EVACUATE_PROLOGUE": 2,
+      "V8.GC_MC_EVACUATE_COPY": 2,
+      "PageEvacuationJob started": 2,
+      "V8.GC_MC_EVACUATE_COPY_PARALLEL": 2,
+      "V8.GC_MC_BACKGROUND_EVACUATE_COPY": 5,
+      "V8.GC_MC_BACKGROUND_SWEEPING": 13,
+      "V8.GC_MC_EVACUATE_UPDATE_POINTERS": 2,
+      "V8.GC_MC_EVACUATE_UPDATE_POINTERS_TO_NEW_ROOTS": 2,
+      "V8.GC_MC_EVACUATE_UPDATE_POINTERS_CLIENT_HEAPS": 2,
+      "V8.GC_MC_EVACUATE_UPDATE_POINTERS_SLOTS_MAIN": 2,
+      "PointersUpdatingJob started": 2,
+      "V8.GC_MC_EVACUATE_UPDATE_POINTERS_PARALLEL": 2,
+      "V8.GC_MC_BACKGROUND_EVACUATE_UPDATE_POINTERS": 4,
+      "V8.GC_MC_EVACUATE_UPDATE_POINTERS_WEAK": 2,
+      "V8.GC_MC_EVACUATE_UPDATE_POINTERS_POINTER_TABLES": 2,
+      "V8.GC_MC_EVACUATE_EPILOGUE": 2,
+      "V8.GC_MC_SWEEP_NEW_LO": 2,
+      "V8.GC_MC_EVACUATE_REBALANCE": 2,
+      "V8.GC_MC_FINISH": 2,
+      "V8.GC_MC_FINISH_SWEEP_ARRAY_BUFFERS": 2,
+      "V8.GC_MC_SWEEP_START_JOBS": 2,
+      "V8.GC_MC_EPILOGUE": 2,
+      "V8.GC_HEAP_EXTERNAL_WEAK_GLOBAL_HANDLES": 1,
+      "V8.GC_BACKGROUND_FULL_ARRAY_BUFFER_SWEEP": 2,
+      "V8.GC_HEAP_EMBEDDER_TRACING_EPILOGUE": 2,
+      "ArrayBufferSweeper Finished": 2,
+      "Closed mojo endpoint": 125,
+      "Sweeper::ConcurrentSweeper Finished": 20,
+      "V8.GCPhantomHandleProcessingCallback": 1,
+      "V8.GC_HEAP_EXTERNAL_SECOND_PASS_CALLBACKS": 1,
+      "Scheduler::ContinueTask": 14,
+      "V8.GC_MC_COMPLETE_SWEEP_ARRAY_BUFFERS": 2,
+      "V8.GC_MC_COMPLETE_SWEEPING": 2,
+      "V8.GC_SCAVENGER_BACKGROUND_TRACED_HANDLES_COMPUTE_WEAKNESS_PARALLEL": 5,
+      "gpu_info_collector::CollectDawnInfo": 1,
+      "QueryDeviceObjectFromANGLE": 1,
+      "WaitForVSync Sleep": 1,
+      "SharedImageStub::OnCreateSharedImage": 1,
+      "HearthClockEnd": 1,
+      "PipelineReporter": 31850
+    },
+    "probe": {
+      "api": {},
+      "delays": [
+        {
+          "start": 29870.4,
+          "priorCallback": 29871.5,
+          "t": 30453.9,
+          "now": 30457.5
+        }
+      ],
+      "visibility": [],
+      "frames": 14949,
+      "resources": 6,
+      "epoch": 1798756874338,
+      "newResources": 0,
+      "end": 65349
+    },
+    "drift": [
+      {
+        "start": 1798756876857.4143,
+        "ms": 190.58580000000075
+      },
+      {
+        "start": 1798756877045.562,
+        "ms": 56.438099999999395
+      },
+      {
+        "start": 1798756881380.4102,
+        "ms": 66.58980000000156
+      },
+      {
+        "start": 1798756887349.1648,
+        "ms": 168.8353000000061
+      },
+      {
+        "start": 1798756894411.8743,
+        "ms": 53.125700000004144
+      },
+      {
+        "start": 1798756902666.4778,
+        "ms": 151.5222999999969
+      },
+      {
+        "start": 1798756903764.3354,
+        "ms": 229.66449999999895
+      },
+      {
+        "start": 1798756903993.6013,
+        "ms": 465.3987000000052
+      },
+      {
+        "start": 1798756907263.6733,
+        "ms": 80.32660000000033
+      },
+      {
+        "start": 1798756908825.609,
+        "ms": 64.39119999999821
+      },
+      {
+        "start": 1798756916406.697,
+        "ms": 56.303000000014435
+      },
+      {
+        "start": 1798756919256.158,
+        "ms": 149.8420000000042
+      },
+      {
+        "start": 1798756927122.0344,
+        "ms": 50.9655999999959
+      },
+      {
+        "start": 1798756927991.9744,
+        "ms": 50.025699999998324
+      },
+      {
+        "start": 1798756928358.7993,
+        "ms": 59.20079999999143
+      },
+      {
+        "start": 1798756929857.5725,
+        "ms": 143.4275000000198
+      },
+      {
+        "start": 1798756930808.4236,
+        "ms": 139.57639999999083
+      },
+      {
+        "start": 1798756930947.4307,
+        "ms": 65.56930000000284
+      },
+      {
+        "start": 1798756931013.3472,
+        "ms": 158.65280000001076
+      },
+      {
+        "start": 1798756931172.1975,
+        "ms": 110.80259999999544
+      },
+      {
+        "start": 1798756931282.1965,
+        "ms": 56.80350000000908
+      },
+      {
+        "start": 1798756931403.305,
+        "ms": 64.69510000001173
+      }
+    ],
+    "gaps": [
+      {
+        "frame": 1473,
+        "ms": 591.8000000000029,
+        "timestamp": 30453.9,
+        "previousGpuMs": 18.749791,
+        "cpuMs": 2.699999988079071,
+        "previousCpuMs": 3.300000011920929,
+        "callbacks": [
+          {
+            "start": 29870.4,
+            "priorCallback": 29871.5,
+            "t": 30453.9,
+            "now": 30457.5
+          }
+        ],
+        "longest": [
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "CrGpuMain",
+            "ms": 590.261,
+            "at": 29861.054000020027
+          },
+          {
+            "name": "gpu_info_collector::CollectDawnInfo",
+            "thread": "CrGpuMain",
+            "ms": 590.148,
+            "at": 29861.078000038862
+          },
+          {
+            "name": "ThreadPool_RunTask",
+            "thread": "ThreadPoolSingleThreadForegroundBlocking",
+            "ms": 291.397,
+            "at": 29901.657000035048
+          },
+          {
+            "name": "ThreadPool_RunTask",
+            "thread": "ThreadPoolSingleThreadForegroundBlocking",
+            "ms": 181.757,
+            "at": 30193.250000029802
+          },
+          {
+            "name": "ThreadPool_RunTask",
+            "thread": "ThreadPoolSingleThreadForegroundBlocking",
+            "ms": 20.806,
+            "at": 29860.940000027418
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.429,
+            "at": 29862.119000017643
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.379,
+            "at": 30178.821000039577
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.378,
+            "at": 30187.15600001812
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.374,
+            "at": 30053.783000022173
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.303,
+            "at": 30332.963000029325
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.291,
+            "at": 30278.829000025988
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.265,
+            "at": 29878.8370000422
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.263,
+            "at": 30253.816000044346
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.26,
+            "at": 30449.680000036955
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.24,
+            "at": 30378.84500002861
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.232,
+            "at": 30391.34500002861
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.231,
+            "at": 30345.507000029087
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.224,
+            "at": 29874.607000023127
+          }
+        ],
+        "animation": 10,
+        "gc": 0,
+        "beginFrames": 27,
+        "gpu": 2,
+        "hostDelays": [
+          {
+            "start": 1798756903993.6013,
+            "ms": 465.3987000000052
+          }
+        ]
+      }
+    ]
+  },
+  "end": {
+    "now": 102114.40000000596,
+    "resources": 6,
+    "heap": 23168887,
+    "snapshot": {
+      "mode": "seated",
+      "position": [
+        0,
+        0,
+        -2.2951789425375497
+      ],
+      "camera": [
+        -1.73,
+        1.14,
+        -3.45
+      ],
+      "yaw": 0,
+      "pitch": 0.035,
+      "velocity": [
+        0,
+        0,
+        0
+      ],
+      "keys": [],
+      "active": false,
+      "seat": "D",
+      "nearby": null,
+      "colliding": null,
+      "calls": 92,
+      "triangles": 247658,
+      "fps": 60,
+      "reducedMotion": false,
+      "quality": "balanced",
+      "pixelRatio": 1.0000000298023224,
+      "pointerLocked": false,
+      "gpu": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    }
+  }
+}

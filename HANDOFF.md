@@ -4,6 +4,18 @@ Each computer has its own local Git clone, node_modules, Blender workspace and r
 
 **Start on the computer that has the complete artwork.** The first sender needs the approved originals and inputs. A fresh Git clone should receive the baseline. Save edits under new edition names. Close Blender and other asset writers before sending, receiving, backing up or rolling back.
 
+## Current artistic edition
+
+[Phase 2B.3C.1](PHASE2B3C.md) adds a packed scene and ten required raster plates. The [readiness report](artifacts/phase2b3c/handoff-readiness.json) compares the protected paths with the earlier Git catalog. At review time this workstation had no accepted or visible shared baseline. Confirm the exchange on both computers before first publication. The local Git work must be reviewed and published separately before a reproducible send. A 3B checkout cannot validate the new pins.
+
+### Local 2B.3D.1 resource test
+
+The [release checksums](artifacts/phase2b3d1/release.json) cover Git-delivered derivatives. Both approved source editions, the two earlier packed studies and the 3A image `print0.jpg` remain in the existing protected inventory. Run `py -3 -B blender/phase2b3d1/inventory.py` after receiving protected inputs. Use the [second-machine test](blender/phase2b3d1/README.md) in a new local folder. The benchmark runs from Git assets alone. Keep raw development traces and test profiles out of OneDrive.
+
+### Local 2B.3D study
+
+The latest approved room is still 2B.3C.1. Both `Hearth-study-v1.blend` and `Hearth-study-v2.blend` under `blender/authored/phase2b3d/` are required working files under the existing inventory rules. Keep the source scripts, [v1](artifacts/phase2b3d/working-edition.json) and [v2](artifacts/phase2b3d/v2/working-edition.json) records and browser files under Git. Check the packed study with [working.py](blender/phase2b3d/README.md) on the receiving machine. Never point a live Blender workspace at the exchange. No shared baseline was established during the study.
+
 ## Activate each computer
 
 Review and publish the handoff tooling through your normal Git workflow first. Both clones need the same reviewed commit on the same upstream branch. The utility never commits or pushes. Check any existing workspace for local work before updating. Use the following in PowerShell in the independent clone.
@@ -65,9 +77,9 @@ Only the computer with the verified artwork should perform these steps. Confirm 
 
 ```powershell
 npm.cmd run handoff:verify -- --deep
-npm.cmd run handoff:backup -- --milestone 2B.3B.1
+npm.cmd run handoff:backup -- --milestone 2B.3C.1
 npm.cmd run handoff:send -- --baseline --dry-run
-npm.cmd run handoff:send -- --baseline --milestone 2B.3B.1
+npm.cmd run handoff:send -- --baseline --milestone 2B.3C.1
 npm.cmd run handoff:status
 ```
 
@@ -183,8 +195,8 @@ Keep that profile selected in later sessions. Only the agreed sender runs the ba
 The existing preservation tool makes a five-file full snapshot including source, ignored assets, source credits and the offline verifier. A backup does not store Git internals. Keep Git history separately. Use one of the following commands. Each invocation creates a new version. Never use the incremental exchange as your only backup.
 
 ```powershell
-npm.cmd run handoff:backup -- --milestone 2B.3B.1
-npm.cmd run handoff:backup -- --milestone 2B.3B.1 --to-milestones
+npm.cmd run handoff:backup -- --milestone 2B.3C.1
+npm.cmd run handoff:backup -- --milestone 2B.3C.1 --to-milestones
 ```
 
 The second command copies a verified full package to a new Milestones subdirectory, with the receipt last. Keep the printed ZIP digest and the preserve.py digest independently. Confirm OneDrive delivery on the other computer and keep a disconnected copy. Test the restore before retiring any machine.
@@ -213,4 +225,4 @@ npm.cmd run handoff:test
 npm.cmd run handoff:verify -- --deep
 ```
 
-The handoff tests create temporary local clones and a simulated exchange, independent of configured OneDrive accounts. Deep verification uses the existing release-specific Blender scripts with automatic script execution disabled. It checks the two approved masters, source manifest, camera transforms, scene geometry, textures, runtime GLB and glTF sidecars. It never saves either scene. Add separate verification records when approving new artistic milestones.
+The handoff tests create temporary local clones and a simulated exchange, independent of configured OneDrive accounts. Deep verification uses the existing release-specific Blender scripts with automatic script execution disabled. It checks the 3A, 3B and 3C masters, source manifests, camera transforms, scene geometry, textures, runtime GLB and glTF sidecars. It opens the scenes read-only. Add separate verification records when approving new artistic milestones.

@@ -1,0 +1,93 @@
+[
+    {
+        "utc":  "2026-12-31T23:16:10.0973465Z",
+        "load":  [
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  true,
+                         "percent":  45
+                     },
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  52
+                     }
+                 ]
+    },
+    {
+        "utc":  "2026-12-31T23:16:13.0495707Z",
+        "load":  [
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  true,
+                         "percent":  41
+                     },
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  56
+                     }
+                 ]
+    },
+    {
+        "utc":  "2026-12-31T23:16:15.6553945Z",
+        "load":  [
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  true,
+                         "percent":  39
+                     },
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  58
+                     }
+                 ]
+    },
+    {
+        "utc":  "2026-12-31T23:16:18.2924320Z",
+        "load":  [
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  true,
+                         "percent":  4
+                     },
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  85
+                     }
+                 ]
+    },
+    {
+        "utc":  "2026-12-31T23:16:20.8617896Z",
+        "load":  [
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  1
+                     },
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  false,
+                         "percent":  1
+                     },
+                     {
+                         "adapter":  0,
+                         "engine":  0,
+                         "recentChromium":  true,
+                         "percent":  79
+                     }
+                 ]
+    }
+]

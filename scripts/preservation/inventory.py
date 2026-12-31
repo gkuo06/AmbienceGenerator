@@ -10,6 +10,8 @@ import zipfile
 
 PHASE = 'artifacts/phase2b3b/'
 MASTER = 'blender/authored/phase2b3b/Winter-Cafe-2B3B.blend'
+BAR_PHASE = 'artifacts/phase2b3c/'
+BAR_MASTER = 'blender/authored/phase2b3c/Winter-Cafe-2B3C.blend'
 PRIOR = 'blender/authored/phase2b3a/Winter-Cafe-2B3A.blend'
 RUNTIME = 'public/assets/fireplace/fireplace-v1.glb'
 HANDOFFS = [p.replace('.blend', '-handoff.zip') for p in (PRIOR, MASTER)]
@@ -114,7 +116,7 @@ def classify(p, license_record):
     if ext == '.zip':
         return 'Handoff archives', AUTHOR, 'historical package'
     if re.fullmatch(r'\.blend\d*', ext):
-        if p in (MASTER, PRIOR):
+        if p in (MASTER, PRIOR, BAR_MASTER):
             return 'Approved Blender masters', AUTHOR, 'packed edition'
         if ext != '.blend':
             return 'Blender rollback copies', AUTHOR, 'Blender backup'
@@ -202,6 +204,15 @@ def history(root, files):
     return report
 
 
+def bar_release(root):
+    """Earlier recovery trees remain verifiable without the later espresso edition."""
+    manifest = root / BAR_PHASE / 'asset-manifest.v1.json'
+    catalog = root / 'scripts/handoff/approved.json'
+    if manifest.is_file() or (catalog.is_file() and BAR_MASTER in read(catalog)['assets']):
+        return read(manifest)
+    return None
+
+
 def required(root, assets):
     wanted = dict(assets['base'])
     wanted.update((r['file'], r['sha256']) for r in assets['inputs'])
@@ -223,6 +234,36 @@ def required(root, assets):
                  PHASE + 'build.json', PHASE + 'preflight.json', 'blender/phase2b3b/verify.py',
                  'blender/phase2b3b/preflight.py', 'blender/phase2b3b/studio.py']:
         wanted[name] = None
+    bar = bar_release(root)
+    if bar:
+        if bar['master']['file'] != BAR_MASTER or bar['base'][MASTER] != wanted[MASTER]:
+            raise ValueError('Espresso edition has the wrong master or parent')
+        wanted[BAR_MASTER] = bar['master']['sha256']
+        for item in bar['inputs']:
+            wanted[item['file']] = item['sha256']
+        for name in ('asset-manifest.v1.json', 'master-check.json', 'build.json', 'rebuild-check.json',
+                     'final.json', 'comparison.json', 'handoff-readiness.json', 'audit-check.json'):
+            wanted[BAR_PHASE + name] = None
+        for name in ('atelier', 'comptoir', 'joinery', 'machine', 'patisserie', 'press', 'servicebar',
+                     'verify', 'compare', 'audit', 'plan'):
+            wanted['blender/phase2b3c/' + name + '.py'] = None
+        for doc in ['PHASE2B3C.md', 'blender/phase2b3c/README.md', 'HANDOFF.md']:
+            wanted[doc] = None
+        plate = root / BAR_PHASE / 'comparison.json'
+        if plate.is_file():
+            wanted[BAR_PHASE + 'comparison-A.png'] = read(plate)['plate']
+        final = root / BAR_PHASE / 'final.json'
+        if final.is_file():
+            report = read(final)
+            if (report['source'] != bar['master']['sha256'] or
+                    set(report['views']) != {'A', 'C', 'F', 'Stool', 'Station', 'Machine', 'Pastry'}):
+                raise ValueError('Incomplete or mismatched espresso render set')
+            for row in report['views'].values():
+                wanted[BAR_PHASE + row['filename']] = row['sha256']
+        audit_path = root / BAR_PHASE / 'audit-check.json'
+        if audit_path.is_file():
+            audit = read(audit_path)
+            wanted[audit['file']] = audit['sha256']
     return wanted
 
 
@@ -235,6 +276,9 @@ def inventory(root, additional=()):
     paths, temporary, skipped = walk(root, additional)
     assets = read(root / PHASE / 'asset-manifest.v1.json')
     licenses = {r['sha256']: r for r in assets['inherited'] + assets['inputs']}
+    bar = bar_release(root)
+    if bar:
+        licenses.update({r['sha256']: r for r in bar['inputs']})
     counts = Counter()
     files, archives = {}, {}
     summary = {k: {} for k in ('category', 'tier', 'git', 'singleByGit')}
@@ -302,11 +346,20 @@ def inventory(root, additional=()):
     evidence.update(path=MASTER, record=PHASE + 'master-check.json',
                     rig=read(root / PHASE / 'preflight.json')['rig'],
                     inputs=len(assets['base']) + len(assets['inputs']))
+    if bar:
+        latest = read(root / BAR_PHASE / 'master-check.json')
+        if (latest['sha256'] != bar['master']['sha256'] or
+                latest['sha256'] != read(root / BAR_PHASE / 'build.json')['sha256'] or
+                latest['geometry'] != read(root / BAR_PHASE / 'rebuild-check.json')['geometry']):
+            problems.append('Inconsistent espresso master, build or reconstruction record')
+        evidence['espresso'] = dict(path=BAR_MASTER, record=BAR_PHASE + 'master-check.json',
+                                    sha256=latest['sha256'], geometry=latest['geometry'],
+                                    decoded=latest['decoded'], bar=latest['bar'])
     return dict(git=dict(revision=git(root, 'rev-parse', 'HEAD'),
                          branch=git(root, 'branch', '--show-current'),
                          trackedOutsideSelection=len(tracked - files.keys())),
                 blender=assets['blender'], scene=evidence,
-                assetVersion=assets['version'], credits=list(licenses.values()),
-                authored=assets['authored'], externalReference=assets['reference'],
+                assetVersion=(bar or assets)['version'], credits=list(licenses.values()),
+                authored=(bar or assets)['authored'], externalReference=(bar or assets)['reference'],
                 history=history(root, files), checks=problems, handoffs=archive_info,
                 storage=summary, temporaryExcluded=temporary, skipped=skipped, files=list(files.values()))

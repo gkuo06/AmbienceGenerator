@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>L’hiver · Phase 2B.3D.1 · Matched frames</title>
+<style>
+  * {box-sizing:border-box}
+  body {margin:0;padding:24px 3vw 40px;background:#f8f6f0;color:#173f37;font:16px/1.48 "Segoe UI",sans-serif}
+  main {max-width:1440px;margin:auto}
+  header,nav,footer {display:flex;align-items:center;gap:12px 24px;flex-wrap:wrap}
+  header {justify-content:space-between;border-bottom:1px solid #93aaa2}
+  b {font-size:.8rem;letter-spacing:.1em;text-transform:uppercase}
+  h1 {font:2rem Georgia,serif;margin:.25em 0 .45em}
+  nav {margin:1em 0}
+  select,button {font:inherit;border:1px solid #93aaa2;border-radius:4px;background:white;padding:6px;color:inherit}
+  label {font-size:.92em}
+  #view {position:relative;aspect-ratio:1.6;overflow:hidden;background:#203832;--cut:50%}
+  img {width:100%;position:absolute;inset:0}
+  #left {clip-path:inset(0 calc(100% - var(--cut)) 0 0)}
+  #view:after {content:"";height:100%;width:2px;background:#fff;position:absolute;left:var(--cut);top:0;pointer-events:none}
+  #divide {width:100%;margin:14px 0;accent-color:#93532b;cursor:ew-resize}
+  footer {justify-content:space-between}
+  a {color:#93532b}
+  p {font-size:.92rem;max-width:85ch}
+  :focus-visible {outline:3px solid #93532b;outline-offset:3px}
+</style>
+<main>
+<header><h1>The two fireside bays</h1><b>L’hiver &nbsp; / &nbsp; Phase 2B.3D.1 &nbsp; / &nbsp; 1440 × 900</b></header>
+<nav aria-label="Frame selection">
+<label>View <select id="pose"><option value="D">Camera D · Fireside</option><option value="F">Camera F · Diagonal</option><option value="Fen">Loden chair</option><option value="Cloth">Oat upholstery</option><option value="Foot">Foot and rug</option><option value="Bay">Bay 04 · Print and vase</option><option value="Shelf">Shelf lamp · Aisle</option><option value="Detail">Shelf lamp · Close-up</option><option value="Walk">Walking height</option><option value="A">Camera A · Entrance</option></select></label>
+<label>Left <select id="one"></select></label>
+<label>Right <select id="two"></select></label>
+<button type="button" id="swap">Swap sides</button>
+</nav>
+<div id="view"><img id="right" alt=""><img id="left" alt=""></div>
+<input type="range" min="0" max="100" value="50" id="divide" aria-label="Percentage of the left frame shown">
+<footer><a id="first">Left frame</a><a id="second">Right frame</a></footer>
+<p>Drag the slider or use its arrow keys. Open a frame for a native pixel view. A–E are actual WebGL captures with reduced motion, Balanced quality and DPR 1. The Blender reference uses the approved 3C room, which still has the projecting lamp. The browser correction is present from B onward.</p>
+<p><a href="compare/Cloth.png">Upholstery</a> · <a href="compare/Detail.png">Lettering</a> · <a href="compare/Foot.png">Contact</a> · <a href="compare/Bay.png">Cabinet</a> — each strip shows C, D and E at native scale.</p>
+</main>
+<script>
+  const $ = id => document.getElementById(id);
+  const labels={'baseline/A':'A · Original room','baseline/B':'B · Geometry','baseline/C':'C · Corrected bake',
+    'final/D':'D · Compressed','final/E':'E · Expanded','reference/Cycles':'3C · Blender Cycles',
+    'chair-check/H':'Diagnostic · Added chair','visual/E':'Pilot · Before rebake'};
+  for(const side of ['one','two']) {
+    $(side).replaceChildren(...Object.entries(labels).map(([value,label])=>new Option(label,value)));
+  }
+  $('one').value='baseline/C';
+  $('two').value='final/E';
+  function refresh(){
+    for(const [key,side,link] of [['one','left','first'],['two','right','second']]){
+      const stem=$(key).value, name=labels[stem]+' · '+$('pose').selectedOptions[0].text;
+      const path=stem==='reference/Cycles'&&['A','D','Walk'].includes($('pose').value)?'../phase2b3d/'+stem:stem;
+      $(side).src=$(link).href=path+'-'+$('pose').value+'.png';
+      $(side).alt=$(link).textContent=name;
+    }
+  }
+  $('divide').oninput=()=>{$('view').style.setProperty('--cut',$('divide').value+'%')};
+  $('swap').onclick=()=>{[$('one').value,$('two').value]=[$('two').value,$('one').value];refresh()};
+  for(const key of ['one','two']) $(key).onchange=refresh;
+  if(location.hash==='#lamp') $('pose').value='Detail';
+  $('pose').onchange=refresh;
+  refresh();
+</script>
+</html>

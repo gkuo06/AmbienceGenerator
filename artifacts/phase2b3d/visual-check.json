@@ -1,0 +1,107 @@
+{
+  "D": {
+    "changedBoxBC": [
+      863,
+      126,
+      1440,
+      834
+    ],
+    "regions": {
+      "chair": {
+        "box": [
+          1134,
+          430,
+          1440,
+          754
+        ],
+        "mean8bitLuma": {
+          "A": 56.86,
+          "B": 121.89,
+          "C": 117.73,
+          "X": 102.02
+        },
+        "meanAbsoluteChannelChangeBC": [
+          3.66,
+          4.82,
+          4.04
+        ]
+      },
+      "bay": {
+        "box": [
+          787,
+          165,
+          939,
+          466
+        ],
+        "mean8bitLuma": {
+          "A": 90.78,
+          "B": 83.81,
+          "C": 81.46,
+          "X": 69.06
+        },
+        "meanAbsoluteChannelChangeBC": [
+          2.95,
+          2.32,
+          1.62
+        ]
+      }
+    }
+  },
+  "Walk": {
+    "changedBoxBC": [
+      491,
+      0,
+      1140,
+      900
+    ],
+    "regions": {
+      "chair": {
+        "box": [
+          679,
+          419,
+          1058,
+          799
+        ],
+        "mean8bitLuma": {
+          "A": 74.38,
+          "B": 138.87,
+          "C": 136.43,
+          "X": 96.38
+        },
+        "meanAbsoluteChannelChangeBC": [
+          2.71,
+          3.24,
+          2.77
+        ]
+      },
+      "bay": {
+        "box": [
+          479,
+          16,
+          744,
+          467
+        ],
+        "mean8bitLuma": {
+          "A": 83.23,
+          "B": 69.28,
+          "C": 63.4,
+          "X": 49.36
+        },
+        "meanAbsoluteChannelChangeBC": [
+          7.17,
+          5.85,
+          4.23
+        ]
+      }
+    }
+  },
+  "A": {
+    "changedBoxBC": [
+      789,
+      387,
+      942,
+      621
+    ],
+    "regions": {}
+  }
+}

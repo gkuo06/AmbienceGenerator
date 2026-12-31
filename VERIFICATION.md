@@ -1,5 +1,17 @@
 # World 01 — verification record
 
+## Phase 2B.3D.1 · 31 December 2026
+
+Use the [verification record](artifacts/phase2b3d1/verification.json), [physical checks](artifacts/phase2b3d1/physical/validated/placement.json), [runtime inventory](artifacts/phase2b3d1/textures.csv) and [trial data](Winter-Cafe-Technical-Audit-Phase-2B.3D.1.json). The primary performance matrix ran on an invisible D3D11 desktop. Headless Chromium supplied functional tests only. All 27 browser tests, 25 application tests, 23 handoff tests, seven preservation tests, eight placement cases and four simulated power histories passed. All 180 measured relationships passed after face sampling recovered four overhanging book supports. The 36 accepted AC runs retain their long intervals. Six superseded originals are labeled in the [power history](artifacts/phase2b3d1/primary-power.json). Two [trace correlations](artifacts/phase2b3d1/timing-evidence.json) identify a half-second GPU capability query in Chromium. The original 3D figures below describe v1. This experiment starts from the corrected v2 lamp.
+
+## Phase 2B.3D · 31 December 2026
+
+For the [v2 shelf lamp](artifacts/phase2b3d/compare.html#lamp), TypeScript, the production build, 22 unit tests and three targeted browser tests passed. Checked the GLB vertices, five matched camera poses, the [packed v2 file](artifacts/phase2b3d/v2/working-edition.json) and 125 local handoff files. The v1 benchmark remains the performance record.
+
+The [v1 verification record](artifacts/phase2b3d/verification.json) covers the production build, strict TypeScript, 22 unit tests, 22 functional browser tests, seven preservation tests and 23 simulated handoff tests. New checks cover visibility, late disposal, missing model and map recovery, lower graphics quality, stairs both ways and the seated lifecycle. All 79 collider records and A–F transforms match. Four D landmarks remain within 0.56 px.
+
+The [primary measurements](artifacts/phase2b3d/study/comparison.json) use real D3D11 rendering on an invisible desktop. The [raw runs](artifacts/phase2b3d/study/runs.csv) include initial loading, GPU queries and frame gaps. [Cycles references](artifacts/phase2b3d/reference/renders.json) use the unchanged 3C room. Correctness tests run headless and contribute no timing claims. See [PHASE2B3D.md](PHASE2B3D.md) for the decision and [reproduction instructions](blender/phase2b3d/README.md).
+
 ## Phase 2B.3B · 29 December 2026
 
 The [preflight](artifacts/phase2b3b/preflight.json) verified the 3A and recovery masters, 16 source images, the earlier ZIP, both camera exports and the reference frames. The [versioned manifest](artifacts/phase2b3b/asset-manifest.v1.json) covers 34 checked files. All 26 file-backed images in the [reopened edition](artifacts/phase2b3b/master-check.json) are packed. The scene has no external library links.

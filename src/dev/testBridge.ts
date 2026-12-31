@@ -10,6 +10,8 @@ import type { Seat, Vec3 } from '../world/config';
 
 interface TestContext {
   assets: AssetLibrary;
+  revision: string;
+  hearth(): unknown;
   scene: Scene;
   camera: PerspectiveCamera;
   renderer: WebGLRenderer;
@@ -41,6 +43,7 @@ export function installTestBridge(ctx: TestContext) {
       };
     },
     seats, colliders, assets: ctx.assets, scene: ctx.scene,
+    hearth: ctx.hearth,
     fireplace: () => fireplaceProbe(ctx.scene, camera, renderer),
     reference(width: number, height: number) {
       if(!Number.isInteger(width)||!Number.isInteger(height)||width<320||height<240||width>3840||height>2160)
@@ -49,7 +52,7 @@ export function installTestBridge(ctx: TestContext) {
       try {
         renderer.setPixelRatio(1);renderer.setSize(width,height,false);camera.aspect=width/height;camera.updateProjectionMatrix();
         const png=ctx.capture();
-        return {png,camera:cameraRecord(camera,renderer,'winter-cafe/hearth-2b2-v1',ctx.state().currentSeat??undefined),
+        return {png,camera:cameraRecord(camera,renderer,ctx.revision,ctx.state().currentSeat??undefined),
           scene:fireplaceProbe(ctx.scene,camera,renderer)};
       } finally {
         renderer.setPixelRatio(ratio);renderer.setSize(size.x,size.y,false);camera.aspect=aspect;camera.updateProjectionMatrix();

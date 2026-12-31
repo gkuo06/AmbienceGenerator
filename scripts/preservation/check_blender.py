@@ -101,6 +101,20 @@ if __name__ == '__main__':
     parser.add_argument('--result', type=Path, help='Optional new JSON evidence file outside the restored tree')
     args = parser.parse_args(sys.argv[sys.argv.index('--') + 1:] if '--' in sys.argv else [])
     report = inspect()
+    bar = ROOT / 'artifacts/phase2b3c'
+    if (bar / 'asset-manifest.v1.json').is_file():
+        verifier = runpy.run_path(str(ROOT / 'blender/phase2b3c/verify.py'))
+        result = verifier['inspect']()
+        check(result == phase.read(bar / 'master-check.json'), 'Reopened espresso edition differs from record')
+        check(result['geometry'] == phase.read(bar / 'rebuild-check.json')['geometry'],
+              'Espresso reconstruction mismatch')
+        manifest = phase.read(bar / 'asset-manifest.v1.json')
+        check(result['sha256'] == manifest['master']['sha256'], 'Wrong espresso master')
+        for entry in manifest['inputs']:
+            check(phase.sha(ROOT / entry['file']) == entry['sha256'], 'Changed raster ' + entry['file'])
+        report['espresso'] = result
+        print('VALIDATED', result['master'], 'packed images', result['decoded'],
+              'bar triangles', result['bar']['placedTriangles'], 'mesh signature', result['geometry'])
     if args.result:
         check(not args.result.resolve().is_relative_to(ROOT), 'Write the report outside the restored root')
         with args.result.open('x', encoding='utf-8') as stream:

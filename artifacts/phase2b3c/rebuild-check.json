@@ -1,0 +1,10 @@
+{
+  "geometry": "d79fffbdbaa4c0bf1dfed4064f2e6fffc6b2efca1911d5f8847f71e4e3db2e41",
+  "matching": 29,
+  "differing": [
+    "bytes",
+    "sha256"
+  ],
+  "rebuiltSHA256": "ea5eacf642b67e910f0cb7a6c39a8fa604a65d5f3be54afee0be9901f3cce826",
+  "originalSHA256": "191e04bcbd71febfe1d084bd5e4073c6ab5893034cfa75914cecd3b678f9d085"
+}

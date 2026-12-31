@@ -306,7 +306,10 @@ def verify(cfg, deep):
                         '--python-exit-code', '1', '-P', cfg.root / 'scripts/preservation/check_blender.py',
                         '--', '--result', result], check=True, cwd=cfg.home)
         report = load(result)
-        print('Deep check passed.', len(report['decoded']), 'packed images. Record at', result)
+        checked = {report['master']: len(report['decoded'])}
+        if 'espresso' in report:
+            checked[report['espresso']['master']] = report['espresso']['decoded']
+        print('Deep check passed. Packed images by edition', checked, 'Record at', result)
 
 
 def backup(cfg, args):

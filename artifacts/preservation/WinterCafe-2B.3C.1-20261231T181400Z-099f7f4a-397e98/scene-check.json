@@ -1,0 +1,1381 @@
+{
+  "blender": "5.3.1",
+  "master": "Winter-Cafe-2B3B.blend",
+  "sha256": "d80ed63f71acff2456ed5c3a7ad5b5f908b619d8dc2d8860f35cd75532038a1b",
+  "requiredSourceFiles": 34,
+  "matchingMasterRecordFields": 27,
+  "rig": "c021917bde0921db6c55e01d2a42cb00b9918f5f458c0269e3c1e4a6679c8d23",
+  "cameras": {
+    "B": 8.940696716308594e-08,
+    "C": 1.7881393432617188e-07,
+    "D": 1.1920928955078125e-07,
+    "E": 5.960464477539063e-08,
+    "F": 1.9371509552001953e-07,
+    "A": 1.30385160446167e-07
+  },
+  "preserved": [
+    "Camera_A",
+    "Camera_B",
+    "Camera_C",
+    "Camera_D",
+    "Camera_Detail",
+    "Camera_E",
+    "Camera_F"
+  ],
+  "studyCameras": 6,
+  "lights": 104,
+  "meshes": 6575,
+  "fixed": "cbfaefa753f5d03b6dc0ca3278db363c65d1d56f9c76583f9f464144b541c99c",
+  "authoredMeshes": 137,
+  "authored": "dff3f865f4bb86bbb658baa3cde9a74a85df3a0717606df3aa1db44ceb6bc113",
+  "placedTriangles": 2647846,
+  "books": 1321,
+  "unpackedPaths": [],
+  "libraries": 0,
+  "materials": 180,
+  "fileImageDigests": 26,
+  "decoded": {
+    "bark_brown_01_diff_2k.jpg": {
+      "pixels": [
+        2048,
+        2048
+      ],
+      "bytes": 2667267,
+      "fileBacked": true,
+      "sha256": "0cdd066f34d357fdbf7eb99159e668a6dc346bb7fd093a9e27058eb827d09b9a"
+    },
+    "bark_brown_01_disp_2k.png": {
+      "pixels": [
+        2048,
+        2048
+      ],
+      "bytes": 7074420,
+      "fileBacked": true,
+      "sha256": "7d2c56b93806701c4260e8d353949d01010301a6daa6e465d5e5e1a18d4b1465"
+    },
+    "bark_brown_01_nor_gl_2k.png": {
+      "pixels": [
+        2048,
+        2048
+      ],
+      "bytes": 8953179,
+      "fileBacked": true,
+      "sha256": "c5d2c162ee3e30a36dfb717fde6703e0202ab9c49fbfe205da521a48d7a5a595"
+    },
+    "bark_brown_01_rough_2k.jpg": {
+      "pixels": [
+        2048,
+        2048
+      ],
+      "bytes": 812553,
+      "fileBacked": true,
+      "sha256": "8ce13f1be85940fcb9a3dc78afd1529755c6aec6b52e683656bffa92820887d8"
+    },
+    "croissant_arm_2k.jpg": {
+      "pixels": [
+        2048,
+        2048
+      ],
+      "bytes": 2133588,
+      "fileBacked": true,
+      "sha256": "12ff3af92f3716f285771b58aded8d0dd5a417bdea49c433c58144596ad6380c"
+    },
+    "croissant_diff_2k.jpg": {
+      "pixels": [
+        2048,
+        2048
+      ],
+      "bytes": 1825723,
+      "fileBacked": true,
+      "sha256": "b7965b3b90b7885cb6117b0f70139cfcae3edce7a17200b7cbd06e7724030263"
+    },
+    "croissant_nor_gl_2k.jpg": {
+      "pixels": [
+        2048,
+        2048
+      ],
+      "bytes": 2925439,
+      "fileBacked": true,
+      "sha256": "2a25fbd103c703797a05b48357fabafe7e865b29d3767431be1b545260e28c6f"
+    },
+    "dark_wood_diff_2k.jpg": {
+      "pixels": [
+        2048,
+        2048
+      ],
+      "bytes": 2894186,
+      "fileBacked": true,
+      "sha256": "ff811f97ab46f1148f2753451fd9d64abf0ab9101e85922ed9f45fc3595a3cf2"
+    },
+    "dark_wood_nor_gl_2k.jpg": {
+      "pixels": [
+        2048,
+        2048
+      ],
+      "bytes": 1603278,
+      "fileBacked": true,
+      "sha256": "624c7262c726cbc7da8ad02941dc6c95dec104fdc20e2804560ea112814b1d5d"
+    },
+    "dark_wood_rough_2k.jpg": {
+      "pixels": [
+        2048,
+        2048
+      ],
+      "bytes": 2325418,
+      "fileBacked": true,
+      "sha256": "09eb42a24aeadcd5dd04d19f89d8df4116fd9cdbd405d0dab17e263b54ece133"
+    },
+    "gilt.png": {
+      "pixels": [
+        840,
+        1200
+      ],
+      "bytes": 37544,
+      "fileBacked": true,
+      "sha256": "7f7f3f9cf67bf6b7341c2fe28d9529a915a04b1ac1290541ddf418d85ae3d97b"
+    },
+    "Image_0": {
+      "pixels": [
+        256,
+        256
+      ],
+      "bytes": 108768,
+      "fileBacked": false,
+      "sha256": "86d1148c4e90d290f8bcfe202fea668c93bef2e1f718fbad14dae0d6ed201bb2"
+    },
+    "Image_1": {
+      "pixels": [
+        1024,
+        512
+      ],
+      "bytes": 25936,
+      "fileBacked": false,
+      "sha256": "5eea4fdd492d9c6aa8331bbcaba554c63b7817b5f86db995b4b18a08d2470cc9"
+    },
+    "Image_10": {
+      "pixels": [
+        1024,
+        128
+      ],
+      "bytes": 17472,
+      "fileBacked": false,
+      "sha256": "e218206ac882cfe8a4474985e3b0f22109545dc9c59a0026a88be8d5816469e6"
+    },
+    "Image_11": {
+      "pixels": [
+        1024,
+        128
+      ],
+      "bytes": 17248,
+      "fileBacked": false,
+      "sha256": "ef4a8c83db2338d8660406e564b920af74c998aab2b2d88a703a6fb6025cadc8"
+    },
+    "Image_12": {
+      "pixels": [
+        1024,
+        128
+      ],
+      "bytes": 18176,
+      "fileBacked": false,
+      "sha256": "07300c516444424c25681dcc9e5804273a05d00087ff7b2c2607af6ac008733b"
+    },
+    "Image_13": {
+      "pixels": [
+        64,
+        64
+      ],
+      "bytes": 7052,
+      "fileBacked": false,
+      "sha256": "25152162ea677361c99efd9d41263911515da357ccaf888cfbd451bd91ac9385"
+    },
+    "Image_14": {
+      "pixels": [
+        1024,
+        1024
+      ],
+      "bytes": 1445276,
+      "fileBacked": false,
+      "sha256": "9f7a0df64b79a01b1b208e5a5c52bc7aa6bd7f48c74331cfbb28613b254211b8"
+    },
+    "Image_15": {
+      "pixels": [
+        512,
+        512
+      ],
+      "bytes": 362068,
+      "fileBacked": false,
+      "sha256": "13fcff4cc6ee48af8e4cf54c1fdc10c6c14d56d06805f6e8f4e90f3e7502b0df"
+    },
+    "Image_16": {
+      "pixels": [
+        512,
+        512
+      ],
+      "bytes": 262300,
+      "fileBacked": false,
+      "sha256": "1fe49a9caddf7979cd8bb4ca73892c301af0df4de6f8ace5a7ec9aa6b06be3c9"
+    },
+    "Image_17": {
+      "pixels": [
+        512,
+        512
+      ],
+      "bytes": 373096,
+      "fileBacked": false,
+      "sha256": "9527338d8004500ad65fe5d66f6d500cf32136e23c0d43b6fcfb08977014ec41"
+    },
+    "Image_18": {
+      "pixels": [
+        256,
+        256
+      ],
+      "bytes": 58568,
+      "fileBacked": false,
+      "sha256": "1db8fb70828202a800b5f1e9a37a400d3d541e3de22ad555cbb4bea9611e2a42"
+    },
+    "Image_19": {
+      "pixels": [
+        256,
+        256
+      ],
+      "bytes": 56336,
+      "fileBacked": false,
+      "sha256": "b3cac949590feefe79af3f9276f01a5cfaab3b516846e041ee151726efb5c536"
+    },
+    "Image_2": {
+      "pixels": [
+        1024,
+        512
+      ],
+      "bytes": 31684,
+      "fileBacked": false,
+      "sha256": "705e1b75a0ee3a055b542979e42232fb9f781b962b884a42ab29f52e43dfa84e"
+    },
+    "Image_3": {
+      "pixels": [
+        1024,
+        512
+      ],
+      "bytes": 25928,
+      "fileBacked": false,
+      "sha256": "121c6abb75757bb8d9c780ea1807bb82fd15a13881683b6135b46658cf8f1508"
+    },
+    "Image_4": {
+      "pixels": [
+        1024,
+        512
+      ],
+      "bytes": 25928,
+      "fileBacked": false,
+      "sha256": "121c6abb75757bb8d9c780ea1807bb82fd15a13881683b6135b46658cf8f1508"
+    },
+    "Image_5": {
+      "pixels": [
+        1024,
+        512
+      ],
+      "bytes": 26376,
+      "fileBacked": false,
+      "sha256": "a6e79e8a2049f002a909aa5b6a275783bd5b0b4120eb699753813f7a2a988e88"
+    },
+    "Image_6": {
+      "pixels": [
+        1024,
+        128
+      ],
+      "bytes": 17780,
+      "fileBacked": false,
+      "sha256": "257415e832d36f7335e3c735936189fe4ca8cac328bca79fea888d8bb60fcc2e"
+    },
+    "Image_7": {
+      "pixels": [
+        1024,
+        128
+      ],
+      "bytes": 12312,
+      "fileBacked": false,
+      "sha256": "00f00bba78f0231d11c430d6148d791abea367c107cf3e4cdadef2a34ba5a456"
+    },
+    "Image_8": {
+      "pixels": [
+        1024,
+        128
+      ],
+      "bytes": 18356,
+      "fileBacked": false,
+      "sha256": "5f04e2a7e5fb6303c0333f32340cf44ca29c2b78e1fc53c1f1924a4d64a3a225"
+    },
+    "Image_9": {
+      "pixels": [
+        1024,
+        128
+      ],
+      "bytes": 14860,
+      "fileBacked": false,
+      "sha256": "ac2ce602d29b078af79c6aa75ee86001a582888bcaa0e16d91adbb1497000a82"
+    },
+    "merino.jpg": {
+      "pixels": [
+        3488,
+        1440
+      ],
+      "bytes": 3346971,
+      "fileBacked": true,
+      "sha256": "502027ee89a7b4015a02f9a7e6c286ed12723f935e4f62b7b089086237255098"
+    },
+    "plastered_wall_02_diff_2k.jpg": {
+      "pixels": [
+        2048,
+        2048
+      ],
+      "bytes": 1713014,
+      "fileBacked": true,
+      "sha256": "caa72056d9157f08912a4c86c844296f93f323f8b30f418895625b052c837d0c"
+    },
+    "plastered_wall_02_nor_gl_2k.jpg": {
+      "pixels": [
+        2048,
+        2048
+      ],
+      "bytes": 3842550,
+      "fileBacked": true,
+      "sha256": "7667573e538a6116892a3139fbecf5acb85728bf10e715111b87080af756cd78"
+    },
+    "plastered_wall_02_rough_2k.jpg": {
+      "pixels": [
+        2048,
+        2048
+      ],
+      "bytes": 812325,
+      "fileBacked": true,
+      "sha256": "01b41c22151f7b3d7d6e78720205a6df9b36ed11ae36bbe6ea35994fba0c1d82"
+    },
+    "print0.jpg": {
+      "pixels": [
+        843,
+        632
+      ],
+      "bytes": 175215,
+      "fileBacked": true,
+      "sha256": "5e964f623c8160b802f1acea849536612b1835a4bcade7125419d227f4a67f25"
+    },
+    "print1.jpg": {
+      "pixels": [
+        843,
+        548
+      ],
+      "bytes": 127415,
+      "fileBacked": true,
+      "sha256": "947194e128cb8a84f149d37c2c11af58e03f145175aa3974edb4f9f46db820fe"
+    },
+    "rough_wood_diff_2k.jpg": {
+      "pixels": [
+        2048,
+        2048
+      ],
+      "bytes": 2223327,
+      "fileBacked": true,
+      "sha256": "0bd2b3195db9b54d55aa0f842801220ec5e1d389f5fc1e670b378bdaca3f8e7b"
+    },
+    "rough_wood_disp_2k.png": {
+      "pixels": [
+        2048,
+        2048
+      ],
+      "bytes": 7791679,
+      "fileBacked": true,
+      "sha256": "11e031984e27ff58fa07b404e33ac9882b95f69b4686b7c8d352ff6f4bd4da2b"
+    },
+    "rough_wood_nor_gl_2k.png": {
+      "pixels": [
+        2048,
+        2048
+      ],
+      "bytes": 6604342,
+      "fileBacked": true,
+      "sha256": "5507853e98e893d739e77c7a1662bb28fb976fc450fb66715733e66f9b1d15f0"
+    },
+    "rough_wood_rough_2k.jpg": {
+      "pixels": [
+        2048,
+        2048
+      ],
+      "bytes": 810338,
+      "fileBacked": true,
+      "sha256": "38343cb062e7fadcda513ded0b17271c9d7f1da56765d03508dc84c8ff1bd475"
+    },
+    "spines.png": {
+      "pixels": [
+        1280,
+        1536
+      ],
+      "bytes": 69422,
+      "fileBacked": true,
+      "sha256": "7babab56bb4a34ee14f7c3a7a44e4ee18d560bbbf8412081044cf3786b6870c4"
+    },
+    "winter.png": {
+      "pixels": [
+        2400,
+        1680
+      ],
+      "bytes": 125821,
+      "fileBacked": true,
+      "sha256": "4b9fa915c9dfc5b07fdb10c46f630df8f1e2de74c8b4cdefed1346c7a90b242c"
+    },
+    "wool_boucle_diff_2k.jpg": {
+      "pixels": [
+        2048,
+        2538
+      ],
+      "bytes": 4608820,
+      "fileBacked": true,
+      "sha256": "4776e044f74963c2e93d5ca85a53307cb3946c290c6dd397711b119536e4046a"
+    },
+    "wool_boucle_nor_gl_2k.jpg": {
+      "pixels": [
+        2048,
+        2538
+      ],
+      "bytes": 4679310,
+      "fileBacked": true,
+      "sha256": "ec411e071e64cc84f83f51e12a74922c4a3429d07f4cad7387141a05fcc4a9e7"
+    },
+    "wool_boucle_rough_2k.jpg": {
+      "pixels": [
+        2048,
+        2538
+      ],
+      "bytes": 5122703,
+      "fileBacked": true,
+      "sha256": "3b7e40007d85d78b3ad572708388bd7cbd9e7b07f5f91bdac85654614d4aa7ee"
+    }
+  },
+  "importSidecars": [
+    "blender/source-assets/phase2b3b/textures/croissant_nor_gl_2k.jpg",
+    "blender/source-assets/phase2b3b/textures/croissant_diff_2k.jpg",
+    "blender/source-assets/phase2b3b/textures/croissant_arm_2k.jpg",
+    "blender/source-assets/phase2b3b/croissant.bin"
+  ],
+  "runtimeEmbeddedImages": 34,
+  "espresso": {
+    "version": "2B.3C.1",
+    "blender": "5.3.1",
+    "sourceSHA256": "d80ed63f71acff2456ed5c3a7ad5b5f908b619d8dc2d8860f35cd75532038a1b",
+    "sha256": "191e04bcbd71febfe1d084bd5e4073c6ab5893034cfa75914cecd3b678f9d085",
+    "bytes": 110516242,
+    "master": "Winter-Cafe-2B3C.blend",
+    "cameraErrors": {
+      "B": 8.940696716308594e-08,
+      "C": 1.7881393432617188e-07,
+      "D": 1.1920928955078125e-07,
+      "E": 5.960464477539063e-08,
+      "F": 1.9371509552001953e-07,
+      "A": 1.30385160446167e-07
+    },
+    "unchangedCameras": [
+      "Camera_A",
+      "Camera_B",
+      "Camera_C",
+      "Camera_D",
+      "Camera_Detail",
+      "Camera_E",
+      "Camera_F",
+      "Study Bentwood",
+      "Study Cafe",
+      "Study Folio",
+      "Study Library",
+      "Study Lounge",
+      "Study Reading"
+    ],
+    "studies": {
+      "3C / Machine": [
+        [
+          [
+            0.4617564082145691,
+            -0.2132270485162735,
+            0.860996663570404,
+            -5.515999794006348
+          ],
+          [
+            0.8870067596435547,
+            0.11100142449140549,
+            -0.44821611046791077,
+            0.09300000220537186
+          ],
+          [
+            -6.011246966863837e-08,
+            0.9706765413284302,
+            0.24038945138454437,
+            1.600000023841858
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        27.799999237060547
+      ],
+      "3C / Pastry": [
+        [
+          [
+            0.422960489988327,
+            -0.1617068499326706,
+            0.8916025757789612,
+            -3.690000057220459
+          ],
+          [
+            0.9061481356620789,
+            0.07547952234745026,
+            -0.4161711037158966,
+            -0.00800000037997961
+          ],
+          [
+            -2.2857236103845935e-08,
+            0.9839479923248291,
+            0.17845521867275238,
+            1.6200000047683716
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        36.0
+      ],
+      "3C / Station": [
+        [
+          [
+            -0.0836833044886589,
+            -0.38721606135368347,
+            0.918183445930481,
+            -4.639999866485596
+          ],
+          [
+            0.9964923858642578,
+            -0.03251747786998749,
+            0.07710713148117065,
+            -0.15000000596046448
+          ],
+          [
+            -1.0933686667158327e-07,
+            0.921415388584137,
+            0.38857904076576233,
+            2.2119998931884766
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        15.399999618530273
+      ],
+      "3C / Stool": [
+        [
+          [
+            0.48300719261169434,
+            -0.0522347055375576,
+            0.8740571141242981,
+            -4.079999923706055
+          ],
+          [
+            0.8756163716316223,
+            0.028813645243644714,
+            -0.48214706778526306,
+            -0.8899999856948853
+          ],
+          [
+            3.8764074616892685e-08,
+            0.9982191920280457,
+            0.05965476110577583,
+            1.5549999475479126
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        30.0
+      ]
+    },
+    "approvedRig": "c021917bde0921db6c55e01d2a42cb00b9918f5f458c0269e3c1e4a6679c8d23",
+    "unchangedLights": 122,
+    "taskLights": 17,
+    "taskDigest": "9fdfe9f877245cb805275e82f5971081c60500728ce092aa284348ddfc11cd5d",
+    "engine": "CYCLES",
+    "look": "AgX - Medium High Contrast",
+    "active": "Camera_A",
+    "retainedMeshes": 14269,
+    "originalGeometry": "da8d0e836b94d860127e6a7a4d0d0b1cf50b044cf3803bf09c7959cab1c5887d",
+    "retired": 154,
+    "stools": [
+      "Stool",
+      "Stool.001",
+      "Stool.002",
+      "Stool.003"
+    ],
+    "before": {
+      "placements": 8746,
+      "meshes": 1409,
+      "materials": 153,
+      "uniqueTriangles": 1456185,
+      "placedTriangles": 3186311
+    },
+    "after": {
+      "placements": 8911,
+      "meshes": 1421,
+      "materials": 185,
+      "uniqueTriangles": 1993719,
+      "placedTriangles": 4954241
+    },
+    "bar": {
+      "placements": 319,
+      "meshes": 48,
+      "materials": 47,
+      "uniqueTriangles": 560206,
+      "placedTriangles": 1797598
+    },
+    "groups": {
+      "3C | 01  Stone and joinery": {
+        "placements": 48,
+        "meshes": 3,
+        "materials": 7,
+        "uniqueTriangles": 21338,
+        "placedTriangles": 229238
+      },
+      "3C | 02  \u00c9tag\u00e8re": {
+        "placements": 100,
+        "meshes": 13,
+        "materials": 20,
+        "uniqueTriangles": 113516,
+        "placedTriangles": 685200
+      },
+      "3C | 03  Three group machine": {
+        "placements": 100,
+        "meshes": 10,
+        "materials": 19,
+        "uniqueTriangles": 114836,
+        "placedTriangles": 334896
+      },
+      "3C | 04  Grinding and preparation": {
+        "placements": 9,
+        "meshes": 7,
+        "materials": 15,
+        "uniqueTriangles": 224480,
+        "placedTriangles": 230864
+      },
+      "3C | 05  Service and porcelain": {
+        "placements": 18,
+        "meshes": 5,
+        "materials": 7,
+        "uniqueTriangles": 11954,
+        "placedTriangles": 34106
+      },
+      "3C | 06  Vitrine": {
+        "placements": 6,
+        "meshes": 5,
+        "materials": 12,
+        "uniqueTriangles": 12024,
+        "placedTriangles": 13536
+      },
+      "3C | 07  Viennoiserie and petits g\u00e2teaux": {
+        "placements": 38,
+        "meshes": 9,
+        "materials": 12,
+        "uniqueTriangles": 74658,
+        "placedTriangles": 269758
+      },
+      "3C | 08  Local task light": {
+        "placements": 0,
+        "meshes": 0,
+        "materials": 0,
+        "uniqueTriangles": 0,
+        "placedTriangles": 0
+      },
+      "3C | 09  Review cameras": {
+        "placements": 0,
+        "meshes": 0,
+        "materials": 0,
+        "uniqueTriangles": 0,
+        "placedTriangles": 0
+      }
+    },
+    "inventory": {
+      "3C / Fielded door": {
+        "uses": 46,
+        "vertices": 2660,
+        "triangles": 4620,
+        "materials": [
+          "3C / graphite",
+          "3C / gilt"
+        ]
+      },
+      "3C / Comptoir \u2022 inset plinth and marble": {
+        "uses": 1,
+        "vertices": 4811,
+        "triangles": 8332,
+        "materials": [
+          "3C / graphite",
+          "Oiled walnut",
+          "3C / gilt",
+          "3C / verde"
+        ]
+      },
+      "3C / Dresser \u2022 stepped cornice": {
+        "uses": 1,
+        "vertices": 4520,
+        "triangles": 8386,
+        "materials": [
+          "3C / graphite",
+          "3C / verde",
+          "Fumed walnut",
+          "Oiled walnut",
+          "3C / gilt",
+          "3C / pilot",
+          "3C / plaque"
+        ]
+      },
+      "3C / Tea \u2022 lacquer": {
+        "uses": 3,
+        "vertices": 2321,
+        "triangles": 3956,
+        "materials": [
+          "3C / lacquer",
+          "3C / gilt"
+        ]
+      },
+      "3C / Tea \u2022 ivory": {
+        "uses": 3,
+        "vertices": 2321,
+        "triangles": 3956,
+        "materials": [
+          "3C / ivory",
+          "3C / gilt"
+        ]
+      },
+      "3C / Tea \u2022 graphite": {
+        "uses": 3,
+        "vertices": 2321,
+        "triangles": 3956,
+        "materials": [
+          "3C / graphite",
+          "3C / gilt"
+        ]
+      },
+      "3C / Gooseneck": {
+        "uses": 3,
+        "vertices": 3008,
+        "triangles": 5340,
+        "materials": [
+          "3C / graphite",
+          "Oiled walnut",
+          "3C / gilt",
+          "3C / inox"
+        ]
+      },
+      "3C / Pour over": {
+        "uses": 3,
+        "vertices": 2503,
+        "triangles": 4020,
+        "materials": [
+          "3C / crystal",
+          "Oiled walnut",
+          "3C / sage"
+        ]
+      },
+      "3C / Demitasse ivory": {
+        "uses": 37,
+        "vertices": 1996,
+        "triangles": 3624,
+        "materials": [
+          "3C / ivory",
+          "3C / gilt"
+        ]
+      },
+      "3C / Demitasse sage": {
+        "uses": 14,
+        "vertices": 1996,
+        "triangles": 3624,
+        "materials": [
+          "3C / sage",
+          "3C / gilt"
+        ]
+      },
+      "3C / Origin \u2022 0": {
+        "uses": 5,
+        "vertices": 867,
+        "triangles": 1526,
+        "materials": [
+          "3C / pine",
+          "3C / gilt",
+          "3C / paper",
+          "3C / origin0"
+        ]
+      },
+      "3C / Origin \u2022 1": {
+        "uses": 5,
+        "vertices": 867,
+        "triangles": 1526,
+        "materials": [
+          "3C / kraft",
+          "3C / gilt",
+          "3C / paper",
+          "3C / origin1"
+        ]
+      },
+      "3C / Limoges saucer": {
+        "uses": 53,
+        "vertices": 980,
+        "triangles": 1728,
+        "materials": [
+          "3C / ivory",
+          "3C / gilt"
+        ]
+      },
+      "3C / Airtight canister": {
+        "uses": 6,
+        "vertices": 48598,
+        "triangles": 72564,
+        "materials": [
+          "3C / crystal",
+          "3C / coffee",
+          "3C / mocha",
+          "Oiled walnut",
+          "3C / gilt",
+          "3C / paper",
+          "3C / ink"
+        ]
+      },
+      "3C / Olive sprigs": {
+        "uses": 1,
+        "vertices": 2701,
+        "triangles": 3848,
+        "materials": [
+          "3C / sage",
+          "3C / coffee",
+          "Oiled walnut",
+          "3B / Leaf 0",
+          "3B / Leaf 1",
+          "3B / Leaf 2",
+          "3B / Leaf 3"
+        ]
+      },
+      "3C / Olive sprigs.001": {
+        "uses": 1,
+        "vertices": 2701,
+        "triangles": 3848,
+        "materials": [
+          "3C / sage",
+          "3C / coffee",
+          "Oiled walnut",
+          "3B / Leaf 0",
+          "3B / Leaf 1",
+          "3B / Leaf 2",
+          "3B / Leaf 3"
+        ]
+      },
+      "3C / Boiler \u2022 pressed shell and cheeks": {
+        "uses": 1,
+        "vertices": 20582,
+        "triangles": 36736,
+        "materials": [
+          "3C / rubber",
+          "3C / nickel",
+          "3C / graphite",
+          "3C / gilt",
+          "3C / inox",
+          "3C / lacquer",
+          "Oiled walnut",
+          "3C / ink",
+          "3C / pilot"
+        ]
+      },
+      "3C / Perforated drip strip": {
+        "uses": 64,
+        "vertices": 1020,
+        "triangles": 1440,
+        "materials": [
+          "3C / inox"
+        ]
+      },
+      "3C / Pump dial": {
+        "uses": 1,
+        "vertices": 10775,
+        "triangles": 19016,
+        "materials": [
+          "3C / ink",
+          "3C / nickel",
+          "3C / gilt",
+          "3C / dial",
+          "3C / signal",
+          "3C / bar",
+          "3C / crystal"
+        ]
+      },
+      "3C / Steam tap": {
+        "uses": 2,
+        "vertices": 2511,
+        "triangles": 3980,
+        "materials": [
+          "3C / nickel",
+          "3C / gilt",
+          "3C / graphite",
+          "Oiled walnut",
+          "3C / ivory"
+        ]
+      },
+      "3C / Steam dial": {
+        "uses": 1,
+        "vertices": 10775,
+        "triangles": 19016,
+        "materials": [
+          "3C / ink",
+          "3C / nickel",
+          "3C / gilt",
+          "3C / dial",
+          "3C / signal",
+          "3C / steam",
+          "3C / crystal"
+        ]
+      },
+      "3C / Dose selector": {
+        "uses": 3,
+        "vertices": 4890,
+        "triangles": 8184,
+        "materials": [
+          "3C / nickel",
+          "3C / ink",
+          "3C / inox",
+          "3C / graphite",
+          "3C / pilot",
+          "3C / ivory",
+          "3C / gilt",
+          "3C / led"
+        ]
+      },
+      "3C / Bayonet and double spout": {
+        "uses": 3,
+        "vertices": 8574,
+        "triangles": 14632,
+        "materials": [
+          "3C / inox",
+          "3C / gilt",
+          "3C / ink",
+          "3C / nickel",
+          "3C / graphite",
+          "Oiled walnut"
+        ]
+      },
+      "3C / Demitasse ivory filled": {
+        "uses": 1,
+        "vertices": 2584,
+        "triangles": 4584,
+        "materials": [
+          "3C / ivory",
+          "3C / gilt",
+          "3C / mocha",
+          "3C / butter"
+        ]
+      },
+      "3C / Decaf mill": {
+        "uses": 1,
+        "vertices": 53990,
+        "triangles": 85500,
+        "materials": [
+          "3C / rubber",
+          "3C / graphite",
+          "3C / inox",
+          "3C / ink",
+          "3C / gilt",
+          "3C / crystal",
+          "3C / coffee",
+          "3C / mocha",
+          "3C / led"
+        ]
+      },
+      "3C / House mill": {
+        "uses": 1,
+        "vertices": 76156,
+        "triangles": 118288,
+        "materials": [
+          "3C / rubber",
+          "3C / lacquer",
+          "3C / inox",
+          "3C / ink",
+          "3C / gilt",
+          "3C / crystal",
+          "3C / coffee",
+          "3C / mocha",
+          "3C / graphite",
+          "3C / led"
+        ]
+      },
+      "3C / Tamping mat \u2022 walnut tamper": {
+        "uses": 1,
+        "vertices": 4016,
+        "triangles": 7128,
+        "materials": [
+          "3C / rubber",
+          "3C / nickel",
+          "Oiled walnut",
+          "3C / gilt",
+          "3C / inox",
+          "3C / graphite"
+        ]
+      },
+      "3C / Knock box \u2022 replaceable rubber bar": {
+        "uses": 1,
+        "vertices": 921,
+        "triangles": 1488,
+        "materials": [
+          "3C / inox",
+          "3C / rubber",
+          "3C / coffee"
+        ]
+      },
+      "3C / Scale \u2022 load pad": {
+        "uses": 1,
+        "vertices": 786,
+        "triangles": 1396,
+        "materials": [
+          "3C / graphite",
+          "3C / rubber",
+          "3C / ink",
+          "3C / ivory"
+        ]
+      },
+      "3C / Latte pitcher": {
+        "uses": 3,
+        "vertices": 1749,
+        "triangles": 3192,
+        "materials": [
+          "3C / nickel",
+          "3C / inox"
+        ]
+      },
+      "3C / Bar cloth": {
+        "uses": 1,
+        "vertices": 4365,
+        "triangles": 7488,
+        "materials": [
+          "3C / linen",
+          "3C / stripe"
+        ]
+      },
+      "3C / Carte \u2022 folded brass stand": {
+        "uses": 1,
+        "vertices": 276,
+        "triangles": 506,
+        "materials": [
+          "Oiled walnut",
+          "3C / gilt",
+          "3C / carte"
+        ]
+      },
+      "3C / Bar spoon": {
+        "uses": 3,
+        "vertices": 368,
+        "triangles": 624,
+        "materials": [
+          "3C / nickel"
+        ]
+      },
+      "3C / Sleeved paper cups": {
+        "uses": 1,
+        "vertices": 3304,
+        "triangles": 5472,
+        "materials": [
+          "3C / paper",
+          "3C / ivory",
+          "3C / pine"
+        ]
+      },
+      "3C / P\u00e2tisserie \u2022 lower rail": {
+        "uses": 1,
+        "vertices": 3296,
+        "triangles": 5844,
+        "materials": [
+          "Oiled walnut",
+          "3C / gilt",
+          "3C / verde",
+          "3C / pilot"
+        ]
+      },
+      "3C / Six millimetre low iron glass": {
+        "uses": 1,
+        "vertices": 680,
+        "triangles": 1260,
+        "materials": [
+          "3C / glass"
+        ]
+      },
+      "3C / Lettered porcelain tickets": {
+        "uses": 1,
+        "vertices": 560,
+        "triangles": 1016,
+        "materials": [
+          "3C / gilt",
+          "3C / card0",
+          "3C / card1",
+          "3C / card2",
+          "3C / card3"
+        ]
+      },
+      "3C / Lined pastry tray": {
+        "uses": 2,
+        "vertices": 816,
+        "triangles": 1512,
+        "materials": [
+          "3C / graphite",
+          "3C / paper",
+          "3C / gilt"
+        ]
+      },
+      "3C / Serving tongs": {
+        "uses": 1,
+        "vertices": 1365,
+        "triangles": 2392,
+        "materials": [
+          "3C / nickel",
+          "3C / gilt"
+        ]
+      },
+      "3B / Croissant / Poly Haven": {
+        "uses": 7,
+        "vertices": 1031,
+        "triangles": 1990,
+        "materials": [
+          "3B / Croissant / Poly Haven"
+        ]
+      },
+      "3C / Chocolatine 0": {
+        "uses": 4,
+        "vertices": 10183,
+        "triangles": 17476,
+        "materials": [
+          "3C / butter",
+          "3C / almond",
+          "3C / cocoa",
+          "3C / toast"
+        ]
+      },
+      "3C / Chocolatine 1": {
+        "uses": 4,
+        "vertices": 10183,
+        "triangles": 17476,
+        "materials": [
+          "3C / toast",
+          "3C / almond",
+          "3C / cocoa",
+          "3C / butter"
+        ]
+      },
+      "3C / Dessert plate": {
+        "uses": 11,
+        "vertices": 1029,
+        "triangles": 1824,
+        "materials": [
+          "3C / ivory",
+          "3C / gilt"
+        ]
+      },
+      "3C / Op\u00e9ra 0": {
+        "uses": 3,
+        "vertices": 2495,
+        "triangles": 4016,
+        "materials": [
+          "3C / almond",
+          "3C / cocoa",
+          "3C / custard",
+          "3C / mocha",
+          "3B / Groseille",
+          "3C / gilt"
+        ]
+      },
+      "3C / Framboise 0": {
+        "uses": 3,
+        "vertices": 8717,
+        "triangles": 12004,
+        "materials": [
+          "3C / butter",
+          "3C / custard",
+          "3B / Groseille",
+          "3B / Blackcurrant",
+          "3B / Leaf 2"
+        ]
+      },
+      "3C / Framboise 1": {
+        "uses": 3,
+        "vertices": 8717,
+        "triangles": 12004,
+        "materials": [
+          "3C / butter",
+          "3C / custard",
+          "3B / Blackcurrant",
+          "3B / Groseille",
+          "3B / Leaf 2"
+        ]
+      },
+      "3C / Op\u00e9ra 1": {
+        "uses": 2,
+        "vertices": 2495,
+        "triangles": 4016,
+        "materials": [
+          "3C / almond",
+          "3C / cocoa",
+          "3C / custard",
+          "3C / mocha",
+          "3B / Groseille",
+          "3C / gilt"
+        ]
+      },
+      "3C / Scattered flakes": {
+        "uses": 1,
+        "vertices": 2996,
+        "triangles": 3852,
+        "materials": [
+          "3C / almond",
+          "3C / toast"
+        ]
+      }
+    },
+    "geometry": "d79fffbdbaa4c0bf1dfed4064f2e6fffc6b2efca1911d5f8847f71e4e3db2e41",
+    "libraries": 0,
+    "unpacked": 0,
+    "decoded": 56,
+    "images": {
+      "bar.png": "0ffbda98ac998f1fd5470b3f1b2225d771c0430830ff2d1b5b0f37f1a7296aee",
+      "bark_brown_01_diff_2k.jpg": "0cdd066f34d357fdbf7eb99159e668a6dc346bb7fd093a9e27058eb827d09b9a",
+      "bark_brown_01_disp_2k.png": "7d2c56b93806701c4260e8d353949d01010301a6daa6e465d5e5e1a18d4b1465",
+      "bark_brown_01_nor_gl_2k.png": "c5d2c162ee3e30a36dfb717fde6703e0202ab9c49fbfe205da521a48d7a5a595",
+      "bark_brown_01_rough_2k.jpg": "8ce13f1be85940fcb9a3dc78afd1529755c6aec6b52e683656bffa92820887d8",
+      "card0.png": "610f16a61d76f129ca828557f69a836fbb7368ad2cd683c8f37bbf82e339d0e7",
+      "card1.png": "549733d69d7c75a59c1e9f1284ed532882bf96da534c69edb4ac873bb19916d6",
+      "card2.png": "2522770a0485e98c85955451065f46289644beca69aa62ff399dc4091f79fd6d",
+      "card3.png": "1c260e95ed0f727196457cac632e95d757144509c91b7f0fe5e57ebf00a43c68",
+      "carte.png": "c1a3e9be3c8bf61f0d82f7061dbb1f96c4e38695fb8821684dbbd2754fa02b5c",
+      "croissant_arm_2k.jpg": "12ff3af92f3716f285771b58aded8d0dd5a417bdea49c433c58144596ad6380c",
+      "croissant_diff_2k.jpg": "b7965b3b90b7885cb6117b0f70139cfcae3edce7a17200b7cbd06e7724030263",
+      "croissant_nor_gl_2k.jpg": "2a25fbd103c703797a05b48357fabafe7e865b29d3767431be1b545260e28c6f",
+      "dark_wood_diff_2k.jpg": "ff811f97ab46f1148f2753451fd9d64abf0ab9101e85922ed9f45fc3595a3cf2",
+      "dark_wood_nor_gl_2k.jpg": "624c7262c726cbc7da8ad02941dc6c95dec104fdc20e2804560ea112814b1d5d",
+      "dark_wood_rough_2k.jpg": "09eb42a24aeadcd5dd04d19f89d8df4116fd9cdbd405d0dab17e263b54ece133",
+      "gilt.png": "7f7f3f9cf67bf6b7341c2fe28d9529a915a04b1ac1290541ddf418d85ae3d97b",
+      "Image_0": "86d1148c4e90d290f8bcfe202fea668c93bef2e1f718fbad14dae0d6ed201bb2",
+      "Image_1": "5eea4fdd492d9c6aa8331bbcaba554c63b7817b5f86db995b4b18a08d2470cc9",
+      "Image_10": "e218206ac882cfe8a4474985e3b0f22109545dc9c59a0026a88be8d5816469e6",
+      "Image_11": "ef4a8c83db2338d8660406e564b920af74c998aab2b2d88a703a6fb6025cadc8",
+      "Image_12": "07300c516444424c25681dcc9e5804273a05d00087ff7b2c2607af6ac008733b",
+      "Image_13": "25152162ea677361c99efd9d41263911515da357ccaf888cfbd451bd91ac9385",
+      "Image_14": "9f7a0df64b79a01b1b208e5a5c52bc7aa6bd7f48c74331cfbb28613b254211b8",
+      "Image_15": "13fcff4cc6ee48af8e4cf54c1fdc10c6c14d56d06805f6e8f4e90f3e7502b0df",
+      "Image_16": "1fe49a9caddf7979cd8bb4ca73892c301af0df4de6f8ace5a7ec9aa6b06be3c9",
+      "Image_17": "9527338d8004500ad65fe5d66f6d500cf32136e23c0d43b6fcfb08977014ec41",
+      "Image_18": "1db8fb70828202a800b5f1e9a37a400d3d541e3de22ad555cbb4bea9611e2a42",
+      "Image_19": "b3cac949590feefe79af3f9276f01a5cfaab3b516846e041ee151726efb5c536",
+      "Image_2": "705e1b75a0ee3a055b542979e42232fb9f781b962b884a42ab29f52e43dfa84e",
+      "Image_3": "121c6abb75757bb8d9c780ea1807bb82fd15a13881683b6135b46658cf8f1508",
+      "Image_4": "121c6abb75757bb8d9c780ea1807bb82fd15a13881683b6135b46658cf8f1508",
+      "Image_5": "a6e79e8a2049f002a909aa5b6a275783bd5b0b4120eb699753813f7a2a988e88",
+      "Image_6": "257415e832d36f7335e3c735936189fe4ca8cac328bca79fea888d8bb60fcc2e",
+      "Image_7": "00f00bba78f0231d11c430d6148d791abea367c107cf3e4cdadef2a34ba5a456",
+      "Image_8": "5f04e2a7e5fb6303c0333f32340cf44ca29c2b78e1fc53c1f1924a4d64a3a225",
+      "Image_9": "ac2ce602d29b078af79c6aa75ee86001a582888bcaa0e16d91adbb1497000a82",
+      "merino.jpg": "502027ee89a7b4015a02f9a7e6c286ed12723f935e4f62b7b089086237255098",
+      "origin0.png": "9087b3d135d7d85c231d81e6fa08321413fcf9ede10d06ae1c61442065cfac4c",
+      "origin1.png": "28cd571b453feb7552d24f23c77dd89cc8b835daadba6a3a10bb1c695a964eb9",
+      "plaque.png": "611619dcf55d0cd47a45e6b52975cc8f02891664aee1f60e439bd22aea5f87e2",
+      "plastered_wall_02_diff_2k.jpg": "caa72056d9157f08912a4c86c844296f93f323f8b30f418895625b052c837d0c",
+      "plastered_wall_02_nor_gl_2k.jpg": "7667573e538a6116892a3139fbecf5acb85728bf10e715111b87080af756cd78",
+      "plastered_wall_02_rough_2k.jpg": "01b41c22151f7b3d7d6e78720205a6df9b36ed11ae36bbe6ea35994fba0c1d82",
+      "print0.jpg": "5e964f623c8160b802f1acea849536612b1835a4bcade7125419d227f4a67f25",
+      "print1.jpg": "947194e128cb8a84f149d37c2c11af58e03f145175aa3974edb4f9f46db820fe",
+      "rough_wood_diff_2k.jpg": "0bd2b3195db9b54d55aa0f842801220ec5e1d389f5fc1e670b378bdaca3f8e7b",
+      "rough_wood_disp_2k.png": "11e031984e27ff58fa07b404e33ac9882b95f69b4686b7c8d352ff6f4bd4da2b",
+      "rough_wood_nor_gl_2k.png": "5507853e98e893d739e77c7a1662bb28fb976fc450fb66715733e66f9b1d15f0",
+      "rough_wood_rough_2k.jpg": "38343cb062e7fadcda513ded0b17271c9d7f1da56765d03508dc84c8ff1bd475",
+      "spines.png": "7babab56bb4a34ee14f7c3a7a44e4ee18d560bbbf8412081044cf3786b6870c4",
+      "steam.png": "dc922ae30bdde6e68c82732d7a18a3b92a851600322805be703f0437799d73c2",
+      "winter.png": "4b9fa915c9dfc5b07fdb10c46f630df8f1e2de74c8b4cdefed1346c7a90b242c",
+      "wool_boucle_diff_2k.jpg": "4776e044f74963c2e93d5ca85a53307cb3946c290c6dd397711b119536e4046a",
+      "wool_boucle_nor_gl_2k.jpg": "ec411e071e64cc84f83f51e12a74922c4a3429d07f4cad7387141a05fcc4a9e7",
+      "wool_boucle_rough_2k.jpg": "3b7e40007d85d78b3ad572708388bd7cbd9e7b07f5f91bdac85654614d4aa7ee"
+    },
+    "supportErrorsMetres": {
+      "3C / Tea \u2022 lacquer": 2e-08,
+      "3C / Tea \u2022 ivory": 2e-08,
+      "3C / Tea \u2022 graphite": 2e-08,
+      "3C / Gooseneck": 2e-08,
+      "3C / Pour over": 2e-08,
+      "3C / Origin \u2022 0": 2e-08,
+      "3C / Origin \u2022 1": 2e-08,
+      "3C / Airtight canister": 2e-08,
+      "3C / Airtight canister.001": 2e-08,
+      "3C / Origin \u2022 0.001": 2e-08,
+      "3C / Origin \u2022 1.001": 2e-08,
+      "3C / Origin \u2022 0.002": 0.0,
+      "3C / Origin \u2022 1.002": 0.0,
+      "3C / Airtight canister.002": 0.0,
+      "3C / Airtight canister.003": 0.0,
+      "3C / Tea \u2022 lacquer.001": 0.0,
+      "3C / Tea \u2022 ivory.001": 0.0,
+      "3C / Tea \u2022 graphite.001": 0.0,
+      "3C / Origin \u2022 0.003": 0.0,
+      "3C / Origin \u2022 1.003": 0.0,
+      "3C / Gooseneck.001": 0.0,
+      "3C / Pour over.001": 0.0,
+      "3C / Tea \u2022 lacquer.002": 0.0,
+      "3C / Tea \u2022 ivory.002": 0.0,
+      "3C / Tea \u2022 graphite.002": 0.0,
+      "3C / Gooseneck.002": 5e-08,
+      "3C / Pour over.002": 5e-08,
+      "3C / Airtight canister.004": 5e-08,
+      "3C / Airtight canister.005": 5e-08,
+      "3C / Origin \u2022 0.004": 5e-08,
+      "3C / Origin \u2022 1.004": 5e-08,
+      "3C / Olive sprigs": 0.0,
+      "3C / Olive sprigs.001": 2e-08,
+      "3C / Boiler \u2022 pressed shell and cheeks": 5e-08,
+      "3C / Decaf mill": 5e-08,
+      "3C / House mill": 5e-08,
+      "3C / Tamping mat \u2022 walnut tamper": 5e-08,
+      "3C / Knock box \u2022 replaceable rubber bar": 5e-08,
+      "3C / Scale \u2022 load pad": 5e-08,
+      "3C / Latte pitcher": 5e-08,
+      "3C / Latte pitcher.001": 5e-08,
+      "3C / Latte pitcher.002": 5e-08,
+      "3C / Carte \u2022 folded brass stand": 2e-08,
+      "3C / Sleeved paper cups": 2e-08,
+      "3C / P\u00e2tisserie \u2022 lower rail": 2e-08,
+      "3C / Six millimetre low iron glass": 5e-08,
+      "3C / Lined pastry tray": 5e-08,
+      "3C / Lined pastry tray.001": 5e-08,
+      "3C / Serving tongs": 2e-08,
+      "3C / Croissant au beurre": 1e-08,
+      "3C / Croissant au beurre.001": 1e-08,
+      "3C / Croissant au beurre.002": 1e-08,
+      "3C / Croissant au beurre.003": 1e-08,
+      "3C / Croissant au beurre.004": 1e-08,
+      "3C / Croissant au beurre.005": 1e-08,
+      "3C / Croissant au beurre.006": 1e-08,
+      "3C / Dessert plate": 2e-08,
+      "3C / Dessert plate.001": 2e-08,
+      "3C / Dessert plate.002": 2e-08,
+      "3C / Dessert plate.003": 2e-08,
+      "3C / Dessert plate.004": 2e-08,
+      "3C / Dessert plate.005": 2e-08,
+      "3C / Dessert plate.006": 2e-08,
+      "3C / Dessert plate.007": 2e-08,
+      "3C / Dessert plate.008": 2e-08,
+      "3C / Dessert plate.009": 2e-08,
+      "3C / Dessert plate.010": 2e-08
+    }
+  }
+}

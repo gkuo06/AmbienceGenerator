@@ -1,0 +1,145 @@
+{
+  "stats": {
+    "startTime": "2026-12-31T20:57:08.297Z",
+    "duration": 104870.887,
+    "expected": 22,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "result": [
+    {
+      "file": "assets.browser.ts",
+      "title": "lazy GLB, PBR maps, KTX2 transcoding, cache reuse and disposal leave colliders intact",
+      "status": "passed",
+      "durationMs": 12937
+    },
+    {
+      "file": "hearth.browser.ts",
+      "title": "geometry preserves six views, paired batches, both stair directions and seated lifecycle",
+      "status": "passed",
+      "durationMs": 7926
+    },
+    {
+      "file": "hearth.browser.ts",
+      "title": "baked preserves six views, paired batches, both stair directions and seated lifecycle",
+      "status": "passed",
+      "durationMs": 4665
+    },
+    {
+      "file": "hearth.browser.ts",
+      "title": "failed model or light texture keeps the procedural pair and authored fireplace on re-entry",
+      "status": "passed",
+      "durationMs": 8015
+    },
+    {
+      "file": "phase2a.browser.ts",
+      "title": "the normal production URL exposes no developer controls",
+      "status": "passed",
+      "durationMs": 1494
+    },
+    {
+      "file": "phase2a.browser.ts",
+      "title": "F3 metrics, F4 canvas-only capture and F6 camera download work on the developer URL",
+      "status": "passed",
+      "durationMs": 3038
+    },
+    {
+      "file": "phase2a.browser.ts",
+      "title": "seated limiter, suspension, benchmark cancellation and standing restore the correct state",
+      "status": "passed",
+      "durationMs": 7420
+    },
+    {
+      "file": "phase2b.browser.ts",
+      "title": "the production Camera D frame matches the isolated exporter and preserves collision geometry",
+      "status": "passed",
+      "durationMs": 1823
+    },
+    {
+      "file": "phase2b2.browser.ts",
+      "title": "authored fireplace round trip preserves D, landmarks, collisions and suspend/resume/stand",
+      "status": "passed",
+      "durationMs": 2759
+    },
+    {
+      "file": "phase2b2.browser.ts",
+      "title": "missing authored GLB restores the exact original visible fireplace",
+      "status": "passed",
+      "durationMs": 1586
+    },
+    {
+      "file": "phase2b2.browser.ts",
+      "title": "authored GLB PBR channels and cached resources survive instance release and dispose once",
+      "status": "passed",
+      "durationMs": 1825
+    },
+    {
+      "file": "world.browser.ts",
+      "title": "complete A → B → E → upstairs C → downstairs D walk and seating circuit",
+      "status": "passed",
+      "durationMs": 14469
+    },
+    {
+      "file": "world.browser.ts",
+      "title": "west windows wrap the corner around a solid espresso bar",
+      "status": "passed",
+      "durationMs": 3145
+    },
+    {
+      "file": "world.browser.ts",
+      "title": "the two window prompts follow the closest chair on each side of the table",
+      "status": "passed",
+      "durationMs": 2566
+    },
+    {
+      "file": "world.browser.ts",
+      "title": "green lamp view is reachable directly from the entrance and listed in the field guide",
+      "status": "passed",
+      "durationMs": 3128
+    },
+    {
+      "file": "world.browser.ts",
+      "title": "gallery tables have opposing chairs and an open walkway to the bar overlook",
+      "status": "passed",
+      "durationMs": 3080
+    },
+    {
+      "file": "world.browser.ts",
+      "title": "the hearth is discoverable by walking straight ahead and from either side of the chair",
+      "status": "passed",
+      "durationMs": 6315
+    },
+    {
+      "file": "world.browser.ts",
+      "title": "both table rows allow cross-traffic and leave the windows and stair clear",
+      "status": "passed",
+      "durationMs": 3191
+    },
+    {
+      "file": "world.browser.ts",
+      "title": "standing keeps movement and drag look available if mouse recapture fails",
+      "status": "passed",
+      "durationMs": 2963
+    },
+    {
+      "file": "world.browser.ts",
+      "title": "real keyboard movement, mouse look, collision, pointer release and blur",
+      "status": "passed",
+      "durationMs": 3536
+    },
+    {
+      "file": "world.browser.ts",
+      "title": "reduced-motion seating, settings and isolated furniture collisions",
+      "status": "passed",
+      "durationMs": 3495
+    },
+    {
+      "file": "world.browser.ts",
+      "title": "candlelit corner seat faces across the hall",
+      "status": "passed",
+      "durationMs": 3199
+    }
+  ],
+  "method": "Headless Chromium, single worker, production preview. Functional coverage only."
+}

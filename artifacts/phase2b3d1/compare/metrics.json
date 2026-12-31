@@ -1,0 +1,303 @@
+{
+  "crops": {
+    "Detail": [
+      365,
+      346,
+      695,
+      594
+    ],
+    "Cloth": [
+      540,
+      333,
+      870,
+      581
+    ],
+    "Shelf": [
+      677,
+      183,
+      1007,
+      431
+    ],
+    "Foot": [
+      564,
+      334,
+      894,
+      582
+    ],
+    "Fen": [
+      517,
+      347,
+      847,
+      595
+    ],
+    "Bay": [
+      412,
+      170,
+      742,
+      418
+    ]
+  },
+  "samples": {
+    "Corrected": {
+      "assets": 6502732,
+      "codec": null,
+      "memory": null,
+      "views": {
+        "A": {
+          "mae": 0.0,
+          "rmse": 0.0,
+          "peak": 0
+        },
+        "Walk": {
+          "mae": 0.0,
+          "rmse": 0.0,
+          "peak": 0
+        },
+        "Cloth": {
+          "mae": 0.0,
+          "rmse": 0.0,
+          "peak": 0,
+          "crop": {
+            "mae": 0.0,
+            "rmse": 0.0,
+            "peak": 0
+          }
+        },
+        "Foot": {
+          "mae": 0.0,
+          "rmse": 0.0,
+          "peak": 0,
+          "crop": {
+            "mae": 0.0,
+            "rmse": 0.0,
+            "peak": 0
+          }
+        },
+        "Shelf": {
+          "mae": 0.0,
+          "rmse": 0.0,
+          "peak": 0,
+          "crop": {
+            "mae": 0.0,
+            "rmse": 0.0,
+            "peak": 0
+          }
+        },
+        "Bay": {
+          "mae": 0.0,
+          "rmse": 0.0,
+          "peak": 0,
+          "crop": {
+            "mae": 0.0,
+            "rmse": 0.0,
+            "peak": 0
+          }
+        },
+        "Detail": {
+          "mae": 0.0,
+          "rmse": 0.0,
+          "peak": 0,
+          "crop": {
+            "mae": 0.0,
+            "rmse": 0.0,
+            "peak": 0
+          }
+        },
+        "Fen": {
+          "mae": 0.0,
+          "rmse": 0.0,
+          "peak": 0,
+          "crop": {
+            "mae": 0.0,
+            "rmse": 0.0,
+            "peak": 0
+          }
+        },
+        "D": {
+          "mae": 0.0,
+          "rmse": 0.0,
+          "peak": 0
+        },
+        "F": {
+          "mae": 0.0,
+          "rmse": 0.0,
+          "peak": 0
+        }
+      }
+    },
+    "Optimized": {
+      "assets": 10244755,
+      "codec": "ktx2",
+      "memory": 81576112,
+      "views": {
+        "A": {
+          "mae": 0.0354,
+          "rmse": 0.4227,
+          "peak": 31
+        },
+        "Walk": {
+          "mae": 0.2736,
+          "rmse": 1.2916,
+          "peak": 73
+        },
+        "Cloth": {
+          "mae": 0.2262,
+          "rmse": 1.0299,
+          "peak": 43,
+          "crop": {
+            "mae": 1.5532,
+            "rmse": 2.3721,
+            "peak": 26
+          }
+        },
+        "Foot": {
+          "mae": 0.2142,
+          "rmse": 1.206,
+          "peak": 62,
+          "crop": {
+            "mae": 0.8522,
+            "rmse": 2.8247,
+            "peak": 62
+          }
+        },
+        "Shelf": {
+          "mae": 0.5637,
+          "rmse": 2.1285,
+          "peak": 86,
+          "crop": {
+            "mae": 2.3865,
+            "rmse": 4.7636,
+            "peak": 86
+          }
+        },
+        "Bay": {
+          "mae": 0.1765,
+          "rmse": 1.4967,
+          "peak": 119,
+          "crop": {
+            "mae": 0.0,
+            "rmse": 0.0,
+            "peak": 0
+          }
+        },
+        "Detail": {
+          "mae": 1.3958,
+          "rmse": 4.2465,
+          "peak": 130,
+          "crop": {
+            "mae": 2.4577,
+            "rmse": 7.0405,
+            "peak": 119
+          }
+        },
+        "Fen": {
+          "mae": 0.0,
+          "rmse": 0.0,
+          "peak": 0,
+          "crop": {
+            "mae": 0.0,
+            "rmse": 0.0,
+            "peak": 0
+          }
+        },
+        "D": {
+          "mae": 0.17,
+          "rmse": 1.0729,
+          "peak": 52
+        },
+        "F": {
+          "mae": 0.0682,
+          "rmse": 0.5644,
+          "peak": 38
+        }
+      }
+    },
+    "Expanded": {
+      "assets": 10988898,
+      "codec": "ktx2",
+      "memory": 86491304,
+      "views": {
+        "A": {
+          "mae": 0.7418,
+          "rmse": 7.109,
+          "peak": 186
+        },
+        "Walk": {
+          "mae": 2.0351,
+          "rmse": 11.2393,
+          "peak": 176
+        },
+        "Cloth": {
+          "mae": 1.6026,
+          "rmse": 9.6525,
+          "peak": 167,
+          "crop": {
+            "mae": 1.5532,
+            "rmse": 2.3721,
+            "peak": 26
+          }
+        },
+        "Foot": {
+          "mae": 0.2142,
+          "rmse": 1.206,
+          "peak": 62,
+          "crop": {
+            "mae": 0.8522,
+            "rmse": 2.8247,
+            "peak": 62
+          }
+        },
+        "Shelf": {
+          "mae": 11.2184,
+          "rmse": 27.4198,
+          "peak": 231,
+          "crop": {
+            "mae": 2.3865,
+            "rmse": 4.7636,
+            "peak": 86
+          }
+        },
+        "Bay": {
+          "mae": 31.1248,
+          "rmse": 47.2244,
+          "peak": 204,
+          "crop": {
+            "mae": 32.9509,
+            "rmse": 46.8823,
+            "peak": 193
+          }
+        },
+        "Detail": {
+          "mae": 1.5352,
+          "rmse": 4.5717,
+          "peak": 130,
+          "crop": {
+            "mae": 2.4577,
+            "rmse": 7.0405,
+            "peak": 119
+          }
+        },
+        "Fen": {
+          "mae": 13.7143,
+          "rmse": 34.4919,
+          "peak": 173,
+          "crop": {
+            "mae": 81.1406,
+            "rmse": 87.6743,
+            "peak": 173
+          }
+        },
+        "D": {
+          "mae": 1.5552,
+          "rmse": 9.3387,
+          "peak": 176
+        },
+        "F": {
+          "mae": 0.3906,
+          "rmse": 5.1758,
+          "peak": 185
+        }
+      }
+    }
+  }
+}

@@ -11,7 +11,7 @@ function archShape(cx: number, bottom: number, spring: number, radius: number) {
   return shape;
 }
 
-export function architecture(b: Builder, m: Materials, f: Furniture) {
+export function architecture(b: Builder, m: Materials, f: Furniture, study = false, fen = false, east = false) {
   const { galleryEdgeZ: edge, galleryBackZ: back, galleryY } = ROOM;
   const depth = 6 - back;
   const middle = (6 + back) / 2;
@@ -103,8 +103,12 @@ export function architecture(b: Builder, m: Materials, f: Furniture) {
   });
   b.collection('Furniture', () => {
   b.box(m.rug, 0, .014, -3.46, 4.93, .028, 2.04);
-  f.armchair(HEARTH_CHAIR.x, HEARTH_CHAIR.z, -.53);
-  f.armchair(-HEARTH_CHAIR.x, HEARTH_CHAIR.z, .53);
+  const seated = () => f.armchair(HEARTH_CHAIR.x, HEARTH_CHAIR.z, -.53);
+  if (fen) b.collection('HearthStudy', seated);
+  else seated();
+  const opposite = () => f.armchair(-HEARTH_CHAIR.x, HEARTH_CHAIR.z, .53);
+  if (study) b.collection('HearthStudy', opposite);
+  else opposite();
   const coffeeZ = -4.12;
   b.cylinder(m.walnut, 0, .51, coffeeZ, .47, .09, .47, 28);
   b.cylinder(m.darkWood, 0, .25, coffeeZ, .06, .48);
@@ -114,7 +118,12 @@ export function architecture(b: Builder, m: Materials, f: Furniture) {
   });
   b.collection('Bookshelves', () => {
   for (const x of [-5.35, -2.95]) f.bookshelf(x, 0, -5.72, 2.33, 2.88, 5);
-  for (const x of [2.57, 4.22]) f.bookshelf(x, 0, -5.72, 1.59, 2.88, 5);
+  const adjacent = () => f.bookshelf(2.57, 0, -5.72, 1.59, 2.88, 5);
+  if (study) b.collection('HearthStudy', adjacent);
+  else adjacent();
+  const end = () => f.bookshelf(4.22, 0, -5.72, 1.59, 2.88, 5);
+  if (east) b.collection('HearthStudy', end);
+  else end();
   b.box(m.walnut, 5.23, 1.51, -5.55, .13, 3.02, .84);
   for (let x = -5.55; x <= 5.6; x += 2.22) f.bookshelf(x, galleryY, back + .28, 2.14, 3.1, 6);
   });

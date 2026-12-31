@@ -1,0 +1,19 @@
+{
+  "sources": {
+    "phase2b3b": {
+      "path": "artifacts/phase2b3b/cycles-A-1920x1080.png",
+      "sha256": "78c7b573a0f2bf6c9164daa5e046e5a2958966cb4304921836936bce7a9c0575"
+    },
+    "phase2b3c": {
+      "path": "artifacts/phase2b3c/cycles-A-1920x1080.png",
+      "sha256": "f7749c2bd2da79d76990d8bdff74a2d4667e200143ba79d3e5d69a0d41012b97"
+    }
+  },
+  "plate": "d19c1dc83124e01369379cf953047118f6f692323fd42a2acfe2128b9856f8c0",
+  "detailPixels": [
+    0,
+    451,
+    480,
+    702
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "milestone": "2B.3C.1",
+  "gitHead": "099f7f4af0bf56813ac51078b6e942c368416e99",
+  "branch": "main",
+  "tracking": "origin/main",
+  "dirty": true,
+  "accepted": null,
+  "latestVisible": null,
+  "exchangeInitialized": true,
+  "localFiles": 123,
+  "localUniqueObjects": 98,
+  "missingObjectBytes": 1242590605,
+  "unreadableObjects": [],
+  "protectedBefore": 94,
+  "protectedAfter": 105,
+  "relativeTo": "099f7f4af0bf56813ac51078b6e942c368416e99",
+  "changes": {
+    "added": [
+      "blender/authored/phase2b3c/Winter-Cafe-2B3C.blend",
+      "blender/source-assets/phase2b3c/bar.png",
+      "blender/source-assets/phase2b3c/card0.png",
+      "blender/source-assets/phase2b3c/card1.png",
+      "blender/source-assets/phase2b3c/card2.png",
+      "blender/source-assets/phase2b3c/card3.png",
+      "blender/source-assets/phase2b3c/carte.png",
+      "blender/source-assets/phase2b3c/origin0.png",
+      "blender/source-assets/phase2b3c/origin1.png",
+      "blender/source-assets/phase2b3c/plaque.png",
+      "blender/source-assets/phase2b3c/steam.png"
+    ],
+    "removed": [],
+    "renamed": [],
+    "changed": []
+  },
+  "newObjects": 11,
+  "incrementalBytes": 110708483,
+  "interpretation": "A local comparison of protected assets against a Git catalog. It does not establish a shared baseline, a clean source revision or cloud delivery."
+}

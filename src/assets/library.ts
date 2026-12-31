@@ -60,6 +60,11 @@ export class AssetLibrary {
     return this.loaders ??= import('./loaders').then(({ createLoaders }) => createLoaders(this.renderer));
   }
 
+  supportsBlocks() {
+    return ['EXT_texture_compression_bptc', 'WEBGL_compressed_texture_astc', 'WEBGL_compressed_texture_s3tc',
+      'WEBGL_compressed_texture_etc'].some(name => this.renderer.extensions.has(name));
+  }
+
   async prepareCompressedTextures() {
     const { ktx } = await this.formats();
     this.check();

@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-31",
+  "phase": "2B.3D",
+  "workspace": "independent development checkout",
+  "git": {
+    "head": "099f7f4af0bf56813ac51078b6e942c368416e99",
+    "branch": "main",
+    "tracking": "origin/main",
+    "cachedAhead": 0,
+    "cachedBehind": 0,
+    "fsck": "passed",
+    "before": "Existing 3C documents, Blender scripts, audit, preservation evidence and handoff edits were uncommitted.",
+    "remoteQuery": false,
+    "committed": false,
+    "pushed": false
+  },
+  "handoff": {
+    "before": {
+      "paths": 123,
+      "objects": 98,
+      "uniqueBytes": 1242590605
+    },
+    "after": {
+      "paths": 124,
+      "objects": 99,
+      "bytes": 1361884726,
+      "uniqueBytes": 1244359388,
+      "added": "blender/authored/phase2b3d/Hearth-study-v1.blend",
+      "classification": "required",
+      "accepted": null,
+      "latest": null,
+      "missingOrChangedApproved": [],
+      "uncovered": [],
+      "unreadable": [],
+      "conflicts": [],
+      "pendingSendBytes": 1244359388,
+      "pendingRestoreBytes": 0,
+      "readyForDevelopment": false
+    },
+    "reason": "Working tree contains uncommitted work and no local accepted or visible shared baseline. Local verification cannot establish cloud sync.",
+    "sent": false,
+    "deep": "passed",
+    "sources": 34
+  },
+  "masters": {
+    "2B.3B": {
+      "sha256": "d80ed63f71acff2456ed5c3a7ad5b5f908b619d8dc2d8860f35cd75532038a1b",
+      "packed": 46
+    },
+    "2B.3C": {
+      "sha256": "191e04bcbd71febfe1d084bd5e4073c6ab5893034cfa75914cecd3b678f9d085",
+      "packed": 56
+    },
+    "2B.3D/v1": {
+      "sha256": "e46eb53247aa3a12805fbf45860321ea70fadd5cce5fd0a14f7e98bf956ac8c4",
+      "packed": 6,
+      "role": "Reduced working copy, separate from approved room"
+    }
+  },
+  "typecheck": "pass",
+  "productionBuild": "pass",
+  "unit": 22,
+  "browser": 22,
+  "browserSuite": {
+    "durationMs": 104870.887,
+    "headless": true,
+    "expected": 22,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0,
+    "results": "browser-tests.json",
+    "route": "A > B > E > upstairs C > downstairs D. B/C study selectors each also tested via B, C and D, seat, suspend/resume, stand, Battery, failure and re-entry."
+  },
+  "preservation": 7,
+  "handoffTests": 23,
+  "viewer": "12 native PNGs at 1440 x 900, pose selector, left-right swap and keyboard divider passed",
+  "measurement": {
+    "primary": 18,
+    "materialProbes": 6,
+    "headless": false,
+    "desktop": "private Windows desktop",
+    "gpu": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "driver": "32.0.101.8626",
+    "comparison": "study/comparison.json"
+  },
+  "rebuild": {
+    "command": "Blender 5.3.1 derive.py --rays 64 into a second fresh directory, then verify.py --full --compare",
+    "seconds": 143.86,
+    "matchingRuntimeFiles": {
+      "salon.glb": {
+        "bytes": 1266324,
+        "sha256": "3b2ed7ff653cbc5c731ebe0d0ccbfd34885c42ed2a1e521584ead1ae45ee86bd"
+      },
+      "indirect.png": {
+        "bytes": 372729,
+        "sha256": "d59c506a0ac3f42c9edf4e2904c72e39d4b5fe38a3a655913d151e17b2089a44"
+      },
+      "contact.png": {
+        "bytes": 10176,
+        "sha256": "e4722123fc1c0d5e0642d9f808b622b7371bb7365c4d41ba3014d713838ae0ce"
+      }
+    }
+  },
+  "limitations": [
+    "One Windows Intel Arc system. No second machine or cloud verification.",
+    "Thin lamp ledge extends past the procedural bookcase collider. No collision change.",
+    "Approximate local bounce, unchanged room lighting and no full-room import."
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "schema": 1,
+  "phase": "2B.3D.1",
+  "dateLocal": "2026-12-31",
+  "revision": "099f7f4af0bf56813ac51078b6e942c368416e99",
+  "productionIndexSHA256": "07dda386662ffb46d7b0a440b74ec7864f3fedfcc9a4430f771752d6199ad84d",
+  "application": "TypeScript and production build passed. All 25 unit and 27 browser tests passed, including navigation, stairs and seat transitions.",
+  "fallback": "Compressed texture failure used WebP. Missing geometry or lighting restored the prior set. Context loss stopped draws and recovery by reload passed.",
+  "preservation": "23 handoff and 7 preservation tests passed with isolated fixtures. Eight placement and four power-label tests passed.",
+  "tests": {
+    "npm.cmd run typecheck": true,
+    "npm.cmd run build": true,
+    "npm.cmd test": 25,
+    "npm.cmd run test:browser": 27,
+    "npm.cmd run handoff:test": 23,
+    "scripts/preservation/test_preservation.py": 7,
+    "blender/phase2b3d1/test_placement.py": 8,
+    "blender/phase2b3d1/test_power.py": 4,
+    "blender/phase2b3d1/check-viewer.mjs": {
+      "images": 80,
+      "slider": true,
+      "swap": true,
+      "dimensions": [
+        1440,
+        900
+      ]
+    },
+    "blender/phase2b3d1/inventory.py": {
+      "files": 15,
+      "artisticInputs": 8,
+      "approvedMaster": 1
+    }
+  },
+  "renderer": "Hardware trials and browser captures used Chromium with ANGLE D3D11 on an isolated private Windows desktop. Functional Playwright tests ran headless and are excluded from performance data.",
+  "power": {
+    "original": 36,
+    "retained": 30,
+    "acRepeats": 6,
+    "accepted": 36,
+    "records": [
+      "primary-power.json",
+      "repeat-power.json",
+      "matched.json",
+      "primary/trials.csv"
+    ],
+    "criterion": "AC throughout and no recorded standby or resume. No exclusions based on performance."
+  },
+  "assetVerification": {
+    "git fsck --full": true,
+    "files": 125,
+    "blender": "5.3.1",
+    "approved": [
+      {
+        "edition": "3B",
+        "packed": 46,
+        "meshSignature": "dff3f865f4bb86bbb658baa3cde9a74a85df3a0717606df3aa1db44ceb6bc113"
+      },
+      {
+        "edition": "3C",
+        "packed": 56,
+        "meshSignature": "d79fffbdbaa4c0bf1dfed4064f2e6fffc6b2efca1911d5f8847f71e4e3db2e41"
+      }
+    ],
+    "newProtectedSources": 0,
+    "catalog": "release.json",
+    "fullArchiveRestoration": false
+  },
+  "placement": {
+    "report": "physical/validated/placement.json",
+    "contacts": 180,
+    "books": 160,
+    "failures": 0,
+    "crossings": 0,
+    "injectedFaults": 3,
+    "footGapMm": 0,
+    "reasonForRevision": "Four overhanging books in the initial physical/placement.json required underside triangle samples. Retest used the same geometry and thresholds."
+  },
+  "visual": {
+    "poses": 10,
+    "controlFrames": 60,
+    "secondaryFrames": 60,
+    "cycles": 10,
+    "landmarkMaxPixels": 0.5504344419451123,
+    "colliders": 79,
+    "additionalObliquePoses": 16,
+    "grazing": "grazing/poses.json",
+    "comparison": "compare.html",
+    "superseded": [
+      "before/",
+      "final/H-capture.json",
+      "final/H-Fen.png"
+    ],
+    "replacements": [
+      "baseline/",
+      "chair-check/"
+    ]
+  },
+  "handoff": {
+    "localIntegrity": true,
+    "deep": true,
+    "published": false,
+    "initialized": false,
+    "ready": false,
+    "dryRunExit": 1,
+    "reason": "Local changes have not been committed. No accepted baseline or receiver confirmation.",
+    "pendingSendBytes": 1246140049,
+    "accepted": null,
+    "branch": "main",
+    "cachedUpstream": "origin/main",
+    "ahead": 0,
+    "behind": 0,
+    "dirtyAtStart": true
+  },
+  "secondComputer": "pending",
+  "recommended": "Conditionally approve reuse at bounded scope. Keep Phase 2B.2 as default."
+}

@@ -2,9 +2,25 @@
 
 A traversable winter bookshop café built with Three.js, TypeScript, and Vite, with a Blender-authored limestone fireplace and a procedural room. The reading gallery sits above and behind the fireplace. Arched windows along the entrance and espresso bar look onto two snowy streets that meet outside the southwest corner. All runtime assets are served locally; no external network services, audio or video are required.
 
-## Latest milestone · Phase 2B.3B
+## Resource and placement study · Phase 2B.3D.1
 
-The offline [furniture and environmental realism study](PHASE2B3B.md) includes the [authored scene](blender/authored/phase2b3b/Winter-Cafe-2B3B.blend), [ten-page audit](output/pdf/Winter-Cafe-Technical-Audit-Phase-2B.3B.pdf), entrance and hearth comparisons, gallery view and six details. See the [transfer guide](blender/phase2b3b/README.md) for ignored assets and the verified rebuild. The browser still displays the playable Phase 2B.2 scene.
+[Results and limits](PHASE2B3D1.md) · [Compare the five versions](artifacts/phase2b3d1/compare.html) · [Technical audit](Winter-Cafe-Technical-Audit-Phase-2B.3D.1.pdf) · [Second computer](blender/phase2b3d1/README.md) · [Hardware data](Winter-Cafe-Technical-Audit-Phase-2B.3D.1.json)
+
+The default stays at 2B.2. On the local preview use [D · optimized](http://127.0.0.1:4173/?hearth=optimized) to inspect the corrected pair with GPU compression, or [E · expanded](http://127.0.0.1:4173/?hearth=expanded) to include the second chair and the fitted bay beneath the stair. The older comparisons below remain available.
+
+## Local browser study · Phase 2B.3D
+
+The [fireside experiment](PHASE2B3D.md) converts one upholstered chair and one fitted bay. Run `npm.cmd run build` and `npm.cmd run preview` from the independent checkout. Open [A · original](http://127.0.0.1:4173/), [B · authored geometry](http://127.0.0.1:4173/?hearth=geometry) or [C · local bake](http://127.0.0.1:4173/?hearth=baked). Use one tab at a time. The selector is restricted to loopback and no study assets are requested by default.
+
+[Audit](Winter-Cafe-Technical-Audit-Phase-2B.3D.pdf) · [Matched frames and shelf revision](artifacts/phase2b3d/compare.html) · [Blender recipe](blender/phase2b3d/README.md) · [Run data](artifacts/phase2b3d/study/runs.csv)
+
+## Latest offline milestone · Phase 2B.3C
+
+The [espresso bar](PHASE2B3C.md) brings the three-group machine, grinders, porcelain and glass pastry display into the furnished Blender café. Review the [room](artifacts/phase2b3c/cycles-F-1600x1000.png), [workstation](artifacts/phase2b3c/cycles-Station-1920x1080.png) and [technical audit](Winter-Cafe-Technical-Audit-Phase-2B.3C.pdf). Use the [authoring guide](blender/phase2b3c/README.md) for the packed edition and new source plates. The playable scene remains at Phase 2B.2.
+
+## Phase 2B.3B
+
+The offline [furniture and environmental realism study](PHASE2B3B.md) includes the [authored scene](blender/authored/phase2b3b/Winter-Cafe-2B3B.blend), [ten-page audit](Winter-Cafe-Technical-Audit-Phase-2B.3B.pdf), entrance and hearth comparisons, gallery view and six details. See the [transfer guide](blender/phase2b3b/README.md) for ignored assets and the verified rebuild. The browser still displays the playable Phase 2B.2 scene.
 
 ## Phase 2B.3A
 

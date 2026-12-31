@@ -9,8 +9,10 @@ import { lighting } from './lighting';
 import type { Quality } from '../engine/renderer';
 import { AssetLibrary } from '../assets/library';
 import { authoredFireplace } from './fireplaceAsset';
+import { hearthStudy, type Hearth } from './hearthStudy';
 
-export function createWorld(renderer: THREE.WebGLRenderer, exportMetadata = false, originalFireplace = false) {
+export function createWorld(renderer: THREE.WebGLRenderer, exportMetadata = false, originalFireplace = false, hearth: Hearth = 'original') {
+  if (exportMetadata) hearth = 'original';
   const assets = new AssetLibrary(renderer);
   const scene = new THREE.Scene(); scene.background = new THREE.Color('#31465e'); scene.fog = new THREE.Fog('#31465e', 19, 65);
   const environment = new RoomEnvironment();
@@ -18,7 +20,8 @@ export function createWorld(renderer: THREE.WebGLRenderer, exportMetadata = fals
   scene.environment = environmentMap.texture; scene.environmentIntensity = .24; environment.dispose(); pmrem.dispose();
   // Semantic labels also let the authored asset replace only its own instances in global batches.
   const materials = createMaterials(); const b = new Builder(scene, true); const furniture = new Furniture(b, materials);
-  b.collection('Architecture', () => architecture(b, materials, furniture));
+  b.collection('Architecture', () => architecture(b, materials, furniture, hearth !== 'original',
+    hearth === 'expanded' || hearth === 'chair', hearth === 'expanded'));
   b.collection('Exterior', () => exterior(b, materials, furniture));
   const lights = b.collection('Lighting', () => lighting(b, materials));
   b.flush(); const snow = createSnow(scene);
@@ -26,8 +29,11 @@ export function createWorld(renderer: THREE.WebGLRenderer, exportMetadata = fals
     lights.setAuthoredFireplace(enabled);
     renderer.shadowMap.needsUpdate = true;
   });
+  const study = hearthStudy(scene, assets, hearth, fireplace.ready, lights.chairContact, () => {
+    renderer.shadowMap.needsUpdate = true;
+  });
   return {
-    scene, assets, fireplace, colliders: b.colliders,
+    scene, assets, fireplace, study, colliders: b.colliders,
     setQuality(quality: Quality) {
       renderer.shadowMap.enabled = quality !== 'battery';
       lights.setQuality(quality);
@@ -41,6 +47,7 @@ export function createWorld(renderer: THREE.WebGLRenderer, exportMetadata = fals
     },
     update(dt: number, time: number, reduced: boolean) { snow.update(dt, time, reduced); lights.update(time, reduced); },
     dispose() {
+      study.dispose();
       fireplace.dispose();
       assets.dispose(scene);
       lights.key.shadow.dispose();

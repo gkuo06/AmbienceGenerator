@@ -1,10 +1,37 @@
 # L’hiver — World 01 development handoff
 
-Updated 29 December 2026, Pacific time. Read [AGENTS.md](AGENTS.md), [DESIGN.md](DESIGN.md) and this handoff. Preserve the original brief and [floor plan](Cafe-Plan.svg). Record design decisions in DESIGN.md before updating this file.
+Updated 31 December 2026, Pacific time. Read [AGENTS.md](AGENTS.md), [DESIGN.md](DESIGN.md) and this handoff. Preserve the original brief and [floor plan](Cafe-Plan.svg). Record design decisions in DESIGN.md before updating this file.
 
 ## Start here
 
-**Phase 2B.3B is complete in a separate Blender scene.** Start from a named copy of the [furnished master](../blender/authored/phase2b3b/Winter-Cafe-2B3B.blend). The [visual index](../PHASE2B3B.md) links the [entrance comparison](../artifacts/phase2b3b/comparison-A.png), [hearth comparison](../artifacts/phase2b3b/comparison-D.png), [gallery](../artifacts/phase2b3b/cycles-C-1600x1000.png), six detail renders and [ten-page audit](../output/pdf/Winter-Cafe-Technical-Audit-Phase-2B.3B.pdf). The browser remains at `winter-cafe/hearth-2b2-v1`. The local Vite preview will show the older furniture.
+**Phase 2B.3C is the latest offline edition.** Open a copy of the [packed espresso master](../blender/authored/phase2b3c/Winter-Cafe-2B3C.blend). The [seven views and comparisons](../PHASE2B3C.md), [audit](../Winter-Cafe-Technical-Audit-Phase-2B.3C.pdf) and [authoring steps](../blender/phase2b3c/README.md) document it. Continue to use the separate Git checkout outside OneDrive. The browser defaults to the Phase 2B.2 environment. The two 3D comparisons are opt-in.
+
+## Phase 2B.3D.1 · 31 December 2026
+
+- [Study and decision](../PHASE2B3D1.md) · [Visual comparison](../artifacts/phase2b3d1/compare.html) · [Technical audit](../Winter-Cafe-Technical-Audit-Phase-2B.3D.1.pdf) · [Measured runs](../artifacts/phase2b3d1/primary/trials.csv)
+- The browser defaults to 2B.2. C is the corrected 3D experiment. D and E use shared GPU-compressed surfaces, placement lighting and direct light from the existing fire. E adds just the other chair and bay 04.
+- Estimated material texture memory measured by the study fell from 98.54 MiB in C to 77.79 MiB in D. E reached 82.48 MiB. The browser downloads more data for UASTC. Second-machine qualification and the source handoff remain open. No wider integration was started.
+
+## Phase 2B.3D · 31 December 2026
+
+- [Shelf lamp revision](../artifacts/phase2b3d/compare.html#lamp) · B and C now load v2. Removed the projecting ledge, fitted the 29.5 cm lamp between the books and rebaked local light. The pair uses 18,290 triangles. [Packed working copy](../blender/authored/phase2b3d/Hearth-study-v2.blend).
+
+### Original v1 study
+
+- [Real-time proof of concept](../PHASE2B3D.md) · [Technical audit](../Winter-Cafe-Technical-Audit-Phase-2B.3D.pdf) · [Matched frames](../artifacts/phase2b3d/compare.html) · [Rebuild](../blender/phase2b3d/README.md)
+- The default room remains 2B.2. On localhost use `/?hearth=geometry` or `/?hearth=baked`. The new pair uses 18,362 triangles, two draws and a shared atlas. The 3C master remains the source. The [packed study](../blender/authored/phase2b3d/Hearth-study-v1.blend) is a separate reduced edition.
+- On Intel Arc, C averaged 59.99 FPS at D and 59.94 FPS walking. Estimated texture memory grew by 29.85 MiB. See the [18 trials](../artifacts/phase2b3d/study/runs.csv) for p99 and isolated stalls. Retain the workflow for study and revise the texture budget before expanding.
+- TypeScript, production build, 22 unit tests and 22 functional browser tests passed. A–F, 79 colliders, seated lifecycle and both stair directions were checked. The [local verification record](../artifacts/phase2b3d/verification.json) distinguishes the existing uncommitted 3C work and absent exchange baseline. No publication or next phase.
+
+## Phase 2B.3C · 31 December 2026
+
+- The west bar now has a three-group machine, paired grinders, hand brew equipment, two-tier pastry case, new stone and cabinetry, shelf stock and original printed artwork. Three rounds of studies informed the final Cycles views.
+- Reopening matched all 14,269 inherited mesh objects, all 13 existing camera poses and the 122-light rig. The archived replacement set numbers 154. The 3C [inventory](../artifacts/phase2b3c/master-check.json) has 319 new placements and 56 packed images across the full edition. The [isolated rebuild](../artifacts/phase2b3c/rebuild-check.json) matched 29 fields.
+- The [transfer plan](../artifacts/phase2b3c/handoff-readiness.json) includes the new master and ten source plates. Local integrity passed. The dry run stopped at uncommitted source changes. Confirm a shared baseline before switching computers. Keep a full independent copy in addition to the exchange.
+
+## Earlier furnished baseline
+
+**Phase 2B.3B is complete in a separate Blender scene.** For the previous state, use a named copy of the [furnished master](../blender/authored/phase2b3b/Winter-Cafe-2B3B.blend). The [visual index](../PHASE2B3B.md) links the [entrance comparison](../artifacts/phase2b3b/comparison-A.png), [hearth comparison](../artifacts/phase2b3b/comparison-D.png), [gallery](../artifacts/phase2b3b/cycles-C-1600x1000.png), six detail renders and [ten-page audit](../Winter-Cafe-Technical-Audit-Phase-2B.3B.pdf). The browser remains at `winter-cafe/hearth-2b2-v1`. The local Vite preview will show the older furniture.
 
 ## Phase 2B.3B completed · 29 December 2026
 

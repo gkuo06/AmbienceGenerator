@@ -1,4 +1,5 @@
 import './style.css';
+import { hearthMode } from './world/hearthStudy';
 import { createWorld } from './world/createWorld';
 import { floorName, navigation, nearestSeat, SCENE_REVISION, SEATS, type Seat } from './world/config';
 import { Walker } from './engine/physics';
@@ -26,7 +27,10 @@ function start() {
   const testing = local && params.get('test') === '1';
   const developer = testing || (local && (import.meta.env.DEV || params.get('dev') === '1'));
   const renderer = createRenderer(canvas);
-  const world = createWorld(renderer, false, developer && params.get('fireplace') === 'original');
+  const hearth = testing && params.get('hearth') === 'chair' ? 'chair' : hearthMode(local ? params.get('hearth') : null);
+  const revision = hearth === 'original' ? SCENE_REVISION :
+    (hearth === 'geometry' || hearth === 'baked' ? 'winter-cafe/hearth-2b3d-v2-' : 'winter-cafe/hearth-2b3d1-v1-') + hearth;
+  const world = createWorld(renderer, false, developer && params.get('fireplace') === 'original', hearth);
   const camera = createCamera();
   const walker = new Walker(world.colliders, navigation);
   let mode: Mode = 'welcome';
@@ -157,17 +161,17 @@ function start() {
   controller.update(0);
   updateUI();
   if (developer) dev = diagnostics({
-    renderer, camera, scheduler, seats: SEATS, revision: SCENE_REVISION, batching: 'global',
+    renderer, camera, scheduler, seats: SEATS, revision, batching: 'global',
     mode: () => mode, seat: () => currentSeat, quality: () => settings.quality,
     freeze: frozen => controller.freeze(frozen),
     // Read back immediately, before WebGL discards the drawing buffer. DOM overlays stay out.
     capture() { draw(); return canvas.toDataURL('image/png'); },
     asset: () => world.fireplace.snapshot(),
-    assetsReady: () => world.fireplace.ready,
+    assetsReady: () => world.study.ready,
   });
-  void world.fireplace.ready.then(() => { if (!signal.aborted) dev?.interrupt('Fireplace asset settled'); });
+  void world.study.ready.then(() => { if (!signal.aborted) dev?.interrupt('Hearth assets settled'); });
   const removeBridge = testing && installTestBridge({
-    renderer, controller, walker, camera, canvas, scene: world.scene, seats: SEATS, colliders: world.colliders, assets: world.assets, updateNearby,
+    renderer, controller, walker, camera, canvas, scene: world.scene, seats: SEATS, colliders: world.colliders, assets: world.assets, revision, hearth: world.study.snapshot, updateNearby,
     capture: () => { draw(); return canvas.toDataURL('image/png'); },
     state: () => ({ mode, nearby, currentSeat, ...settings, fps: dev?.api.stats().fps ?? 0 }),
   });

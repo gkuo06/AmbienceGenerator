@@ -1,0 +1,291 @@
+{
+  "books": 77,
+  "substitutions": {
+    "Flat / 0.003": [
+      12,
+      9
+    ],
+    "Flat / 0.004": [
+      8,
+      5
+    ],
+    "Volume.326": [
+      19,
+      22
+    ],
+    "Lean.011": [
+      27,
+      24
+    ],
+    "Volume.333": [
+      40,
+      37
+    ],
+    "Volume.339": [
+      18,
+      15
+    ],
+    "Volume.343": [
+      16,
+      13
+    ],
+    "Volume.346": [
+      12,
+      9
+    ],
+    "Flat / 2.005": [
+      18,
+      15
+    ],
+    "Flat / 2.008": [
+      39,
+      36
+    ],
+    "Volume.348": [
+      19,
+      22
+    ],
+    "Volume.349": [
+      16,
+      13
+    ],
+    "Flat / 4.002": [
+      39,
+      36
+    ],
+    "Volume.376": [
+      40,
+      37
+    ],
+    "Volume.378": [
+      16,
+      13
+    ],
+    "Volume.380": [
+      8,
+      5
+    ],
+    "Volume.387": [
+      27,
+      24
+    ]
+  },
+  "charts": {
+    "size": 768,
+    "density": 86,
+    "gutter": 3,
+    "islands": 1051,
+    "shadedPixels": 273556
+  },
+  "chairSourceErrorMm": 4.438586235046387,
+  "sourceObjects": [
+    "Fauteuil / fen",
+    "Flat / 0.003",
+    "Flat / 0.004",
+    "Volume.323",
+    "Volume.324",
+    "Volume.325",
+    "Volume.326",
+    "Volume.327",
+    "Volume.328",
+    "Volume.329",
+    "Volume.330",
+    "Lean.011",
+    "Volume.331",
+    "Volume.332",
+    "Lean.012",
+    "jade.001",
+    "Volume.333",
+    "Volume.334",
+    "Volume.335",
+    "Volume.336",
+    "Volume.337",
+    "Volume.338",
+    "Volume.339",
+    "Volume.340",
+    "Volume.341",
+    "Volume.342",
+    "Volume.343",
+    "Volume.344",
+    "Volume.345",
+    "Volume.346",
+    "Volume.347",
+    "Flat / 2.005",
+    "Flat / 2.006",
+    "Flat / 2.007",
+    "Flat / 2.008",
+    "Volume.348",
+    "Volume.349",
+    "Volume.350",
+    "Volume.351",
+    "Volume.352",
+    "Volume.353",
+    "Volume.354",
+    "Volume.355",
+    "Volume.356",
+    "Volume.357",
+    "Volume.358",
+    "Volume.359",
+    "print.001",
+    "Volume.360",
+    "Volume.361",
+    "Volume.362",
+    "Volume.363",
+    "Volume.364",
+    "Volume.365",
+    "Volume.366",
+    "Volume.367",
+    "Volume.368",
+    "Volume.369",
+    "Volume.370",
+    "Volume.371",
+    "Volume.372",
+    "Volume.373",
+    "Volume.374",
+    "Volume.375",
+    "Flat / 4",
+    "Flat / 4.001",
+    "Flat / 4.002",
+    "Volume.376",
+    "Volume.377",
+    "Volume.378",
+    "Volume.379",
+    "Volume.380",
+    "Volume.381",
+    "Volume.382",
+    "Volume.383",
+    "Volume.384",
+    "Volume.385",
+    "Volume.386",
+    "Volume.387",
+    "Volume.388",
+    "Bookshelves_00076",
+    "Bookshelves_02252",
+    "Bookshelves_02253",
+    "Bookshelves_02254",
+    "Bookshelves_02255",
+    "Bookshelves_02256",
+    "Bookshelves_02257",
+    "Bookshelves_02258",
+    "Bookshelves_02259",
+    "Bookshelves_02260",
+    "Fluted stile.006",
+    "Inlay.006",
+    "Fluted stile.007",
+    "Inlay.007",
+    "Lipping.015",
+    "Lipping.016",
+    "Lipping.017",
+    "Lipping.018",
+    "Lipping.019",
+    "Cornice.009",
+    "Cornice.010",
+    "Cornice.011"
+  ],
+  "blenderTransform": [
+    [
+      0.4888719618320465,
+      0.8723555207252502,
+      0.0,
+      -5.58537483215332
+    ],
+    [
+      -0.8723555207252502,
+      0.4888719618320465,
+      0.0,
+      3.272566795349121
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "source": "191e04bcbd71febfe1d084bd5e4073c6ab5893034cfa75914cecd3b678f9d085",
+  "rays": 48,
+  "chairMatrix": [
+    [
+      0.4888719618320465,
+      0.0,
+      -0.8723555207252502,
+      -5.58537483215332
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.8723555207252502,
+      0.0,
+      0.4888719618320465,
+      -3.272566795349121
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "sourceTriangles": [
+    81640,
+    76502
+  ],
+  "meshes": {
+    "Fauteuil": {
+      "vertices": 6775,
+      "triangles": 11856,
+      "min": [
+        -2.2342030163276867,
+        0.02800000086426735,
+        -3.9835816151672176
+      ],
+      "max": [
+        -1.1547112473618668,
+        1.0829999446868896,
+        -2.931258350445354
+      ]
+    },
+    "Rayon": {
+      "vertices": 7156,
+      "triangles": 5512,
+      "min": [
+        3.4024996757507324,
+        0.0,
+        -6.059999942779541
+      ],
+      "max": [
+        5.06499969959259,
+        3.0,
+        -5.37999963760376
+      ]
+    }
+  },
+  "files": {
+    "east.glb": {
+      "sha256": "fc1df5167ad36b0f9534b6e3acf76d7654b6e3b03296300cffa762bd9f73c733",
+      "bytes": 263188
+    },
+    "fen.png": {
+      "sha256": "a19e09c53deb9242ff24c60a03e05cf701a9e817ed4adb8aee8fa26f9918aeda",
+      "bytes": 138867
+    },
+    "fen-contact.png": {
+      "sha256": "4839e94d83637e547970b44c5bb68d18a93dd6427c6e896621a6d380a4efdba1",
+      "bytes": 10280
+    },
+    "east.png": {
+      "sha256": "c7dec294cdc9a8157879ee61a850bc9e11645b30e762fed543f8dcf39568f204",
+      "bytes": 347669
+    }
+  }
+}

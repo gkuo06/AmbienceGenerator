@@ -1,0 +1,364 @@
+variant,name,purpose,width,height,storage,gpu,colorSpace,mipLevels,estimatedBytes,encodedBytes,source,bindings,imageId,textureId,sameImageAllocations,useCount,reuse
+A,Plaster and stone 2,Plaster and stone,256,256,canvas,SRGB8_ALPHA8,srgb,9,349524,0,Local procedural,MeshStandardMaterial/3/map | MeshStandardMaterial/49/map,1,2,1,2,shared
+A,Interior print or sign 5,Interior print or sign,1024,512,canvas,SRGB8_ALPHA8,srgb,11,2796204,0,Local procedural,MeshStandardMaterial/6/map,4,5,1,1,single binding
+A,Interior print or sign 8,Interior print or sign,1024,512,canvas,SRGB8_ALPHA8,srgb,11,2796204,0,Local procedural,MeshStandardMaterial/9/map,7,8,1,1,single binding
+A,Interior print or sign 11,Interior print or sign,1024,512,canvas,SRGB8_ALPHA8,srgb,11,2796204,0,Local procedural,MeshStandardMaterial/12/map,10,11,1,1,single binding
+A,Interior print or sign 14,Interior print or sign,1024,512,canvas,SRGB8_ALPHA8,srgb,11,2796204,0,Local procedural,MeshStandardMaterial/15/map,13,14,1,1,single binding
+A,Interior print or sign 17,Interior print or sign,1024,512,canvas,SRGB8_ALPHA8,srgb,11,2796204,0,Local procedural,MeshStandardMaterial/18/map,16,17,1,1,single binding
+A,Street or shop sign 20,Street or shop sign,1024,128,canvas,SRGB8_ALPHA8,srgb,11,699068,0,Local procedural,MeshStandardMaterial/21/map,19,20,1,1,single binding
+A,Street or shop sign 23,Street or shop sign,1024,128,canvas,SRGB8_ALPHA8,srgb,11,699068,0,Local procedural,MeshStandardMaterial/24/map,22,23,1,1,single binding
+A,Street or shop sign 26,Street or shop sign,1024,128,canvas,SRGB8_ALPHA8,srgb,11,699068,0,Local procedural,MeshStandardMaterial/27/map,25,26,1,1,single binding
+A,Street or shop sign 29,Street or shop sign,1024,128,canvas,SRGB8_ALPHA8,srgb,11,699068,0,Local procedural,MeshStandardMaterial/30/map,28,29,1,1,single binding
+A,Street or shop sign 32,Street or shop sign,1024,128,canvas,SRGB8_ALPHA8,srgb,11,699068,0,Local procedural,MeshStandardMaterial/33/map,31,32,1,1,single binding
+A,Street or shop sign 35,Street or shop sign,1024,128,canvas,SRGB8_ALPHA8,srgb,11,699068,0,Local procedural,MeshStandardMaterial/36/map,34,35,1,1,single binding
+A,Street or shop sign 38,Street or shop sign,1024,128,canvas,SRGB8_ALPHA8,srgb,11,699068,0,Local procedural,MeshStandardMaterial/39/map,37,38,1,1,single binding
+A,Radial contact 41,Radial contact,64,64,canvas,RGBA8,data,7,21844,0,Local procedural,MeshBasicMaterial/42/map,40,41,1,1,single binding
+A,Parquet 44,Parquet,1024,1024,canvas,SRGB8_ALPHA8,srgb,11,5592404,0,Local procedural,MeshStandardMaterial/45/map,43,44,1,1,single binding
+A,Shared wood grain 47,Shared wood grain,512,512,canvas,SRGB8_ALPHA8,srgb,10,1398100,0,Local procedural,MeshStandardMaterial/48/map | MeshStandardMaterial/50/map | MeshStandardMaterial/51/map,46,47,1,3,shared
+A,Hearth rug 53,Hearth rug,512,512,canvas,SRGB8_ALPHA8,srgb,10,1398100,0,Local procedural,MeshStandardMaterial/54/map,52,53,1,1,single binding
+A,Street paving 56,Street paving,512,512,canvas,SRGB8_ALPHA8,srgb,10,1398100,0,Local procedural,MeshLambertMaterial/57/map,55,56,1,1,single binding
+A,Window lights 59,Window lights,256,256,canvas,SRGB8_ALPHA8,srgb,9,349524,0,Local procedural,MeshBasicMaterial/60/map,58,59,1,1,single binding
+A,Window lights 62,Window lights,256,256,canvas,SRGB8_ALPHA8,srgb,9,349524,0,Local procedural,MeshBasicMaterial/63/map,61,62,1,1,single binding
+A,Snow point 65,Snow point,32,32,canvas,RGBA8,data,6,5460,0,Local procedural,PointsMaterial/66/map,64,65,1,1,single binding
+A,limestone-basecolor,sRGB base color,1024,1024,image/jpeg,SRGB8_ALPHA8,srgb,11,5592404,51137,assets/fireplace/fireplace-v1.glb,Runtime_Limestone/69/map,67,68,1,1,single binding
+A,contact-occlusion,Shared fireplace occlusion,1024,1024,image/jpeg,RGBA8,data,11,5592404,335648,assets/fireplace/fireplace-v1.glb,Runtime_Limestone/69/aoMap | Runtime_Mortar/78/aoMap | Runtime_Charcoal/85/aoMap | Runtime_Firebrick/92/aoMap | Runtime_Iron/99/aoMap | Runtime_Brass/106/aoMap | Runtime_SplitOak/113/aoMap | Runtime_Bark/120/aoMap | Runtime_EndGrain/127/aoMap | Runtime_Ash/134/aoMap | Runtime_Ember/141/aoMap,70,71,1,11,shared
+A,limestone-normal,Tangent-space surface detail,512,512,image/jpeg,RGBA8,data,10,1398100,67039,assets/fireplace/fireplace-v1.glb,Runtime_Limestone/69/normalMap,72,73,1,1,single binding
+A,Hearth_contact_occlusion-limestone-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,1666,assets/fireplace/fireplace-v1.glb,Runtime_Limestone/69/roughnessMap | Runtime_Limestone/69/metalnessMap,74,75,1,2,shared
+A,mortar-basecolor,sRGB base color,256,256,image/jpeg,SRGB8_ALPHA8,srgb,9,349524,5723,assets/fireplace/fireplace-v1.glb,Runtime_Mortar/78/map,76,77,1,1,single binding
+A,mortar-normal,Tangent-space surface detail,256,256,image/jpeg,RGBA8,data,9,349524,22097,assets/fireplace/fireplace-v1.glb,Runtime_Mortar/78/normalMap,79,80,1,1,single binding
+A,mortar-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,2778,assets/fireplace/fireplace-v1.glb,Runtime_Mortar/78/roughnessMap | Runtime_Mortar/78/metalnessMap,81,82,1,2,shared
+A,charcoal-basecolor,sRGB base color,512,512,image/jpeg,SRGB8_ALPHA8,srgb,10,1398100,79003,assets/fireplace/fireplace-v1.glb,Runtime_Charcoal/85/map,83,84,1,1,single binding
+A,charcoal-normal,Tangent-space surface detail,512,512,image/jpeg,RGBA8,data,10,1398100,173491,assets/fireplace/fireplace-v1.glb,Runtime_Charcoal/85/normalMap,86,87,1,1,single binding
+A,charcoal-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,2217,assets/fireplace/fireplace-v1.glb,Runtime_Charcoal/85/roughnessMap | Runtime_Charcoal/85/metalnessMap,88,89,1,2,shared
+A,firebrick-basecolor,sRGB base color,512,512,image/jpeg,SRGB8_ALPHA8,srgb,10,1398100,22125,assets/fireplace/fireplace-v1.glb,Runtime_Firebrick/92/map,90,91,1,1,single binding
+A,firebrick-normal,Tangent-space surface detail,512,512,image/jpeg,RGBA8,data,10,1398100,189844,assets/fireplace/fireplace-v1.glb,Runtime_Firebrick/92/normalMap,93,94,1,1,single binding
+A,Hearth_contact_occlusion-firebrick-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,1583,assets/fireplace/fireplace-v1.glb,Runtime_Firebrick/92/roughnessMap | Runtime_Firebrick/92/metalnessMap,95,96,1,2,shared
+A,iron-basecolor,sRGB base color,256,256,image/jpeg,SRGB8_ALPHA8,srgb,9,349524,6615,assets/fireplace/fireplace-v1.glb,Runtime_Iron/99/map,97,98,1,1,single binding
+A,iron-normal,Tangent-space surface detail,256,256,image/jpeg,RGBA8,data,9,349524,10554,assets/fireplace/fireplace-v1.glb,Runtime_Iron/99/normalMap,100,101,1,1,single binding
+A,iron-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,1781,assets/fireplace/fireplace-v1.glb,Runtime_Iron/99/roughnessMap | Runtime_Iron/99/metalnessMap,102,103,1,2,shared
+A,brass-basecolor,sRGB base color,256,256,image/jpeg,SRGB8_ALPHA8,srgb,9,349524,8428,assets/fireplace/fireplace-v1.glb,Runtime_Brass/106/map,104,105,1,1,single binding
+A,brass-normal,Tangent-space surface detail,256,256,image/jpeg,RGBA8,data,9,349524,5826,assets/fireplace/fireplace-v1.glb,Runtime_Brass/106/normalMap,107,108,1,1,single binding
+A,brass-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,2118,assets/fireplace/fireplace-v1.glb,Runtime_Brass/106/roughnessMap | Runtime_Brass/106/metalnessMap,109,110,1,2,shared
+A,splitoak-basecolor,sRGB base color,1024,1024,image/jpeg,SRGB8_ALPHA8,srgb,11,5592404,369917,assets/fireplace/fireplace-v1.glb,Runtime_SplitOak/113/map,111,112,1,1,single binding
+A,splitoak-normal,Tangent-space surface detail,512,512,image/jpeg,RGBA8,data,10,1398100,171002,assets/fireplace/fireplace-v1.glb,Runtime_SplitOak/113/normalMap,114,115,1,1,single binding
+A,Hearth_contact_occlusion-splitoak-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,1038,assets/fireplace/fireplace-v1.glb,Runtime_SplitOak/113/roughnessMap | Runtime_SplitOak/113/metalnessMap,116,117,1,2,shared
+A,bark-basecolor,sRGB base color,1024,1024,image/jpeg,SRGB8_ALPHA8,srgb,11,5592404,468124,assets/fireplace/fireplace-v1.glb,Runtime_Bark/120/map,118,119,1,1,single binding
+A,bark-normal,Tangent-space surface detail,512,512,image/jpeg,RGBA8,data,10,1398100,322492,assets/fireplace/fireplace-v1.glb,Runtime_Bark/120/normalMap,121,122,1,1,single binding
+A,Hearth_contact_occlusion-bark-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,13833,assets/fireplace/fireplace-v1.glb,Runtime_Bark/120/roughnessMap | Runtime_Bark/120/metalnessMap,123,124,1,2,shared
+A,endgrain-basecolor,sRGB base color,512,512,image/jpeg,SRGB8_ALPHA8,srgb,10,1398100,71316,assets/fireplace/fireplace-v1.glb,Runtime_EndGrain/127/map,125,126,1,1,single binding
+A,endgrain-normal,Tangent-space surface detail,512,512,image/jpeg,RGBA8,data,10,1398100,94674,assets/fireplace/fireplace-v1.glb,Runtime_EndGrain/127/normalMap,128,129,1,1,single binding
+A,endgrain-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,3069,assets/fireplace/fireplace-v1.glb,Runtime_EndGrain/127/roughnessMap | Runtime_EndGrain/127/metalnessMap,130,131,1,2,shared
+A,ash-basecolor,sRGB base color,256,256,image/jpeg,SRGB8_ALPHA8,srgb,9,349524,9889,assets/fireplace/fireplace-v1.glb,Runtime_Ash/134/map,132,133,1,1,single binding
+A,ash-normal,Tangent-space surface detail,256,256,image/jpeg,RGBA8,data,9,349524,21070,assets/fireplace/fireplace-v1.glb,Runtime_Ash/134/normalMap,135,136,1,1,single binding
+A,ash-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,2800,assets/fireplace/fireplace-v1.glb,Runtime_Ash/134/roughnessMap | Runtime_Ash/134/metalnessMap,137,138,1,2,shared
+A,ember-basecolor,sRGB base color,256,256,image/jpeg,SRGB8_ALPHA8,srgb,9,349524,78328,assets/fireplace/fireplace-v1.glb,Runtime_Ember/141/map | Runtime_Ember/141/emissiveMap,139,140,1,2,shared
+A,ember-normal,Tangent-space surface detail,256,256,image/jpeg,RGBA8,data,9,349524,33041,assets/fireplace/fireplace-v1.glb,Runtime_Ember/141/normalMap,142,143,1,1,single binding
+A,ember-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,2108,assets/fireplace/fireplace-v1.glb,Runtime_Ember/141/roughnessMap | Runtime_Ember/141/metalnessMap,144,145,1,2,shared
+B,Plaster and stone 2,Plaster and stone,256,256,canvas,SRGB8_ALPHA8,srgb,9,349524,0,Local procedural,MeshStandardMaterial/3/map | MeshStandardMaterial/49/map,1,2,1,2,shared
+B,Interior print or sign 5,Interior print or sign,1024,512,canvas,SRGB8_ALPHA8,srgb,11,2796204,0,Local procedural,MeshStandardMaterial/6/map,4,5,1,1,single binding
+B,Interior print or sign 8,Interior print or sign,1024,512,canvas,SRGB8_ALPHA8,srgb,11,2796204,0,Local procedural,MeshStandardMaterial/9/map,7,8,1,1,single binding
+B,Interior print or sign 11,Interior print or sign,1024,512,canvas,SRGB8_ALPHA8,srgb,11,2796204,0,Local procedural,MeshStandardMaterial/12/map,10,11,1,1,single binding
+B,Interior print or sign 14,Interior print or sign,1024,512,canvas,SRGB8_ALPHA8,srgb,11,2796204,0,Local procedural,MeshStandardMaterial/15/map,13,14,1,1,single binding
+B,Interior print or sign 17,Interior print or sign,1024,512,canvas,SRGB8_ALPHA8,srgb,11,2796204,0,Local procedural,MeshStandardMaterial/18/map,16,17,1,1,single binding
+B,Street or shop sign 20,Street or shop sign,1024,128,canvas,SRGB8_ALPHA8,srgb,11,699068,0,Local procedural,MeshStandardMaterial/21/map,19,20,1,1,single binding
+B,Street or shop sign 23,Street or shop sign,1024,128,canvas,SRGB8_ALPHA8,srgb,11,699068,0,Local procedural,MeshStandardMaterial/24/map,22,23,1,1,single binding
+B,Street or shop sign 26,Street or shop sign,1024,128,canvas,SRGB8_ALPHA8,srgb,11,699068,0,Local procedural,MeshStandardMaterial/27/map,25,26,1,1,single binding
+B,Street or shop sign 29,Street or shop sign,1024,128,canvas,SRGB8_ALPHA8,srgb,11,699068,0,Local procedural,MeshStandardMaterial/30/map,28,29,1,1,single binding
+B,Street or shop sign 32,Street or shop sign,1024,128,canvas,SRGB8_ALPHA8,srgb,11,699068,0,Local procedural,MeshStandardMaterial/33/map,31,32,1,1,single binding
+B,Street or shop sign 35,Street or shop sign,1024,128,canvas,SRGB8_ALPHA8,srgb,11,699068,0,Local procedural,MeshStandardMaterial/36/map,34,35,1,1,single binding
+B,Street or shop sign 38,Street or shop sign,1024,128,canvas,SRGB8_ALPHA8,srgb,11,699068,0,Local procedural,MeshStandardMaterial/39/map,37,38,1,1,single binding
+B,Radial contact 41,Radial contact,64,64,canvas,RGBA8,data,7,21844,0,Local procedural,MeshBasicMaterial/42/map,40,41,1,1,single binding
+B,Parquet 44,Parquet,1024,1024,canvas,SRGB8_ALPHA8,srgb,11,5592404,0,Local procedural,MeshStandardMaterial/45/map,43,44,1,1,single binding
+B,Shared wood grain 47,Shared wood grain,512,512,canvas,SRGB8_ALPHA8,srgb,10,1398100,0,Local procedural,MeshStandardMaterial/48/map | MeshStandardMaterial/50/map | MeshStandardMaterial/51/map,46,47,1,3,shared
+B,Hearth rug 53,Hearth rug,512,512,canvas,SRGB8_ALPHA8,srgb,10,1398100,0,Local procedural,MeshStandardMaterial/54/map,52,53,1,1,single binding
+B,Street paving 56,Street paving,512,512,canvas,SRGB8_ALPHA8,srgb,10,1398100,0,Local procedural,MeshLambertMaterial/57/map,55,56,1,1,single binding
+B,Window lights 59,Window lights,256,256,canvas,SRGB8_ALPHA8,srgb,9,349524,0,Local procedural,MeshBasicMaterial/60/map,58,59,1,1,single binding
+B,Window lights 62,Window lights,256,256,canvas,SRGB8_ALPHA8,srgb,9,349524,0,Local procedural,MeshBasicMaterial/63/map,61,62,1,1,single binding
+B,Snow point 65,Snow point,32,32,canvas,RGBA8,data,6,5460,0,Local procedural,PointsMaterial/66/map,64,65,1,1,single binding
+B,limestone-basecolor,sRGB base color,1024,1024,image/jpeg,SRGB8_ALPHA8,srgb,11,5592404,51137,assets/fireplace/fireplace-v1.glb,Runtime_Limestone/69/map,67,68,1,1,single binding
+B,contact-occlusion,Shared fireplace occlusion,1024,1024,image/jpeg,RGBA8,data,11,5592404,335648,assets/fireplace/fireplace-v1.glb,Runtime_Limestone/69/aoMap | Runtime_Mortar/78/aoMap | Runtime_Charcoal/85/aoMap | Runtime_Firebrick/92/aoMap | Runtime_Iron/99/aoMap | Runtime_Brass/106/aoMap | Runtime_SplitOak/113/aoMap | Runtime_Bark/120/aoMap | Runtime_EndGrain/127/aoMap | Runtime_Ash/134/aoMap | Runtime_Ember/141/aoMap,70,71,1,11,shared
+B,limestone-normal,Tangent-space surface detail,512,512,image/jpeg,RGBA8,data,10,1398100,67039,assets/fireplace/fireplace-v1.glb,Runtime_Limestone/69/normalMap,72,73,1,1,single binding
+B,Hearth_contact_occlusion-limestone-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,1666,assets/fireplace/fireplace-v1.glb,Runtime_Limestone/69/roughnessMap | Runtime_Limestone/69/metalnessMap,74,75,1,2,shared
+B,mortar-basecolor,sRGB base color,256,256,image/jpeg,SRGB8_ALPHA8,srgb,9,349524,5723,assets/fireplace/fireplace-v1.glb,Runtime_Mortar/78/map,76,77,1,1,single binding
+B,mortar-normal,Tangent-space surface detail,256,256,image/jpeg,RGBA8,data,9,349524,22097,assets/fireplace/fireplace-v1.glb,Runtime_Mortar/78/normalMap,79,80,1,1,single binding
+B,mortar-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,2778,assets/fireplace/fireplace-v1.glb,Runtime_Mortar/78/roughnessMap | Runtime_Mortar/78/metalnessMap,81,82,1,2,shared
+B,charcoal-basecolor,sRGB base color,512,512,image/jpeg,SRGB8_ALPHA8,srgb,10,1398100,79003,assets/fireplace/fireplace-v1.glb,Runtime_Charcoal/85/map,83,84,1,1,single binding
+B,charcoal-normal,Tangent-space surface detail,512,512,image/jpeg,RGBA8,data,10,1398100,173491,assets/fireplace/fireplace-v1.glb,Runtime_Charcoal/85/normalMap,86,87,1,1,single binding
+B,charcoal-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,2217,assets/fireplace/fireplace-v1.glb,Runtime_Charcoal/85/roughnessMap | Runtime_Charcoal/85/metalnessMap,88,89,1,2,shared
+B,firebrick-basecolor,sRGB base color,512,512,image/jpeg,SRGB8_ALPHA8,srgb,10,1398100,22125,assets/fireplace/fireplace-v1.glb,Runtime_Firebrick/92/map,90,91,1,1,single binding
+B,firebrick-normal,Tangent-space surface detail,512,512,image/jpeg,RGBA8,data,10,1398100,189844,assets/fireplace/fireplace-v1.glb,Runtime_Firebrick/92/normalMap,93,94,1,1,single binding
+B,Hearth_contact_occlusion-firebrick-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,1583,assets/fireplace/fireplace-v1.glb,Runtime_Firebrick/92/roughnessMap | Runtime_Firebrick/92/metalnessMap,95,96,1,2,shared
+B,iron-basecolor,sRGB base color,256,256,image/jpeg,SRGB8_ALPHA8,srgb,9,349524,6615,assets/fireplace/fireplace-v1.glb,Runtime_Iron/99/map,97,98,1,1,single binding
+B,iron-normal,Tangent-space surface detail,256,256,image/jpeg,RGBA8,data,9,349524,10554,assets/fireplace/fireplace-v1.glb,Runtime_Iron/99/normalMap,100,101,1,1,single binding
+B,iron-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,1781,assets/fireplace/fireplace-v1.glb,Runtime_Iron/99/roughnessMap | Runtime_Iron/99/metalnessMap,102,103,1,2,shared
+B,brass-basecolor,sRGB base color,256,256,image/jpeg,SRGB8_ALPHA8,srgb,9,349524,8428,assets/fireplace/fireplace-v1.glb,Runtime_Brass/106/map,104,105,1,1,single binding
+B,brass-normal,Tangent-space surface detail,256,256,image/jpeg,RGBA8,data,9,349524,5826,assets/fireplace/fireplace-v1.glb,Runtime_Brass/106/normalMap,107,108,1,1,single binding
+B,brass-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,2118,assets/fireplace/fireplace-v1.glb,Runtime_Brass/106/roughnessMap | Runtime_Brass/106/metalnessMap,109,110,1,2,shared
+B,splitoak-basecolor,sRGB base color,1024,1024,image/jpeg,SRGB8_ALPHA8,srgb,11,5592404,369917,assets/fireplace/fireplace-v1.glb,Runtime_SplitOak/113/map,111,112,1,1,single binding
+B,splitoak-normal,Tangent-space surface detail,512,512,image/jpeg,RGBA8,data,10,1398100,171002,assets/fireplace/fireplace-v1.glb,Runtime_SplitOak/113/normalMap,114,115,1,1,single binding
+B,Hearth_contact_occlusion-splitoak-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,1038,assets/fireplace/fireplace-v1.glb,Runtime_SplitOak/113/roughnessMap | Runtime_SplitOak/113/metalnessMap,116,117,1,2,shared
+B,bark-basecolor,sRGB base color,1024,1024,image/jpeg,SRGB8_ALPHA8,srgb,11,5592404,468124,assets/fireplace/fireplace-v1.glb,Runtime_Bark/120/map,118,119,1,1,single binding
+B,bark-normal,Tangent-space surface detail,512,512,image/jpeg,RGBA8,data,10,1398100,322492,assets/fireplace/fireplace-v1.glb,Runtime_Bark/120/normalMap,121,122,1,1,single binding
+B,Hearth_contact_occlusion-bark-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,13833,assets/fireplace/fireplace-v1.glb,Runtime_Bark/120/roughnessMap | Runtime_Bark/120/metalnessMap,123,124,1,2,shared
+B,endgrain-basecolor,sRGB base color,512,512,image/jpeg,SRGB8_ALPHA8,srgb,10,1398100,71316,assets/fireplace/fireplace-v1.glb,Runtime_EndGrain/127/map,125,126,1,1,single binding
+B,endgrain-normal,Tangent-space surface detail,512,512,image/jpeg,RGBA8,data,10,1398100,94674,assets/fireplace/fireplace-v1.glb,Runtime_EndGrain/127/normalMap,128,129,1,1,single binding
+B,endgrain-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,3069,assets/fireplace/fireplace-v1.glb,Runtime_EndGrain/127/roughnessMap | Runtime_EndGrain/127/metalnessMap,130,131,1,2,shared
+B,ash-basecolor,sRGB base color,256,256,image/jpeg,SRGB8_ALPHA8,srgb,9,349524,9889,assets/fireplace/fireplace-v1.glb,Runtime_Ash/134/map,132,133,1,1,single binding
+B,ash-normal,Tangent-space surface detail,256,256,image/jpeg,RGBA8,data,9,349524,21070,assets/fireplace/fireplace-v1.glb,Runtime_Ash/134/normalMap,135,136,1,1,single binding
+B,ash-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,2800,assets/fireplace/fireplace-v1.glb,Runtime_Ash/134/roughnessMap | Runtime_Ash/134/metalnessMap,137,138,1,2,shared
+B,ember-basecolor,sRGB base color,256,256,image/jpeg,SRGB8_ALPHA8,srgb,9,349524,78328,assets/fireplace/fireplace-v1.glb,Runtime_Ember/141/map | Runtime_Ember/141/emissiveMap,139,140,1,2,shared
+B,ember-normal,Tangent-space surface detail,256,256,image/jpeg,RGBA8,data,9,349524,33041,assets/fireplace/fireplace-v1.glb,Runtime_Ember/141/normalMap,142,143,1,1,single binding
+B,ember-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,2108,assets/fireplace/fireplace-v1.glb,Runtime_Ember/141/roughnessMap | Runtime_Ember/141/metalnessMap,144,145,1,2,shared
+B,Boucle and walnut,sRGB base color,2048,1024,image/webp,SRGB8_ALPHA8,srgb,12,11184812,410626,assets/hearth/phase2b3d/v2/salon.glb,Salon/148/map,146,147,1,1,single binding
+B,Parchment,Parchment emission,1024,512,image/webp,SRGB8_ALPHA8,srgb,11,2796204,4372,assets/hearth/phase2b3d/v2/salon.glb,Salon/148/emissiveMap,149,150,1,1,single binding
+B,Surface relief,Tangent-space surface detail,2048,1024,image/webp,RGBA8,data,12,11184812,110962,assets/hearth/phase2b3d/v2/salon.glb,Salon/148/normalMap,151,152,1,1,single binding
+B,Binding and ferrules,Linear roughness G and metalness B,1024,512,image/webp,RGBA8,data,11,2796204,149216,assets/hearth/phase2b3d/v2/salon.glb,Salon/148/roughnessMap | Salon/148/metalnessMap,153,154,1,2,shared
+C,Plaster and stone 2,Plaster and stone,256,256,canvas,SRGB8_ALPHA8,srgb,9,349524,0,Local procedural,MeshStandardMaterial/3/map | MeshStandardMaterial/52/map,1,2,1,2,shared
+C,Interior print or sign 5,Interior print or sign,1024,512,canvas,SRGB8_ALPHA8,srgb,11,2796204,0,Local procedural,MeshStandardMaterial/6/map,4,5,1,1,single binding
+C,Interior print or sign 8,Interior print or sign,1024,512,canvas,SRGB8_ALPHA8,srgb,11,2796204,0,Local procedural,MeshStandardMaterial/9/map,7,8,1,1,single binding
+C,Interior print or sign 11,Interior print or sign,1024,512,canvas,SRGB8_ALPHA8,srgb,11,2796204,0,Local procedural,MeshStandardMaterial/12/map,10,11,1,1,single binding
+C,Interior print or sign 14,Interior print or sign,1024,512,canvas,SRGB8_ALPHA8,srgb,11,2796204,0,Local procedural,MeshStandardMaterial/15/map,13,14,1,1,single binding
+C,Interior print or sign 17,Interior print or sign,1024,512,canvas,SRGB8_ALPHA8,srgb,11,2796204,0,Local procedural,MeshStandardMaterial/18/map,16,17,1,1,single binding
+C,Street or shop sign 20,Street or shop sign,1024,128,canvas,SRGB8_ALPHA8,srgb,11,699068,0,Local procedural,MeshStandardMaterial/21/map,19,20,1,1,single binding
+C,Street or shop sign 23,Street or shop sign,1024,128,canvas,SRGB8_ALPHA8,srgb,11,699068,0,Local procedural,MeshStandardMaterial/24/map,22,23,1,1,single binding
+C,Street or shop sign 26,Street or shop sign,1024,128,canvas,SRGB8_ALPHA8,srgb,11,699068,0,Local procedural,MeshStandardMaterial/27/map,25,26,1,1,single binding
+C,Street or shop sign 29,Street or shop sign,1024,128,canvas,SRGB8_ALPHA8,srgb,11,699068,0,Local procedural,MeshStandardMaterial/30/map,28,29,1,1,single binding
+C,Street or shop sign 32,Street or shop sign,1024,128,canvas,SRGB8_ALPHA8,srgb,11,699068,0,Local procedural,MeshStandardMaterial/33/map,31,32,1,1,single binding
+C,Street or shop sign 35,Street or shop sign,1024,128,canvas,SRGB8_ALPHA8,srgb,11,699068,0,Local procedural,MeshStandardMaterial/36/map,34,35,1,1,single binding
+C,Street or shop sign 38,Street or shop sign,1024,128,canvas,SRGB8_ALPHA8,srgb,11,699068,0,Local procedural,MeshStandardMaterial/39/map,37,38,1,1,single binding
+C,Radial contact 41,Radial contact,64,64,canvas,RGBA8,data,7,21844,0,Local procedural,MeshBasicMaterial/42/map,40,41,1,1,single binding
+C,contact.png,Placement contact shadow,192,192,png,RGBA8,data,8,196600,10176,/assets/hearth/phase2b3d/v2/contact.png,MeshBasicMaterial/45/alphaMap,43,44,1,1,placement
+C,Parquet 47,Parquet,1024,1024,canvas,SRGB8_ALPHA8,srgb,11,5592404,0,Local procedural,MeshStandardMaterial/48/map,46,47,1,1,single binding
+C,Shared wood grain 50,Shared wood grain,512,512,canvas,SRGB8_ALPHA8,srgb,10,1398100,0,Local procedural,MeshStandardMaterial/51/map | MeshStandardMaterial/53/map | MeshStandardMaterial/54/map,49,50,1,3,shared
+C,Hearth rug 56,Hearth rug,512,512,canvas,SRGB8_ALPHA8,srgb,10,1398100,0,Local procedural,MeshStandardMaterial/57/map,55,56,1,1,single binding
+C,Street paving 59,Street paving,512,512,canvas,SRGB8_ALPHA8,srgb,10,1398100,0,Local procedural,MeshLambertMaterial/60/map,58,59,1,1,single binding
+C,Window lights 62,Window lights,256,256,canvas,SRGB8_ALPHA8,srgb,9,349524,0,Local procedural,MeshBasicMaterial/63/map,61,62,1,1,single binding
+C,Window lights 65,Window lights,256,256,canvas,SRGB8_ALPHA8,srgb,9,349524,0,Local procedural,MeshBasicMaterial/66/map,64,65,1,1,single binding
+C,Snow point 68,Snow point,32,32,canvas,RGBA8,data,6,5460,0,Local procedural,PointsMaterial/69/map,67,68,1,1,single binding
+C,limestone-basecolor,sRGB base color,1024,1024,image/jpeg,SRGB8_ALPHA8,srgb,11,5592404,51137,assets/fireplace/fireplace-v1.glb,Runtime_Limestone/72/map,70,71,1,1,single binding
+C,contact-occlusion,Shared fireplace occlusion,1024,1024,image/jpeg,RGBA8,data,11,5592404,335648,assets/fireplace/fireplace-v1.glb,Runtime_Limestone/72/aoMap | Runtime_Mortar/81/aoMap | Runtime_Charcoal/88/aoMap | Runtime_Firebrick/95/aoMap | Runtime_Iron/102/aoMap | Runtime_Brass/109/aoMap | Runtime_SplitOak/116/aoMap | Runtime_Bark/123/aoMap | Runtime_EndGrain/130/aoMap | Runtime_Ash/137/aoMap | Runtime_Ember/144/aoMap,73,74,1,11,shared
+C,limestone-normal,Tangent-space surface detail,512,512,image/jpeg,RGBA8,data,10,1398100,67039,assets/fireplace/fireplace-v1.glb,Runtime_Limestone/72/normalMap,75,76,1,1,single binding
+C,Hearth_contact_occlusion-limestone-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,1666,assets/fireplace/fireplace-v1.glb,Runtime_Limestone/72/roughnessMap | Runtime_Limestone/72/metalnessMap,77,78,1,2,shared
+C,mortar-basecolor,sRGB base color,256,256,image/jpeg,SRGB8_ALPHA8,srgb,9,349524,5723,assets/fireplace/fireplace-v1.glb,Runtime_Mortar/81/map,79,80,1,1,single binding
+C,mortar-normal,Tangent-space surface detail,256,256,image/jpeg,RGBA8,data,9,349524,22097,assets/fireplace/fireplace-v1.glb,Runtime_Mortar/81/normalMap,82,83,1,1,single binding
+C,mortar-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,2778,assets/fireplace/fireplace-v1.glb,Runtime_Mortar/81/roughnessMap | Runtime_Mortar/81/metalnessMap,84,85,1,2,shared
+C,charcoal-basecolor,sRGB base color,512,512,image/jpeg,SRGB8_ALPHA8,srgb,10,1398100,79003,assets/fireplace/fireplace-v1.glb,Runtime_Charcoal/88/map,86,87,1,1,single binding
+C,charcoal-normal,Tangent-space surface detail,512,512,image/jpeg,RGBA8,data,10,1398100,173491,assets/fireplace/fireplace-v1.glb,Runtime_Charcoal/88/normalMap,89,90,1,1,single binding
+C,charcoal-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,2217,assets/fireplace/fireplace-v1.glb,Runtime_Charcoal/88/roughnessMap | Runtime_Charcoal/88/metalnessMap,91,92,1,2,shared
+C,firebrick-basecolor,sRGB base color,512,512,image/jpeg,SRGB8_ALPHA8,srgb,10,1398100,22125,assets/fireplace/fireplace-v1.glb,Runtime_Firebrick/95/map,93,94,1,1,single binding
+C,firebrick-normal,Tangent-space surface detail,512,512,image/jpeg,RGBA8,data,10,1398100,189844,assets/fireplace/fireplace-v1.glb,Runtime_Firebrick/95/normalMap,96,97,1,1,single binding
+C,Hearth_contact_occlusion-firebrick-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,1583,assets/fireplace/fireplace-v1.glb,Runtime_Firebrick/95/roughnessMap | Runtime_Firebrick/95/metalnessMap,98,99,1,2,shared
+C,iron-basecolor,sRGB base color,256,256,image/jpeg,SRGB8_ALPHA8,srgb,9,349524,6615,assets/fireplace/fireplace-v1.glb,Runtime_Iron/102/map,100,101,1,1,single binding
+C,iron-normal,Tangent-space surface detail,256,256,image/jpeg,RGBA8,data,9,349524,10554,assets/fireplace/fireplace-v1.glb,Runtime_Iron/102/normalMap,103,104,1,1,single binding
+C,iron-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,1781,assets/fireplace/fireplace-v1.glb,Runtime_Iron/102/roughnessMap | Runtime_Iron/102/metalnessMap,105,106,1,2,shared
+C,brass-basecolor,sRGB base color,256,256,image/jpeg,SRGB8_ALPHA8,srgb,9,349524,8428,assets/fireplace/fireplace-v1.glb,Runtime_Brass/109/map,107,108,1,1,single binding
+C,brass-normal,Tangent-space surface detail,256,256,image/jpeg,RGBA8,data,9,349524,5826,assets/fireplace/fireplace-v1.glb,Runtime_Brass/109/normalMap,110,111,1,1,single binding
+C,brass-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,2118,assets/fireplace/fireplace-v1.glb,Runtime_Brass/109/roughnessMap | Runtime_Brass/109/metalnessMap,112,113,1,2,shared
+C,splitoak-basecolor,sRGB base color,1024,1024,image/jpeg,SRGB8_ALPHA8,srgb,11,5592404,369917,assets/fireplace/fireplace-v1.glb,Runtime_SplitOak/116/map,114,115,1,1,single binding
+C,splitoak-normal,Tangent-space surface detail,512,512,image/jpeg,RGBA8,data,10,1398100,171002,assets/fireplace/fireplace-v1.glb,Runtime_SplitOak/116/normalMap,117,118,1,1,single binding
+C,Hearth_contact_occlusion-splitoak-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,1038,assets/fireplace/fireplace-v1.glb,Runtime_SplitOak/116/roughnessMap | Runtime_SplitOak/116/metalnessMap,119,120,1,2,shared
+C,bark-basecolor,sRGB base color,1024,1024,image/jpeg,SRGB8_ALPHA8,srgb,11,5592404,468124,assets/fireplace/fireplace-v1.glb,Runtime_Bark/123/map,121,122,1,1,single binding
+C,bark-normal,Tangent-space surface detail,512,512,image/jpeg,RGBA8,data,10,1398100,322492,assets/fireplace/fireplace-v1.glb,Runtime_Bark/123/normalMap,124,125,1,1,single binding
+C,Hearth_contact_occlusion-bark-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,13833,assets/fireplace/fireplace-v1.glb,Runtime_Bark/123/roughnessMap | Runtime_Bark/123/metalnessMap,126,127,1,2,shared
+C,endgrain-basecolor,sRGB base color,512,512,image/jpeg,SRGB8_ALPHA8,srgb,10,1398100,71316,assets/fireplace/fireplace-v1.glb,Runtime_EndGrain/130/map,128,129,1,1,single binding
+C,endgrain-normal,Tangent-space surface detail,512,512,image/jpeg,RGBA8,data,10,1398100,94674,assets/fireplace/fireplace-v1.glb,Runtime_EndGrain/130/normalMap,131,132,1,1,single binding
+C,endgrain-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,3069,assets/fireplace/fireplace-v1.glb,Runtime_EndGrain/130/roughnessMap | Runtime_EndGrain/130/metalnessMap,133,134,1,2,shared
+C,ash-basecolor,sRGB base color,256,256,image/jpeg,SRGB8_ALPHA8,srgb,9,349524,9889,assets/fireplace/fireplace-v1.glb,Runtime_Ash/137/map,135,136,1,1,single binding
+C,ash-normal,Tangent-space surface detail,256,256,image/jpeg,RGBA8,data,9,349524,21070,assets/fireplace/fireplace-v1.glb,Runtime_Ash/137/normalMap,138,139,1,1,single binding
+C,ash-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,2800,assets/fireplace/fireplace-v1.glb,Runtime_Ash/137/roughnessMap | Runtime_Ash/137/metalnessMap,140,141,1,2,shared
+C,ember-basecolor,sRGB base color,256,256,image/jpeg,SRGB8_ALPHA8,srgb,9,349524,78328,assets/fireplace/fireplace-v1.glb,Runtime_Ember/144/map | Runtime_Ember/144/emissiveMap,142,143,1,2,shared
+C,ember-normal,Tangent-space surface detail,256,256,image/jpeg,RGBA8,data,9,349524,33041,assets/fireplace/fireplace-v1.glb,Runtime_Ember/144/normalMap,145,146,1,1,single binding
+C,ember-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,2108,assets/fireplace/fireplace-v1.glb,Runtime_Ember/144/roughnessMap | Runtime_Ember/144/metalnessMap,147,148,1,2,shared
+C,Boucle and walnut,sRGB base color,2048,1024,image/webp,SRGB8_ALPHA8,srgb,12,11184812,410626,assets/hearth/phase2b3d/v2/salon.glb,Salon/151/map,149,150,1,1,single binding
+C,indirect.png,"Linear irradiance RGB, visibility A",768,768,png,RGBA8,srgb-linear,10,3145720,386216,/assets/hearth/phase2b3d/v2/indirect.png,Salon/151/lightMap,152,153,1,1,placement
+C,Parchment,Parchment emission,1024,512,image/webp,SRGB8_ALPHA8,srgb,11,2796204,4372,assets/hearth/phase2b3d/v2/salon.glb,Salon/151/emissiveMap,154,155,1,1,single binding
+C,Surface relief,Tangent-space surface detail,2048,1024,image/webp,RGBA8,data,12,11184812,110962,assets/hearth/phase2b3d/v2/salon.glb,Salon/151/normalMap,156,157,1,1,single binding
+C,Binding and ferrules,Linear roughness G and metalness B,1024,512,image/webp,RGBA8,data,11,2796204,149216,assets/hearth/phase2b3d/v2/salon.glb,Salon/151/roughnessMap | Salon/151/metalnessMap,158,159,1,2,shared
+D,Plaster and stone 2,Plaster and stone,256,256,canvas,SRGB8_ALPHA8,srgb,9,349524,0,Local procedural,MeshStandardMaterial/3/map | MeshStandardMaterial/52/map,1,2,1,2,shared
+D,Interior print or sign 5,Interior print or sign,1024,512,canvas,SRGB8_ALPHA8,srgb,11,2796204,0,Local procedural,MeshStandardMaterial/6/map,4,5,1,1,single binding
+D,Interior print or sign 8,Interior print or sign,1024,512,canvas,SRGB8_ALPHA8,srgb,11,2796204,0,Local procedural,MeshStandardMaterial/9/map,7,8,1,1,single binding
+D,Interior print or sign 11,Interior print or sign,1024,512,canvas,SRGB8_ALPHA8,srgb,11,2796204,0,Local procedural,MeshStandardMaterial/12/map,10,11,1,1,single binding
+D,Interior print or sign 14,Interior print or sign,1024,512,canvas,SRGB8_ALPHA8,srgb,11,2796204,0,Local procedural,MeshStandardMaterial/15/map,13,14,1,1,single binding
+D,Interior print or sign 17,Interior print or sign,1024,512,canvas,SRGB8_ALPHA8,srgb,11,2796204,0,Local procedural,MeshStandardMaterial/18/map,16,17,1,1,single binding
+D,Street or shop sign 20,Street or shop sign,1024,128,canvas,SRGB8_ALPHA8,srgb,11,699068,0,Local procedural,MeshStandardMaterial/21/map,19,20,1,1,single binding
+D,Street or shop sign 23,Street or shop sign,1024,128,canvas,SRGB8_ALPHA8,srgb,11,699068,0,Local procedural,MeshStandardMaterial/24/map,22,23,1,1,single binding
+D,Street or shop sign 26,Street or shop sign,1024,128,canvas,SRGB8_ALPHA8,srgb,11,699068,0,Local procedural,MeshStandardMaterial/27/map,25,26,1,1,single binding
+D,Street or shop sign 29,Street or shop sign,1024,128,canvas,SRGB8_ALPHA8,srgb,11,699068,0,Local procedural,MeshStandardMaterial/30/map,28,29,1,1,single binding
+D,Street or shop sign 32,Street or shop sign,1024,128,canvas,SRGB8_ALPHA8,srgb,11,699068,0,Local procedural,MeshStandardMaterial/33/map,31,32,1,1,single binding
+D,Street or shop sign 35,Street or shop sign,1024,128,canvas,SRGB8_ALPHA8,srgb,11,699068,0,Local procedural,MeshStandardMaterial/36/map,34,35,1,1,single binding
+D,Street or shop sign 38,Street or shop sign,1024,128,canvas,SRGB8_ALPHA8,srgb,11,699068,0,Local procedural,MeshStandardMaterial/39/map,37,38,1,1,single binding
+D,Radial contact 41,Radial contact,64,64,canvas,RGBA8,data,7,21844,0,Local procedural,MeshBasicMaterial/42/map,40,41,1,1,single binding
+D,contact.png,Placement contact shadow,192,192,png,RGBA8,data,8,196600,10176,/assets/hearth/phase2b3d/v2/contact.png,MeshBasicMaterial/45/alphaMap,43,44,1,1,placement
+D,Parquet 47,Parquet,1024,1024,canvas,SRGB8_ALPHA8,srgb,11,5592404,0,Local procedural,MeshStandardMaterial/48/map,46,47,1,1,single binding
+D,Shared wood grain 50,Shared wood grain,512,512,canvas,SRGB8_ALPHA8,srgb,10,1398100,0,Local procedural,MeshStandardMaterial/51/map | MeshStandardMaterial/53/map | MeshStandardMaterial/54/map,49,50,1,3,shared
+D,Hearth rug 56,Hearth rug,512,512,canvas,SRGB8_ALPHA8,srgb,10,1398100,0,Local procedural,MeshStandardMaterial/57/map,55,56,1,1,single binding
+D,Street paving 59,Street paving,512,512,canvas,SRGB8_ALPHA8,srgb,10,1398100,0,Local procedural,MeshLambertMaterial/60/map,58,59,1,1,single binding
+D,Window lights 62,Window lights,256,256,canvas,SRGB8_ALPHA8,srgb,9,349524,0,Local procedural,MeshBasicMaterial/63/map,61,62,1,1,single binding
+D,Window lights 65,Window lights,256,256,canvas,SRGB8_ALPHA8,srgb,9,349524,0,Local procedural,MeshBasicMaterial/66/map,64,65,1,1,single binding
+D,Snow point 68,Snow point,32,32,canvas,RGBA8,data,6,5460,0,Local procedural,PointsMaterial/69/map,67,68,1,1,single binding
+D,limestone-basecolor,sRGB base color,1024,1024,image/jpeg,SRGB8_ALPHA8,srgb,11,5592404,51137,assets/fireplace/fireplace-v1.glb,Runtime_Limestone/72/map,70,71,1,1,single binding
+D,contact-occlusion,Shared fireplace occlusion,1024,1024,image/jpeg,RGBA8,data,11,5592404,335648,assets/fireplace/fireplace-v1.glb,Runtime_Limestone/72/aoMap | Runtime_Mortar/81/aoMap | Runtime_Charcoal/88/aoMap | Runtime_Firebrick/95/aoMap | Runtime_Iron/102/aoMap | Runtime_Brass/109/aoMap | Runtime_SplitOak/116/aoMap | Runtime_Bark/123/aoMap | Runtime_EndGrain/130/aoMap | Runtime_Ash/137/aoMap | Runtime_Ember/144/aoMap,73,74,1,11,shared
+D,limestone-normal,Tangent-space surface detail,512,512,image/jpeg,RGBA8,data,10,1398100,67039,assets/fireplace/fireplace-v1.glb,Runtime_Limestone/72/normalMap,75,76,1,1,single binding
+D,Hearth_contact_occlusion-limestone-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,1666,assets/fireplace/fireplace-v1.glb,Runtime_Limestone/72/roughnessMap | Runtime_Limestone/72/metalnessMap,77,78,1,2,shared
+D,mortar-basecolor,sRGB base color,256,256,image/jpeg,SRGB8_ALPHA8,srgb,9,349524,5723,assets/fireplace/fireplace-v1.glb,Runtime_Mortar/81/map,79,80,1,1,single binding
+D,mortar-normal,Tangent-space surface detail,256,256,image/jpeg,RGBA8,data,9,349524,22097,assets/fireplace/fireplace-v1.glb,Runtime_Mortar/81/normalMap,82,83,1,1,single binding
+D,mortar-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,2778,assets/fireplace/fireplace-v1.glb,Runtime_Mortar/81/roughnessMap | Runtime_Mortar/81/metalnessMap,84,85,1,2,shared
+D,charcoal-basecolor,sRGB base color,512,512,image/jpeg,SRGB8_ALPHA8,srgb,10,1398100,79003,assets/fireplace/fireplace-v1.glb,Runtime_Charcoal/88/map,86,87,1,1,single binding
+D,charcoal-normal,Tangent-space surface detail,512,512,image/jpeg,RGBA8,data,10,1398100,173491,assets/fireplace/fireplace-v1.glb,Runtime_Charcoal/88/normalMap,89,90,1,1,single binding
+D,charcoal-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,2217,assets/fireplace/fireplace-v1.glb,Runtime_Charcoal/88/roughnessMap | Runtime_Charcoal/88/metalnessMap,91,92,1,2,shared
+D,firebrick-basecolor,sRGB base color,512,512,image/jpeg,SRGB8_ALPHA8,srgb,10,1398100,22125,assets/fireplace/fireplace-v1.glb,Runtime_Firebrick/95/map,93,94,1,1,single binding
+D,firebrick-normal,Tangent-space surface detail,512,512,image/jpeg,RGBA8,data,10,1398100,189844,assets/fireplace/fireplace-v1.glb,Runtime_Firebrick/95/normalMap,96,97,1,1,single binding
+D,Hearth_contact_occlusion-firebrick-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,1583,assets/fireplace/fireplace-v1.glb,Runtime_Firebrick/95/roughnessMap | Runtime_Firebrick/95/metalnessMap,98,99,1,2,shared
+D,iron-basecolor,sRGB base color,256,256,image/jpeg,SRGB8_ALPHA8,srgb,9,349524,6615,assets/fireplace/fireplace-v1.glb,Runtime_Iron/102/map,100,101,1,1,single binding
+D,iron-normal,Tangent-space surface detail,256,256,image/jpeg,RGBA8,data,9,349524,10554,assets/fireplace/fireplace-v1.glb,Runtime_Iron/102/normalMap,103,104,1,1,single binding
+D,iron-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,1781,assets/fireplace/fireplace-v1.glb,Runtime_Iron/102/roughnessMap | Runtime_Iron/102/metalnessMap,105,106,1,2,shared
+D,brass-basecolor,sRGB base color,256,256,image/jpeg,SRGB8_ALPHA8,srgb,9,349524,8428,assets/fireplace/fireplace-v1.glb,Runtime_Brass/109/map,107,108,1,1,single binding
+D,brass-normal,Tangent-space surface detail,256,256,image/jpeg,RGBA8,data,9,349524,5826,assets/fireplace/fireplace-v1.glb,Runtime_Brass/109/normalMap,110,111,1,1,single binding
+D,brass-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,2118,assets/fireplace/fireplace-v1.glb,Runtime_Brass/109/roughnessMap | Runtime_Brass/109/metalnessMap,112,113,1,2,shared
+D,splitoak-basecolor,sRGB base color,1024,1024,image/jpeg,SRGB8_ALPHA8,srgb,11,5592404,369917,assets/fireplace/fireplace-v1.glb,Runtime_SplitOak/116/map,114,115,1,1,single binding
+D,splitoak-normal,Tangent-space surface detail,512,512,image/jpeg,RGBA8,data,10,1398100,171002,assets/fireplace/fireplace-v1.glb,Runtime_SplitOak/116/normalMap,117,118,1,1,single binding
+D,Hearth_contact_occlusion-splitoak-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,1038,assets/fireplace/fireplace-v1.glb,Runtime_SplitOak/116/roughnessMap | Runtime_SplitOak/116/metalnessMap,119,120,1,2,shared
+D,bark-basecolor,sRGB base color,1024,1024,image/jpeg,SRGB8_ALPHA8,srgb,11,5592404,468124,assets/fireplace/fireplace-v1.glb,Runtime_Bark/123/map,121,122,1,1,single binding
+D,bark-normal,Tangent-space surface detail,512,512,image/jpeg,RGBA8,data,10,1398100,322492,assets/fireplace/fireplace-v1.glb,Runtime_Bark/123/normalMap,124,125,1,1,single binding
+D,Hearth_contact_occlusion-bark-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,13833,assets/fireplace/fireplace-v1.glb,Runtime_Bark/123/roughnessMap | Runtime_Bark/123/metalnessMap,126,127,1,2,shared
+D,endgrain-basecolor,sRGB base color,512,512,image/jpeg,SRGB8_ALPHA8,srgb,10,1398100,71316,assets/fireplace/fireplace-v1.glb,Runtime_EndGrain/130/map,128,129,1,1,single binding
+D,endgrain-normal,Tangent-space surface detail,512,512,image/jpeg,RGBA8,data,10,1398100,94674,assets/fireplace/fireplace-v1.glb,Runtime_EndGrain/130/normalMap,131,132,1,1,single binding
+D,endgrain-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,3069,assets/fireplace/fireplace-v1.glb,Runtime_EndGrain/130/roughnessMap | Runtime_EndGrain/130/metalnessMap,133,134,1,2,shared
+D,ash-basecolor,sRGB base color,256,256,image/jpeg,SRGB8_ALPHA8,srgb,9,349524,9889,assets/fireplace/fireplace-v1.glb,Runtime_Ash/137/map,135,136,1,1,single binding
+D,ash-normal,Tangent-space surface detail,256,256,image/jpeg,RGBA8,data,9,349524,21070,assets/fireplace/fireplace-v1.glb,Runtime_Ash/137/normalMap,138,139,1,1,single binding
+D,ash-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,2800,assets/fireplace/fireplace-v1.glb,Runtime_Ash/137/roughnessMap | Runtime_Ash/137/metalnessMap,140,141,1,2,shared
+D,ember-basecolor,sRGB base color,256,256,image/jpeg,SRGB8_ALPHA8,srgb,9,349524,78328,assets/fireplace/fireplace-v1.glb,Runtime_Ember/144/map | Runtime_Ember/144/emissiveMap,142,143,1,2,shared
+D,ember-normal,Tangent-space surface detail,256,256,image/jpeg,RGBA8,data,9,349524,33041,assets/fireplace/fireplace-v1.glb,Runtime_Ember/144/normalMap,145,146,1,1,single binding
+D,ember-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,2108,assets/fireplace/fireplace-v1.glb,Runtime_Ember/144/roughnessMap | Runtime_Ember/144/metalnessMap,147,148,1,2,shared
+D,oak.ktx2,sRGB base color,2048,1024,ktx2,BC7 sRGB,srgb,12,2796240,2172666,/assets/hearth/phase2b3d1/v1/oak.ktx2,MeshStandardMaterial/151/map,149,150,1,1,single binding
+D,indirect.png,"Linear irradiance RGB, visibility A",768,768,png,RGBA8,srgb-linear,1,2359296,385984,/assets/hearth/phase2b3d1/v1/lighting/indirect.png,MeshStandardMaterial/151/lightMap,152,153,1,1,placement
+D,silk.webp,Parchment emission,512,256,webp,SRGB8_ALPHA8,srgb,10,699052,1982,/assets/hearth/phase2b3d1/v1/silk.webp,MeshStandardMaterial/151/emissiveMap,154,155,1,1,single binding
+D,normal.ktx2,Tangent-space surface detail,2048,1024,ktx2,BC7,data,12,2796240,1452366,/assets/hearth/phase2b3d1/v1/normal.ktx2,MeshStandardMaterial/151/normalMap,156,157,1,1,single binding
+D,finish.ktx2,Linear roughness G and metalness B,1024,512,ktx2,BC7,data,11,699088,264156,/assets/hearth/phase2b3d1/v1/finish.ktx2,MeshStandardMaterial/151/roughnessMap | MeshStandardMaterial/151/metalnessMap,158,159,1,2,shared
+H,Plaster and stone 2,Plaster and stone,256,256,canvas,SRGB8_ALPHA8,srgb,9,349524,0,Local procedural,MeshStandardMaterial/3/map | MeshStandardMaterial/55/map,1,2,1,2,shared
+H,Interior print or sign 5,Interior print or sign,1024,512,canvas,SRGB8_ALPHA8,srgb,11,2796204,0,Local procedural,MeshStandardMaterial/6/map,4,5,1,1,single binding
+H,Interior print or sign 8,Interior print or sign,1024,512,canvas,SRGB8_ALPHA8,srgb,11,2796204,0,Local procedural,MeshStandardMaterial/9/map,7,8,1,1,single binding
+H,Interior print or sign 11,Interior print or sign,1024,512,canvas,SRGB8_ALPHA8,srgb,11,2796204,0,Local procedural,MeshStandardMaterial/12/map,10,11,1,1,single binding
+H,Interior print or sign 14,Interior print or sign,1024,512,canvas,SRGB8_ALPHA8,srgb,11,2796204,0,Local procedural,MeshStandardMaterial/15/map,13,14,1,1,single binding
+H,Interior print or sign 17,Interior print or sign,1024,512,canvas,SRGB8_ALPHA8,srgb,11,2796204,0,Local procedural,MeshStandardMaterial/18/map,16,17,1,1,single binding
+H,Street or shop sign 20,Street or shop sign,1024,128,canvas,SRGB8_ALPHA8,srgb,11,699068,0,Local procedural,MeshStandardMaterial/21/map,19,20,1,1,single binding
+H,Street or shop sign 23,Street or shop sign,1024,128,canvas,SRGB8_ALPHA8,srgb,11,699068,0,Local procedural,MeshStandardMaterial/24/map,22,23,1,1,single binding
+H,Street or shop sign 26,Street or shop sign,1024,128,canvas,SRGB8_ALPHA8,srgb,11,699068,0,Local procedural,MeshStandardMaterial/27/map,25,26,1,1,single binding
+H,Street or shop sign 29,Street or shop sign,1024,128,canvas,SRGB8_ALPHA8,srgb,11,699068,0,Local procedural,MeshStandardMaterial/30/map,28,29,1,1,single binding
+H,Street or shop sign 32,Street or shop sign,1024,128,canvas,SRGB8_ALPHA8,srgb,11,699068,0,Local procedural,MeshStandardMaterial/33/map,31,32,1,1,single binding
+H,Street or shop sign 35,Street or shop sign,1024,128,canvas,SRGB8_ALPHA8,srgb,11,699068,0,Local procedural,MeshStandardMaterial/36/map,34,35,1,1,single binding
+H,Street or shop sign 38,Street or shop sign,1024,128,canvas,SRGB8_ALPHA8,srgb,11,699068,0,Local procedural,MeshStandardMaterial/39/map,37,38,1,1,single binding
+H,Radial contact 41,Radial contact,64,64,canvas,RGBA8,data,7,21844,0,Local procedural,MeshBasicMaterial/42/map,40,41,1,1,single binding
+H,fen-contact.png,Placement contact shadow,192,192,png,RGBA8,data,8,196600,10280,/assets/hearth/phase2b3d1/v1/extension/fen-contact.png,MeshBasicMaterial/45/alphaMap,43,44,1,1,placement
+H,contact.png,Placement contact shadow,192,192,png,RGBA8,data,8,196600,10176,/assets/hearth/phase2b3d/v2/contact.png,MeshBasicMaterial/48/alphaMap,46,47,1,1,placement
+H,Parquet 50,Parquet,1024,1024,canvas,SRGB8_ALPHA8,srgb,11,5592404,0,Local procedural,MeshStandardMaterial/51/map,49,50,1,1,single binding
+H,Shared wood grain 53,Shared wood grain,512,512,canvas,SRGB8_ALPHA8,srgb,10,1398100,0,Local procedural,MeshStandardMaterial/54/map | MeshStandardMaterial/56/map | MeshStandardMaterial/57/map,52,53,1,3,shared
+H,Hearth rug 59,Hearth rug,512,512,canvas,SRGB8_ALPHA8,srgb,10,1398100,0,Local procedural,MeshStandardMaterial/60/map,58,59,1,1,single binding
+H,Street paving 62,Street paving,512,512,canvas,SRGB8_ALPHA8,srgb,10,1398100,0,Local procedural,MeshLambertMaterial/63/map,61,62,1,1,single binding
+H,Window lights 65,Window lights,256,256,canvas,SRGB8_ALPHA8,srgb,9,349524,0,Local procedural,MeshBasicMaterial/66/map,64,65,1,1,single binding
+H,Window lights 68,Window lights,256,256,canvas,SRGB8_ALPHA8,srgb,9,349524,0,Local procedural,MeshBasicMaterial/69/map,67,68,1,1,single binding
+H,Snow point 71,Snow point,32,32,canvas,RGBA8,data,6,5460,0,Local procedural,PointsMaterial/72/map,70,71,1,1,single binding
+H,limestone-basecolor,sRGB base color,1024,1024,image/jpeg,SRGB8_ALPHA8,srgb,11,5592404,51137,assets/fireplace/fireplace-v1.glb,Runtime_Limestone/75/map,73,74,1,1,single binding
+H,contact-occlusion,Shared fireplace occlusion,1024,1024,image/jpeg,RGBA8,data,11,5592404,335648,assets/fireplace/fireplace-v1.glb,Runtime_Limestone/75/aoMap | Runtime_Mortar/84/aoMap | Runtime_Charcoal/91/aoMap | Runtime_Firebrick/98/aoMap | Runtime_Iron/105/aoMap | Runtime_Brass/112/aoMap | Runtime_SplitOak/119/aoMap | Runtime_Bark/126/aoMap | Runtime_EndGrain/133/aoMap | Runtime_Ash/140/aoMap | Runtime_Ember/147/aoMap,76,77,1,11,shared
+H,limestone-normal,Tangent-space surface detail,512,512,image/jpeg,RGBA8,data,10,1398100,67039,assets/fireplace/fireplace-v1.glb,Runtime_Limestone/75/normalMap,78,79,1,1,single binding
+H,Hearth_contact_occlusion-limestone-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,1666,assets/fireplace/fireplace-v1.glb,Runtime_Limestone/75/roughnessMap | Runtime_Limestone/75/metalnessMap,80,81,1,2,shared
+H,mortar-basecolor,sRGB base color,256,256,image/jpeg,SRGB8_ALPHA8,srgb,9,349524,5723,assets/fireplace/fireplace-v1.glb,Runtime_Mortar/84/map,82,83,1,1,single binding
+H,mortar-normal,Tangent-space surface detail,256,256,image/jpeg,RGBA8,data,9,349524,22097,assets/fireplace/fireplace-v1.glb,Runtime_Mortar/84/normalMap,85,86,1,1,single binding
+H,mortar-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,2778,assets/fireplace/fireplace-v1.glb,Runtime_Mortar/84/roughnessMap | Runtime_Mortar/84/metalnessMap,87,88,1,2,shared
+H,charcoal-basecolor,sRGB base color,512,512,image/jpeg,SRGB8_ALPHA8,srgb,10,1398100,79003,assets/fireplace/fireplace-v1.glb,Runtime_Charcoal/91/map,89,90,1,1,single binding
+H,charcoal-normal,Tangent-space surface detail,512,512,image/jpeg,RGBA8,data,10,1398100,173491,assets/fireplace/fireplace-v1.glb,Runtime_Charcoal/91/normalMap,92,93,1,1,single binding
+H,charcoal-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,2217,assets/fireplace/fireplace-v1.glb,Runtime_Charcoal/91/roughnessMap | Runtime_Charcoal/91/metalnessMap,94,95,1,2,shared
+H,firebrick-basecolor,sRGB base color,512,512,image/jpeg,SRGB8_ALPHA8,srgb,10,1398100,22125,assets/fireplace/fireplace-v1.glb,Runtime_Firebrick/98/map,96,97,1,1,single binding
+H,firebrick-normal,Tangent-space surface detail,512,512,image/jpeg,RGBA8,data,10,1398100,189844,assets/fireplace/fireplace-v1.glb,Runtime_Firebrick/98/normalMap,99,100,1,1,single binding
+H,Hearth_contact_occlusion-firebrick-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,1583,assets/fireplace/fireplace-v1.glb,Runtime_Firebrick/98/roughnessMap | Runtime_Firebrick/98/metalnessMap,101,102,1,2,shared
+H,iron-basecolor,sRGB base color,256,256,image/jpeg,SRGB8_ALPHA8,srgb,9,349524,6615,assets/fireplace/fireplace-v1.glb,Runtime_Iron/105/map,103,104,1,1,single binding
+H,iron-normal,Tangent-space surface detail,256,256,image/jpeg,RGBA8,data,9,349524,10554,assets/fireplace/fireplace-v1.glb,Runtime_Iron/105/normalMap,106,107,1,1,single binding
+H,iron-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,1781,assets/fireplace/fireplace-v1.glb,Runtime_Iron/105/roughnessMap | Runtime_Iron/105/metalnessMap,108,109,1,2,shared
+H,brass-basecolor,sRGB base color,256,256,image/jpeg,SRGB8_ALPHA8,srgb,9,349524,8428,assets/fireplace/fireplace-v1.glb,Runtime_Brass/112/map,110,111,1,1,single binding
+H,brass-normal,Tangent-space surface detail,256,256,image/jpeg,RGBA8,data,9,349524,5826,assets/fireplace/fireplace-v1.glb,Runtime_Brass/112/normalMap,113,114,1,1,single binding
+H,brass-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,2118,assets/fireplace/fireplace-v1.glb,Runtime_Brass/112/roughnessMap | Runtime_Brass/112/metalnessMap,115,116,1,2,shared
+H,splitoak-basecolor,sRGB base color,1024,1024,image/jpeg,SRGB8_ALPHA8,srgb,11,5592404,369917,assets/fireplace/fireplace-v1.glb,Runtime_SplitOak/119/map,117,118,1,1,single binding
+H,splitoak-normal,Tangent-space surface detail,512,512,image/jpeg,RGBA8,data,10,1398100,171002,assets/fireplace/fireplace-v1.glb,Runtime_SplitOak/119/normalMap,120,121,1,1,single binding
+H,Hearth_contact_occlusion-splitoak-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,1038,assets/fireplace/fireplace-v1.glb,Runtime_SplitOak/119/roughnessMap | Runtime_SplitOak/119/metalnessMap,122,123,1,2,shared
+H,bark-basecolor,sRGB base color,1024,1024,image/jpeg,SRGB8_ALPHA8,srgb,11,5592404,468124,assets/fireplace/fireplace-v1.glb,Runtime_Bark/126/map,124,125,1,1,single binding
+H,bark-normal,Tangent-space surface detail,512,512,image/jpeg,RGBA8,data,10,1398100,322492,assets/fireplace/fireplace-v1.glb,Runtime_Bark/126/normalMap,127,128,1,1,single binding
+H,Hearth_contact_occlusion-bark-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,13833,assets/fireplace/fireplace-v1.glb,Runtime_Bark/126/roughnessMap | Runtime_Bark/126/metalnessMap,129,130,1,2,shared
+H,endgrain-basecolor,sRGB base color,512,512,image/jpeg,SRGB8_ALPHA8,srgb,10,1398100,71316,assets/fireplace/fireplace-v1.glb,Runtime_EndGrain/133/map,131,132,1,1,single binding
+H,endgrain-normal,Tangent-space surface detail,512,512,image/jpeg,RGBA8,data,10,1398100,94674,assets/fireplace/fireplace-v1.glb,Runtime_EndGrain/133/normalMap,134,135,1,1,single binding
+H,endgrain-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,3069,assets/fireplace/fireplace-v1.glb,Runtime_EndGrain/133/roughnessMap | Runtime_EndGrain/133/metalnessMap,136,137,1,2,shared
+H,ash-basecolor,sRGB base color,256,256,image/jpeg,SRGB8_ALPHA8,srgb,9,349524,9889,assets/fireplace/fireplace-v1.glb,Runtime_Ash/140/map,138,139,1,1,single binding
+H,ash-normal,Tangent-space surface detail,256,256,image/jpeg,RGBA8,data,9,349524,21070,assets/fireplace/fireplace-v1.glb,Runtime_Ash/140/normalMap,141,142,1,1,single binding
+H,ash-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,2800,assets/fireplace/fireplace-v1.glb,Runtime_Ash/140/roughnessMap | Runtime_Ash/140/metalnessMap,143,144,1,2,shared
+H,ember-basecolor,sRGB base color,256,256,image/jpeg,SRGB8_ALPHA8,srgb,9,349524,78328,assets/fireplace/fireplace-v1.glb,Runtime_Ember/147/map | Runtime_Ember/147/emissiveMap,145,146,1,2,shared
+H,ember-normal,Tangent-space surface detail,256,256,image/jpeg,RGBA8,data,9,349524,33041,assets/fireplace/fireplace-v1.glb,Runtime_Ember/147/normalMap,148,149,1,1,single binding
+H,ember-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,2108,assets/fireplace/fireplace-v1.glb,Runtime_Ember/147/roughnessMap | Runtime_Ember/147/metalnessMap,150,151,1,2,shared
+H,oak.ktx2,sRGB base color,2048,1024,ktx2,BC7 sRGB,srgb,12,2796240,2172666,/assets/hearth/phase2b3d1/v1/oak.ktx2,MeshStandardMaterial/154/map | MeshStandardMaterial/165/map,152,153,1,2,shared
+H,indirect.png,"Linear irradiance RGB, visibility A",768,768,png,RGBA8,srgb-linear,1,2359296,385984,/assets/hearth/phase2b3d1/v1/lighting/indirect.png,MeshStandardMaterial/154/lightMap,155,156,1,1,placement
+H,silk.webp,Parchment emission,512,256,webp,SRGB8_ALPHA8,srgb,10,699052,1982,/assets/hearth/phase2b3d1/v1/silk.webp,MeshStandardMaterial/154/emissiveMap | MeshStandardMaterial/165/emissiveMap,157,158,1,2,shared
+H,normal.ktx2,Tangent-space surface detail,2048,1024,ktx2,BC7,data,12,2796240,1452366,/assets/hearth/phase2b3d1/v1/normal.ktx2,MeshStandardMaterial/154/normalMap | MeshStandardMaterial/165/normalMap,159,160,1,2,shared
+H,finish.ktx2,Linear roughness G and metalness B,1024,512,ktx2,BC7,data,11,699088,264156,/assets/hearth/phase2b3d1/v1/finish.ktx2,MeshStandardMaterial/154/roughnessMap | MeshStandardMaterial/154/metalnessMap | MeshStandardMaterial/165/roughnessMap | MeshStandardMaterial/165/metalnessMap,161,162,1,4,shared
+H,fen.png,"Linear irradiance RGB, visibility A",768,768,png,RGBA8,srgb-linear,1,2359296,123006,/assets/hearth/phase2b3d1/v1/lighting/fen.png,MeshStandardMaterial/165/lightMap,166,167,1,1,placement
+E,Plaster and stone 2,Plaster and stone,256,256,canvas,SRGB8_ALPHA8,srgb,9,349524,0,Local procedural,MeshStandardMaterial/3/map | MeshStandardMaterial/55/map,1,2,1,2,shared
+E,Interior print or sign 5,Interior print or sign,1024,512,canvas,SRGB8_ALPHA8,srgb,11,2796204,0,Local procedural,MeshStandardMaterial/6/map,4,5,1,1,single binding
+E,Interior print or sign 8,Interior print or sign,1024,512,canvas,SRGB8_ALPHA8,srgb,11,2796204,0,Local procedural,MeshStandardMaterial/9/map,7,8,1,1,single binding
+E,Interior print or sign 11,Interior print or sign,1024,512,canvas,SRGB8_ALPHA8,srgb,11,2796204,0,Local procedural,MeshStandardMaterial/12/map,10,11,1,1,single binding
+E,Interior print or sign 14,Interior print or sign,1024,512,canvas,SRGB8_ALPHA8,srgb,11,2796204,0,Local procedural,MeshStandardMaterial/15/map,13,14,1,1,single binding
+E,Interior print or sign 17,Interior print or sign,1024,512,canvas,SRGB8_ALPHA8,srgb,11,2796204,0,Local procedural,MeshStandardMaterial/18/map,16,17,1,1,single binding
+E,Street or shop sign 20,Street or shop sign,1024,128,canvas,SRGB8_ALPHA8,srgb,11,699068,0,Local procedural,MeshStandardMaterial/21/map,19,20,1,1,single binding
+E,Street or shop sign 23,Street or shop sign,1024,128,canvas,SRGB8_ALPHA8,srgb,11,699068,0,Local procedural,MeshStandardMaterial/24/map,22,23,1,1,single binding
+E,Street or shop sign 26,Street or shop sign,1024,128,canvas,SRGB8_ALPHA8,srgb,11,699068,0,Local procedural,MeshStandardMaterial/27/map,25,26,1,1,single binding
+E,Street or shop sign 29,Street or shop sign,1024,128,canvas,SRGB8_ALPHA8,srgb,11,699068,0,Local procedural,MeshStandardMaterial/30/map,28,29,1,1,single binding
+E,Street or shop sign 32,Street or shop sign,1024,128,canvas,SRGB8_ALPHA8,srgb,11,699068,0,Local procedural,MeshStandardMaterial/33/map,31,32,1,1,single binding
+E,Street or shop sign 35,Street or shop sign,1024,128,canvas,SRGB8_ALPHA8,srgb,11,699068,0,Local procedural,MeshStandardMaterial/36/map,34,35,1,1,single binding
+E,Street or shop sign 38,Street or shop sign,1024,128,canvas,SRGB8_ALPHA8,srgb,11,699068,0,Local procedural,MeshStandardMaterial/39/map,37,38,1,1,single binding
+E,Radial contact 41,Radial contact,64,64,canvas,RGBA8,data,7,21844,0,Local procedural,MeshBasicMaterial/42/map,40,41,1,1,single binding
+E,fen-contact.png,Placement contact shadow,192,192,png,RGBA8,data,8,196600,10280,/assets/hearth/phase2b3d1/v1/extension/fen-contact.png,MeshBasicMaterial/45/alphaMap,43,44,1,1,placement
+E,contact.png,Placement contact shadow,192,192,png,RGBA8,data,8,196600,10176,/assets/hearth/phase2b3d/v2/contact.png,MeshBasicMaterial/48/alphaMap,46,47,1,1,placement
+E,Parquet 50,Parquet,1024,1024,canvas,SRGB8_ALPHA8,srgb,11,5592404,0,Local procedural,MeshStandardMaterial/51/map,49,50,1,1,single binding
+E,Shared wood grain 53,Shared wood grain,512,512,canvas,SRGB8_ALPHA8,srgb,10,1398100,0,Local procedural,MeshStandardMaterial/54/map | MeshStandardMaterial/56/map | MeshStandardMaterial/57/map,52,53,1,3,shared
+E,Hearth rug 59,Hearth rug,512,512,canvas,SRGB8_ALPHA8,srgb,10,1398100,0,Local procedural,MeshStandardMaterial/60/map,58,59,1,1,single binding
+E,Street paving 62,Street paving,512,512,canvas,SRGB8_ALPHA8,srgb,10,1398100,0,Local procedural,MeshLambertMaterial/63/map,61,62,1,1,single binding
+E,Window lights 65,Window lights,256,256,canvas,SRGB8_ALPHA8,srgb,9,349524,0,Local procedural,MeshBasicMaterial/66/map,64,65,1,1,single binding
+E,Window lights 68,Window lights,256,256,canvas,SRGB8_ALPHA8,srgb,9,349524,0,Local procedural,MeshBasicMaterial/69/map,67,68,1,1,single binding
+E,Snow point 71,Snow point,32,32,canvas,RGBA8,data,6,5460,0,Local procedural,PointsMaterial/72/map,70,71,1,1,single binding
+E,limestone-basecolor,sRGB base color,1024,1024,image/jpeg,SRGB8_ALPHA8,srgb,11,5592404,51137,assets/fireplace/fireplace-v1.glb,Runtime_Limestone/75/map,73,74,1,1,single binding
+E,contact-occlusion,Shared fireplace occlusion,1024,1024,image/jpeg,RGBA8,data,11,5592404,335648,assets/fireplace/fireplace-v1.glb,Runtime_Limestone/75/aoMap | Runtime_Mortar/84/aoMap | Runtime_Charcoal/91/aoMap | Runtime_Firebrick/98/aoMap | Runtime_Iron/105/aoMap | Runtime_Brass/112/aoMap | Runtime_SplitOak/119/aoMap | Runtime_Bark/126/aoMap | Runtime_EndGrain/133/aoMap | Runtime_Ash/140/aoMap | Runtime_Ember/147/aoMap,76,77,1,11,shared
+E,limestone-normal,Tangent-space surface detail,512,512,image/jpeg,RGBA8,data,10,1398100,67039,assets/fireplace/fireplace-v1.glb,Runtime_Limestone/75/normalMap,78,79,1,1,single binding
+E,Hearth_contact_occlusion-limestone-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,1666,assets/fireplace/fireplace-v1.glb,Runtime_Limestone/75/roughnessMap | Runtime_Limestone/75/metalnessMap,80,81,1,2,shared
+E,mortar-basecolor,sRGB base color,256,256,image/jpeg,SRGB8_ALPHA8,srgb,9,349524,5723,assets/fireplace/fireplace-v1.glb,Runtime_Mortar/84/map,82,83,1,1,single binding
+E,mortar-normal,Tangent-space surface detail,256,256,image/jpeg,RGBA8,data,9,349524,22097,assets/fireplace/fireplace-v1.glb,Runtime_Mortar/84/normalMap,85,86,1,1,single binding
+E,mortar-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,2778,assets/fireplace/fireplace-v1.glb,Runtime_Mortar/84/roughnessMap | Runtime_Mortar/84/metalnessMap,87,88,1,2,shared
+E,charcoal-basecolor,sRGB base color,512,512,image/jpeg,SRGB8_ALPHA8,srgb,10,1398100,79003,assets/fireplace/fireplace-v1.glb,Runtime_Charcoal/91/map,89,90,1,1,single binding
+E,charcoal-normal,Tangent-space surface detail,512,512,image/jpeg,RGBA8,data,10,1398100,173491,assets/fireplace/fireplace-v1.glb,Runtime_Charcoal/91/normalMap,92,93,1,1,single binding
+E,charcoal-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,2217,assets/fireplace/fireplace-v1.glb,Runtime_Charcoal/91/roughnessMap | Runtime_Charcoal/91/metalnessMap,94,95,1,2,shared
+E,firebrick-basecolor,sRGB base color,512,512,image/jpeg,SRGB8_ALPHA8,srgb,10,1398100,22125,assets/fireplace/fireplace-v1.glb,Runtime_Firebrick/98/map,96,97,1,1,single binding
+E,firebrick-normal,Tangent-space surface detail,512,512,image/jpeg,RGBA8,data,10,1398100,189844,assets/fireplace/fireplace-v1.glb,Runtime_Firebrick/98/normalMap,99,100,1,1,single binding
+E,Hearth_contact_occlusion-firebrick-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,1583,assets/fireplace/fireplace-v1.glb,Runtime_Firebrick/98/roughnessMap | Runtime_Firebrick/98/metalnessMap,101,102,1,2,shared
+E,iron-basecolor,sRGB base color,256,256,image/jpeg,SRGB8_ALPHA8,srgb,9,349524,6615,assets/fireplace/fireplace-v1.glb,Runtime_Iron/105/map,103,104,1,1,single binding
+E,iron-normal,Tangent-space surface detail,256,256,image/jpeg,RGBA8,data,9,349524,10554,assets/fireplace/fireplace-v1.glb,Runtime_Iron/105/normalMap,106,107,1,1,single binding
+E,iron-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,1781,assets/fireplace/fireplace-v1.glb,Runtime_Iron/105/roughnessMap | Runtime_Iron/105/metalnessMap,108,109,1,2,shared
+E,brass-basecolor,sRGB base color,256,256,image/jpeg,SRGB8_ALPHA8,srgb,9,349524,8428,assets/fireplace/fireplace-v1.glb,Runtime_Brass/112/map,110,111,1,1,single binding
+E,brass-normal,Tangent-space surface detail,256,256,image/jpeg,RGBA8,data,9,349524,5826,assets/fireplace/fireplace-v1.glb,Runtime_Brass/112/normalMap,113,114,1,1,single binding
+E,brass-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,2118,assets/fireplace/fireplace-v1.glb,Runtime_Brass/112/roughnessMap | Runtime_Brass/112/metalnessMap,115,116,1,2,shared
+E,splitoak-basecolor,sRGB base color,1024,1024,image/jpeg,SRGB8_ALPHA8,srgb,11,5592404,369917,assets/fireplace/fireplace-v1.glb,Runtime_SplitOak/119/map,117,118,1,1,single binding
+E,splitoak-normal,Tangent-space surface detail,512,512,image/jpeg,RGBA8,data,10,1398100,171002,assets/fireplace/fireplace-v1.glb,Runtime_SplitOak/119/normalMap,120,121,1,1,single binding
+E,Hearth_contact_occlusion-splitoak-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,1038,assets/fireplace/fireplace-v1.glb,Runtime_SplitOak/119/roughnessMap | Runtime_SplitOak/119/metalnessMap,122,123,1,2,shared
+E,bark-basecolor,sRGB base color,1024,1024,image/jpeg,SRGB8_ALPHA8,srgb,11,5592404,468124,assets/fireplace/fireplace-v1.glb,Runtime_Bark/126/map,124,125,1,1,single binding
+E,bark-normal,Tangent-space surface detail,512,512,image/jpeg,RGBA8,data,10,1398100,322492,assets/fireplace/fireplace-v1.glb,Runtime_Bark/126/normalMap,127,128,1,1,single binding
+E,Hearth_contact_occlusion-bark-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,13833,assets/fireplace/fireplace-v1.glb,Runtime_Bark/126/roughnessMap | Runtime_Bark/126/metalnessMap,129,130,1,2,shared
+E,endgrain-basecolor,sRGB base color,512,512,image/jpeg,SRGB8_ALPHA8,srgb,10,1398100,71316,assets/fireplace/fireplace-v1.glb,Runtime_EndGrain/133/map,131,132,1,1,single binding
+E,endgrain-normal,Tangent-space surface detail,512,512,image/jpeg,RGBA8,data,10,1398100,94674,assets/fireplace/fireplace-v1.glb,Runtime_EndGrain/133/normalMap,134,135,1,1,single binding
+E,endgrain-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,3069,assets/fireplace/fireplace-v1.glb,Runtime_EndGrain/133/roughnessMap | Runtime_EndGrain/133/metalnessMap,136,137,1,2,shared
+E,ash-basecolor,sRGB base color,256,256,image/jpeg,SRGB8_ALPHA8,srgb,9,349524,9889,assets/fireplace/fireplace-v1.glb,Runtime_Ash/140/map,138,139,1,1,single binding
+E,ash-normal,Tangent-space surface detail,256,256,image/jpeg,RGBA8,data,9,349524,21070,assets/fireplace/fireplace-v1.glb,Runtime_Ash/140/normalMap,141,142,1,1,single binding
+E,ash-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,2800,assets/fireplace/fireplace-v1.glb,Runtime_Ash/140/roughnessMap | Runtime_Ash/140/metalnessMap,143,144,1,2,shared
+E,ember-basecolor,sRGB base color,256,256,image/jpeg,SRGB8_ALPHA8,srgb,9,349524,78328,assets/fireplace/fireplace-v1.glb,Runtime_Ember/147/map | Runtime_Ember/147/emissiveMap,145,146,1,2,shared
+E,ember-normal,Tangent-space surface detail,256,256,image/jpeg,RGBA8,data,9,349524,33041,assets/fireplace/fireplace-v1.glb,Runtime_Ember/147/normalMap,148,149,1,1,single binding
+E,ember-orm,Linear roughness G and metalness B,256,256,image/jpeg,RGBA8,data,9,349524,2108,assets/fireplace/fireplace-v1.glb,Runtime_Ember/147/roughnessMap | Runtime_Ember/147/metalnessMap,150,151,1,2,shared
+E,oak.ktx2,sRGB base color,2048,1024,ktx2,BC7 sRGB,srgb,12,2796240,2172666,/assets/hearth/phase2b3d1/v1/oak.ktx2,MeshStandardMaterial/154/map | MeshStandardMaterial/165/map | MeshStandardMaterial/168/map,152,153,1,3,shared
+E,indirect.png,"Linear irradiance RGB, visibility A",768,768,png,RGBA8,srgb-linear,1,2359296,385984,/assets/hearth/phase2b3d1/v1/lighting/indirect.png,MeshStandardMaterial/154/lightMap,155,156,1,1,placement
+E,silk.webp,Parchment emission,512,256,webp,SRGB8_ALPHA8,srgb,10,699052,1982,/assets/hearth/phase2b3d1/v1/silk.webp,MeshStandardMaterial/154/emissiveMap | MeshStandardMaterial/165/emissiveMap | MeshStandardMaterial/168/emissiveMap,157,158,1,3,shared
+E,normal.ktx2,Tangent-space surface detail,2048,1024,ktx2,BC7,data,12,2796240,1452366,/assets/hearth/phase2b3d1/v1/normal.ktx2,MeshStandardMaterial/154/normalMap | MeshStandardMaterial/165/normalMap | MeshStandardMaterial/168/normalMap,159,160,1,3,shared
+E,finish.ktx2,Linear roughness G and metalness B,1024,512,ktx2,BC7,data,11,699088,264156,/assets/hearth/phase2b3d1/v1/finish.ktx2,MeshStandardMaterial/154/roughnessMap | MeshStandardMaterial/154/metalnessMap | MeshStandardMaterial/165/roughnessMap | MeshStandardMaterial/165/metalnessMap | MeshStandardMaterial/168/roughnessMap | MeshStandardMaterial/168/metalnessMap,161,162,1,6,shared
+E,fen.png,"Linear irradiance RGB, visibility A",768,768,png,RGBA8,srgb-linear,1,2359296,123006,/assets/hearth/phase2b3d1/v1/lighting/fen.png,MeshStandardMaterial/165/lightMap,166,167,1,1,placement
+E,east.png,"Linear irradiance RGB, visibility A",768,768,png,RGBA8,srgb-linear,1,2359296,347669,/assets/hearth/phase2b3d1/v1/extension/east.png,MeshStandardMaterial/168/lightMap,169,170,1,1,placement

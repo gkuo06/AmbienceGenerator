@@ -1,0 +1,56 @@
+[
+  {
+    "file": "trace/C-Walk-1.json",
+    "events": [],
+    "observedAPICalls": {},
+    "resources": 0,
+    "pageTraceClockDriftMs": -0.01199999451637268,
+    "lost": false
+  },
+  {
+    "file": "trace/C-Walk-2.json",
+    "events": [
+      {
+        "event": "gpu_info_collector::CollectDawnInfo",
+        "thread": "CrGpuMain",
+        "durationMs": 544.508,
+        "pageTimeMs": 3071.8700000047684,
+        "secondsFromBrowserMetadata": 119.50317016601562,
+        "relativeToSteadyMs": -2328.0299999952313,
+        "overlapsWarmup": true,
+        "callbackGapsMs": [
+          533.3000000000002
+        ],
+        "matchedIntervalsMs": []
+      }
+    ],
+    "observedAPICalls": {},
+    "resources": 0,
+    "pageTraceClockDriftMs": 0.050000011920928955,
+    "lost": false
+  },
+  {
+    "file": "still-trace/A-D-2.json",
+    "events": [
+      {
+        "event": "gpu_info_collector::CollectDawnInfo",
+        "thread": "CrGpuMain",
+        "durationMs": 590.148,
+        "pageTimeMs": 29861.078000038862,
+        "secondsFromBrowserMetadata": 117.20107788085937,
+        "relativeToSteadyMs": 24548.978000038864,
+        "overlapsWarmup": false,
+        "callbackGapsMs": [
+          583.5
+        ],
+        "matchedIntervalsMs": [
+          591.8000000000029
+        ]
+      }
+    ],
+    "observedAPICalls": {},
+    "resources": 0,
+    "pageTraceClockDriftMs": 0.03600004315376282,
+    "lost": false
+  }
+]

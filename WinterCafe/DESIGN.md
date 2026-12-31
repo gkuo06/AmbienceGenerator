@@ -1,6 +1,28 @@
 # L’hiver — World 01 design
 
-Updated 29 December 2026 for Phase 2B.3B. This describes the playable version, authored fireplace and separate offline art direction.
+Updated 31 December 2026 for Phase 2B.3D. This describes the playable version, authored fireplace and separate offline art direction.
+
+## Phase 2B.3D.1 · Material reuse at the hearth
+
+Use the [resource study](../PHASE2B3D1.md) to evaluate the two fireside seats and adjacent bays. Preserve the six cameras, live fire, walking radius and all navigation boundaries. A stays the default. B and C retain the inset lamp. D uses the same geometry, full surface detail and a smaller emission map. E adds the loden chair in its measured pose and salon bay 04 with the vase and landscape.
+
+Share the repeatable grain, weave, tooling, metal response and shape. Keep the shadow under each foot and the room bounce at each shelf specific to that placement. The offline 3C edition remains the visual reference, including its earlier projecting lamp. Check contacts on the actual supports. Inspect dark marks on curved upholstery against the dense source before attributing them to compression. Treat new texture families as a budget decision. Require a second device, controlled traces and a loading plan before broad conversion.
+
+## Phase 2B.3D · Inspecting the fireside in real time
+
+Use [the matched study](../PHASE2B3D.md) to judge the pale armchair opposite Camera D and salon bay 03. Keep the seated camera in the original chair. Preserve the existing mantel, fire animation, aisle, stair approach, rug, coffee table and all collision volumes. In v2 the brass lamp sits directly on the middle walnut board. Keep the shade inside the shelf edge and leave about 3 cm of clear space between it and the books on either side. The original aisle and collider stay clear.
+
+Read the room at two distances. From the aisle, the curved back, cord, feet and uneven book silhouettes should carry the forms. From the seat, look for a soft seat crease, restrained foil, amber lamp spill and contact under the legs. Keep the material-only view for diagnosing surface defects. The baked view replaces local diffuse fill and the existing chair mask without changing the moving fire or grading the whole room.
+
+Keep 2B.2 as the normal browser experience. The two alternate versions are local comparisons. Use the Cycles room as a separate artistic standard for fixed seating. A broader conversion needs shared texture budgets, evidence from both computers and a walking test that includes long-frame counts. No next artistic phase is enabled by this decision.
+
+## Phase 2B.3C espresso service
+
+Use the [espresso bar study](../PHASE2B3C.md) for the west wall. Preserve the guest counter, its four stools, the service gap and both top elevations. Keep the extraction equipment on the back counter facing into the room. Follow the working order from weighing, grinding and tamping to extraction and milk. Leave clear areas for passing drinks. Reserve the north portion of the guest counter for a low glass display, with the original flowers at the far end.
+
+The machine combines pine enamel, satin steel and walnut with narrow brass accents. Let reflections distinguish the polished collars and wands from the brushed fascia. The winter street should stay visible through the sides of the vitrine. The display rails, shelf lights and dial lamps remain local. Preserve the existing camera rig, AgX settings, blue windows and firelight. Use the L’hiver wordmark sparingly on a small menu and origin labels.
+
+Review [F](../artifacts/phase2b3c/cycles-F-1600x1000.png) for how the counter sits beside the hearth. The [stool study](../artifacts/phase2b3c/cycles-Stool-1600x1000.png) is an inspection camera only. Keep browser interactions, collision boundaries and existing seats unchanged.
 
 ## Phase 2B.3B furniture and environmental realism
 

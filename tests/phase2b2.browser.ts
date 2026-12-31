@@ -2,8 +2,9 @@ import { test, expect, type Page } from '@playwright/test';
 import fs from 'node:fs';
 import { compareFrames } from './frameComparison';
 
-const dir='artifacts/phase2b2';
-const original=JSON.parse(fs.readFileSync(dir+'/original-cameras.json','utf8')).views;
+const dir=process.env.CAFE_TEST_OUTPUT ? process.env.CAFE_TEST_OUTPUT+'/phase2b2' : 'artifacts/phase2b2';
+fs.mkdirSync(dir,{recursive:true});
+const original=JSON.parse(fs.readFileSync('artifacts/phase2b2/original-cameras.json','utf8')).views;
 const baseline=JSON.parse(fs.readFileSync('artifacts/phase2b1/three-landmarks-1440x900.json','utf8'));
 async function enter(page: Page, query='') {
   await page.emulateMedia({reducedMotion:'reduce'});
@@ -65,7 +66,7 @@ test('missing authored GLB restores the exact original visible fireplace',async(
   await enter(page);await sit(page);
   expect(await page.evaluate(()=>(window as any).__cafe.asset())).toMatchObject({state:'fallback',removedOriginalMeshes:0});
   expect(await page.evaluate(()=>(window as any).__world.fireplace().originalVisible)).toBe(27);
-  await compareFrames(fs.readFileSync(dir+'/original-D-1440x900.png'),await capture(page,'three-D-fallback'));
+  await compareFrames(fs.readFileSync('artifacts/phase2b2/original-D-1440x900.png'),await capture(page,'three-D-fallback'));
 });
 
 test('authored GLB PBR channels and cached resources survive instance release and dispose once',async({page})=>{

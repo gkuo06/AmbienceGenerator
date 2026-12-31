@@ -1,0 +1,45 @@
+{
+  "path": "blender/authored/phase2b3d/Hearth-study-v1.blend",
+  "bytes": 1768783,
+  "sha256": "e46eb53247aa3a12805fbf45860321ea70fadd5cce5fd0a14f7e98bf956ac8c4",
+  "meshes": {
+    "Fauteuil": {
+      "triangles": 11856,
+      "uvs": 2,
+      "material": "Salon"
+    },
+    "Rayon": {
+      "triangles": 6506,
+      "uvs": 2,
+      "material": "Salon"
+    }
+  },
+  "images": {
+    "Binding and ferrules": [
+      1024,
+      512
+    ],
+    "Boucle and walnut": [
+      2048,
+      1024
+    ],
+    "contact.png": [
+      192,
+      192
+    ],
+    "indirect.png": [
+      768,
+      768
+    ],
+    "Parchment": [
+      1024,
+      512
+    ],
+    "Surface relief": [
+      2048,
+      1024
+    ]
+  },
+  "runtime": "3b2ed7ff653cbc5c731ebe0d0ccbfd34885c42ed2a1e521584ead1ae45ee86bd",
+  "approvedSource": "191e04bcbd71febfe1d084bd5e4073c6ab5893034cfa75914cecd3b678f9d085"
+}

@@ -1,0 +1,124 @@
+{
+  "G": {
+    "medians": [
+      10.693932,
+      11.217838,
+      10.532916
+    ],
+    "median": 10.693932,
+    "triangles": 261160,
+    "calls": [
+      94,
+      94,
+      94
+    ]
+  },
+  "B": {
+    "medians": [
+      11.273124500000002,
+      11.046979,
+      10.957187
+    ],
+    "median": 11.046979,
+    "triangles": 261160,
+    "calls": [
+      94,
+      94,
+      94
+    ]
+  },
+  "delta": 0.3530470000000001,
+  "note": "Matched loaded B placement and rig. G disables texture reads on the test material before warmup. Time includes the full frame. The difference is an estimate, not an isolated draw timer.",
+  "gaps": {
+    "A-D": {
+      "events": 2,
+      "precedingSubmissionOver20": 0,
+      "tasks": 0,
+      "p99": [
+        16.9,
+        16.8,
+        16.8
+      ],
+      "max": [
+        25.1,
+        33.5,
+        87.3
+      ]
+    },
+    "A-Walk": {
+      "events": 9,
+      "precedingSubmissionOver20": 5,
+      "tasks": 4,
+      "p99": [
+        16.9,
+        16.9,
+        17
+      ],
+      "max": [
+        541.6,
+        54.1,
+        49.9
+      ]
+    },
+    "B-D": {
+      "events": 2,
+      "precedingSubmissionOver20": 0,
+      "tasks": 1,
+      "p99": [
+        16.9,
+        17,
+        17.1
+      ],
+      "max": [
+        19.3,
+        58.4,
+        25.5
+      ]
+    },
+    "B-Walk": {
+      "events": 7,
+      "precedingSubmissionOver20": 6,
+      "tasks": 2,
+      "p99": [
+        20.7,
+        17.6,
+        17.5
+      ],
+      "max": [
+        541.4,
+        46,
+        62.6
+      ]
+    },
+    "C-D": {
+      "events": 1,
+      "precedingSubmissionOver20": 1,
+      "tasks": 0,
+      "p99": [
+        16.9,
+        17.1,
+        17
+      ],
+      "max": [
+        33.4,
+        20.9,
+        32.6
+      ]
+    },
+    "C-Walk": {
+      "events": 7,
+      "precedingSubmissionOver20": 3,
+      "tasks": 0,
+      "p99": [
+        16.9,
+        17.1,
+        16.9
+      ],
+      "max": [
+        41.7,
+        50.1,
+        18.7
+      ]
+    }
+  }
+}

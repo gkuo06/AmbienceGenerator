@@ -2,6 +2,14 @@
 
 This directory contains development tools for exporting the existing café, constructing a Blender master, importing the five seated cameras, rendering Camera D and checking alignment. It does not supply browser runtime assets. The original procedural constructors, room dimensions, seat poses and public controls remain the source of truth. No art pass is included.
 
+## Shared surfaces and support checks · Phase 2B.3D.1
+
+The [versioned conversion and validation tools](phase2b3d1/README.md) reuse the corrected 3D pair. A new low-detail bay comes from the adjacent 3C collection. The left chair shares the right chair's geometry. No artist master is written. See the [release and testing record](../PHASE2B3D1.md).
+
+## Localized browser transfer · Phase 2B.3D
+
+[Hearth study v2](phase2b3d/README.md) derives a single chair and adjacent equipped bookcase directly from the protected 3C edition. Its Blender working copy, optional browser GLB and bake are separate from this baseline import. The 2B.1 regeneration commands do not own those outputs. [Comparison and limits](../PHASE2B3D.md).
+
 ## Commands
 
 Run from the repository root with the installed Node dependencies and Playwright Chromium. `npm.cmd` works in PowerShell when its script execution policy blocks `npm`.

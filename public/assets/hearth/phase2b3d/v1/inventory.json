@@ -1,0 +1,102 @@
+{
+  "master": "191e04bcbd71febfe1d084bd5e4073c6ab5893034cfa75914cecd3b678f9d085",
+  "blender": "5.3.1",
+  "source": {
+    "objects": 147,
+    "uniqueMeshes": 102,
+    "triangles": 220288,
+    "materials": 30
+  },
+  "chair": {
+    "objects": 1,
+    "uniqueMeshes": 1,
+    "triangles": 81640,
+    "materials": 5
+  },
+  "library": {
+    "objects": 146,
+    "uniqueMeshes": 101,
+    "triangles": 138648,
+    "materials": 28
+  },
+  "bindings": {
+    "objects": 83,
+    "uniqueMeshes": 38,
+    "triangles": 74872,
+    "materials": 19
+  },
+  "joinery": 12,
+  "lamp": 39,
+  "detail": [
+    "3B / Stepped bronze bookend",
+    "3B / Brass meridian / atlas"
+  ],
+  "rays": 64,
+  "charts": {
+    "size": 768,
+    "density": 70,
+    "gutter": 3,
+    "islands": 1144,
+    "shadedPixels": 272471
+  },
+  "meshes": {
+    "Fauteuil": {
+      "vertices": 6775,
+      "triangles": 11856,
+      "min": [
+        1.1527796983718872,
+        0.02800000086426735,
+        -3.9821977615356445
+      ],
+      "max": [
+        2.2333195209503174,
+        1.0829999446868896,
+        -2.9314849376678467
+      ]
+    },
+    "Rayon": {
+      "vertices": 8158,
+      "triangles": 6506,
+      "min": [
+        1.7249999046325684,
+        0.0,
+        -6.059999942779541
+      ],
+      "max": [
+        3.4149999618530273,
+        3.0,
+        -5.093500137329102
+      ]
+    }
+  },
+  "textures": {
+    "sRGB": 410626,
+    "normal": 110962,
+    "roughMetal": 149216,
+    "parchment": 4372
+  },
+  "materials": 1,
+  "inputs": {
+    "blender/source-assets/phase2b3a/dark_wood_diff_2k.jpg": "ff811f97ab46f1148f2753451fd9d64abf0ab9101e85922ed9f45fc3595a3cf2",
+    "blender/source-assets/phase2b3a/dark_wood_nor_gl_2k.jpg": "624c7262c726cbc7da8ad02941dc6c95dec104fdc20e2804560ea112814b1d5d",
+    "blender/source-assets/phase2b3a/dark_wood_rough_2k.jpg": "09eb42a24aeadcd5dd04d19f89d8df4116fd9cdbd405d0dab17e263b54ece133",
+    "blender/source-assets/phase2b3b/spines.png": "7babab56bb4a34ee14f7c3a7a44e4ee18d560bbbf8412081044cf3786b6870c4",
+    "blender/source-assets/phase2b3b/wool_boucle_diff_2k.jpg": "4776e044f74963c2e93d5ca85a53307cb3946c290c6dd397711b119536e4046a",
+    "blender/source-assets/phase2b3b/wool_boucle_nor_gl_2k.jpg": "ec411e071e64cc84f83f51e12a74922c4a3429d07f4cad7387141a05fcc4a9e7",
+    "blender/source-assets/phase2b3b/wool_boucle_rough_2k.jpg": "3b7e40007d85d78b3ad572708388bd7cbd9e7b07f5f91bdac85654614d4aa7ee"
+  },
+  "files": {
+    "salon.glb": {
+      "bytes": 1266324,
+      "sha256": "3b2ed7ff653cbc5c731ebe0d0ccbfd34885c42ed2a1e521584ead1ae45ee86bd"
+    },
+    "indirect.png": {
+      "bytes": 372729,
+      "sha256": "d59c506a0ac3f42c9edf4e2904c72e39d4b5fe38a3a655913d151e17b2089a44"
+    },
+    "contact.png": {
+      "bytes": 10176,
+      "sha256": "e4722123fc1c0d5e0642d9f808b622b7371bb7365c4d41ba3014d713838ae0ce"
+    }
+  }
+}

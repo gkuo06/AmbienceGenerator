@@ -74,7 +74,7 @@ class GpuTimer {
 
 export interface SampleOptions { samples?: number; warmup?: number; uncapped?: boolean; durationMs?: number }
 
-function report(frames: number[], cpu: number[], gpu: GpuTimer, renderer: WebGLRenderer, warmup: number, uncapped: boolean) {
+function report(frames: number[], cpu: number[], gpu: GpuTimer, renderer: WebGLRenderer, warmup: number, uncapped: boolean, first: number) {
   const { render, memory } = renderer.info;
   const frameMs = distribution(frames)!;
   const gpuMs = distribution(gpu.times);
@@ -83,7 +83,9 @@ function report(frames: number[], cpu: number[], gpu: GpuTimer, renderer: WebGLR
     gpuUnavailable: gpuMs ? null : gpu.unavailable ?? 'No valid timer results returned',
     elapsedMs: frames.reduce((sum, ms) => sum + ms, 0),
     gaps: { over20ms: frames.filter(ms => ms > 20).length, over33_3ms: frames.filter(ms => ms > 33.3).length,
-      events: frames.flatMap((ms, frame) => ms > 33.3 ? [{ frame, ms, cpuMs: cpu[frame], previousCpuMs: cpu[frame - 1] ?? null }] : []) },
+      firstTimestamp: first, events: frames.flatMap((ms, frame) => ms > 33.3 ? [{ frame, ms,
+        timestamp: first + frames.slice(0, frame + 1).reduce((s, dt) => s + dt, 0),
+        previousGpuMs: gpu.times.length === frames.length ? gpu.times[frame - 1] ?? null : null, cpuMs: cpu[frame], previousCpuMs: cpu[frame - 1] ?? null }] : []) },
     drawCalls: render.calls, triangles: render.triangles, geometries: memory.geometries,
     textures: memory.textures, width: renderer.domElement.width, height: renderer.domElement.height,
   };
@@ -93,7 +95,7 @@ export type BenchmarkResult = ReturnType<typeof report>;
 export class Benchmark {
   private run?: {
     warmup: number; remaining: number; uncapped: boolean; samples: number;
-    frames: number[]; cpu: number[]; gpu: GpuTimer; previous: number; drain: number;
+    frames: number[]; cpu: number[]; gpu: GpuTimer; first: number; previous: number; drain: number;
     durationMs?: number; elapsed: number; done: boolean;
     resolve: (result: BenchmarkResult) => void; reject: (error: Error) => void;
   };
@@ -109,7 +111,7 @@ export class Benchmark {
       }
       if (durationMs !== undefined && (!Number.isFinite(durationMs) || durationMs < 1000 || durationMs > 120000))
         throw new RangeError('Use a duration between 1000 and 120000 milliseconds');
-      this.run = { warmup, remaining: warmup, samples, uncapped, frames: [], cpu: [], previous: NaN, drain: 0,
+      this.run = { warmup, remaining: warmup, samples, uncapped, frames: [], cpu: [], first: NaN, previous: NaN, drain: 0,
         durationMs, elapsed: 0, done: false, gpu: new GpuTimer(this.renderer.getContext() as WebGL2RenderingContext), resolve, reject };
     });
   }
@@ -131,13 +133,14 @@ export class Benchmark {
       r.elapsed += timestamp - r.previous;
       r.done = r.durationMs === undefined ? r.frames.length >= r.samples : r.elapsed >= r.durationMs || r.frames.length >= 10000;
     }
+    if (!Number.isFinite(r.first)) r.first = timestamp;
     r.previous = timestamp;
     if (!r.done) return;
     r.gpu.poll();
     if (!r.gpu.unavailable && r.gpu.times.length < r.frames.length && ++r.drain < 8) return;
     this.run = undefined;
     r.gpu.dispose();
-    r.resolve(report(r.frames, r.cpu, r.gpu, this.renderer, r.warmup, r.uncapped));
+    r.resolve(report(r.frames, r.cpu, r.gpu, this.renderer, r.warmup, r.uncapped, r.first));
   }
 
   cancel(reason: string) {
