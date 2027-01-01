@@ -30,6 +30,10 @@ export class Resources {
     });
   }
 
+  release(item: Disposable) {
+    if (this.items.delete(item)) item.dispose();
+  }
+
   dispose() {
     this.items.forEach(item => item.dispose());
     this.bitmaps.forEach(bitmap => bitmap.close());

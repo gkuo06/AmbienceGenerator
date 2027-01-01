@@ -4,7 +4,15 @@ Each computer has its own local Git clone, node_modules, Blender workspace and r
 
 **Start on the computer that has the complete artwork.** The first sender needs the approved originals and inputs. A fresh Git clone should receive the baseline. Save edits under new edition names. Close Blender and other asset writers before sending, receiving, backing up or rolling back.
 
+## Phase 2B.3F runtime check
+
+The [progressive edition](PHASE2B3F.md) keeps the 3E r2 artwork and existing protected inventory. Use the Git versions of the compact browser textures and [edition hashes](public/assets/hearth/phase2b3f/v1/edition.json). Keep local benchmark runs outside the shared exchange. For independent qualification, use the [Windows procedure](blender/phase2b3f/README.md) on matching code and browser asset versions. Running the qualification does not initialize or publish a baseline.
+
 ## Current artistic edition
+
+Phase 2B.3E pins the new [inset-lamp reference](blender/authored/phase2b3e/Winter-Cafe-2B3E-r2.blend) together with all the original inputs. Retrieve the exact file by hash. A Blender resave can change bytes even if transforms agree. Use the [catalog](scripts/handoff/approved.json), [release inventory](artifacts/phase2b3e/release.json) and [verification procedure](blender/phase2b3e/README.md). Browser files travel with the matching Git source. Run `npm.cmd run handoff:verify -- --deep` before switching. Use `npm.cmd run handoff:send -- --dry-run --milestone 2B.3E` for a nonpublishing review. Keep test output and any development encoder in local storage. There is no automatic handoff or shared baseline in this study.
+
+### Earlier espresso master
 
 [Phase 2B.3C.1](PHASE2B3C.md) adds a packed scene and ten required raster plates. The [readiness report](artifacts/phase2b3c/handoff-readiness.json) compares the protected paths with the earlier Git catalog. At review time this workstation had no accepted or visible shared baseline. Confirm the exchange on both computers before first publication. The local Git work must be reviewed and published separately before a reproducible send. A 3B checkout cannot validate the new pins.
 

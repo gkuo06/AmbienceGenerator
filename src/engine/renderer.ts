@@ -1,6 +1,7 @@
+import { resolution, type Graphics } from './graphics';
 import { ACESFilmicToneMapping, PCFShadowMap, SRGBColorSpace, WebGLRenderer, type PerspectiveCamera } from 'three';
 
-export type Quality = 'balanced' | 'battery' | 'high';
+export type Quality = Graphics | 'battery';
 
 export function createRenderer(canvas: HTMLCanvasElement) {
   const renderer = new WebGLRenderer({ canvas, antialias: true, alpha: false, powerPreference: 'default' });
@@ -13,7 +14,14 @@ export function createRenderer(canvas: HTMLCanvasElement) {
   return renderer;
 }
 
-export function resizeRenderer(renderer: WebGLRenderer, camera: PerspectiveCamera, quality: Quality) {
+export function resizeRenderer(renderer: WebGLRenderer, camera: PerspectiveCamera, quality: Quality, budget?: number) {
+  if (budget) {
+    const { ratio } = resolution(innerWidth,innerHeight,devicePixelRatio,budget);
+    renderer.setDrawingBufferSize(innerWidth,innerHeight,ratio);
+    camera.aspect = innerWidth / innerHeight;
+    camera.updateProjectionMatrix();
+    return;
+  }
   const ratio = quality === 'high' ? Math.min(devicePixelRatio, 1.75)
     : quality === 'battery' ? .8 : Math.min(devicePixelRatio, 1.25, 1920 / innerWidth);
   renderer.setPixelRatio(ratio);

@@ -11,6 +11,7 @@ const colliders = JSON.parse(readFileSync('artifacts/phase1/reports/colliders.js
 async function open(page: Page, mode: string) {
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.goto('/?test=1&hearth=' + mode);
+  await page.waitForFunction(() => !!(window as any).__cafe);
   await page.evaluate(() => (window as any).__cafe.assetsReady());
   return page.evaluate(() => {
     const { __world: w, __cafe: api } = window as any;
@@ -24,14 +25,26 @@ async function open(page: Page, mode: string) {
   });
 }
 
-for (const mode of ['geometry', 'baked', 'optimized', 'expanded']) {
+for (const mode of ['geometry', 'baked', 'optimized', 'expanded', 'fireside', 'still', 'progressive']) {
   test(mode + ' preserves six views, paired batches, both stair directions and seated lifecycle', async ({ page }) => {
     const errors: string[] = [];
     page.on('pageerror', e => errors.push(e.message));
     page.on('console', m => { if (m.type() === 'error') errors.push(m.text()); });
     const result = await open(page, mode);
-    const compact = mode === 'optimized' || mode === 'expanded';
-    const large = mode === 'expanded';
+    const slice = mode === 'progressive' || mode === 'fireside' || mode === 'still';
+    const large = mode === 'expanded' || slice;
+    const compact = mode === 'optimized' || large;
+    if (slice) {
+      expect(result.study.detail).toMatchObject({ static: mode === 'still', removed: 10 });
+      expect(await page.evaluate(() => {
+        const scene = (window as any).__world.scene;
+        let duplicates = 0;
+        scene.traverseVisible((o:any) => {
+          if (o.userData.sourceCollections?.includes('FiresideProps')) duplicates++;
+        });
+        return [duplicates, scene.getObjectByName('Vapour').visible, scene.getObjectByName('Convection').visible];
+      })).toEqual([0, false, true]);
+    }else expect(result.resources.some((u:string) => u.includes('phase2b3e'))).toBe(false);
     expect(result).toMatchObject({ fireplace: 'authored', study: { state: mode, metrics: { meshes: large ? 4 : 2, materials: large ? 3 : 1 } },
       remaining: [], originalFire: 1, colliders });
     expect(result.study.removed).toBeGreaterThan(100);
@@ -40,7 +53,7 @@ for (const mode of ['geometry', 'baked', 'optimized', 'expanded']) {
       expect(requests.some(url => url.endsWith('salon.glb'))).toBe(false);
       expect(requests.some(url => url.endsWith('east.glb'))).toBe(large);
       if (result.study.loading.codec === 'ktx2') {
-        expect(requests.filter(url => url.endsWith('.ktx2'))).toHaveLength(3);
+        expect(requests.filter(url => url.endsWith('.ktx2'))).toHaveLength(slice ? 5 : 3);
         expect(requests.some(url => url.endsWith('oak.webp'))).toBe(false);
       }
       expect(await page.evaluate(() => {
@@ -91,12 +104,13 @@ for (const mode of ['geometry', 'baked', 'optimized', 'expanded']) {
     await page.keyboard.press('Escape');
     await expect(page.locator('#resume')).toBeVisible();
     await page.locator('#settings-open').click();
-    await page.locator('#quality').selectOption('battery');
+    await page.locator('#quality').selectOption(mode === 'progressive' ? 'low' : 'battery');
     await page.locator('#settings-dialog .close-action').click();
     await page.locator('#resume-button').click();
     await page.waitForFunction(() => {
       const s = (window as any).__world.snapshot();
-      return s.quality === 'battery' && Math.abs(s.pixelRatio - .8) < .0001 && s.active;
+      return s.active && ((s.quality === 'battery' && Math.abs(s.pixelRatio - .8) < .0001) ||
+        (s.quality === 'low' && Math.abs(s.pixelRatio - Math.sqrt(1280*720/(1440*900))) < .0001));
     });
     expect(await page.evaluate(() => (window as any).__world.hearth().state)).toBe(mode);
     expect(errors).toEqual([]);
@@ -138,8 +152,8 @@ test('incomplete extensions restore the entire procedural set and allow subseque
   expect(await open(page,'original')).toMatchObject({ resources:[], colliders });
 });
 
-test('context loss stops drawing and the documented reload recovers the same scene', async ({ page }) => {
-  await open(page,'expanded');
+for (const preset of ['expanded','fireside']) test(preset+' context loss stops drawing and reload recovers the same scene', async ({ page }) => {
+  await open(page,preset);
   const lost = await page.evaluate(() => {
     const gl = document.querySelector('canvas')!.getContext('webgl2')!;
     const ext = gl.getExtension('WEBGL_lose_context');
@@ -160,5 +174,67 @@ test('context loss stops drawing and the documented reload recovers the same sce
   await page.reload();
   await page.evaluate(() => (window as any).__cafe.assetsReady());
   await expect(page.locator('#error-panel')).toBeHidden();
-  expect(await page.evaluate(() => (window as any).__world.hearth().state)).toBe('expanded');
+  expect(await page.evaluate(() => (window as any).__world.hearth().state)).toBe(preset);
+});
+
+test('a single rejected salon plate retries WebP, missing finish and unavailable lighting restore intact tiers', async ({page}) => {
+  const fail = async (url: string) => page.route('**/'+url, r=>r.fulfill({status:404}));
+  await fail('merino.ktx2');
+  const atlas = await open(page,'fireside');
+  expect(atlas.study.state).toBe('fireside');
+  expect(atlas.resources.some((u:string)=>u.endsWith('merino.webp'))).toBe(true);
+  if(atlas.study.loading.codec==='ktx2') expect(atlas.resources.some((u:string)=>u.endsWith('salon.webp'))).toBe(false);
+  await page.unroute('**/merino.ktx2');
+  await fail('cut.webp');
+  const setting = await open(page,'fireside');
+  expect(setting.study.state).toBe('expanded');
+  expect(setting.study.failure).toBeTruthy();
+  expect(await page.evaluate(()=>!!(window as any).__world.scene.getObjectByName('Winter salon'))).toBe(false);
+  await page.unroute('**/cut.webp');
+  await fail('east.png');
+  expect((await open(page,'still')).study.state).toBe('fallback');
+  await page.unroute('**/east.png');
+  await fail('fireplace-v1.glb');
+  expect((await open(page,'fireside')).fireplace).toBe('fallback');
+  await page.unroute('**/fireplace-v1.glb');
+  expect((await open(page,'fireside')).study.state).toBe('fireside');
+});
+
+test('active steam, suspension, resume, reduced motion and static comparison use one local clock',async ({page})=>{
+  const sample=()=>page.evaluate(()=>{
+    const w=(window as any).__world;
+    return { time:w.hearth().detail.seconds, steam:w.scene.getObjectByName('Vapour').visible };
+  });
+  const enter=async (key:string)=>{
+    await page.goto('/?test=1&hearth='+key);
+    await page.evaluate(()=>(window as any).__cafe.assetsReady());
+  };
+  await page.emulateMedia({reducedMotion:'no-preference'});
+  await enter('fireside');
+  await page.locator('#explore').click();
+  const first=await sample();
+  expect(first.steam).toBe(true);
+  await expect.poll(async()=>(await sample()).time).toBeGreaterThan(first.time);
+  await page.evaluate(()=>(window as any).__cafe.suspend());
+  const a=await sample();
+  await page.waitForTimeout(480);
+  expect(await sample()).toEqual(a);
+  const elapsed=await page.evaluate(async()=>{
+    const { __cafe:api, __world:w }=window as any;
+    const now=()=>w.hearth().detail.seconds;
+    const t=now();
+    api.resume();
+    for(let i=0;i<30 && t===now();i++)await new Promise(requestAnimationFrame);
+    return now()-t;
+  });
+  expect(elapsed).toBeGreaterThan(0);
+  expect(elapsed).toBeLessThanOrEqual(.10001);
+  for(const preset of ['still','fireside']){
+    if(preset==='fireside')await page.emulateMedia({reducedMotion:'reduce'});
+    await enter(preset);
+    const stopped=await sample();
+    expect(stopped.steam).toBe(false);
+    await page.waitForTimeout(360);
+    expect(await sample()).toEqual(stopped);
+  }
 });

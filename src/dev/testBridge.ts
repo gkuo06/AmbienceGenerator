@@ -12,6 +12,7 @@ interface TestContext {
   assets: AssetLibrary;
   revision: string;
   hearth(): unknown;
+  runtime(): unknown;
   scene: Scene;
   camera: PerspectiveCamera;
   renderer: WebGLRenderer;
@@ -43,8 +44,25 @@ export function installTestBridge(ctx: TestContext) {
       };
     },
     seats, colliders, assets: ctx.assets, scene: ctx.scene,
-    hearth: ctx.hearth,
+    hearth: ctx.hearth, runtime: ctx.runtime,
     fireplace: () => fireplaceProbe(ctx.scene, camera, renderer),
+    inspect(eye: number[] | number, target: [number,number,number]) {
+      const original = camera.clone();
+      try {
+        if (typeof eye === 'number') {
+          const seat = seats.find(s => s.id === 'D')!;
+          const seated = original.clone();
+          seated.position.fromArray(seat.camera);
+          seated.lookAt(...seat.target);
+          camera.position.lerp(seated.position, eye);
+          camera.quaternion.slerp(seated.quaternion, eye);
+        } else {
+          camera.position.fromArray(eye);
+          camera.lookAt(...target);
+        }
+        return {png: ctx.capture(), camera: cameraRecord(camera, renderer, ctx.revision)};
+      } finally { camera.copy(original); camera.updateMatrixWorld(true); ctx.capture(); }
+    },
     reference(width: number, height: number) {
       if(!Number.isInteger(width)||!Number.isInteger(height)||width<320||height<240||width>3840||height>2160)
         throw new RangeError('Reference dimensions outside the supported range');

@@ -1,0 +1,592 @@
+{
+  "commit": "6484efa6825343333952c1154e5cb94623701f1d",
+  "power": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)",
+  "createdUTC": "2027-01-01T05:04:38.909Z",
+  "powerSupply": "Online",
+  "system": "10.0.26300",
+  "logicalCores": 22,
+  "ram": 33736097792,
+  "sourceDirty": true,
+  "assetVersion": "2B.3F / entry v1 + 3E v1 + 3D.1 v1",
+  "release": "1855f61e3ff26436def8decc090d28d5d064142173b4d0bc54c79681e6dbe7b7",
+  "headless": false,
+  "backgroundDesktop": true,
+  "platform": "win32",
+  "cpu": "Intel(R) Core(TM) Ultra 9 185H",
+  "browser": "161.0.8219.4",
+  "size": {
+    "width": 1440,
+    "height": 900
+  },
+  "ratio": 1,
+  "productionHash": "7aa18bc729a06215b74c1f0173be12849b0b8233d609f4336f10470b44e11462",
+  "duration": 0,
+  "rounds": 1,
+  "variants": "AO",
+  "v": "A",
+  "i": 1,
+  "scenario": "warm",
+  "launchMs": null,
+  "speed": 0,
+  "latency": 0,
+  "start": 1798779912734.4,
+  "operations": {
+    "getContext": {
+      "count": 1,
+      "first": 154.90000000596046,
+      "ms": 127.90000000596046,
+      "worst": 127.90000000596046,
+      "last": 282.9
+    },
+    "getExtension": {
+      "count": 16,
+      "first": 283.2000000178814,
+      "ms": 16.099999994039536,
+      "worst": 3.5999999940395355,
+      "last": 1396.3
+    },
+    "getParameter": {
+      "count": 18,
+      "first": 291.60000002384186,
+      "ms": 2.7999999821186066,
+      "worst": 1.300000011920929,
+      "last": 1050.8
+    },
+    "texImage2D": {
+      "count": 22,
+      "first": 293.60000002384186,
+      "ms": 0.19999998807907104,
+      "worst": 0.09999999403953552,
+      "last": 1734.7
+    },
+    "bindFramebuffer": {
+      "count": 71,
+      "first": 308.10000002384186,
+      "ms": 0.19999998807907104,
+      "worst": 0.09999999403953552,
+      "last": 2291.5
+    },
+    "bufferData": {
+      "count": 525,
+      "first": 311.40000000596046,
+      "ms": 5.000000029802322,
+      "worst": 0.30000001192092896,
+      "last": 2805.8
+    },
+    "createShader": {
+      "count": 140,
+      "first": 316.30000001192093,
+      "ms": 0.800000011920929,
+      "worst": 0.10000002384185791,
+      "last": 2801
+    },
+    "compileShader": {
+      "count": 140,
+      "first": 316.5,
+      "ms": 0.20000001788139343,
+      "worst": 0.10000002384185791,
+      "last": 2801
+    },
+    "linkProgram": {
+      "count": 70,
+      "first": 316.7000000178814,
+      "ms": 1.5999999046325684,
+      "worst": 0.29999998211860657,
+      "last": 2801
+    },
+    "getProgramParameter": {
+      "count": 210,
+      "first": 322.30000001192093,
+      "ms": 1,
+      "worst": 0.10000002384185791,
+      "last": 2805.7
+    },
+    "getActiveUniform": {
+      "count": 4240,
+      "first": 322.40000000596046,
+      "ms": 3.8000000715255737,
+      "worst": 0.10000002384185791,
+      "last": 2805.7
+    },
+    "getUniformLocation": {
+      "count": 4240,
+      "first": 322.5,
+      "ms": 6.999999910593033,
+      "worst": 0.10000002384185791,
+      "last": 2805.7
+    },
+    "useProgram": {
+      "count": 912,
+      "first": 322.90000000596046,
+      "ms": 1.0999999940395355,
+      "worst": 0.10000002384185791,
+      "last": 2805.8
+    },
+    "drawElements": {
+      "count": 1033,
+      "first": 324.40000000596046,
+      "ms": 1.1999999582767487,
+      "worst": 0.10000002384185791,
+      "last": 2805.8
+    },
+    "texStorage2D": {
+      "count": 61,
+      "first": 347.10000002384186,
+      "ms": 0.19999998807907104,
+      "worst": 0.09999999403953552,
+      "last": 2799.5
+    },
+    "texSubImage2D": {
+      "count": 55,
+      "first": 347.30000001192093,
+      "ms": 105.40000009536743,
+      "worst": 18.900000005960464,
+      "last": 2799.8
+    },
+    "drawElementsInstanced": {
+      "count": 2502,
+      "first": 362.40000000596046,
+      "ms": 1.9999999701976776,
+      "worst": 0.10000002384185791,
+      "last": 2800.2
+    },
+    "drawArrays": {
+      "count": 115,
+      "first": 384.7000000178814,
+      "ms": 0.19999998807907104,
+      "worst": 0.09999999403953552,
+      "last": 2800.3
+    },
+    "generateMipmap": {
+      "count": 51,
+      "first": 1051.7000000178814,
+      "ms": 0.09999999403953552,
+      "worst": 0.09999999403953552,
+      "last": 2799.8
+    },
+    "drawArraysInstanced": {
+      "count": 144,
+      "first": 1062.9000000059605,
+      "ms": 0.5999999940395355,
+      "worst": 0.19999998807907104,
+      "last": 2380.2
+    },
+    "compressedTexSubImage2D": {
+      "count": 58,
+      "first": 2272.2000000178814,
+      "ms": 1.600000023841858,
+      "worst": 0.29999998211860657,
+      "last": 2748.2
+    }
+  },
+  "long": [
+    [
+      52.30000001192093,
+      75
+    ],
+    [
+      146.10000002384186,
+      658
+    ],
+    [
+      822.2000000178814,
+      524
+    ],
+    [
+      1705.800000011921,
+      347
+    ],
+    [
+      2176.300000011921,
+      85
+    ],
+    [
+      2262.4000000059605,
+      543
+    ]
+  ],
+  "calls": [
+    [
+      "getContext",
+      154.90000000596046,
+      127.90000000596046
+    ],
+    [
+      "texSubImage2D",
+      1727.800000011921,
+      5.699999988079071
+    ],
+    [
+      "texSubImage2D",
+      1930.5,
+      6.600000023841858
+    ],
+    [
+      "texSubImage2D",
+      1941.1000000238419,
+      4
+    ],
+    [
+      "texSubImage2D",
+      2325.2000000178814,
+      18.400000005960464
+    ],
+    [
+      "texSubImage2D",
+      2522.300000011921,
+      10.5
+    ],
+    [
+      "texSubImage2D",
+      2563,
+      6.700000017881393
+    ],
+    [
+      "texSubImage2D",
+      2588.4000000059605,
+      10.599999994039536
+    ],
+    [
+      "texSubImage2D",
+      2617.9000000059605,
+      18.900000005960464
+    ]
+  ],
+  "draws": [
+    [
+      1,
+      1352.3
+    ],
+    [
+      2,
+      1385.8
+    ],
+    [
+      3,
+      1410.4
+    ],
+    [
+      4,
+      1416
+    ],
+    [
+      5,
+      1473.5
+    ]
+  ],
+  "marks": {
+    "welcome": 126,
+    "api": 822.2,
+    "first": 1352.3,
+    "ready": 2261.5
+  },
+  "end": 2807.7,
+  "resources": [
+    {
+      "path": "/",
+      "begin": 0,
+      "first": 8.300000011920929,
+      "end": 9.100000023841858,
+      "body": 2163,
+      "received": 300,
+      "decoded": 5242
+    },
+    {
+      "path": "/assets/index-C4V8jOag.js",
+      "begin": 28.30000001192093,
+      "first": 41,
+      "end": 42.400000005960464,
+      "body": 32478,
+      "received": 300,
+      "decoded": 82335
+    },
+    {
+      "path": "/assets/three-B27zpTMt.js",
+      "begin": 31.5,
+      "first": 42.30000001192093,
+      "end": 45.5,
+      "body": 151227,
+      "received": 300,
+      "decoded": 591227
+    },
+    {
+      "path": "/assets/index-B-ZoYBGt.css",
+      "begin": 31.600000023841858,
+      "first": 43.60000002384186,
+      "end": 44.30000001192093,
+      "body": 2660,
+      "received": 300,
+      "decoded": 8195
+    },
+    {
+      "path": "/assets/loaders-Bj2MDiWF.js",
+      "begin": 780.2000000178814,
+      "first": 782.6000000238419,
+      "end": 783.4000000059605,
+      "body": 37803,
+      "received": 300,
+      "decoded": 103659
+    },
+    {
+      "path": "/assets/BufferGeometryUtils-DAPJNR-K.js",
+      "begin": 780.6000000238419,
+      "first": 783.7000000178814,
+      "end": 784.3000000119209,
+      "body": 1462,
+      "received": 300,
+      "decoded": 4854
+    },
+    {
+      "path": "/assets/fireside-wilhxCwr.js",
+      "begin": 785.7000000178814,
+      "first": 787.3000000119209,
+      "end": 787.8000000119209,
+      "body": 9571,
+      "received": 300,
+      "decoded": 22246
+    },
+    {
+      "path": "/assets/hearth/phase2b3d1/v1/silk.webp",
+      "begin": 801,
+      "first": 803.4000000059605,
+      "end": 804,
+      "body": 1982,
+      "received": 300,
+      "decoded": 1982
+    },
+    {
+      "path": "/assets/hearth/phase2b3d1/v1/lighting/indirect.png",
+      "begin": 801.2000000178814,
+      "first": 805.5,
+      "end": 806.3000000119209,
+      "body": 385984,
+      "received": 300,
+      "decoded": 385984
+    },
+    {
+      "path": "/assets/hearth/phase2b3d/v2/contact.png",
+      "begin": 801.3000000119209,
+      "first": 806.8000000119209,
+      "end": 807.4000000059605,
+      "body": 10176,
+      "received": 300,
+      "decoded": 10176
+    },
+    {
+      "path": "/assets/hearth/phase2b3d1/v1/lighting/fen.png",
+      "begin": 801.5,
+      "first": 807.8000000119209,
+      "end": 808.2000000178814,
+      "body": 123006,
+      "received": 300,
+      "decoded": 123006
+    },
+    {
+      "path": "/assets/hearth/phase2b3d1/v1/extension/fen-contact.png",
+      "begin": 801.5,
+      "first": 809.5,
+      "end": 809.8000000119209,
+      "body": 10280,
+      "received": 300,
+      "decoded": 10280
+    },
+    {
+      "path": "/assets/hearth/phase2b3d1/v1/extension/east.png",
+      "begin": 801.6000000238419,
+      "first": 810.9000000059605,
+      "end": 811.4000000059605,
+      "body": 347669,
+      "received": 300,
+      "decoded": 347669
+    },
+    {
+      "path": "/assets/fireplace/fireplace-v1.glb",
+      "begin": 1398.800000011921,
+      "first": 1401.7000000178814,
+      "end": 1430.4000000059605,
+      "body": 4845056,
+      "received": 300,
+      "decoded": 4845056
+    },
+    {
+      "path": "/assets/hearth/phase2b3d1/v1/pair.glb",
+      "begin": 1399.2000000178814,
+      "first": 1405.800000011921,
+      "end": 1406.6000000238419,
+      "body": 585036,
+      "received": 300,
+      "decoded": 585036
+    },
+    {
+      "path": "/assets/hearth/phase2b3d1/v1/extension/east.glb",
+      "begin": 1399.300000011921,
+      "first": 1407.300000011921,
+      "end": 1408.1000000238419,
+      "body": 263188,
+      "received": 300,
+      "decoded": 263188
+    },
+    {
+      "path": "/assets/basis_transcoder-o4Hde_L7.js",
+      "begin": 1399.6000000238419,
+      "first": 1408.4000000059605,
+      "end": 1408.9000000059605,
+      "body": 15169,
+      "received": 300,
+      "decoded": 57529
+    },
+    {
+      "path": "/assets/basis_transcoder-VXdx5NbI.wasm",
+      "begin": 1399.9000000059605,
+      "first": 1409.6000000238419,
+      "end": 1410.4000000059605,
+      "body": 527333,
+      "received": 300,
+      "decoded": 527333
+    },
+    {
+      "path": "/assets/hearth/phase2b3e/v1/merino.ktx2",
+      "begin": 1401.2000000178814,
+      "first": 1410.6000000238419,
+      "end": 1492.800000011921,
+      "body": 2207715,
+      "received": 300,
+      "decoded": 2207715
+    },
+    {
+      "path": "/assets/hearth/phase2b3e/v1/salon.ktx2",
+      "begin": 1401.4000000059605,
+      "first": 1411.5,
+      "end": 1413.9000000059605,
+      "body": 662481,
+      "received": 300,
+      "decoded": 662481
+    },
+    {
+      "path": "/assets/hearth/phase2b3e/v1/veneer.webp",
+      "begin": 1401.6000000238419,
+      "first": 1414,
+      "end": 1414.6000000238419,
+      "body": 121300,
+      "received": 300,
+      "decoded": 121300
+    },
+    {
+      "path": "/assets/hearth/phase2b3e/v1/cut.webp",
+      "begin": 1401.7000000178814,
+      "first": 1415.800000011921,
+      "end": 1416.6000000238419,
+      "body": 453160,
+      "received": 300,
+      "decoded": 453160
+    },
+    {
+      "path": "/favicon.svg",
+      "begin": 1402,
+      "first": 1413.1000000238419,
+      "end": 1413.7000000178814,
+      "body": 246,
+      "received": 300,
+      "decoded": 246
+    },
+    {
+      "path": "/assets/hearth/phase2b3d1/v1/oak.ktx2",
+      "begin": 1565.4000000059605,
+      "first": 1569.4000000059605,
+      "end": 1603.300000011921,
+      "body": 2172666,
+      "received": 300,
+      "decoded": 2172666
+    },
+    {
+      "path": "/assets/hearth/phase2b3d1/v1/normal.ktx2",
+      "begin": 1565.6000000238419,
+      "first": 1570.6000000238419,
+      "end": 1574.6000000238419,
+      "body": 1452366,
+      "received": 300,
+      "decoded": 1452366
+    },
+    {
+      "path": "/assets/hearth/phase2b3d1/v1/finish.ktx2",
+      "begin": 1565.9000000059605,
+      "first": 1571.9000000059605,
+      "end": 1573.5,
+      "body": 264156,
+      "received": 300,
+      "decoded": 264156
+    }
+  ],
+  "nav": {
+    "name": "http://127.0.0.1:4392/?test=1&hearth=fireside",
+    "entryType": "navigation",
+    "startTime": 0,
+    "duration": 1351.6000000238419,
+    "navigationId": 6461,
+    "initiatorType": "navigation",
+    "deliveryType": "cache",
+    "nextHopProtocol": "",
+    "renderBlockingStatus": "non-blocking",
+    "contentType": "text/html",
+    "contentEncoding": "gzip",
+    "workerStart": 0,
+    "workerRouterEvaluationStart": 0,
+    "workerCacheLookupStart": 0,
+    "workerMatchedRouterSource": "",
+    "workerFinalRouterSource": "",
+    "workerMatchedSourceType": "",
+    "workerFinalSourceType": "",
+    "redirectStart": 0,
+    "redirectEnd": 0,
+    "fetchStart": 2,
+    "domainLookupStart": 2,
+    "domainLookupEnd": 2,
+    "connectStart": 2,
+    "secureConnectionStart": 0,
+    "connectEnd": 2,
+    "requestStart": 4.100000023841858,
+    "responseStart": 8.300000011920929,
+    "firstInterimResponseStart": 0,
+    "finalResponseHeadersStart": 8.300000011920929,
+    "responseEnd": 9.100000023841858,
+    "transferSize": 300,
+    "encodedBodySize": 2163,
+    "decodedBodySize": 5242,
+    "responseStatus": 200,
+    "serverTiming": [],
+    "unloadEventStart": 0,
+    "unloadEventEnd": 0,
+    "domInteractive": 46.900000005960464,
+    "domContentLoadedEventStart": 801.9000000059605,
+    "domContentLoadedEventEnd": 802.1000000238419,
+    "domComplete": 1351.6000000238419,
+    "loadEventStart": 1351.6000000238419,
+    "loadEventEnd": 1351.6000000238419,
+    "type": "navigate",
+    "redirectCount": 0,
+    "activationStart": 0,
+    "criticalCHRestart": 0,
+    "notRestoredReasons": null,
+    "confidence": {
+      "randomizedTriggerRate": 0.4994798,
+      "value": "high"
+    }
+  },
+  "paint": [
+    [
+      "first-paint",
+      184
+    ],
+    [
+      "first-contentful-paint",
+      184
+    ]
+  ],
+  "gpu": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "parallel": true,
+  "total": 14686333,
+  "essential": 14686333,
+  "received": 7800,
+  "early": 2807.7,
+  "state": "fireside"
+}

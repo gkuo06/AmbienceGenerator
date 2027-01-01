@@ -1,0 +1,16 @@
+[
+  {
+    "Name": "NVIDIA GeForce RTX 4080 Laptop GPU",
+    "DriverVersion": "32.0.16.2124",
+    "CurrentHorizontalResolution": null,
+    "CurrentVerticalResolution": null,
+    "CurrentRefreshRate": null
+  },
+  {
+    "Name": "Intel(R) Arc(TM) Graphics",
+    "DriverVersion": "32.0.101.8626",
+    "CurrentHorizontalResolution": 2560,
+    "CurrentVerticalResolution": 1600,
+    "CurrentRefreshRate": 240
+  }
+]

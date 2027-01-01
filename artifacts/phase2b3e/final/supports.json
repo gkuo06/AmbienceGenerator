@@ -1,0 +1,379 @@
+{
+  "sockets": {
+    "Runtime_Brass": [
+      [
+        -0.86,
+        0.86
+      ],
+      [
+        5.1399999,
+        5.2199998
+      ],
+      [
+        0.3849897,
+        0.47
+      ]
+    ],
+    "Runtime_Iron": [
+      [
+        -0.846,
+        0.846
+      ],
+      [
+        5.1100001,
+        5.7159996
+      ],
+      [
+        0.096,
+        0.4050142
+      ]
+    ]
+  },
+  "contacts": [
+    {
+      "object": "Merino",
+      "kind": "resting",
+      "offsetMm": 0,
+      "permittedDepthMm": 0,
+      "toleranceMm": 0.5,
+      "vertices": 6,
+      "hits": 6,
+      "support": "floor",
+      "gapMm": 0.0,
+      "status": "pass"
+    },
+    {
+      "object": "pedestal",
+      "kind": "resting",
+      "offsetMm": 0,
+      "permittedDepthMm": 0,
+      "toleranceMm": 0.5,
+      "vertices": 129,
+      "hits": 129,
+      "support": "Merino",
+      "gapMm": 0.0,
+      "status": "pass"
+    },
+    {
+      "object": "table",
+      "kind": "resting",
+      "offsetMm": 0,
+      "permittedDepthMm": 0,
+      "toleranceMm": 0.5,
+      "vertices": 193,
+      "hits": 1,
+      "support": "pedestal",
+      "gapMm": 0.0,
+      "status": "pass"
+    },
+    {
+      "object": "urn",
+      "kind": "resting",
+      "offsetMm": 0,
+      "permittedDepthMm": 0,
+      "toleranceMm": 0.5,
+      "vertices": 73,
+      "hits": 73,
+      "support": "floor",
+      "gapMm": 0.0,
+      "status": "pass"
+    },
+    {
+      "object": "saucer",
+      "kind": "resting",
+      "offsetMm": 0,
+      "permittedDepthMm": 0,
+      "toleranceMm": 0.5,
+      "vertices": 129,
+      "hits": 129,
+      "support": "table",
+      "gapMm": 0.0,
+      "status": "pass"
+    },
+    {
+      "object": "cup",
+      "kind": "resting",
+      "offsetMm": 0,
+      "permittedDepthMm": 0,
+      "toleranceMm": 0.5,
+      "vertices": 129,
+      "hits": 129,
+      "support": "saucer",
+      "gapMm": 0.0,
+      "status": "pass"
+    },
+    {
+      "object": "boards",
+      "kind": "resting",
+      "offsetMm": 0,
+      "permittedDepthMm": 0,
+      "toleranceMm": 0.5,
+      "vertices": 6,
+      "hits": 6,
+      "support": "table",
+      "gapMm": 0.0,
+      "status": "pass"
+    },
+    {
+      "object": "pages",
+      "kind": "resting",
+      "offsetMm": 0,
+      "permittedDepthMm": 0,
+      "toleranceMm": 0.5,
+      "vertices": 6,
+      "hits": 6,
+      "support": "boards",
+      "gapMm": 0.0,
+      "status": "pass"
+    },
+    {
+      "object": "temple",
+      "kind": "resting",
+      "offsetMm": 0,
+      "permittedDepthMm": 0,
+      "toleranceMm": 0.5,
+      "vertices": 6,
+      "hits": 6,
+      "support": "table",
+      "gapMm": 0.0004,
+      "status": "pass"
+    },
+    {
+      "object": "temple",
+      "kind": "resting",
+      "offsetMm": 0,
+      "permittedDepthMm": 0,
+      "toleranceMm": 0.5,
+      "vertices": 6,
+      "hits": 6,
+      "support": "table",
+      "gapMm": 0.0004,
+      "status": "pass"
+    },
+    {
+      "object": "Les neiges",
+      "kind": "offset",
+      "offsetMm": 0.13999999999999999,
+      "permittedDepthMm": 0,
+      "toleranceMm": 0.1,
+      "vertices": 6,
+      "hits": 6,
+      "support": "boards",
+      "gapMm": 0.14,
+      "status": "pass"
+    }
+  ],
+  "regressions": 6,
+  "retained": 180,
+  "books": 160,
+  "lamp": {
+    "scale": 0.59,
+    "shelfTop": 1.2545000314712524,
+    "footBottom": 1.2545000314712524,
+    "footSetback": 0.03289985656738281,
+    "shadeWidth": 0.1628398895263672,
+    "height": 0.29499995708465576,
+    "leftClearance": 0.029967546463012695,
+    "rightClearance": 0.029967546463012695,
+    "headroom": 0.17599999904632568,
+    "setback": 0.004580020904541016,
+    "light": [
+      2.430933952331543,
+      5.563499927520752,
+      1.4254001379013062
+    ],
+    "shiftX": {
+      "Volume.283": -0.023,
+      "Volume.284": -0.023,
+      "Volume.285": -0.023,
+      "Volume.286": -0.023,
+      "Volume.287": 0.036
+    }
+  },
+  "fuel": [
+    {
+      "object": "split 2",
+      "bounds": [
+        [
+          -0.41559,
+          0.6836
+        ],
+        [
+          5.42175,
+          5.68224
+        ],
+        [
+          0.30632,
+          0.48987
+        ]
+      ],
+      "gaps": {
+        "Runtime_Iron": -0.0035
+      }
+    },
+    {
+      "object": "split 1",
+      "bounds": [
+        [
+          -0.69488,
+          0.35489
+        ],
+        [
+          5.20344,
+          5.40856
+        ],
+        [
+          0.31287,
+          0.55117
+        ]
+      ],
+      "gaps": {
+        "Runtime_Iron": 0.0043,
+        "split 2": null
+      }
+    },
+    {
+      "object": "split 5",
+      "bounds": [
+        [
+          0.29481,
+          0.7432
+        ],
+        [
+          5.24297,
+          5.71102
+        ],
+        [
+          0.44499,
+          0.59204
+        ]
+      ],
+      "gaps": {
+        "Runtime_Iron": 136.9677,
+        "split 2": -0.0085,
+        "split 1": null
+      }
+    },
+    {
+      "object": "split 4",
+      "bounds": [
+        [
+          -0.49232,
+          0.29233
+        ],
+        [
+          5.5921,
+          5.79591
+        ],
+        [
+          0.46232,
+          0.63802
+        ]
+      ],
+      "gaps": {
+        "Runtime_Iron": 165.3297,
+        "split 2": -0.0102,
+        "split 1": null,
+        "split 5": null
+      }
+    },
+    {
+      "object": "split 3",
+      "bounds": [
+        [
+          -0.74984,
+          0.31585
+        ],
+        [
+          5.24397,
+          5.55203
+        ],
+        [
+          0.51255,
+          0.73694
+        ]
+      ],
+      "gaps": {
+        "Runtime_Iron": 208.5249,
+        "split 2": 70.8509,
+        "split 1": 0.0046,
+        "split 5": null,
+        "split 4": null
+      }
+    }
+  ],
+  "placements": {
+    "Fauteuil": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "Fen": [
+      0.48887208186052755,
+      0,
+      0.8723554823449863,
+      0,
+      0,
+      1,
+      0,
+      0,
+      -0.8723554823449863,
+      0,
+      0.48887208186052755,
+      0,
+      -5.585375115708915,
+      0,
+      -3.272566302038006,
+      1
+    ],
+    "Est": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "Rayon": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ]
+  }
+}

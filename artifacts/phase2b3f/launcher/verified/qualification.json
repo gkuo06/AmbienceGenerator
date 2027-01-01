@@ -1,0 +1,705 @@
+{
+  "schema": 1,
+  "phase": "2B.3F",
+  "display": [
+    {
+      "Name": "NVIDIA GeForce RTX 4080 Laptop GPU",
+      "DriverVersion": "32.0.16.2124",
+      "CurrentHorizontalResolution": null,
+      "CurrentVerticalResolution": null,
+      "CurrentRefreshRate": null
+    },
+    {
+      "Name": "Intel(R) Arc(TM) Graphics",
+      "DriverVersion": "32.0.101.8626",
+      "CurrentHorizontalResolution": 2560,
+      "CurrentVerticalResolution": 1600,
+      "CurrentRefreshRate": 240
+    }
+  ],
+  "build": {
+    "favicon.svg": "3c3fbb7a3d276158169e56c8bcc77c806efacbf028af9c4d9c116b2f5e354e41",
+    "index.html": "1421e5511682015361ebe384329eeeec9421dfd232621ba904ae83fedea1da34",
+    "assets/basis_transcoder-o4Hde_L7.js": "8478b5b6d6b74e7d3082b89f6417321d8d1dc0307f2b30d4484bb11b441696a1",
+    "assets/basis_transcoder-VXdx5NbI.wasm": "6cf17dc889352c42e9acf8897107978d127005fe3386c36a0e3845e27967630a",
+    "assets/BufferGeometryUtils-BZbr2CcF.js": "8e65bbddbfe09fd30b8db1c656cb47836826ad04af1de6ef71b9d6e14b7c3bdf",
+    "assets/fireside-BUZqatel.js": "1d85776712943b2df2ac2154d911d11d7c010b53924d5954b0da6d7a2b7e4a62",
+    "assets/index-ymrZnTpj.js": "33c7c41dfa2b8580bd26cccbbfbc7261280779a95c910b5c009d71abf42b363a",
+    "assets/index-ZoWXU0Nv.css": "e6e92fb807f400dbd2a197f100d187e79d2569164d8f66b85803a85b2bd6c58b",
+    "assets/loaders-Dqt5Gp2d.js": "6572cde4645b9239151a841823e0b4649e5628778ee88143918fd3b0f26c3838",
+    "assets/three-CSYx-et7.js": "dfa39bea649c6722d5bf214b38e5a5c83ba1987015d3c53ca66ee14b3eedd790",
+    "assets/fireplace/fireplace-v1.glb": "99d4ae6fc1b5d726cbd7ec71123ad9f60e9326737bfce99bb1da1b1445124ed8",
+    "assets/fireplace/LICENSES.md": "9160e570b3d08f70a631ea16594b6abac50e161ec8576cc347245eed6be82792",
+    "assets/hearth/phase2b3f/v1/edition.json": "3d1d024d0252951f101391555fa5e62d910f121568bc169a1e15984a0c11b4da",
+    "assets/hearth/phase2b3f/v1/entrance.webp": "9c5ea6f030ddde1a2c7803b5af46d2cf395e70723ced7a442d4aa67882adec4e",
+    "assets/hearth/phase2b3f/v1/finish.webp": "4c1a22226c977fed0fb369ff0db3c57b57fb1a5814a1a8c5d80f3114ec19abd0",
+    "assets/hearth/phase2b3f/v1/merino.webp": "4d554b267b6f159b62ccc000061b06f65d678fe097e072b1985ea547e0ba3bcb",
+    "assets/hearth/phase2b3f/v1/normal.webp": "767418bf0cceb5bf64b5e9b12312c7d1a6ebf5455f5f957d0e5371b97b60f195",
+    "assets/hearth/phase2b3f/v1/oak.webp": "87e0ce45a2016475e5e29033934f646474f37cb332b4968f50bcb177665805d1",
+    "assets/hearth/phase2b3f/v1/salon.webp": "05d75e2a0e16fa2b3b1baf69574892e904e27bf21f9d4af74d963e91aac68f02",
+    "assets/hearth/phase2b3e/v1/cut.webp": "71df5a3bf532672e78dc7e3de17fb4473aaaf3870addde0341ef5ef6c720e369",
+    "assets/hearth/phase2b3e/v1/merino.ktx2": "cdb15af14d1fe966c075ab5c747db96f4360cad8653f777f22d2137f2352665f",
+    "assets/hearth/phase2b3e/v1/merino.webp": "dbd5406aa403f0eda15c511442a5277179a61a7c8f12d4721134ccecdd41f2d2",
+    "assets/hearth/phase2b3e/v1/salon.ktx2": "fd24a0c931ebf77b75b348a077b15423f2a7cdd1f4313922fe4d8078ad1d4b56",
+    "assets/hearth/phase2b3e/v1/salon.webp": "83f0454b49f18bde41f62c12e3869aaa4e99b65016d90f932cccf52c9fba2511",
+    "assets/hearth/phase2b3e/v1/veneer.webp": "5a0dcc37587b008b138f93b828c73b770d82d364ea767e0f8d6c858ba9566394",
+    "assets/hearth/phase2b3d1/v1/finish.ktx2": "4cfa81870df8182d08953bf0b9a9e31957707f74c716de5e331c3618f7a4dc89",
+    "assets/hearth/phase2b3d1/v1/finish.webp": "1c4c7be06229a8a5239a5fde46a8142a4c5fa2d2566217ba13426d7bf12abcbe",
+    "assets/hearth/phase2b3d1/v1/normal.ktx2": "b07f9aed93d6e5f49958f7e15d46b5407026c73107c56e0ce60fb3cf35f451e2",
+    "assets/hearth/phase2b3d1/v1/normal.webp": "71bbb430e75d12474b288965571c576d6f09139174b8514d7e0a295d40f1d23f",
+    "assets/hearth/phase2b3d1/v1/oak.ktx2": "e58ec621e8779d73da50f1ead386b4d5ebbf97f2dc3f2b0d45acdacf2064be1f",
+    "assets/hearth/phase2b3d1/v1/oak.webp": "4122183802519847ba6028212171b6f8211086ae6f9432f8cb4e5051026de1ae",
+    "assets/hearth/phase2b3d1/v1/pair.glb": "1855f61e3ff26436def8decc090d28d5d064142173b4d0bc54c79681e6dbe7b7",
+    "assets/hearth/phase2b3d1/v1/silk.webp": "d87aff1f900f7809c04b23a4df6c9a623cc2f1287372ff7f8679c2d4b293383f",
+    "assets/hearth/phase2b3d1/v1/extension/east.glb": "fc1df5167ad36b0f9534b6e3acf76d7654b6e3b03296300cffa762bd9f73c733",
+    "assets/hearth/phase2b3d1/v1/extension/east.png": "c7dec294cdc9a8157879ee61a850bc9e11645b30e762fed543f8dcf39568f204",
+    "assets/hearth/phase2b3d1/v1/extension/fen-contact.png": "4839e94d83637e547970b44c5bb68d18a93dd6427c6e896621a6d380a4efdba1",
+    "assets/hearth/phase2b3d1/v1/extension/fen.png": "a19e09c53deb9242ff24c60a03e05cf701a9e817ed4adb8aee8fa26f9918aeda",
+    "assets/hearth/phase2b3d1/v1/extension/placements.json": "e88e4b83141df24f98992db13bf76f3df6784541ce38306e3c0bc038a12bcf69",
+    "assets/hearth/phase2b3d1/v1/lighting/fen.png": "ae28af9f5b4362652d0454620e16fab94111eb08fc2d3cc67e19b39e390d82a4",
+    "assets/hearth/phase2b3d1/v1/lighting/indirect.png": "1b77c58aac152767955dfd0961e0b1b3f29796711e18292f9dce7e5e72b2999a",
+    "assets/hearth/phase2b3d/v1/contact.png": "e4722123fc1c0d5e0642d9f808b622b7371bb7365c4d41ba3014d713838ae0ce",
+    "assets/hearth/phase2b3d/v1/indirect.png": "d59c506a0ac3f42c9edf4e2904c72e39d4b5fe38a3a655913d151e17b2089a44",
+    "assets/hearth/phase2b3d/v1/inventory.json": "a1e4e52ceaa426f81789521e1490ca1c2dc125f5e91656c82223eb1560a9dbde",
+    "assets/hearth/phase2b3d/v1/salon.glb": "3b2ed7ff653cbc5c731ebe0d0ccbfd34885c42ed2a1e521584ead1ae45ee86bd",
+    "assets/hearth/phase2b3d/v2/contact.png": "e4722123fc1c0d5e0642d9f808b622b7371bb7365c4d41ba3014d713838ae0ce",
+    "assets/hearth/phase2b3d/v2/indirect.png": "3d6743145d36356b94f8186ebf4c900533de68d7509dfd1f7d6e4399c27b6ebe",
+    "assets/hearth/phase2b3d/v2/inventory.json": "5affea6a11dab7ebbadb3121353f03b99fc5bb67f3c0f2f83eb6ea91d2135896",
+    "assets/hearth/phase2b3d/v2/salon.glb": "5f2d344e8d6ec007dbb58ec8302e7d3c8b1b1ce2bc3d9939b580c238a64035ed"
+  },
+  "power": null,
+  "trials": [
+    {
+      "group": "smoke",
+      "name": "A-D-1",
+      "source": "6484efa6825343333952c1154e5cb94623701f1d",
+      "dirty": true,
+      "production": "1421e5511682015361ebe384329eeeec9421dfd232621ba904ae83fedea1da34",
+      "art": "2B.3F / entry v1 + 3E v1 + 3D.1 v1",
+      "hardware": {
+        "cpu": "Intel(R) Core(TM) Ultra 9 185H",
+        "gpu": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "browser": "161.0.8219.4",
+        "api": {
+          "width": 1440,
+          "height": 900,
+          "api": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+        },
+        "compression": [
+          "EXT_disjoint_timer_query_webgl2",
+          "EXT_texture_compression_bptc",
+          "EXT_texture_compression_rgtc",
+          "WEBGL_compressed_texture_s3tc",
+          "WEBGL_compressed_texture_s3tc_srgb",
+          "WEBGL_lose_context"
+        ],
+        "power": "Online",
+        "plan": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)"
+      },
+      "preset": "balanced",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "dpr": 1.0000000298023224,
+      "initialBuffer": [
+        1440,
+        900
+      ],
+      "finalBuffer": [
+        1440,
+        900
+      ],
+      "decisions": [],
+      "seatedRate": null,
+      "duration": 10004.199999999997,
+      "fps": 59.37506247376104,
+      "frameMs": {
+        "samples": 594,
+        "mean": 16.842087542087537,
+        "median": 16.69999999999709,
+        "p95": 16.80000000000291,
+        "p99": 20.799999999995634,
+        "max": 62.5
+      },
+      "gpuMs": {
+        "samples": 594,
+        "mean": 13.443331905723902,
+        "median": 13.1935155,
+        "p95": 14.654375,
+        "p99": 18.484114,
+        "max": 60.049114
+      },
+      "cpuMs": {
+        "samples": 594,
+        "mean": 2.7675084176689686,
+        "median": 2.300000011920929,
+        "p95": 4.199999988079071,
+        "p99": 12.5,
+        "max": 57
+      },
+      "mainDutyPct": 23.972435322112588,
+      "gpuMsPerSecond": 798.1986717578617,
+      "calls": 95,
+      "triangles": 311872,
+      "textures": 64,
+      "geometry": 76,
+      "estimatedTextureBytes": 94400476,
+      "transfer": 14691907,
+      "sha256": "5e085aa78f0e1b4904f2ddbaeb97241bcefe19e54da2f552efba4283cdd4fd88"
+    },
+    {
+      "group": "smoke",
+      "name": "A-Walk-1",
+      "source": "6484efa6825343333952c1154e5cb94623701f1d",
+      "dirty": true,
+      "production": "1421e5511682015361ebe384329eeeec9421dfd232621ba904ae83fedea1da34",
+      "art": "2B.3F / entry v1 + 3E v1 + 3D.1 v1",
+      "hardware": {
+        "cpu": "Intel(R) Core(TM) Ultra 9 185H",
+        "gpu": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "browser": "161.0.8219.4",
+        "api": {
+          "width": 1440,
+          "height": 900,
+          "api": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+        },
+        "compression": [
+          "EXT_disjoint_timer_query_webgl2",
+          "EXT_texture_compression_bptc",
+          "EXT_texture_compression_rgtc",
+          "WEBGL_compressed_texture_s3tc",
+          "WEBGL_compressed_texture_s3tc_srgb",
+          "WEBGL_lose_context"
+        ],
+        "power": "Online",
+        "plan": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)"
+      },
+      "preset": "balanced",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "dpr": 1.0000000298023224,
+      "initialBuffer": [
+        1440,
+        900
+      ],
+      "finalBuffer": [
+        1440,
+        900
+      ],
+      "decisions": [],
+      "seatedRate": null,
+      "duration": 10012.5,
+      "fps": 59.72534332084894,
+      "frameMs": {
+        "samples": 598,
+        "mean": 16.743311036789297,
+        "median": 16.69999999999891,
+        "p95": 16.799999999999272,
+        "p99": 16.80000000000109,
+        "max": 62.399999999999636
+      },
+      "gpuMs": {
+        "samples": 598,
+        "mean": 11.640872610367884,
+        "median": 11.194036,
+        "p95": 15.138072,
+        "p99": 16.189531,
+        "max": 58.937604
+      },
+      "cpuMs": {
+        "samples": 598,
+        "mean": 3.3050167228166876,
+        "median": 2.800000011920929,
+        "p95": 5.399999976158142,
+        "p99": 7.5,
+        "max": 62.19999998807907
+      },
+      "mainDutyPct": 28.486935290582583,
+      "gpuMsPerSecond": 695.2551132084889,
+      "calls": 113,
+      "triangles": 316710,
+      "textures": 64,
+      "geometry": 76,
+      "estimatedTextureBytes": 94400476,
+      "transfer": 14691907,
+      "sha256": "12364bb8ffe64442029e016d701a1d6aae5ba8a3d2749f7ce99d3e4ac8f081d1"
+    },
+    {
+      "group": "smoke",
+      "name": "B-D-1",
+      "source": "6484efa6825343333952c1154e5cb94623701f1d",
+      "dirty": true,
+      "production": "1421e5511682015361ebe384329eeeec9421dfd232621ba904ae83fedea1da34",
+      "art": "2B.3F / entry v1 + 3E v1 + 3D.1 v1",
+      "hardware": {
+        "cpu": "Intel(R) Core(TM) Ultra 9 185H",
+        "gpu": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "browser": "161.0.8219.4",
+        "api": {
+          "width": 1440,
+          "height": 900,
+          "api": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+        },
+        "compression": [
+          "EXT_disjoint_timer_query_webgl2",
+          "EXT_texture_compression_bptc",
+          "EXT_texture_compression_rgtc",
+          "WEBGL_compressed_texture_s3tc",
+          "WEBGL_compressed_texture_s3tc_srgb",
+          "WEBGL_lose_context"
+        ],
+        "power": "Online",
+        "plan": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)"
+      },
+      "preset": "balanced",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "dpr": 1.0000000298023224,
+      "initialBuffer": [
+        1440,
+        900
+      ],
+      "finalBuffer": [
+        1440,
+        900
+      ],
+      "decisions": [],
+      "seatedRate": 60,
+      "duration": 10012.6,
+      "fps": 59.82462097756826,
+      "frameMs": {
+        "samples": 599,
+        "mean": 16.71552587646077,
+        "median": 16.69999999999891,
+        "p95": 16.800000000000182,
+        "p99": 16.899999999999636,
+        "max": 45.80000000000109
+      },
+      "gpuMs": {
+        "samples": 599,
+        "mean": 13.553398948247073,
+        "median": 13.458072,
+        "p95": 14.96026,
+        "p99": 16.455833,
+        "max": 33.858854
+      },
+      "cpuMs": {
+        "samples": 599,
+        "mean": 2.813021702440036,
+        "median": 2.5,
+        "p95": 4.300000011920929,
+        "p99": 9.900000005960464,
+        "max": 45.30000001192093
+      },
+      "mainDutyPct": 24.52677046292185,
+      "gpuMsPerSecond": 810.8269550366534,
+      "calls": 95,
+      "triangles": 308032,
+      "textures": 63,
+      "geometry": 71,
+      "estimatedTextureBytes": 94400476,
+      "transfer": 15239681,
+      "sha256": "f228d5b6a6df144d0f898afce78c7823d989880f360846b43b0df040aa550a93"
+    },
+    {
+      "group": "smoke",
+      "name": "B-Walk-1",
+      "source": "6484efa6825343333952c1154e5cb94623701f1d",
+      "dirty": true,
+      "production": "1421e5511682015361ebe384329eeeec9421dfd232621ba904ae83fedea1da34",
+      "art": "2B.3F / entry v1 + 3E v1 + 3D.1 v1",
+      "hardware": {
+        "cpu": "Intel(R) Core(TM) Ultra 9 185H",
+        "gpu": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "browser": "161.0.8219.4",
+        "api": {
+          "width": 1440,
+          "height": 900,
+          "api": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+        },
+        "compression": [
+          "EXT_disjoint_timer_query_webgl2",
+          "EXT_texture_compression_bptc",
+          "EXT_texture_compression_rgtc",
+          "WEBGL_compressed_texture_s3tc",
+          "WEBGL_compressed_texture_s3tc_srgb",
+          "WEBGL_lose_context"
+        ],
+        "power": "Online",
+        "plan": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)"
+      },
+      "preset": "balanced",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "dpr": 1.0000000298023224,
+      "initialBuffer": [
+        1440,
+        900
+      ],
+      "finalBuffer": [
+        1440,
+        900
+      ],
+      "decisions": [],
+      "seatedRate": 60,
+      "duration": 10004.1,
+      "fps": 59.37565598104777,
+      "frameMs": {
+        "samples": 594,
+        "mean": 16.841919191919192,
+        "median": 16.69999999999891,
+        "p95": 16.80000000000109,
+        "p99": 16.900000000001455,
+        "max": 75.10000000000036
+      },
+      "gpuMs": {
+        "samples": 594,
+        "mean": 12.096617609427605,
+        "median": 12.071484,
+        "p95": 15.134218,
+        "p99": 16.060729,
+        "max": 79.359895
+      },
+      "cpuMs": {
+        "samples": 594,
+        "mean": 3.1439393934376714,
+        "median": 2.899999976158142,
+        "p95": 5.5,
+        "p99": 7.0999999940395355,
+        "max": 11.5
+      },
+      "mainDutyPct": 29.090676892447934,
+      "gpuMsPerSecond": 718.244605711658,
+      "calls": 113,
+      "triangles": 312870,
+      "textures": 63,
+      "geometry": 71,
+      "estimatedTextureBytes": 94400476,
+      "transfer": 15239681,
+      "sha256": "38b557974709c66fd343a4b8192512184fb5d0871879e2369998a6f0022b5ff7"
+    },
+    {
+      "group": "smoke",
+      "name": "C-D-1",
+      "source": "6484efa6825343333952c1154e5cb94623701f1d",
+      "dirty": true,
+      "production": "1421e5511682015361ebe384329eeeec9421dfd232621ba904ae83fedea1da34",
+      "art": "2B.3F / entry v1 + 3E v1 + 3D.1 v1",
+      "hardware": {
+        "cpu": "Intel(R) Core(TM) Ultra 9 185H",
+        "gpu": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "browser": "161.0.8219.4",
+        "api": {
+          "width": 1440,
+          "height": 900,
+          "api": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+        },
+        "compression": [
+          "EXT_disjoint_timer_query_webgl2",
+          "EXT_texture_compression_bptc",
+          "EXT_texture_compression_rgtc",
+          "WEBGL_compressed_texture_s3tc",
+          "WEBGL_compressed_texture_s3tc_srgb",
+          "WEBGL_lose_context"
+        ],
+        "power": "Online",
+        "plan": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)"
+      },
+      "preset": "auto",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "dpr": 1.0000000298023224,
+      "initialBuffer": [
+        1440,
+        900
+      ],
+      "finalBuffer": [
+        1440,
+        900
+      ],
+      "decisions": [],
+      "seatedRate": 60,
+      "duration": 10000,
+      "fps": 59.5,
+      "frameMs": {
+        "samples": 595,
+        "mean": 16.80672268907563,
+        "median": 16.69999999999891,
+        "p95": 16.80000000000109,
+        "p99": 24.899999999999636,
+        "max": 70.79999999999927
+      },
+      "gpuMs": {
+        "samples": 595,
+        "mean": 13.423518971428576,
+        "median": 13.095677,
+        "p95": 15.495729,
+        "p99": 17.12875,
+        "max": 52.199166
+      },
+      "cpuMs": {
+        "samples": 595,
+        "mean": 2.5327731089431698,
+        "median": 2.100000023841858,
+        "p95": 3.699999988079071,
+        "p99": 10.700000017881393,
+        "max": 44.599999994039536
+      },
+      "mainDutyPct": 23.662774544263527,
+      "gpuMsPerSecond": 798.6993788000003,
+      "calls": 95,
+      "triangles": 308032,
+      "textures": 63,
+      "geometry": 71,
+      "estimatedTextureBytes": 94400476,
+      "transfer": 15239681,
+      "sha256": "1b8bc11e8a052277cc0f527741067973be94215dc2641a786506f4b946f7c221"
+    },
+    {
+      "group": "smoke",
+      "name": "C-Walk-1",
+      "source": "6484efa6825343333952c1154e5cb94623701f1d",
+      "dirty": true,
+      "production": "1421e5511682015361ebe384329eeeec9421dfd232621ba904ae83fedea1da34",
+      "art": "2B.3F / entry v1 + 3E v1 + 3D.1 v1",
+      "hardware": {
+        "cpu": "Intel(R) Core(TM) Ultra 9 185H",
+        "gpu": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "browser": "161.0.8219.4",
+        "api": {
+          "width": 1440,
+          "height": 900,
+          "api": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+        },
+        "compression": [
+          "EXT_disjoint_timer_query_webgl2",
+          "EXT_texture_compression_bptc",
+          "EXT_texture_compression_rgtc",
+          "WEBGL_compressed_texture_s3tc",
+          "WEBGL_compressed_texture_s3tc_srgb",
+          "WEBGL_lose_context"
+        ],
+        "power": "Online",
+        "plan": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)"
+      },
+      "preset": "auto",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "dpr": 1.0000000298023224,
+      "initialBuffer": [
+        1440,
+        900
+      ],
+      "finalBuffer": [
+        1440,
+        900
+      ],
+      "decisions": [],
+      "seatedRate": 60,
+      "duration": 10016.5,
+      "fps": 56.606599111466075,
+      "frameMs": {
+        "samples": 567,
+        "mean": 17.6657848324515,
+        "median": 16.69999999999891,
+        "p95": 16.800000000000182,
+        "p99": 17,
+        "max": 562.3999999999996
+      },
+      "gpuMs": {
+        "samples": 567,
+        "mean": 11.602446816578478,
+        "median": 11.698437,
+        "p95": 14.18526,
+        "p99": 15.951197,
+        "max": 36.039895
+      },
+      "cpuMs": {
+        "samples": 567,
+        "mean": 2.793474427186202,
+        "median": 2.5,
+        "p95": 4.5999999940395355,
+        "p99": 6.5999999940395355,
+        "max": 32.099999994039536
+      },
+      "mainDutyPct": 24.18345581174683,
+      "gpuMsPerSecond": 656.7750556581636,
+      "calls": 109,
+      "triangles": 312610,
+      "textures": 63,
+      "geometry": 71,
+      "estimatedTextureBytes": 94400476,
+      "transfer": 15239681,
+      "sha256": "ec169a0fdb343391a6eb161d8210a00314e0dafc4fea468301c63f0f9706be83"
+    },
+    {
+      "group": "smoke",
+      "name": "D-D-1",
+      "source": "6484efa6825343333952c1154e5cb94623701f1d",
+      "dirty": true,
+      "production": "1421e5511682015361ebe384329eeeec9421dfd232621ba904ae83fedea1da34",
+      "art": "2B.3F / entry v1 + 3E v1 + 3D.1 v1",
+      "hardware": {
+        "cpu": "Intel(R) Core(TM) Ultra 9 185H",
+        "gpu": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "browser": "161.0.8219.4",
+        "api": {
+          "width": 1440,
+          "height": 900,
+          "api": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+        },
+        "compression": [
+          "EXT_disjoint_timer_query_webgl2",
+          "EXT_texture_compression_bptc",
+          "EXT_texture_compression_rgtc",
+          "WEBGL_compressed_texture_s3tc",
+          "WEBGL_compressed_texture_s3tc_srgb",
+          "WEBGL_lose_context"
+        ],
+        "power": "Online",
+        "plan": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)"
+      },
+      "preset": "balanced",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "dpr": 1.0000000298023224,
+      "initialBuffer": [
+        1440,
+        900
+      ],
+      "finalBuffer": [
+        1440,
+        900
+      ],
+      "decisions": [],
+      "seatedRate": 30,
+      "duration": 10000,
+      "fps": 29.999999999999996,
+      "frameMs": {
+        "samples": 300,
+        "mean": 33.333333333333336,
+        "median": 33.30000000000109,
+        "p95": 33.5,
+        "p99": 34.399999999999636,
+        "max": 58.19999999999891
+      },
+      "gpuMs": {
+        "samples": 300,
+        "mean": 13.925172296666672,
+        "median": 13.8512495,
+        "p95": 15.22552,
+        "p99": 16.42177,
+        "max": 17.80401
+      },
+      "cpuMs": {
+        "samples": 300,
+        "mean": 2.5023333334922793,
+        "median": 2,
+        "p95": 5.399999976158142,
+        "p99": 7.5999999940395355,
+        "max": 15.300000011920929
+      },
+      "mainDutyPct": 15.116758362091009,
+      "gpuMsPerSecond": 417.7551689000001,
+      "calls": 95,
+      "triangles": 308032,
+      "textures": 63,
+      "geometry": 71,
+      "estimatedTextureBytes": 94400476,
+      "transfer": 15239681,
+      "sha256": "30b8c9642d8b530bd27e745efb793c490f537c747bec9c2068e7d7917af1cb28"
+    },
+    {
+      "group": "smoke",
+      "name": "E-D-1",
+      "source": "6484efa6825343333952c1154e5cb94623701f1d",
+      "dirty": true,
+      "production": "1421e5511682015361ebe384329eeeec9421dfd232621ba904ae83fedea1da34",
+      "art": "2B.3F / entry v1 + 3E v1 + 3D.1 v1",
+      "hardware": {
+        "cpu": "Intel(R) Core(TM) Ultra 9 185H",
+        "gpu": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "browser": "161.0.8219.4",
+        "api": {
+          "width": 1440,
+          "height": 900,
+          "api": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+        },
+        "compression": [
+          "EXT_disjoint_timer_query_webgl2",
+          "EXT_texture_compression_bptc",
+          "EXT_texture_compression_rgtc",
+          "WEBGL_compressed_texture_s3tc",
+          "WEBGL_compressed_texture_s3tc_srgb",
+          "WEBGL_lose_context"
+        ],
+        "power": "Online",
+        "plan": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)"
+      },
+      "preset": "balanced",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "dpr": 1.0000000298023224,
+      "initialBuffer": [
+        1440,
+        900
+      ],
+      "finalBuffer": [
+        1440,
+        900
+      ],
+      "decisions": [],
+      "seatedRate": 24,
+      "duration": 10041.599999999999,
+      "fps": 24.000159337157427,
+      "frameMs": {
+        "samples": 241,
+        "mean": 41.66639004149377,
+        "median": 41.69999999999891,
+        "p95": 41.80000000000109,
+        "p99": 41.899999999999636,
+        "max": 58.19999999999891
+      },
+      "gpuMs": {
+        "samples": 241,
+        "mean": 12.717578195020751,
+        "median": 12.55401,
+        "p95": 14.577291,
+        "p99": 15.533645,
+        "max": 15.661197
+      },
+      "cpuMs": {
+        "samples": 241,
+        "mean": 2.579253111761141,
+        "median": 2.100000023841858,
+        "p95": 3.5999999940395355,
+        "p99": 4.5999999940395355,
+        "max": 60
+      },
+      "mainDutyPct": 12.22123688190937,
+      "gpuMsPerSecond": 305.22390306325696,
+      "calls": 95,
+      "triangles": 308032,
+      "textures": 63,
+      "geometry": 71,
+      "estimatedTextureBytes": 94400476,
+      "transfer": 15239681,
+      "sha256": "cea624919f7362054224b8137746e9a6cf6ceda197cc8b1614373811cb2ecf66"
+    }
+  ]
+}

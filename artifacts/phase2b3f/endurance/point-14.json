@@ -1,0 +1,20 @@
+{
+  "at": 853241.7999999821,
+  "textures": 63,
+  "geometries": 71,
+  "gpu": 12.1589315,
+  "fps": 29.999950000083345,
+  "p99": 34.40000000002328,
+  "max": 39.09999999997672,
+  "over33": 1111,
+  "requests": 31,
+  "triangles": 308032,
+  "calls": 95,
+  "usedSize": 15068664,
+  "totalSize": 28983296,
+  "embedderHeapUsedSize": 4962816,
+  "backingStorageSize": 27032816,
+  "documents": 1,
+  "nodes": 409,
+  "jsEventListeners": 67
+}

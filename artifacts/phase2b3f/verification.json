@@ -1,0 +1,348 @@
+{
+  "checks": [
+    {
+      "name": "Production and TypeScript",
+      "result": "Passed. All 48 build files match the measured release."
+    },
+    {
+      "name": "Application",
+      "result": "34 unit checks passed."
+    },
+    {
+      "name": "Browser",
+      "result": "38 passed, including camera, recovery and traversal checks."
+    },
+    {
+      "name": "Physical checks",
+      "result": "11 contacts and 6 injected faults. 180 earlier checks retained."
+    },
+    {
+      "name": "Handoff and recovery",
+      "result": "23 isolated handoff and 7 preservation checks passed."
+    },
+    {
+      "name": "Placement and power",
+      "result": "8 placement and 4 power classification tests passed."
+    },
+    {
+      "name": "Art and derivatives",
+      "result": "126 protected files and all six browser derivatives verified."
+    },
+    {
+      "name": "Blender 5.3.1",
+      "result": "3B, 3C and 3E r2 opened with 46, 56 and 56 packed images."
+    },
+    {
+      "name": "Earlier evidence",
+      "result": "326 earlier files and 11 audit PDFs match preflight hashes."
+    }
+  ],
+  "phase": "2B.3F",
+  "build": {
+    "command": "npm run build",
+    "typecheck": "passed",
+    "files": 48,
+    "reproduced": "All hashes match artifacts/phase2b3f/build.json",
+    "localPathScan": "no local user, development or OneDrive paths in JS, HTML or CSS"
+  },
+  "browser": {
+    "stats": {
+      "startTime": "2027-01-01T06:42:24.337Z",
+      "duration": 216130.014,
+      "expected": 38,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "cases": [
+      {
+        "file": "assets.browser.ts",
+        "test": "lazy GLB, PBR maps, KTX2 transcoding, cache reuse and disposal leave colliders intact",
+        "status": "passed",
+        "attempts": 1
+      },
+      {
+        "file": "hearth.browser.ts",
+        "test": "geometry preserves six views, paired batches, both stair directions and seated lifecycle",
+        "status": "passed",
+        "attempts": 1
+      },
+      {
+        "file": "hearth.browser.ts",
+        "test": "baked preserves six views, paired batches, both stair directions and seated lifecycle",
+        "status": "passed",
+        "attempts": 1
+      },
+      {
+        "file": "hearth.browser.ts",
+        "test": "optimized preserves six views, paired batches, both stair directions and seated lifecycle",
+        "status": "passed",
+        "attempts": 1
+      },
+      {
+        "file": "hearth.browser.ts",
+        "test": "expanded preserves six views, paired batches, both stair directions and seated lifecycle",
+        "status": "passed",
+        "attempts": 1
+      },
+      {
+        "file": "hearth.browser.ts",
+        "test": "fireside preserves six views, paired batches, both stair directions and seated lifecycle",
+        "status": "passed",
+        "attempts": 1
+      },
+      {
+        "file": "hearth.browser.ts",
+        "test": "still preserves six views, paired batches, both stair directions and seated lifecycle",
+        "status": "passed",
+        "attempts": 1
+      },
+      {
+        "file": "hearth.browser.ts",
+        "test": "progressive preserves six views, paired batches, both stair directions and seated lifecycle",
+        "status": "passed",
+        "attempts": 1
+      },
+      {
+        "file": "hearth.browser.ts",
+        "test": "failed model or light texture keeps the procedural pair and authored fireplace on re-entry",
+        "status": "passed",
+        "attempts": 1
+      },
+      {
+        "file": "hearth.browser.ts",
+        "test": "codec failure retries only the surfaces with WebP and keeps the authored shelf lighting",
+        "status": "passed",
+        "attempts": 1
+      },
+      {
+        "file": "hearth.browser.ts",
+        "test": "incomplete extensions restore the entire procedural set and allow subsequent re-entry",
+        "status": "passed",
+        "attempts": 1
+      },
+      {
+        "file": "hearth.browser.ts",
+        "test": "expanded context loss stops drawing and reload recovers the same scene",
+        "status": "passed",
+        "attempts": 1
+      },
+      {
+        "file": "hearth.browser.ts",
+        "test": "fireside context loss stops drawing and reload recovers the same scene",
+        "status": "passed",
+        "attempts": 1
+      },
+      {
+        "file": "hearth.browser.ts",
+        "test": "a single rejected salon plate retries WebP, missing finish and unavailable lighting restore intact tiers",
+        "status": "passed",
+        "attempts": 1
+      },
+      {
+        "file": "hearth.browser.ts",
+        "test": "active steam, suspension, resume, reduced motion and static comparison use one local clock",
+        "status": "passed",
+        "attempts": 1
+      },
+      {
+        "file": "phase2a.browser.ts",
+        "test": "the normal production URL exposes no developer controls",
+        "status": "passed",
+        "attempts": 1
+      },
+      {
+        "file": "phase2a.browser.ts",
+        "test": "F3 metrics, F4 canvas-only capture and F6 camera download work on the developer URL",
+        "status": "passed",
+        "attempts": 1
+      },
+      {
+        "file": "phase2a.browser.ts",
+        "test": "seated limiter, suspension, benchmark cancellation and standing restore the correct state",
+        "status": "passed",
+        "attempts": 1
+      },
+      {
+        "file": "phase2b.browser.ts",
+        "test": "the production Camera D frame matches the isolated exporter and preserves collision geometry",
+        "status": "passed",
+        "attempts": 1
+      },
+      {
+        "file": "phase2b2.browser.ts",
+        "test": "authored fireplace round trip preserves D, landmarks, collisions and suspend/resume/stand",
+        "status": "passed",
+        "attempts": 1
+      },
+      {
+        "file": "phase2b2.browser.ts",
+        "test": "missing authored GLB restores the exact original visible fireplace",
+        "status": "passed",
+        "attempts": 1
+      },
+      {
+        "file": "phase2b2.browser.ts",
+        "test": "authored GLB PBR channels and cached resources survive instance release and dispose once",
+        "status": "passed",
+        "attempts": 1
+      },
+      {
+        "file": "runtime.browser.ts",
+        "test": "delivery order, occupied gate, shared promotion, disposal and stable preferences",
+        "status": "passed",
+        "attempts": 1
+      },
+      {
+        "file": "runtime.browser.ts",
+        "test": "preference persistence, invalid query, resizing and graphics recovery",
+        "status": "passed",
+        "attempts": 1
+      },
+      {
+        "file": "runtime.browser.ts",
+        "test": "corrupt KTX2, optional images missing in both formats and failed lightmap",
+        "status": "passed",
+        "attempts": 1
+      },
+      {
+        "file": "runtime.browser.ts",
+        "test": "absent compression, essential failure, retry and safe cancellation",
+        "status": "passed",
+        "attempts": 1
+      },
+      {
+        "file": "runtime.browser.ts",
+        "test": "shader preparation holds entry and the original fallback downloads no progressive assets",
+        "status": "passed",
+        "attempts": 1
+      },
+      {
+        "file": "world.browser.ts",
+        "test": "complete A → B → E → upstairs C → downstairs D walk and seating circuit",
+        "status": "passed",
+        "attempts": 1
+      },
+      {
+        "file": "world.browser.ts",
+        "test": "west windows wrap the corner around a solid espresso bar",
+        "status": "passed",
+        "attempts": 1
+      },
+      {
+        "file": "world.browser.ts",
+        "test": "the two window prompts follow the closest chair on each side of the table",
+        "status": "passed",
+        "attempts": 1
+      },
+      {
+        "file": "world.browser.ts",
+        "test": "green lamp view is reachable directly from the entrance and listed in the field guide",
+        "status": "passed",
+        "attempts": 1
+      },
+      {
+        "file": "world.browser.ts",
+        "test": "gallery tables have opposing chairs and an open walkway to the bar overlook",
+        "status": "passed",
+        "attempts": 1
+      },
+      {
+        "file": "world.browser.ts",
+        "test": "the hearth is discoverable by walking straight ahead and from either side of the chair",
+        "status": "passed",
+        "attempts": 1
+      },
+      {
+        "file": "world.browser.ts",
+        "test": "both table rows allow cross-traffic and leave the windows and stair clear",
+        "status": "passed",
+        "attempts": 1
+      },
+      {
+        "file": "world.browser.ts",
+        "test": "standing keeps movement and drag look available if mouse recapture fails",
+        "status": "passed",
+        "attempts": 1
+      },
+      {
+        "file": "world.browser.ts",
+        "test": "real keyboard movement, mouse look, collision, pointer release and blur",
+        "status": "passed",
+        "attempts": 1
+      },
+      {
+        "file": "world.browser.ts",
+        "test": "reduced-motion seating, settings and isolated furniture collisions",
+        "status": "passed",
+        "attempts": 1
+      },
+      {
+        "file": "world.browser.ts",
+        "test": "candlelit corner seat faces across the hall",
+        "status": "passed",
+        "attempts": 1
+      }
+    ]
+  },
+  "independentTests": {
+    "unit": 34,
+    "handoff": 23,
+    "preservation": 7,
+    "placement": 8,
+    "powerClassification": 4,
+    "failures": 0
+  },
+  "art": {
+    "deepCheck": 126,
+    "priorD1Derived": 15,
+    "prior3E": 8,
+    "blender": "5.3.1",
+    "packed": {
+      "2B.3B": 46,
+      "2B.3C": 56,
+      "2B.3E-r2": 56
+    },
+    "r2": {
+      "sha256": "f5ea3246a8a1b466bcc481d9b470c1251b404dc9944f1c37cdb5d9743f449776",
+      "externalFiles": 0,
+      "imagesDecoded": 56,
+      "camerasReplayed": [
+        "A",
+        "D",
+        "F"
+      ],
+      "tolerance": 0.000001
+    },
+    "contacts": 11,
+    "negativeControls": 6,
+    "earlierChecks": 180,
+    "record": "visual/supports.json"
+  },
+  "preflight": {
+    "buildInputsArchived": 83,
+    "verifiedEarlierArtifacts": 326,
+    "priorBuildFilesArchived": 41,
+    "priorPDFs": 11,
+    "prior3EJSON": "match",
+    "priorPublicFiles": 32
+  },
+  "handoff": {
+    "branch": "main",
+    "upstream": "origin/main",
+    "tracking": "cached",
+    "ahead": 0,
+    "behind": 0,
+    "dirty": true,
+    "missing": [],
+    "incomingConflicts": [],
+    "readyForDevelopment": false,
+    "pendingSendBytes": 1356655865,
+    "pendingRestoreBytes": 0,
+    "verifiedReceivers": [],
+    "sendDryRun": "Stopped at the source gate. Uncommitted work includes earlier project changes.",
+    "published": false,
+    "cloudConfirmation": null
+  },
+  "hardwareQualification": "Second computer pending"
+}

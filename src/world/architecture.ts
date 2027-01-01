@@ -11,7 +11,7 @@ function archShape(cx: number, bottom: number, spring: number, radius: number) {
   return shape;
 }
 
-export function architecture(b: Builder, m: Materials, f: Furniture, study = false, fen = false, east = false) {
+export function architecture(b: Builder, m: Materials, f: Furniture, study = false, fen = false, east = false, fireside = false) {
   const { galleryEdgeZ: edge, galleryBackZ: back, galleryY } = ROOM;
   const depth = 6 - back;
   const middle = (6 + back) / 2;
@@ -102,19 +102,22 @@ export function architecture(b: Builder, m: Materials, f: Furniture, study = fal
   for (const x of [-.82, .82]) { b.box(m.black, x, .24, -5.32, .06, .32, .42); b.sphere(m.brass, x, .43, -5.18, .04); }
   });
   b.collection('Furniture', () => {
-  b.box(m.rug, 0, .014, -3.46, 4.93, .028, 2.04);
+  const setting = (make: () => void) => fireside ? b.collection('FiresideProps', make) : make();
+  setting(() => b.box(m.rug, 0, .014, -3.46, 4.93, .028, 2.04));
   const seated = () => f.armchair(HEARTH_CHAIR.x, HEARTH_CHAIR.z, -.53);
   if (fen) b.collection('HearthStudy', seated);
   else seated();
   const opposite = () => f.armchair(-HEARTH_CHAIR.x, HEARTH_CHAIR.z, .53);
   if (study) b.collection('HearthStudy', opposite);
   else opposite();
-  const coffeeZ = -4.12;
-  b.cylinder(m.walnut, 0, .51, coffeeZ, .47, .09, .47, 28);
-  b.cylinder(m.darkWood, 0, .25, coffeeZ, .06, .48);
-  b.cylinder(m.darkWood, 0, .035, coffeeZ, .3, .06);
-  b.solid(0, .28, coffeeZ, .94, .56, .94, 'hearth table');
-  f.book(.19, .555, coffeeZ + .08); f.cup(-.23, .555, coffeeZ - .03, -1.3);
+  setting(() => {
+    const coffeeZ = -4.12;
+    b.cylinder(m.walnut, 0, .51, coffeeZ, .47, .09, .47, 28);
+    b.cylinder(m.darkWood, 0, .25, coffeeZ, .06, .48);
+    b.cylinder(m.darkWood, 0, .035, coffeeZ, .3, .06);
+    b.solid(0, .28, coffeeZ, .94, .56, .94, 'hearth table');
+    f.book(.19, .555, coffeeZ + .08); f.cup(-.23, .555, coffeeZ - .03, -1.3);
+  });
   });
   b.collection('Bookshelves', () => {
   for (const x of [-5.35, -2.95]) f.bookshelf(x, 0, -5.72, 2.33, 2.88, 5);

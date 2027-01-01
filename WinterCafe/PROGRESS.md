@@ -4,7 +4,22 @@ Updated 31 December 2026, Pacific time. Read [AGENTS.md](AGENTS.md), [DESIGN.md]
 
 ## Start here
 
-**Phase 2B.3C is the latest offline edition.** Open a copy of the [packed espresso master](../blender/authored/phase2b3c/Winter-Cafe-2B3C.blend). The [seven views and comparisons](../PHASE2B3C.md), [audit](../Winter-Cafe-Technical-Audit-Phase-2B.3C.pdf) and [authoring steps](../blender/phase2b3c/README.md) document it. Continue to use the separate Git checkout outside OneDrive. The browser defaults to the Phase 2B.2 environment. The two 3D comparisons are opt-in.
+**Phase 2B.3F is the current runtime review.** The [3E fireside setting](../PHASE2B3E.md) remains the artistic reference. The [3C espresso master](../blender/authored/phase2b3c/Winter-Cafe-2B3C.blend) remains the approved interior. Keep it intact. The separate [3E r2 copy](../blender/authored/phase2b3e/Winter-Cafe-2B3E-r2.blend) carries the inset lamp into the offline reference. The interactive reading table, stacked logs and surface treatment live in the browser project. Use the independent Git working tree outside OneDrive. The original 2B.2 browser setting is still the default.
+
+## Phase 2B.3F · 31 December 2026
+
+- [Runtime guide](../PHASE2B3F.md) · [Technical audit](../Winter-Cafe-Technical-Audit-Phase-2B.3F.pdf) · [Data](../Winter-Cafe-Technical-Audit-Phase-2B.3F.json) · [Qualification](../blender/phase2b3f/README.md) · [Test record](../artifacts/phase2b3f/verification.json)
+- Try [Progressive Balanced](http://127.0.0.1:4173/?hearth=progressive&quality=balanced&rate=60) or [Automatic](http://127.0.0.1:4173/?hearth=progressive&quality=auto&limit=high&rate=60). **Settings** controls quality, the Automatic ceiling and 60, 30 or 24 FPS while seated. Walking still targets 60. Use [the live comparison](http://127.0.0.1:4173/?hearth=fireside) for 3E.
+- A real entrance poster covers shader preparation. The safe room costs 7.57 MiB, then 6.96 MiB upgrades five surfaces. Fresh-process navigation reached first paint in 0.80 s and full detail in 6.92 s, down from 6.54 and 28.02 s. A new context in a warm browser opens the completed layout in 1.81 s. The earlier path allowed movement through interim furniture sooner.
+- On integrated Arc at 1440 × 900, fixed Balanced delivered 60.00 FPS seated and 59.97 walking. The 1080p seat reached 60 by rendering 1517 × 853. The 30 FPS seat sustained 29.98 FPS for 30 minutes with stable renderer counts. Reducing seat cadence lowered measured GPU work per second. Electrical savings are unknown.
+- **Conditionally approve.** Keep the default. Repeat on the other computer, trace long gaps and address the limited GPU margin before broadening the room. The approved 3E r2 file reopened unchanged. Source remains uncommitted, the dry run stopped, and no shared assets were published.
+
+## Phase 2B.3E · 31 December 2026
+
+- [Art and engineering study](../PHASE2B3E.md) · [Matched viewer](../artifacts/phase2b3e/compare.html) · [Native seat](../artifacts/phase2b3e/release/C-D.png) · [Illustrated review](../Winter-Cafe-Technical-Audit-Phase-2B.3E.pdf) · [Data](../Winter-Cafe-Technical-Audit-Phase-2B.3E.json)
+- Choose `?hearth=fireside` on loopback for the live setting or `?hearth=still` for the fixed local effects. Existing `?hearth=expanded` is the control. The two chairs, bay placements, player camera and collisions are unchanged. New work includes the rounded walnut table, reading objects, rug, continuous herringbone, log support, layered flame, steam and localized lighting.
+- The live seat averaged 59.96 FPS on integrated Intel Arc at 1440 × 900 Balanced, DPR 1. The median GPU sample was 12.53 ms. The 15-minute seat held steady renderer counts. A fresh process needed 28.46 seconds to reach a finished live draw. The short 1080p seat averaged 50.01 FPS. A 551.97 ms Chromium GPU discovery call overlapped one separate 550.8 ms diagnostic gap. Other long intervals remain unresolved.
+- **Conditionally approve.** Keep the study optional. Address first-use latency, stair and rug depth and second-device pacing before a wider conversion. Follow the [Windows procedure](../blender/phase2b3e/README.md) and preserve both offline masters. There is no shared exchange baseline. No new area has been started.
 
 ## Phase 2B.3D.1 · 31 December 2026
 

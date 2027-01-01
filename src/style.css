@@ -582,3 +582,20 @@ dialog kbd {
     bottom: 22px;
   }
 }
+
+/* Same centre ray and vertical FOV as Camera A. No stretching on portrait screens. */
+#entrance {
+  position: fixed;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  height: 100%;
+  width: auto;
+  pointer-events: none;
+}
+.preparing #world { opacity: 0; pointer-events: none; }
+.revealing #world { transition: opacity .42s ease; }
+.reduced-motion #world { transition: none; }
+.preparing #explore { min-width: 195px; justify-content: center; min-height: 50px; }
+.preparing #explore:hover { transform: none; background: #e5d8b9; }
+@media (prefers-reduced-motion: reduce) { .revealing #world { transition: none; } }

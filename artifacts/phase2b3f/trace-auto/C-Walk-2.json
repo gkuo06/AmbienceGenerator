@@ -1,0 +1,5509 @@
+{
+  "commit": "6484efa6825343333952c1154e5cb94623701f1d",
+  "power": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)",
+  "createdUTC": "2027-01-01T06:58:11.458Z",
+  "powerSupply": "Online",
+  "system": "10.0.26300",
+  "logicalCores": 22,
+  "ram": 33736097792,
+  "sourceDirty": true,
+  "assetVersion": "2B.3F / entry v1 + 3E v1 + 3D.1 v1",
+  "release": "1855f61e3ff26436def8decc090d28d5d064142173b4d0bc54c79681e6dbe7b7",
+  "headless": false,
+  "backgroundDesktop": true,
+  "platform": "win32",
+  "cpu": "Intel(R) Core(TM) Ultra 9 185H",
+  "browser": "161.0.8219.4",
+  "size": {
+    "width": 1440,
+    "height": 900
+  },
+  "ratio": 1,
+  "productionHash": "1421e5511682015361ebe384329eeeec9421dfd232621ba904ae83fedea1da34",
+  "duration": 60000,
+  "rounds": 2,
+  "variants": "C",
+  "variant": "C",
+  "round": 2,
+  "mode": "Walk",
+  "info": {
+    "gpu": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "hardware": {
+      "width": 1440,
+      "height": 900,
+      "api": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+    },
+    "runtime": {
+      "stage": "ready",
+      "interactive": true,
+      "complete": true,
+      "lost": false,
+      "finishes": {
+        "salon": "ktx2",
+        "merino": "ktx2",
+        "oak": "ktx2",
+        "normal": "ktx2",
+        "finish": "ktx2"
+      },
+      "jobs": {
+        "/assets/hearth/phase2b3f/v1/oak.webp": {
+          "zone": "fireside",
+          "priority": 50,
+          "status": "ready",
+          "attempts": 1,
+          "start": 679.4000000059605,
+          "end": 1127.9000000059605
+        },
+        "/assets/hearth/phase2b3f/v1/normal.webp": {
+          "zone": "fireside",
+          "priority": 50,
+          "status": "ready",
+          "attempts": 1,
+          "start": 680.5999999940395,
+          "end": 1129.199999988079
+        },
+        "/assets/hearth/phase2b3f/v1/finish.webp": {
+          "zone": "fireside",
+          "priority": 50,
+          "status": "ready",
+          "attempts": 1,
+          "start": 680.8000000119209,
+          "end": 1130
+        },
+        "/assets/hearth/phase2b3d1/v1/silk.webp": {
+          "zone": "fireside",
+          "priority": 50,
+          "status": "ready",
+          "attempts": 1,
+          "start": 681.0999999940395,
+          "end": 1130.800000011921
+        },
+        "/assets/hearth/phase2b3d1/v1/lighting/indirect.png": {
+          "zone": "fireside",
+          "priority": 50,
+          "status": "ready",
+          "attempts": 1,
+          "start": 1130.5999999940395,
+          "end": 1238.4000000059605
+        },
+        "/assets/hearth/phase2b3d/v2/contact.png": {
+          "zone": "fireside",
+          "priority": 50,
+          "status": "ready",
+          "attempts": 1,
+          "start": 1174.199999988079,
+          "end": 1256.0999999940395
+        },
+        "/assets/hearth/phase2b3d1/v1/lighting/fen.png": {
+          "zone": "fireside",
+          "priority": 50,
+          "status": "ready",
+          "attempts": 1,
+          "start": 1178,
+          "end": 1256.800000011921
+        },
+        "/assets/hearth/phase2b3d1/v1/extension/fen-contact.png": {
+          "zone": "fireside",
+          "priority": 50,
+          "status": "ready",
+          "attempts": 1,
+          "start": 1238.0999999940395,
+          "end": 1278.300000011921
+        },
+        "/assets/hearth/phase2b3d1/v1/extension/east.png": {
+          "zone": "fireside",
+          "priority": 50,
+          "status": "ready",
+          "attempts": 1,
+          "start": 1255.800000011921,
+          "end": 1318.300000011921
+        },
+        "/assets/hearth/phase2b3f/v1/merino.webp": {
+          "zone": "fireside",
+          "priority": 50,
+          "status": "ready",
+          "attempts": 1,
+          "start": 1256.5999999940395,
+          "end": 1316.800000011921
+        },
+        "/assets/hearth/phase2b3f/v1/salon.webp": {
+          "zone": "fireside",
+          "priority": 50,
+          "status": "ready",
+          "attempts": 1,
+          "start": 1278,
+          "end": 1323.9000000059605
+        },
+        "/assets/hearth/phase2b3e/v1/veneer.webp": {
+          "zone": "fireside",
+          "priority": 50,
+          "status": "ready",
+          "attempts": 1,
+          "start": 1305.5999999940395,
+          "end": 1329.9000000059605
+        },
+        "/assets/hearth/phase2b3e/v1/cut.webp": {
+          "zone": "fireside",
+          "priority": 50,
+          "status": "ready",
+          "attempts": 1,
+          "start": 1316.5,
+          "end": 1333.300000011921
+        },
+        "/assets/fireplace/fireplace-v1.glb": {
+          "zone": "fireside",
+          "priority": 100,
+          "status": "ready",
+          "attempts": 1,
+          "start": 1127.4000000059605,
+          "end": 1305.9000000059605
+        },
+        "/assets/hearth/phase2b3d1/v1/pair.glb": {
+          "zone": "fireside",
+          "priority": 100,
+          "status": "ready",
+          "attempts": 1,
+          "start": 1128.699999988079,
+          "end": 1178.300000011921
+        },
+        "/assets/hearth/phase2b3d1/v1/extension/east.glb": {
+          "zone": "fireside",
+          "priority": 100,
+          "status": "ready",
+          "attempts": 1,
+          "start": 1129.5999999940395,
+          "end": 1174.5999999940395
+        },
+        "basis": {
+          "zone": "fireside",
+          "priority": 20,
+          "status": "ready",
+          "attempts": 1,
+          "start": 1972.300000011921,
+          "end": 2001.9000000059605
+        },
+        "/assets/hearth/phase2b3e/v1/salon.ktx2": {
+          "zone": "fireside",
+          "priority": 10,
+          "status": "ready",
+          "attempts": 1,
+          "start": 2010.5,
+          "end": 2363.5999999940395
+        },
+        "/assets/hearth/phase2b3e/v1/merino.ktx2": {
+          "zone": "fireside",
+          "priority": 10,
+          "status": "ready",
+          "attempts": 1,
+          "start": 2010.9000000059605,
+          "end": 2601.800000011921
+        },
+        "/assets/hearth/phase2b3d1/v1/oak.ktx2": {
+          "zone": "fireside",
+          "priority": 10,
+          "status": "ready",
+          "attempts": 1,
+          "start": 2011.0999999940395,
+          "end": 2486.9000000059605
+        },
+        "/assets/hearth/phase2b3d1/v1/normal.ktx2": {
+          "zone": "fireside",
+          "priority": 10,
+          "status": "ready",
+          "attempts": 1,
+          "start": 2011.0999999940395,
+          "end": 2524.5
+        },
+        "/assets/hearth/phase2b3d1/v1/finish.ktx2": {
+          "zone": "fireside",
+          "priority": 10,
+          "status": "ready",
+          "attempts": 1,
+          "start": 2362.800000011921,
+          "end": 2556.9000000059605
+        }
+      },
+      "budget": 1296000,
+      "changes": [],
+      "limit": "high",
+      "rate": 60,
+      "programs": 45,
+      "frozen": true
+    },
+    "buffer": [
+      1440,
+      900
+    ],
+    "gpuName": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "dpr": 1.0000000298023224,
+    "quality": "auto",
+    "ratio": 1,
+    "visibility": "visible",
+    "readyDraw": 2616,
+    "fireplace": "authored",
+    "hearth": {
+      "state": "progressive",
+      "error": null,
+      "loading": {
+        "codec": "entry",
+        "decoderMs": 0,
+        "surfacesMs": 472.40000000596046,
+        "installMs": 664.9000000059605
+      },
+      "removed": 490,
+      "metrics": {
+        "meshes": 4,
+        "triangles": 35658,
+        "geometries": 3,
+        "materials": 3,
+        "textures": 7,
+        "estimatedAllocations": 7,
+        "estimatedTextureBytes": 14068507,
+        "textureEstimate": "Block payloads or RGBA8 plus mip overhead, deduplicated by shared image source and upload/sampler state. Excludes driver allocations and render targets.",
+        "maps": [
+          {
+            "name": "",
+            "width": 2048,
+            "height": 1024,
+            "colorSpace": "srgb",
+            "format": 36492,
+            "levels": 12,
+            "estimatedBytes": 2796240
+          },
+          {
+            "name": "",
+            "width": 768,
+            "height": 768,
+            "colorSpace": "srgb-linear",
+            "format": 1023,
+            "levels": 1,
+            "estimatedBytes": 2359296
+          },
+          {
+            "name": "",
+            "width": 512,
+            "height": 256,
+            "colorSpace": "srgb",
+            "format": 1023,
+            "levels": 10,
+            "estimatedBytes": 699051
+          },
+          {
+            "name": "",
+            "width": 2048,
+            "height": 1024,
+            "colorSpace": "",
+            "format": 36492,
+            "levels": 12,
+            "estimatedBytes": 2796240
+          },
+          {
+            "name": "",
+            "width": 1024,
+            "height": 512,
+            "colorSpace": "",
+            "format": 36492,
+            "levels": 11,
+            "estimatedBytes": 699088
+          },
+          {
+            "name": "",
+            "width": 768,
+            "height": 768,
+            "colorSpace": "srgb-linear",
+            "format": 1023,
+            "levels": 1,
+            "estimatedBytes": 2359296
+          },
+          {
+            "name": "",
+            "width": 768,
+            "height": 768,
+            "colorSpace": "srgb-linear",
+            "format": 1023,
+            "levels": 1,
+            "estimatedBytes": 2359296
+          }
+        ]
+      },
+      "detail": {
+        "removed": 10,
+        "ms": 225.90000000596046,
+        "static": false,
+        "seconds": 3.7376,
+        "glow": 1.037352119797421
+      }
+    },
+    "resources": [
+      {
+        "name": "/",
+        "bytes": 2903,
+        "transfer": 3203,
+        "duration": 125.69999998807907
+      },
+      {
+        "name": "/assets/index-ymrZnTpj.js",
+        "bytes": 37119,
+        "transfer": 37419,
+        "duration": 23.900000005960464
+      },
+      {
+        "name": "/assets/index-ZoWXU0Nv.css",
+        "bytes": 2764,
+        "transfer": 3064,
+        "duration": 21
+      },
+      {
+        "name": "/assets/three-CSYx-et7.js",
+        "bytes": 151228,
+        "transfer": 151528,
+        "duration": 51.5
+      },
+      {
+        "name": "/assets/hearth/phase2b3f/v1/entrance.webp",
+        "bytes": 285998,
+        "transfer": 286298,
+        "duration": 12
+      },
+      {
+        "name": "/assets/loaders-Dqt5Gp2d.js",
+        "bytes": 37803,
+        "transfer": 38103,
+        "duration": 11.800000011920929
+      },
+      {
+        "name": "/assets/BufferGeometryUtils-BZbr2CcF.js",
+        "bytes": 1462,
+        "transfer": 1762,
+        "duration": 6.4000000059604645
+      },
+      {
+        "name": "/assets/fireside-BUZqatel.js",
+        "bytes": 9659,
+        "transfer": 9959,
+        "duration": 6.300000011920929
+      },
+      {
+        "name": "/assets/hearth/phase2b3f/v1/oak.webp",
+        "bytes": 24052,
+        "transfer": 24352,
+        "duration": 4.699999988079071
+      },
+      {
+        "name": "/assets/hearth/phase2b3f/v1/normal.webp",
+        "bytes": 5398,
+        "transfer": 5698,
+        "duration": 10
+      },
+      {
+        "name": "/assets/hearth/phase2b3f/v1/finish.webp",
+        "bytes": 1888,
+        "transfer": 2188,
+        "duration": 9.400000005960464
+      },
+      {
+        "name": "/assets/hearth/phase2b3d1/v1/silk.webp",
+        "bytes": 1982,
+        "transfer": 2282,
+        "duration": 9.5
+      },
+      {
+        "name": "/favicon.svg",
+        "bytes": 246,
+        "transfer": 546,
+        "duration": 4.0999999940395355
+      },
+      {
+        "name": "/assets/fireplace/fireplace-v1.glb",
+        "bytes": 4845056,
+        "transfer": 4845356,
+        "duration": 46.099999994039536
+      },
+      {
+        "name": "/assets/hearth/phase2b3d1/v1/pair.glb",
+        "bytes": 585036,
+        "transfer": 585336,
+        "duration": 16.5
+      },
+      {
+        "name": "/assets/hearth/phase2b3d1/v1/extension/east.glb",
+        "bytes": 263188,
+        "transfer": 263488,
+        "duration": 12.900000005960464
+      },
+      {
+        "name": "/assets/hearth/phase2b3d1/v1/lighting/indirect.png",
+        "bytes": 385984,
+        "transfer": 386284,
+        "duration": 13.900000005960464
+      },
+      {
+        "name": "/assets/hearth/phase2b3d/v2/contact.png",
+        "bytes": 10176,
+        "transfer": 10476,
+        "duration": 10
+      },
+      {
+        "name": "/assets/hearth/phase2b3d1/v1/lighting/fen.png",
+        "bytes": 123006,
+        "transfer": 123306,
+        "duration": 6.5999999940395355
+      },
+      {
+        "name": "/assets/hearth/phase2b3d1/v1/extension/fen-contact.png",
+        "bytes": 10280,
+        "transfer": 10580,
+        "duration": 5.299999982118607
+      },
+      {
+        "name": "/assets/hearth/phase2b3d1/v1/extension/east.png",
+        "bytes": 347669,
+        "transfer": 347969,
+        "duration": 8.300000011920929
+      },
+      {
+        "name": "/assets/hearth/phase2b3f/v1/merino.webp",
+        "bytes": 103630,
+        "transfer": 103930,
+        "duration": 6.399999976158142
+      },
+      {
+        "name": "/assets/hearth/phase2b3f/v1/salon.webp",
+        "bytes": 126808,
+        "transfer": 127108,
+        "duration": 6.699999988079071
+      },
+      {
+        "name": "/assets/hearth/phase2b3e/v1/veneer.webp",
+        "bytes": 121300,
+        "transfer": 121600,
+        "duration": 3.2999999821186066
+      },
+      {
+        "name": "/assets/hearth/phase2b3e/v1/cut.webp",
+        "bytes": 453160,
+        "transfer": 453460,
+        "duration": 4.100000023841858
+      },
+      {
+        "name": "/assets/basis_transcoder-o4Hde_L7.js",
+        "bytes": 15169,
+        "transfer": 15469,
+        "duration": 13.299999982118607
+      },
+      {
+        "name": "/assets/basis_transcoder-VXdx5NbI.wasm",
+        "bytes": 527333,
+        "transfer": 527633,
+        "duration": 13.700000017881393
+      },
+      {
+        "name": "/assets/hearth/phase2b3e/v1/salon.ktx2",
+        "bytes": 662481,
+        "transfer": 662781,
+        "duration": 21.299999982118607
+      },
+      {
+        "name": "/assets/hearth/phase2b3e/v1/merino.ktx2",
+        "bytes": 2207715,
+        "transfer": 2208015,
+        "duration": 69.80000001192093
+      },
+      {
+        "name": "/assets/hearth/phase2b3d1/v1/oak.ktx2",
+        "bytes": 2172666,
+        "transfer": 2172966,
+        "duration": 74.09999999403954
+      },
+      {
+        "name": "/assets/hearth/phase2b3d1/v1/normal.ktx2",
+        "bytes": 1452366,
+        "transfer": 1452666,
+        "duration": 63.79999998211861
+      },
+      {
+        "name": "/assets/hearth/phase2b3d1/v1/finish.ktx2",
+        "bytes": 264156,
+        "transfer": 264456,
+        "duration": 6.9000000059604645
+      }
+    ],
+    "bodyBytes": 15239681,
+    "transferBytes": 15249281,
+    "assetBytes": 14981328,
+    "inventory": {
+      "parts": [
+        {
+          "name": "Fauteuil",
+          "geometry": 165,
+          "material": 156,
+          "bindings": {
+            "map": 155,
+            "lightMap": 158,
+            "emissiveMap": 160,
+            "normalMap": 162,
+            "roughnessMap": 164,
+            "metalnessMap": 164
+          },
+          "triangles": 11856,
+          "world": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "name": "Rayon",
+          "geometry": 166,
+          "material": 156,
+          "bindings": {
+            "map": 155,
+            "lightMap": 158,
+            "emissiveMap": 160,
+            "normalMap": 162,
+            "roughnessMap": 164,
+            "metalnessMap": 164
+          },
+          "triangles": 6434,
+          "world": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "name": "Fen",
+          "geometry": 165,
+          "material": 167,
+          "bindings": {
+            "map": 155,
+            "lightMap": 169,
+            "emissiveMap": 160,
+            "normalMap": 162,
+            "roughnessMap": 164,
+            "metalnessMap": 164
+          },
+          "triangles": 11856,
+          "world": [
+            0.48887208186052755,
+            0,
+            0.8723554823449863,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -0.8723554823449863,
+            0,
+            0.48887208186052755,
+            0,
+            -5.585375115708915,
+            0,
+            -3.272566302038006,
+            1
+          ]
+        },
+        {
+          "name": "Est",
+          "geometry": 173,
+          "material": 170,
+          "bindings": {
+            "map": 155,
+            "lightMap": 172,
+            "emissiveMap": 160,
+            "normalMap": 162,
+            "roughnessMap": 164,
+            "metalnessMap": 164
+          },
+          "triangles": 5512,
+          "world": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "maps": [
+        {
+          "key": 2,
+          "image": 1,
+          "name": "generated",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/3/map",
+            "MeshStandardMaterial/57/map"
+          ]
+        },
+        {
+          "key": 5,
+          "image": 4,
+          "name": "generated",
+          "width": 1024,
+          "height": 512,
+          "levels": 11,
+          "bytes": 2796204,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/6/map"
+          ]
+        },
+        {
+          "key": 8,
+          "image": 7,
+          "name": "generated",
+          "width": 1024,
+          "height": 512,
+          "levels": 11,
+          "bytes": 2796204,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/9/map"
+          ]
+        },
+        {
+          "key": 11,
+          "image": 10,
+          "name": "generated",
+          "width": 1024,
+          "height": 512,
+          "levels": 11,
+          "bytes": 2796204,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/12/map"
+          ]
+        },
+        {
+          "key": 14,
+          "image": 13,
+          "name": "generated",
+          "width": 1024,
+          "height": 512,
+          "levels": 11,
+          "bytes": 2796204,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/15/map"
+          ]
+        },
+        {
+          "key": 17,
+          "image": 16,
+          "name": "generated",
+          "width": 1024,
+          "height": 512,
+          "levels": 11,
+          "bytes": 2796204,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/18/map"
+          ]
+        },
+        {
+          "key": 20,
+          "image": 19,
+          "name": "generated",
+          "width": 1024,
+          "height": 128,
+          "levels": 11,
+          "bytes": 699068,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/21/map"
+          ]
+        },
+        {
+          "key": 23,
+          "image": 22,
+          "name": "generated",
+          "width": 1024,
+          "height": 128,
+          "levels": 11,
+          "bytes": 699068,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/24/map"
+          ]
+        },
+        {
+          "key": 26,
+          "image": 25,
+          "name": "generated",
+          "width": 1024,
+          "height": 128,
+          "levels": 11,
+          "bytes": 699068,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/27/map"
+          ]
+        },
+        {
+          "key": 29,
+          "image": 28,
+          "name": "generated",
+          "width": 1024,
+          "height": 128,
+          "levels": 11,
+          "bytes": 699068,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/30/map"
+          ]
+        },
+        {
+          "key": 32,
+          "image": 31,
+          "name": "generated",
+          "width": 1024,
+          "height": 128,
+          "levels": 11,
+          "bytes": 699068,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/33/map"
+          ]
+        },
+        {
+          "key": 35,
+          "image": 34,
+          "name": "generated",
+          "width": 1024,
+          "height": 128,
+          "levels": 11,
+          "bytes": 699068,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/36/map"
+          ]
+        },
+        {
+          "key": 38,
+          "image": 37,
+          "name": "generated",
+          "width": 1024,
+          "height": 128,
+          "levels": 11,
+          "bytes": 699068,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/39/map"
+          ]
+        },
+        {
+          "key": 41,
+          "image": 40,
+          "name": "generated",
+          "width": 64,
+          "height": 64,
+          "levels": 7,
+          "bytes": 21844,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "MeshBasicMaterial/42/map"
+          ]
+        },
+        {
+          "key": 44,
+          "image": 43,
+          "name": "b88f7c12-f1a7-41a1-a3a4-5451368840d0",
+          "width": 192,
+          "height": 192,
+          "levels": 8,
+          "bytes": 196600,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "MeshBasicMaterial/45/alphaMap"
+          ]
+        },
+        {
+          "key": 47,
+          "image": 46,
+          "name": "f5a597a2-7ee5-4c9b-8851-1dd8d225cfd6",
+          "width": 192,
+          "height": 192,
+          "levels": 8,
+          "bytes": 196600,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "MeshBasicMaterial/48/alphaMap"
+          ]
+        },
+        {
+          "key": 50,
+          "image": 49,
+          "name": "Salon / boards",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "bytes": 1398128,
+          "format": "BC7",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/51/map"
+          ]
+        },
+        {
+          "key": 53,
+          "image": 52,
+          "name": "Salon / cut",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "bytes": 5592404,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "MeshStandardMaterial/51/normalMap"
+          ]
+        },
+        {
+          "key": 55,
+          "image": 54,
+          "name": "generated",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "bytes": 1398100,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/56/map",
+            "MeshStandardMaterial/58/map",
+            "MeshStandardMaterial/59/map"
+          ]
+        },
+        {
+          "key": 61,
+          "image": 60,
+          "name": "generated",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "bytes": 1398100,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/62/map"
+          ]
+        },
+        {
+          "key": 64,
+          "image": 63,
+          "name": "generated",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "bytes": 1398100,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshLambertMaterial/65/map"
+          ]
+        },
+        {
+          "key": 67,
+          "image": 66,
+          "name": "generated",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshBasicMaterial/68/map"
+          ]
+        },
+        {
+          "key": 70,
+          "image": 69,
+          "name": "generated",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshBasicMaterial/71/map"
+          ]
+        },
+        {
+          "key": 73,
+          "image": 72,
+          "name": "generated",
+          "width": 32,
+          "height": 32,
+          "levels": 6,
+          "bytes": 5460,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "PointsMaterial/74/map"
+          ]
+        },
+        {
+          "key": 76,
+          "image": 75,
+          "name": "limestone-basecolor",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "bytes": 5592404,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "Runtime_Limestone/77/map"
+          ]
+        },
+        {
+          "key": 79,
+          "image": 78,
+          "name": "contact-occlusion",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "bytes": 5592404,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Limestone/77/aoMap",
+            "Runtime_Mortar/86/aoMap",
+            "Runtime_Charcoal/93/aoMap",
+            "Runtime_Firebrick/100/aoMap",
+            "Runtime_Iron/107/aoMap",
+            "Runtime_Brass/114/aoMap",
+            "Runtime_SplitOak/121/aoMap",
+            "Runtime_Bark/128/aoMap",
+            "Runtime_EndGrain/135/aoMap",
+            "Runtime_Ash/142/aoMap",
+            "Runtime_Ember/149/aoMap"
+          ]
+        },
+        {
+          "key": 81,
+          "image": 80,
+          "name": "limestone-normal",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "bytes": 1398100,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Limestone/77/normalMap"
+          ]
+        },
+        {
+          "key": 83,
+          "image": 82,
+          "name": "Hearth_contact_occlusion-limestone-orm",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Limestone/77/roughnessMap",
+            "Runtime_Limestone/77/metalnessMap"
+          ]
+        },
+        {
+          "key": 85,
+          "image": 84,
+          "name": "mortar-basecolor",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "Runtime_Mortar/86/map"
+          ]
+        },
+        {
+          "key": 88,
+          "image": 87,
+          "name": "mortar-normal",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Mortar/86/normalMap"
+          ]
+        },
+        {
+          "key": 90,
+          "image": 89,
+          "name": "mortar-orm",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Mortar/86/roughnessMap",
+            "Runtime_Mortar/86/metalnessMap"
+          ]
+        },
+        {
+          "key": 92,
+          "image": 91,
+          "name": "charcoal-basecolor",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "bytes": 1398100,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "Runtime_Charcoal/93/map"
+          ]
+        },
+        {
+          "key": 95,
+          "image": 94,
+          "name": "charcoal-normal",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "bytes": 1398100,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Charcoal/93/normalMap"
+          ]
+        },
+        {
+          "key": 97,
+          "image": 96,
+          "name": "charcoal-orm",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Charcoal/93/roughnessMap",
+            "Runtime_Charcoal/93/metalnessMap"
+          ]
+        },
+        {
+          "key": 99,
+          "image": 98,
+          "name": "firebrick-basecolor",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "bytes": 1398100,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "Runtime_Firebrick/100/map"
+          ]
+        },
+        {
+          "key": 102,
+          "image": 101,
+          "name": "firebrick-normal",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "bytes": 1398100,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Firebrick/100/normalMap"
+          ]
+        },
+        {
+          "key": 104,
+          "image": 103,
+          "name": "Hearth_contact_occlusion-firebrick-orm",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Firebrick/100/roughnessMap",
+            "Runtime_Firebrick/100/metalnessMap"
+          ]
+        },
+        {
+          "key": 106,
+          "image": 105,
+          "name": "iron-basecolor",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "Runtime_Iron/107/map"
+          ]
+        },
+        {
+          "key": 109,
+          "image": 108,
+          "name": "iron-normal",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Iron/107/normalMap"
+          ]
+        },
+        {
+          "key": 111,
+          "image": 110,
+          "name": "iron-orm",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Iron/107/roughnessMap",
+            "Runtime_Iron/107/metalnessMap"
+          ]
+        },
+        {
+          "key": 113,
+          "image": 112,
+          "name": "brass-basecolor",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "Runtime_Brass/114/map"
+          ]
+        },
+        {
+          "key": 116,
+          "image": 115,
+          "name": "brass-normal",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Brass/114/normalMap"
+          ]
+        },
+        {
+          "key": 118,
+          "image": 117,
+          "name": "brass-orm",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Brass/114/roughnessMap",
+            "Runtime_Brass/114/metalnessMap"
+          ]
+        },
+        {
+          "key": 120,
+          "image": 119,
+          "name": "splitoak-basecolor",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "bytes": 5592404,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "Runtime_SplitOak/121/map"
+          ]
+        },
+        {
+          "key": 123,
+          "image": 122,
+          "name": "splitoak-normal",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "bytes": 1398100,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_SplitOak/121/normalMap"
+          ]
+        },
+        {
+          "key": 125,
+          "image": 124,
+          "name": "Hearth_contact_occlusion-splitoak-orm",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_SplitOak/121/roughnessMap",
+            "Runtime_SplitOak/121/metalnessMap"
+          ]
+        },
+        {
+          "key": 127,
+          "image": 126,
+          "name": "bark-basecolor",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "bytes": 5592404,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "Runtime_Bark/128/map"
+          ]
+        },
+        {
+          "key": 130,
+          "image": 129,
+          "name": "bark-normal",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "bytes": 1398100,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Bark/128/normalMap"
+          ]
+        },
+        {
+          "key": 132,
+          "image": 131,
+          "name": "Hearth_contact_occlusion-bark-orm",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Bark/128/roughnessMap",
+            "Runtime_Bark/128/metalnessMap"
+          ]
+        },
+        {
+          "key": 134,
+          "image": 133,
+          "name": "endgrain-basecolor",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "bytes": 1398100,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "Runtime_EndGrain/135/map"
+          ]
+        },
+        {
+          "key": 137,
+          "image": 136,
+          "name": "endgrain-normal",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "bytes": 1398100,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_EndGrain/135/normalMap"
+          ]
+        },
+        {
+          "key": 139,
+          "image": 138,
+          "name": "endgrain-orm",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_EndGrain/135/roughnessMap",
+            "Runtime_EndGrain/135/metalnessMap"
+          ]
+        },
+        {
+          "key": 141,
+          "image": 140,
+          "name": "ash-basecolor",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "Runtime_Ash/142/map"
+          ]
+        },
+        {
+          "key": 144,
+          "image": 143,
+          "name": "ash-normal",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Ash/142/normalMap"
+          ]
+        },
+        {
+          "key": 146,
+          "image": 145,
+          "name": "ash-orm",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Ash/142/roughnessMap",
+            "Runtime_Ash/142/metalnessMap"
+          ]
+        },
+        {
+          "key": 148,
+          "image": 147,
+          "name": "ember-basecolor",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "Runtime_Ember/149/map",
+            "Runtime_Ember/149/emissiveMap"
+          ]
+        },
+        {
+          "key": 151,
+          "image": 150,
+          "name": "ember-normal",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Ember/149/normalMap"
+          ]
+        },
+        {
+          "key": 153,
+          "image": 152,
+          "name": "ember-orm",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Ember/149/roughnessMap",
+            "Runtime_Ember/149/metalnessMap"
+          ]
+        },
+        {
+          "key": 155,
+          "image": 154,
+          "name": "generated",
+          "width": 2048,
+          "height": 1024,
+          "levels": 12,
+          "bytes": 2796240,
+          "format": "BC7",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/156/map",
+            "MeshStandardMaterial/167/map",
+            "MeshStandardMaterial/170/map"
+          ]
+        },
+        {
+          "key": 158,
+          "image": 157,
+          "name": "1fee9f9e-d426-4e80-b63f-aecd0e731ced",
+          "width": 768,
+          "height": 768,
+          "levels": 1,
+          "bytes": 2359296,
+          "format": "RGBA8",
+          "space": "srgb-linear",
+          "refs": [
+            "MeshStandardMaterial/156/lightMap"
+          ]
+        },
+        {
+          "key": 160,
+          "image": 159,
+          "name": "aebfea61-0672-428e-913d-785b6f21cb0f",
+          "width": 512,
+          "height": 256,
+          "levels": 10,
+          "bytes": 699052,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/156/emissiveMap",
+            "MeshStandardMaterial/167/emissiveMap",
+            "MeshStandardMaterial/170/emissiveMap"
+          ]
+        },
+        {
+          "key": 162,
+          "image": 161,
+          "name": "generated",
+          "width": 2048,
+          "height": 1024,
+          "levels": 12,
+          "bytes": 2796240,
+          "format": "BC7",
+          "space": "data",
+          "refs": [
+            "MeshStandardMaterial/156/normalMap",
+            "MeshStandardMaterial/167/normalMap",
+            "MeshStandardMaterial/170/normalMap"
+          ]
+        },
+        {
+          "key": 164,
+          "image": 163,
+          "name": "generated",
+          "width": 1024,
+          "height": 512,
+          "levels": 11,
+          "bytes": 699088,
+          "format": "BC7",
+          "space": "data",
+          "refs": [
+            "MeshStandardMaterial/156/roughnessMap",
+            "MeshStandardMaterial/156/metalnessMap",
+            "MeshStandardMaterial/167/roughnessMap",
+            "MeshStandardMaterial/167/metalnessMap",
+            "MeshStandardMaterial/170/roughnessMap",
+            "MeshStandardMaterial/170/metalnessMap"
+          ]
+        },
+        {
+          "key": 169,
+          "image": 168,
+          "name": "846961fd-3b4f-4667-8d62-aedd52cb483b",
+          "width": 768,
+          "height": 768,
+          "levels": 1,
+          "bytes": 2359296,
+          "format": "RGBA8",
+          "space": "srgb-linear",
+          "refs": [
+            "MeshStandardMaterial/167/lightMap"
+          ]
+        },
+        {
+          "key": 172,
+          "image": 171,
+          "name": "4dec1af2-f4ab-40d9-b04b-23db07658cd1",
+          "width": 768,
+          "height": 768,
+          "levels": 1,
+          "bytes": 2359296,
+          "format": "RGBA8",
+          "space": "srgb-linear",
+          "refs": [
+            "MeshStandardMaterial/170/lightMap"
+          ]
+        },
+        {
+          "key": 175,
+          "image": 174,
+          "name": "Salon / wood",
+          "width": 768,
+          "height": 768,
+          "levels": 10,
+          "bytes": 3145720,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "Marquetry/176/map",
+            "Stiles/183/map"
+          ]
+        },
+        {
+          "key": 178,
+          "image": 177,
+          "name": "Les neiges • green cloth",
+          "width": 384,
+          "height": 512,
+          "levels": 10,
+          "bytes": 1048572,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "Winter cloth/179/map"
+          ]
+        },
+        {
+          "key": 181,
+          "image": 180,
+          "name": "Salon / field",
+          "width": 2048,
+          "height": 848,
+          "levels": 12,
+          "bytes": 2316752,
+          "format": "BC7",
+          "space": "srgb",
+          "refs": [
+            "Knot field/182/map"
+          ]
+        }
+      ],
+      "bytes": 94400476,
+      "extensions": [
+        "EXT_disjoint_timer_query_webgl2",
+        "EXT_texture_compression_bptc",
+        "EXT_texture_compression_rgtc",
+        "WEBGL_compressed_texture_s3tc",
+        "WEBGL_compressed_texture_s3tc_srgb",
+        "WEBGL_lose_context"
+      ],
+      "gpuUploads": [],
+      "sceneRevision": "winter-cafe/runtime-2b3f-v1"
+    }
+  },
+  "before": {
+    "mode": "walking",
+    "position": [
+      0,
+      0,
+      5
+    ],
+    "camera": [
+      0,
+      1.66,
+      5
+    ],
+    "yaw": 0,
+    "pitch": 0.035,
+    "velocity": [
+      0,
+      0,
+      0
+    ],
+    "keys": [],
+    "active": true,
+    "seat": null,
+    "nearby": null,
+    "colliding": null,
+    "calls": 119,
+    "triangles": 313718,
+    "fps": 0,
+    "reducedMotion": false,
+    "quality": "auto",
+    "pixelRatio": 1,
+    "pointerLocked": true,
+    "gpu": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+  },
+  "probe": {
+    "meshes": 143,
+    "triangles": 313117,
+    "geometries": 85,
+    "materials": 71,
+    "textures": 77,
+    "estimatedAllocations": 67,
+    "estimatedTextureBytes": 94395003,
+    "textureEstimate": "Block payloads or RGBA8 plus mip overhead, deduplicated by shared image source and upload/sampler state. Excludes driver allocations and render targets.",
+    "maps": [
+      {
+        "name": "",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "",
+        "width": 1024,
+        "height": 512,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 2796203
+      },
+      {
+        "name": "",
+        "width": 1024,
+        "height": 512,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 2796203
+      },
+      {
+        "name": "",
+        "width": 1024,
+        "height": 512,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 2796203
+      },
+      {
+        "name": "",
+        "width": 1024,
+        "height": 512,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 2796203
+      },
+      {
+        "name": "",
+        "width": 1024,
+        "height": 512,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 2796203
+      },
+      {
+        "name": "",
+        "width": 1024,
+        "height": 128,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 699051
+      },
+      {
+        "name": "",
+        "width": 1024,
+        "height": 128,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 699051
+      },
+      {
+        "name": "",
+        "width": 1024,
+        "height": 128,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 699051
+      },
+      {
+        "name": "",
+        "width": 1024,
+        "height": 128,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 699051
+      },
+      {
+        "name": "",
+        "width": 1024,
+        "height": 128,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 699051
+      },
+      {
+        "name": "",
+        "width": 1024,
+        "height": 128,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 699051
+      },
+      {
+        "name": "",
+        "width": 1024,
+        "height": 128,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 699051
+      },
+      {
+        "name": "",
+        "width": 64,
+        "height": 64,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 7,
+        "estimatedBytes": 21846
+      },
+      {
+        "name": "",
+        "width": 192,
+        "height": 192,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 8,
+        "estimatedBytes": 196608
+      },
+      {
+        "name": "",
+        "width": 192,
+        "height": 192,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 8,
+        "estimatedBytes": 196608
+      },
+      {
+        "name": "Salon / boards",
+        "width": 1024,
+        "height": 1024,
+        "colorSpace": "srgb",
+        "format": 36492,
+        "levels": 11,
+        "estimatedBytes": 1398128
+      },
+      {
+        "name": "Salon / cut",
+        "width": 1024,
+        "height": 1024,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 5592406
+      },
+      {
+        "name": "",
+        "width": 512,
+        "height": 512,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 10,
+        "estimatedBytes": 1398102
+      },
+      {
+        "name": "",
+        "width": 512,
+        "height": 512,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 10,
+        "estimatedBytes": 1398102
+      },
+      {
+        "name": "",
+        "width": 512,
+        "height": 512,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 10,
+        "estimatedBytes": 1398102
+      },
+      {
+        "name": "",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "limestone-basecolor",
+        "width": 1024,
+        "height": 1024,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 5592406
+      },
+      {
+        "name": "contact-occlusion",
+        "width": 1024,
+        "height": 1024,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 5592406
+      },
+      {
+        "name": "limestone-normal",
+        "width": 512,
+        "height": 512,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 10,
+        "estimatedBytes": 1398102
+      },
+      {
+        "name": "Hearth_contact_occlusion-limestone-orm",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "mortar-basecolor",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "contact-occlusion",
+        "width": 1024,
+        "height": 1024,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 5592406
+      },
+      {
+        "name": "mortar-normal",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "mortar-orm",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "charcoal-basecolor",
+        "width": 512,
+        "height": 512,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 10,
+        "estimatedBytes": 1398102
+      },
+      {
+        "name": "contact-occlusion",
+        "width": 1024,
+        "height": 1024,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 5592406
+      },
+      {
+        "name": "charcoal-normal",
+        "width": 512,
+        "height": 512,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 10,
+        "estimatedBytes": 1398102
+      },
+      {
+        "name": "charcoal-orm",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "firebrick-basecolor",
+        "width": 512,
+        "height": 512,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 10,
+        "estimatedBytes": 1398102
+      },
+      {
+        "name": "contact-occlusion",
+        "width": 1024,
+        "height": 1024,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 5592406
+      },
+      {
+        "name": "firebrick-normal",
+        "width": 512,
+        "height": 512,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 10,
+        "estimatedBytes": 1398102
+      },
+      {
+        "name": "Hearth_contact_occlusion-firebrick-orm",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "iron-basecolor",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "contact-occlusion",
+        "width": 1024,
+        "height": 1024,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 5592406
+      },
+      {
+        "name": "iron-normal",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "iron-orm",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "brass-basecolor",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "contact-occlusion",
+        "width": 1024,
+        "height": 1024,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 5592406
+      },
+      {
+        "name": "brass-normal",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "brass-orm",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "splitoak-basecolor",
+        "width": 1024,
+        "height": 1024,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 5592406
+      },
+      {
+        "name": "contact-occlusion",
+        "width": 1024,
+        "height": 1024,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 5592406
+      },
+      {
+        "name": "splitoak-normal",
+        "width": 512,
+        "height": 512,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 10,
+        "estimatedBytes": 1398102
+      },
+      {
+        "name": "Hearth_contact_occlusion-splitoak-orm",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "bark-basecolor",
+        "width": 1024,
+        "height": 1024,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 5592406
+      },
+      {
+        "name": "contact-occlusion",
+        "width": 1024,
+        "height": 1024,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 5592406
+      },
+      {
+        "name": "bark-normal",
+        "width": 512,
+        "height": 512,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 10,
+        "estimatedBytes": 1398102
+      },
+      {
+        "name": "Hearth_contact_occlusion-bark-orm",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "endgrain-basecolor",
+        "width": 512,
+        "height": 512,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 10,
+        "estimatedBytes": 1398102
+      },
+      {
+        "name": "contact-occlusion",
+        "width": 1024,
+        "height": 1024,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 5592406
+      },
+      {
+        "name": "endgrain-normal",
+        "width": 512,
+        "height": 512,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 10,
+        "estimatedBytes": 1398102
+      },
+      {
+        "name": "endgrain-orm",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "ash-basecolor",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "contact-occlusion",
+        "width": 1024,
+        "height": 1024,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 5592406
+      },
+      {
+        "name": "ash-normal",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "ash-orm",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "ember-basecolor",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "contact-occlusion",
+        "width": 1024,
+        "height": 1024,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 11,
+        "estimatedBytes": 5592406
+      },
+      {
+        "name": "ember-normal",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "ember-orm",
+        "width": 256,
+        "height": 256,
+        "colorSpace": "",
+        "format": 1023,
+        "levels": 9,
+        "estimatedBytes": 349526
+      },
+      {
+        "name": "",
+        "width": 2048,
+        "height": 1024,
+        "colorSpace": "srgb",
+        "format": 36492,
+        "levels": 12,
+        "estimatedBytes": 2796240
+      },
+      {
+        "name": "",
+        "width": 768,
+        "height": 768,
+        "colorSpace": "srgb-linear",
+        "format": 1023,
+        "levels": 1,
+        "estimatedBytes": 2359296
+      },
+      {
+        "name": "",
+        "width": 512,
+        "height": 256,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 10,
+        "estimatedBytes": 699051
+      },
+      {
+        "name": "",
+        "width": 2048,
+        "height": 1024,
+        "colorSpace": "",
+        "format": 36492,
+        "levels": 12,
+        "estimatedBytes": 2796240
+      },
+      {
+        "name": "",
+        "width": 1024,
+        "height": 512,
+        "colorSpace": "",
+        "format": 36492,
+        "levels": 11,
+        "estimatedBytes": 699088
+      },
+      {
+        "name": "",
+        "width": 768,
+        "height": 768,
+        "colorSpace": "srgb-linear",
+        "format": 1023,
+        "levels": 1,
+        "estimatedBytes": 2359296
+      },
+      {
+        "name": "",
+        "width": 768,
+        "height": 768,
+        "colorSpace": "srgb-linear",
+        "format": 1023,
+        "levels": 1,
+        "estimatedBytes": 2359296
+      },
+      {
+        "name": "Salon / wood",
+        "width": 768,
+        "height": 768,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 10,
+        "estimatedBytes": 3145728
+      },
+      {
+        "name": "Les neiges • green cloth",
+        "width": 384,
+        "height": 512,
+        "colorSpace": "srgb",
+        "format": 1023,
+        "levels": 10,
+        "estimatedBytes": 1048576
+      },
+      {
+        "name": "Salon / field",
+        "width": 2048,
+        "height": 848,
+        "colorSpace": "srgb",
+        "format": 36492,
+        "levels": 12,
+        "estimatedBytes": 2316752
+      }
+    ]
+  },
+  "benchmark": {
+    "warmup": 180,
+    "uncapped": false,
+    "fps": 58.87930991382255,
+    "frameMs": {
+      "samples": 3533,
+      "mean": 16.983894707047835,
+      "median": 16.69999999999709,
+      "p95": 16.80000000000291,
+      "p99": 17.299999999999272,
+      "max": 562.5
+    },
+    "cpuMs": {
+      "samples": 3533,
+      "mean": 2.710727427326651,
+      "median": 2.4000000059604645,
+      "p95": 4.5999999940395355,
+      "p99": 6,
+      "max": 32
+    },
+    "gpuMs": {
+      "samples": 3533,
+      "mean": 11.109298276252469,
+      "median": 10.766093,
+      "p95": 13.941875,
+      "p99": 15.117447,
+      "max": 76.747708
+    },
+    "gpuUnavailable": null,
+    "elapsedMs": 60004.1,
+    "gaps": {
+      "over20ms": 27,
+      "over33_3ms": 14,
+      "firstTimestamp": 5808.6,
+      "events": [
+        {
+          "frame": 119,
+          "ms": 33.30000000000018,
+          "timestamp": 7825.2,
+          "previousGpuMs": 12.219687,
+          "cpuMs": 4.299999982118607,
+          "previousCpuMs": 3.0999999940395355
+        },
+        {
+          "frame": 1633,
+          "ms": 41.700000000004366,
+          "timestamp": 33066.9,
+          "previousGpuMs": 12.298125,
+          "cpuMs": 2.0999999940395355,
+          "previousCpuMs": 2
+        },
+        {
+          "frame": 1893,
+          "ms": 133.3000000000029,
+          "timestamp": 37516.9,
+          "previousGpuMs": 12.637708,
+          "cpuMs": 3.2999999821186066,
+          "previousCpuMs": 2.4000000059604645
+        },
+        {
+          "frame": 1897,
+          "ms": 82,
+          "timestamp": 37650.2,
+          "previousGpuMs": 13.388593,
+          "cpuMs": 2.2000000178813934,
+          "previousCpuMs": 5.100000023841858
+        },
+        {
+          "frame": 1902,
+          "ms": 35.299999999995634,
+          "timestamp": 37757.2,
+          "previousGpuMs": 15.339895,
+          "cpuMs": 2.300000011920929,
+          "previousCpuMs": 10.5
+        },
+        {
+          "frame": 1905,
+          "ms": 34.200000000004366,
+          "timestamp": 37842.9,
+          "previousGpuMs": 16.403125,
+          "cpuMs": 5.700000017881393,
+          "previousCpuMs": 4.699999988079071
+        },
+        {
+          "frame": 1915,
+          "ms": 57.5,
+          "timestamp": 38058.6,
+          "previousGpuMs": 14.504478,
+          "cpuMs": 1.5,
+          "previousCpuMs": 3.5
+        },
+        {
+          "frame": 1923,
+          "ms": 78,
+          "timestamp": 38266.9,
+          "previousGpuMs": 13.606301,
+          "cpuMs": 3.199999988079071,
+          "previousCpuMs": 4.5999999940395355
+        },
+        {
+          "frame": 1927,
+          "ms": 44.89999999999418,
+          "timestamp": 38362.7,
+          "previousGpuMs": 12.52026,
+          "cpuMs": 1.7999999821186066,
+          "previousCpuMs": 4.600000023841858
+        },
+        {
+          "frame": 2539,
+          "ms": 562.5,
+          "timestamp": 49108.6,
+          "previousGpuMs": 13.395156,
+          "cpuMs": 2.0999999940395355,
+          "previousCpuMs": 3.0999999940395355
+        },
+        {
+          "frame": 2593,
+          "ms": 62.599999999998545,
+          "timestamp": 50054.5,
+          "previousGpuMs": 52.196458,
+          "cpuMs": 5.199999988079071,
+          "previousCpuMs": 2.5
+        },
+        {
+          "frame": 2797,
+          "ms": 71.19999999999709,
+          "timestamp": 53513.1,
+          "previousGpuMs": 11.97651,
+          "cpuMs": 2.800000011920929,
+          "previousCpuMs": 4.600000023841858
+        },
+        {
+          "frame": 3391,
+          "ms": 41.69999999999709,
+          "timestamp": 63437.7,
+          "previousGpuMs": 10.725885,
+          "cpuMs": 1.9000000059604645,
+          "previousCpuMs": 3.0999999940395355
+        },
+        {
+          "frame": 3392,
+          "ms": 41.700000000004366,
+          "timestamp": 63479.4,
+          "previousGpuMs": 11.8525,
+          "cpuMs": 5,
+          "previousCpuMs": 1.9000000059604645
+        }
+      ]
+    },
+    "drawCalls": 105,
+    "triangles": 311646,
+    "geometries": 71,
+    "textures": 63,
+    "width": 1440,
+    "height": 900,
+    "mode": "walking",
+    "view": "A",
+    "pose": {
+      "id": "A",
+      "sceneRevision": "winter-cafe/runtime-2b3f-v1",
+      "position": [
+        0,
+        1.66,
+        5
+      ],
+      "quaternion": [
+        0.017499106784510804,
+        0,
+        0,
+        0.9998468789078379
+      ],
+      "target": [
+        0,
+        1.694992854604336,
+        4.000612437476511
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "worldUp": [
+        0,
+        0.9993875625234886,
+        0.034992854604336196
+      ],
+      "worldMatrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0.9993875625234886,
+        0.034992854604336196,
+        0,
+        0,
+        -0.034992854604336196,
+        0.9993875625234886,
+        0,
+        0,
+        1.66,
+        5,
+        1
+      ],
+      "projectionMatrix": [
+        0.9442719960093131,
+        0,
+        0,
+        0,
+        0,
+        1.5108351936149012,
+        0,
+        0,
+        0,
+        0,
+        -1.001222969592529,
+        -1,
+        0,
+        0,
+        -0.1100672633275891,
+        0
+      ],
+      "verticalFov": 67,
+      "aspect": 1.6,
+      "resolution": {
+        "width": 1440,
+        "height": 900
+      },
+      "near": 0.055,
+      "far": 90,
+      "zoom": 1,
+      "exposure": 1.12
+    },
+    "batching": "global",
+    "revision": "winter-cafe/runtime-2b3f-v1",
+    "quality": "auto",
+    "seatedRate": 60,
+    "timing": {
+      "frameMs": "Intervals between rendered requestAnimationFrame timestamps. Browser refresh limits apply.",
+      "cpuMs": "Main-thread wall time from frame tasks through WebGL submission, including any waits.",
+      "gpuMs": "EXT_disjoint_timer_query_webgl2 around renderer.render"
+    }
+  },
+  "longTasks": [],
+  "turns": 19,
+  "collisions": 0,
+  "minZ": -2.5257456876417685,
+  "maxZ": 5,
+  "calls": {
+    "min": 96,
+    "max": 118,
+    "mean": 105.57894736842105
+  },
+  "triangles": {
+    "min": 296366,
+    "max": 313430,
+    "mean": 310231.32793522265
+  },
+  "trace": {
+    "received": 2348750,
+    "lost": false,
+    "calibrated": true,
+    "anchor": 197040052390,
+    "anchorThread": "26260/14480",
+    "start": 2799.9000000059605,
+    "driftMs": 0.041000038385391235,
+    "threads": {
+      "0/0": "swapper",
+      "26260/14480": "CrRendererMain",
+      "17308/25140": "CrBrowserMain",
+      "26260/31652": "Compositor",
+      "17308/39692": "Chrome_IOThread",
+      "17308/37284": "PerfettoTrace",
+      "26260/32936": "ThreadPoolForegroundWorker",
+      "26260/4620": "DedicatedWorker thread",
+      "26260/2692": "DedicatedWorker thread",
+      "26260/35656": "PerfettoTrace",
+      "26260/5276": "Chrome_ChildIOThread",
+      "38556/27060": "Chrome_ChildIOThread",
+      "38556/4560": "PerfettoTrace",
+      "38556/9924": "CrGpuMain",
+      "17308/40784": "ThreadPoolBackgroundWorker",
+      "38556/31948": "VizCompositorThread",
+      "38556/29932": "GpuVSyncThread",
+      "17308/39264": "DevToolsPipeHandlerWriteThread",
+      "26260/21572": "ThreadPoolForegroundWorker",
+      "26260/6580": "ThreadPoolForegroundWorker",
+      "26260/5744": "ThreadPoolServiceThread",
+      "17308/29372": "ThreadPoolServiceThread",
+      "17308/16712": "ThreadPoolForegroundWorker",
+      "17308/35388": "MemoryInfra",
+      "26260/34340": "ThreadPoolForegroundWorker",
+      "26260/33472": "ThreadPoolForegroundWorker",
+      "26260/40096": "ThreadPoolForegroundWorker",
+      "26260/35064": "ThreadPoolForegroundWorker",
+      "26260/13068": "ThreadPoolForegroundWorker",
+      "26260/1280": "ThreadPoolForegroundWorker",
+      "26260/33992": "ThreadPoolForegroundWorker",
+      "26260/2304": "ThreadPoolForegroundWorker",
+      "26260/16688": "ThreadPoolForegroundWorker",
+      "26260/34536": "ThreadPoolForegroundWorker",
+      "26260/36408": "ThreadPoolForegroundWorker",
+      "26260/39560": "ThreadPoolForegroundWorker",
+      "26260/28000": "ThreadPoolForegroundWorker",
+      "26260/384": "ThreadPoolForegroundWorker",
+      "17308/34484": "ThreadPoolForegroundWorker",
+      "17308/5424": "ThreadPoolForegroundWorker",
+      "17308/31144": "ThreadPoolBackgroundWorker",
+      "38556/9832": "GpuWatchdog",
+      "17308/36276": "CacheThread_BlockFile",
+      "26260/28772": "ThreadPoolForegroundWorker",
+      "17308/1108": "ThreadPoolSingleThreadForegroundBlocking",
+      "17308/39700": "ThreadPoolSingleThreadForegroundBlocking"
+    },
+    "counts": {
+      "thread_name": 46,
+      "process_name": 3,
+      "process_uptime_seconds": 3,
+      "DroppedFrame": 1357,
+      "IOHandler::OnIOCompleted": 118343,
+      "ThreadControllerImpl::RunTask": 285283,
+      "Receive mojo message": 56775,
+      "ThreadPool_RunTask": 907,
+      "CommandBufferHelper::Flush": 21950,
+      "CommandBufferProxyImpl::Flush": 15845,
+      "CommandBuffer::OrderingBarrier": 34739,
+      "GpuChannel::Flush": 13106,
+      "Scheduler::ScheduleTask": 24267,
+      "Scheduler::RunTask": 25631,
+      "GpuChannel::ExecuteDeferredRequest": 18075,
+      "WebGL": 17937,
+      "CommandBuffer::Flush": 17959,
+      "SimpleWatcher::OnHandleReady": 57589,
+      "CommandBufferStub::OnAsyncFlush": 17959,
+      "CommandBufferService:PutChanged": 17959,
+      "CommandBuffer::FlushComplete": 17265,
+      "Scheduler::FinishTask": 22799,
+      "GpuChannelMessageFilter::FlushDeferredRequests": 17935,
+      "BeginFrame": 15250,
+      "ExternalBeginFrameSource::OnBeginFrame": 30025,
+      "Graphics.Pipeline": 86544,
+      "SendBeginFrameDecision": 15056,
+      "WinVSyncProvider::GetVSyncIntervalIfAvailable": 15100,
+      "DCompPresenter::CheckPendingFrames": 3820,
+      "DisplayScheduler::BeginFrame": 11106,
+      "DisplayScheduler::ScheduleBeginFrameDeadline": 25988,
+      "Using new deadline": 11160,
+      "ExternalBeginFrameSourceWin::SetPreferredInterval": 3789,
+      "cc::TaskGraphWorkQueue::ScheduleTasks": 7526,
+      "Receive mojo reply": 755,
+      "Surface::CommitFrame": 3786,
+      "Surface::ActivateFrame": 3786,
+      "DisplayDamageTracker::SetRootFrameMissing": 152,
+      "DisplayScheduler::OnBeginFrameDeadline": 11105,
+      "DisplayScheduler::DrawAndSwap": 3786,
+      "Display::DrawAndSwap": 3786,
+      "DirectRenderer::DrawFrame": 3786,
+      "SkiaRenderer::BeginDrawingFrame": 3596,
+      "DirectRenderer::DrawFrame ProcessForOverlays": 3786,
+      "OverlayProcessorWin::ProcessForOverlays": 3786,
+      "DirectRenderer::DrawRenderPass": 3786,
+      "auto viz::ClientResourceProvider::ReceiveReturnsFromParent(std::vector<ReturnedResource>)::(lambda)::operator()()::(lambda)::operator()(uint32_t) const": 7466,
+      "SkiaRenderer::FinishDrawingFrame": 3786,
+      "SkiaRenderer::SwapBuffers": 3786,
+      "auto viz::SkiaRenderer::FlushOutputSurface()::(lambda)::operator()()::(lambda)::operator()(uint32_t) const": 3786,
+      "SkiaOutputSurfaceImpl::FlushGpuTasks": 7503,
+      "SurfaceManager::GarbageCollectSurfaces": 3529,
+      "GLContextEGL::MakeCurrent": 7637,
+      "PrePaint": 14733,
+      "SkiaOutputSurfaceImplOnGpu::FinishPaintRenderPass": 3786,
+      "SkiaOutputSurfaceImplOnGpu::BeginAccessImages": 3786,
+      "Layerize": 14733,
+      "SkiaOutputSurfaceImplOnGpu::SwapBuffers": 3786,
+      "SkiaOutputSurfaceImplOnGpu::EndAccessImages": 3786,
+      "SkiaOutputDevice->ScheduleOverlays()": 3786,
+      "DXGISwapChainImageBacking::Present": 3786,
+      "CommandBufferProxyImpl::OrderingBarrier": 3749,
+      "DCompPresenter::Present": 3786,
+      "DCLayerTree::CommitAndClearPendingOverlays": 3786,
+      "Waiting for next BeginFrame": 5372,
+      "BlinkScheduler_PerformMicrotaskCheckpoint": 44408,
+      "DrawFrame": 3717,
+      "Closed mojo endpoint": 140,
+      "WidgetBase::WillBeginMainFrame": 14732,
+      "FireAnimationFrame": 44188,
+      "v8.callFunction": 44268,
+      "FunctionCall": 44189,
+      "SyncToken::Wait": 981,
+      "SyncToken::Release": 989,
+      "Scheduler::SequenceUnblocked": 955,
+      "WidgetBase::DidCommitAndDrawCompositorFrame": 3435,
+      "HearthClockStart": 1,
+      "EventDispatch": 40,
+      "Scheduler::ContinueTask": 64,
+      "GpuChannelHost::VerifyFlush": 544,
+      "NeedsBeginFrameChanged": 75,
+      "HitTest": 63,
+      "UkmRecorderImpl::NotifyObserversWithNewEntry": 11,
+      "V8.GC_HEAP_EXTERNAL_PROLOGUE": 28,
+      "MinorGC": 23,
+      "V8.GC_HEAP_PROLOGUE": 28,
+      "V8.GCScavenger": 23,
+      "V8.GC_SCAVENGER_COMPLETE_SWEEP_ARRAY_BUFFERS": 2,
+      "V8.GC_TIME_TO_SAFEPOINT": 31,
+      "V8.GC_SCAVENGER": 23,
+      "V8.GC_HEAP_PROLOGUE_SAFEPOINT": 28,
+      "V8.GC_SCAVENGER_SCAVENGE": 23,
+      "V8.GC_SCAVENGER_SCAVENGE_WEAK_GLOBAL_HANDLES_IDENTIFY": 23,
+      "ComputeWeaknessProcessor start": 23,
+      "V8.GC_SCAVENGER_TRACED_HANDLES_COMPUTE_WEAKNESS_PARALLEL": 23,
+      "V8.GC_SCAVENGER_SCAVENGE_COLLECT_OLD_TO_NEW_PAGES": 23,
+      "V8.GC_SCAVENGER_SCAVENGE_PARALLEL_PHASE": 23,
+      "Parallel scavenge started": 23,
+      "V8.GC_SCAVENGER_SCAVENGE_ROOTS": 23,
+      "V8.GC_SCAVENGER_SCAVENGE_PARALLEL": 22,
+      "V8.GC_SCAVENGER_BACKGROUND_SCAVENGE_PARALLEL": 35,
+      "V8.GC_SCAVENGER_SCAVENGE_WEAK_GLOBAL_HANDLES_PROCESS": 23,
+      "ClearWeaknessProcessor start": 23,
+      "V8.GC_SCAVENGER_BACKGROUND_TRACED_HANDLES_RESET_PARALLEL": 9,
+      "V8.GC_SCAVENGER_SCAVENGE_FINALIZE": 23,
+      "V8.GC_SCAVENGER_SCAVENGE_RESTORE_AND_QUARANTINE_PINNED": 23,
+      "V8.GC_SCAVENGER_FREE_REMEMBERED_SET": 23,
+      "V8.GC_SCAVENGER_SWEEP_ARRAY_BUFFERS": 1,
+      "V8.GC_SCAVENGER_RESIZE_NEW_SPACE": 23,
+      "V8.GC_HEAP_EPILOGUE_SAFEPOINT": 28,
+      "V8.GC_HEAP_EPILOGUE": 28,
+      "V8.GC_HEAP_EXTERNAL_EPILOGUE": 28,
+      "V8.GC_BACKGROUND_YOUNG_ARRAY_BUFFER_SWEEP": 1,
+      "ArrayBufferSweeper Finished": 6,
+      "V8.GCIncrementalMarkingStart": 5,
+      "V8.GC_HEAP_ENSURE_SWEEPING_COMPLETED": 6,
+      "V8.GC_MC_INCREMENTAL_START": 5,
+      "V8.GC_MC_INCREMENTAL_EXTERNAL_PROLOGUE": 5,
+      "V8.GC_MC_MARK_EMBEDDER_PROLOGUE": 10,
+      "V8.GC_MC_MARK_ROOTS": 15,
+      "Concurrent marking started": 5,
+      "V8.GC_MC_BACKGROUND_MARKING": 31,
+      "V8.GC_MC_INCREMENTAL_EXTERNAL_EPILOGUE": 5,
+      "V8.GCIncrementalMarking": 174,
+      "V8.GC_MC_INCREMENTAL": 174,
+      "V8.GC_MC_INCREMENTAL_EMBEDDER_TRACING": 173,
+      "Concurrent marking rescheduled": 58,
+      "ConcurrentMarking::Run Finished": 30,
+      "MajorGC": 5,
+      "V8.GCFinalizeMC": 1,
+      "V8.GC_MARK_COMPACTOR": 5,
+      "V8.GC_MC_PROLOGUE": 5,
+      "V8.GC_MC_MARK": 5,
+      "V8.GC_MC_MARK_FINISH_INCREMENTAL": 5,
+      "V8.GC_MC_MARK_CLIENT_HEAPS": 5,
+      "V8.GC_MC_MARK_RETAIN_MAPS": 5,
+      "V8.GC_MC_MARK_FULL_CLOSURE_PARALLEL": 5,
+      "V8.GC_MC_MARK_WEAK_CLOSURE_EPHEMERON_MARKING": 32,
+      "V8.GC_MC_MARK_EMBEDDER_TRACING": 34,
+      "V8.GC_CONSERVATIVE_STACK_SCANNING": 5,
+      "V8.GC_MC_MARK_FULL_CLOSURE_SERIAL": 5,
+      "V8.GC_MC_MARK_WEAK_CLOSURE_EPHEMERON_LINEAR": 1,
+      "V8.GC_MC_CLEAR": 5,
+      "ClearStringTableJob started": 24,
+      "ClearTrivialWeakRefJob started": 5,
+      "ClearNonTrivialWeakRefs started": 5,
+      "V8.GC_MC_CLEAR_JOIN_JOB": 5,
+      "V8.GC_MC_CLEAR_WEAK_COLLECTIONS": 5,
+      "V8.GC_MC_CLEAR_SWEEP_WASM_CODE_POINTER_TABLE": 5,
+      "V8.GC_MC_CLEAR_MAPS": 5,
+      "V8.GC_MC_CLEAR_WEAK_LISTS": 5,
+      "V8.GC_MC_CLEAR_JS_WEAK_REFERENCES": 5,
+      "V8.GC_MC_CLEAR_FLUSHED_JS_FUNCTIONS": 5,
+      "V8.GC_MC_CLEAR_SWEEP_JS_DISPATCH_TABLE": 5,
+      "V8.GC_MC_CLEAR_WEAK_GLOBAL_HANDLES": 5,
+      "V8.GC_MC_CLEAR_EXTERNAL_STRING_TABLE": 5,
+      "V8.GC_MC_CLEAR_STRING_TABLE": 40,
+      "V8.GC_MC_CLEAR_SWEEP_EXTERNAL_POINTER_TABLE": 5,
+      "V8.GC_MC_CLEAR_FLUSHABLE_BYTECODE": 5,
+      "V8.GC_MC_CLEAR_SWEEP_TRUSTED_POINTER_TABLE": 5,
+      "V8.GC_MC_CLEAR_WEAK_REFERENCES_NON_TRIVIAL": 5,
+      "V8.GC_MC_CLEAR_WEAK_REFERENCES_TRUSTED": 5,
+      "V8.GC_MC_CLEAR_WEAK_REFERENCES_TRIVIAL": 5,
+      "V8.GC_MC_SWEEP": 18,
+      "V8.GC_MC_EVACUATE": 10,
+      "V8.GC_MC_EVACUATE_PROLOGUE": 5,
+      "V8.GC_MC_EVACUATE_COPY": 5,
+      "PageEvacuationJob started": 5,
+      "V8.GC_MC_EVACUATE_COPY_PARALLEL": 5,
+      "V8.GC_MC_BACKGROUND_EVACUATE_COPY": 5,
+      "V8.GC_MC_BACKGROUND_SWEEPING": 12,
+      "V8.GC_MC_EVACUATE_UPDATE_POINTERS": 5,
+      "V8.GC_MC_EVACUATE_UPDATE_POINTERS_TO_NEW_ROOTS": 5,
+      "V8.GC_MC_EVACUATE_UPDATE_POINTERS_CLIENT_HEAPS": 5,
+      "V8.GC_MC_EVACUATE_UPDATE_POINTERS_SLOTS_MAIN": 5,
+      "PointersUpdatingJob started": 5,
+      "V8.GC_MC_EVACUATE_UPDATE_POINTERS_PARALLEL": 5,
+      "V8.GC_MC_BACKGROUND_EVACUATE_UPDATE_POINTERS": 10,
+      "V8.GC_MC_EVACUATE_UPDATE_POINTERS_WEAK": 5,
+      "V8.GC_MC_EVACUATE_UPDATE_POINTERS_POINTER_TABLES": 5,
+      "V8.GC_MC_EVACUATE_EPILOGUE": 5,
+      "V8.GC_MC_SWEEP_NEW_LO": 5,
+      "V8.GC_MC_EVACUATE_REBALANCE": 5,
+      "V8.GC_MC_FINISH": 5,
+      "V8.GC_MC_FINISH_SWEEP_ARRAY_BUFFERS": 5,
+      "V8.GC_MC_SWEEP_START_JOBS": 5,
+      "V8.GC_MC_EPILOGUE": 5,
+      "V8.GC_HEAP_EXTERNAL_WEAK_GLOBAL_HANDLES": 1,
+      "V8.GC_HEAP_EMBEDDER_TRACING_EPILOGUE": 5,
+      "V8.GC_BACKGROUND_FULL_ARRAY_BUFFER_SWEEP": 1,
+      "Sweeper::ConcurrentSweeper Finished": 42,
+      "V8.GCPhantomHandleProcessingCallback": 1,
+      "V8.GC_HEAP_EXTERNAL_SECOND_PASS_CALLBACKS": 1,
+      "RasterImplementation::SetAggressivelyFreeResources": 30,
+      "RendererRasterWorker": 55,
+      "TransferBuffer::Free": 12,
+      "CommandBufferStub::OnDestroyTransferBuffer": 37,
+      "CommandBufferStub::SetGetBuffer": 22,
+      "BrowserRasterWorker": 4,
+      "SharedImageStub::OnDestroySharedImage": 53,
+      "GLES2Implementation::GetBooleanv": 3535,
+      "v8.newInstance": 1,
+      "CommandBufferStub::PerformWork": 17280,
+      "V8.DeoptimizeCode": 8,
+      "UpdateLayoutTree": 20,
+      "Layout": 20,
+      "Paint": 30,
+      "TaskGraphRunner::RunTask": 40,
+      "RasterImplementation::RasterCHROMIUM": 10,
+      "CommandBufferStub::OnRegisterTransferBuffer": 30,
+      "RasterDecoderImpl::DoBeginRasterCHROMIUM": 10,
+      "RasterDecoderImpl::DoRasterCHROMIUM": 10,
+      "RasterDecoderImpl::DoRasterCHROMIUM::DeserializeFonts": 10,
+      "RasterDecoderImpl::DoRasterCHROMIUM::Deserializing": 10,
+      "RasterDecoderImpl::DoEndRasterCHROMIUM": 10,
+      "RasterDecoderImpl::DoEndRasterCHROMIUM::Flush": 10,
+      "V8.GC_MC_COMPLETE_SWEEP_ARRAY_BUFFERS": 1,
+      "V8.GC_MC_COMPLETE_SWEEPING": 3,
+      "V8.GC_SCAVENGER_TRACED_HANDLES_RESET_PARALLEL": 22,
+      "HWNDMessageHandler::OnWndProc": 4,
+      "auto cc::TileManager::FreeResourcesForTileAndNotifyClientIfTileWasReadyToDraw(Tile *)::(lambda)::operator()()::(lambda)::operator()(uint32_t) const": 1,
+      "Display::SetVisible": 1,
+      "SharedImageStub::OnCreateSharedImage": 26,
+      "V8.GC_SCAVENGER_BACKGROUND_TRACED_HANDLES_COMPUTE_WEAKNESS_PARALLEL": 11,
+      "V8.GCFinalizeMCReduceMemory": 4,
+      "ClearTrustedWeakRefJob started": 4,
+      "V8.GC_FULL_ARRAY_BUFFER_SWEEP": 4,
+      "gpu_info_collector::CollectDawnInfo": 1,
+      "QueryDeviceObjectFromANGLE": 1,
+      "HearthClockEnd": 1,
+      "PipelineReporter": 34160
+    },
+    "probe": {
+      "api": {},
+      "delays": [
+        {
+          "start": 7721.1,
+          "priorCallback": 7721.5,
+          "t": 7725.2,
+          "now": 7754.199999988079
+        },
+        {
+          "start": 7725.2,
+          "priorCallback": 7754.199999988079,
+          "t": 7754.6,
+          "now": 7757.5
+        },
+        {
+          "start": 7804.5,
+          "priorCallback": 7805.0999999940395,
+          "t": 7825.2,
+          "now": 7832.699999988079
+        },
+        {
+          "start": 22504.5,
+          "priorCallback": 22504.90000000596,
+          "t": 22508.7,
+          "now": 22531.5
+        },
+        {
+          "start": 33021.1,
+          "priorCallback": 33021.69999998808,
+          "t": 33025.2,
+          "now": 33070.09999999404
+        },
+        {
+          "start": 33025.2,
+          "priorCallback": 33070.09999999404,
+          "t": 33066.9,
+          "now": 33072.69999998808
+        },
+        {
+          "start": 35496,
+          "priorCallback": 35496.5,
+          "t": 35500.5,
+          "now": 35524.09999999404
+        },
+        {
+          "start": 37387.7,
+          "priorCallback": 37388,
+          "t": 37391.8,
+          "now": 37519.69999998808
+        },
+        {
+          "start": 37391.8,
+          "priorCallback": 37519.69999998808,
+          "t": 37516.9,
+          "now": 37524.19999998808
+        },
+        {
+          "start": 37576.2,
+          "priorCallback": 37576.59999999404,
+          "t": 37650.2,
+          "now": 37667.80000001192
+        },
+        {
+          "start": 37700.3,
+          "priorCallback": 37704.30000001192,
+          "t": 37721.9,
+          "now": 37756.59999999404
+        },
+        {
+          "start": 37721.9,
+          "priorCallback": 37756.59999999404,
+          "t": 37757.2,
+          "now": 37760.09999999404
+        },
+        {
+          "start": 37757.2,
+          "priorCallback": 37760.09999999404,
+          "t": 37787.7,
+          "now": 37810.69999998808
+        },
+        {
+          "start": 37812.7,
+          "priorCallback": 37816.90000000596,
+          "t": 37821.1,
+          "now": 37843.5
+        },
+        {
+          "start": 37984.4,
+          "priorCallback": 38005.40000000596,
+          "t": 38001.1,
+          "now": 38059
+        },
+        {
+          "start": 38001.1,
+          "priorCallback": 38059,
+          "t": 38058.6,
+          "now": 38061.09999999404
+        },
+        {
+          "start": 38158.5,
+          "priorCallback": 38160.80000001192,
+          "t": 38163.1,
+          "now": 38190.09999999404
+        },
+        {
+          "start": 38163.1,
+          "priorCallback": 38190.09999999404,
+          "t": 38188.9,
+          "now": 38270.09999999404
+        },
+        {
+          "start": 38188.9,
+          "priorCallback": 38270.09999999404,
+          "t": 38266.9,
+          "now": 38274.80000001192
+        },
+        {
+          "start": 38325.4,
+          "priorCallback": 38325.69999998808,
+          "t": 38329.4,
+          "now": 38366.59999999404
+        },
+        {
+          "start": 38329.4,
+          "priorCallback": 38366.59999999404,
+          "t": 38362.7,
+          "now": 38369.19999998808
+        },
+        {
+          "start": 48554.4,
+          "priorCallback": 48555.30000001192,
+          "t": 49108.6,
+          "now": 49112.69999998808
+        },
+        {
+          "start": 49954.5,
+          "priorCallback": 49955.09999999404,
+          "t": 49958.5,
+          "now": 49981
+        },
+        {
+          "start": 49991.9,
+          "priorCallback": 49995,
+          "t": 50054.5,
+          "now": 50061.30000001192
+        },
+        {
+          "start": 53433.5,
+          "priorCallback": 53433.90000000596,
+          "t": 53441.9,
+          "now": 53515.40000000596
+        },
+        {
+          "start": 53441.9,
+          "priorCallback": 53515.40000000596,
+          "t": 53513.1,
+          "now": 53518.90000000596
+        },
+        {
+          "start": 53608.6,
+          "priorCallback": 53608.90000000596,
+          "t": 53616.9,
+          "now": 53635.5
+        },
+        {
+          "start": 56375.3,
+          "priorCallback": 56375.69999998808,
+          "t": 56379.4,
+          "now": 56412.09999999404
+        },
+        {
+          "start": 56379.4,
+          "priorCallback": 56412.09999999404,
+          "t": 56408.6,
+          "now": 56416.19999998808
+        },
+        {
+          "start": 63404.4,
+          "priorCallback": 63405.19999998808,
+          "t": 63408.5,
+          "now": 63438.30000001192
+        },
+        {
+          "start": 63408.5,
+          "priorCallback": 63438.30000001192,
+          "t": 63437.7,
+          "now": 63440.69999998808
+        },
+        {
+          "start": 63437.7,
+          "priorCallback": 63440.69999998808,
+          "t": 63441.9,
+          "now": 63483.09999999404
+        },
+        {
+          "start": 63441.9,
+          "priorCallback": 63483.09999999404,
+          "t": 63479.4,
+          "now": 63491.30000001192
+        }
+      ],
+      "visibility": [],
+      "frames": 14729,
+      "resources": 31,
+      "epoch": 1798786762569.2,
+      "newResources": 0,
+      "end": 65844.69999998808
+    },
+    "drift": [
+      {
+        "start": 1798786770281.8728,
+        "ms": 98.12729999999283
+      },
+      {
+        "start": 1798786773028.4797,
+        "ms": 106.52030000000377
+      },
+      {
+        "start": 1798786773134.4392,
+        "ms": 51.560699999987264
+      },
+      {
+        "start": 1798786778529.9602,
+        "ms": 134.03979999999865
+      },
+      {
+        "start": 1798786782147.4407,
+        "ms": 67.55939999999828
+      },
+      {
+        "start": 1798786782230.5718,
+        "ms": 56.42819999999483
+      },
+      {
+        "start": 1798786785012.2861,
+        "ms": 91.71379999999772
+      },
+      {
+        "start": 1798786788414.3398,
+        "ms": 88.66020000001299
+      },
+      {
+        "start": 1798786795576.8936,
+        "ms": 95.10649999999441
+      },
+      {
+        "start": 1798786798097.847,
+        "ms": 78.1530000000057
+      },
+      {
+        "start": 1798786800567.3254,
+        "ms": 83.67450000000827
+      },
+      {
+        "start": 1798786804231.6587,
+        "ms": 149.34139999999024
+      },
+      {
+        "start": 1798786807920.083,
+        "ms": 73.91699999998673
+      },
+      {
+        "start": 1798786811525.9517,
+        "ms": 144.04830000000948
+      },
+      {
+        "start": 1798786815055.9512,
+        "ms": 114.04889999999432
+      },
+      {
+        "start": 1798786815169.4407,
+        "ms": 60.55930000000808
+      },
+      {
+        "start": 1798786815397.3362,
+        "ms": 52.66369999999006
+      },
+      {
+        "start": 1798786818916.0046,
+        "ms": 74.99539999999979
+      },
+      {
+        "start": 1798786822321.9165,
+        "ms": 75.08349999997881
+      },
+      {
+        "start": 1798786822397.224,
+        "ms": 50.77580000000307
+      },
+      {
+        "start": 1798786826006.6743,
+        "ms": 52.32569999998668
+      }
+    ],
+    "gaps": [
+      {
+        "frame": 119,
+        "ms": 33.30000000000018,
+        "timestamp": 7825.2,
+        "previousGpuMs": 12.219687,
+        "cpuMs": 4.299999982118607,
+        "previousCpuMs": 3.0999999940395355,
+        "callbacks": [
+          {
+            "start": 7804.5,
+            "priorCallback": 7805.0999999940395,
+            "t": 7825.2,
+            "now": 7832.699999988079
+          }
+        ],
+        "longest": [
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "CrRendererMain",
+            "ms": 23.126,
+            "at": 7804.848000019789
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "CrGpuMain",
+            "ms": 4.599,
+            "at": 7794.294000029564
+          },
+          {
+            "name": "Scheduler::RunTask",
+            "thread": "CrGpuMain",
+            "ms": 4.593,
+            "at": 7794.297000020742
+          },
+          {
+            "name": "GpuChannel::ExecuteDeferredRequest",
+            "thread": "CrGpuMain",
+            "ms": 4.584,
+            "at": 7794.298000007868
+          },
+          {
+            "name": "WebGL",
+            "thread": "CrGpuMain",
+            "ms": 4.543,
+            "at": 7794.305000007153
+          },
+          {
+            "name": "CommandBuffer::Flush",
+            "thread": "CrGpuMain",
+            "ms": 4.541,
+            "at": 7794.30600002408
+          },
+          {
+            "name": "CommandBufferStub::OnAsyncFlush",
+            "thread": "CrGpuMain",
+            "ms": 4.539,
+            "at": 7794.307000011206
+          },
+          {
+            "name": "CommandBufferService:PutChanged",
+            "thread": "CrGpuMain",
+            "ms": 4.525,
+            "at": 7794.309000015259
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.31,
+            "at": 7825.266000032425
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.28,
+            "at": 7800.25900003314
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.248,
+            "at": 7808.613000005484
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.2,
+            "at": 7791.966000020504
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.143,
+            "at": 7816.995000034571
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.116,
+            "at": 7821.144000023603
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.081,
+            "at": 7796.172000020742
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.068,
+            "at": 7787.891000032425
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.063,
+            "at": 7812.868000030518
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.061,
+            "at": 7804.546000033617
+          }
+        ],
+        "animation": 12,
+        "gc": 0,
+        "beginFrames": 52,
+        "gpu": 4,
+        "hostDelays": [
+          {
+            "start": 1798786770281.8728,
+            "ms": 98.12729999999283
+          }
+        ]
+      },
+      {
+        "frame": 1633,
+        "ms": 41.700000000004366,
+        "timestamp": 33066.9,
+        "previousGpuMs": 12.298125,
+        "cpuMs": 2.0999999940395355,
+        "previousCpuMs": 2,
+        "callbacks": [
+          {
+            "start": 33021.1,
+            "priorCallback": 33021.69999998808,
+            "t": 33025.2,
+            "now": 33070.09999999404
+          },
+          {
+            "start": 33025.2,
+            "priorCallback": 33070.09999999404,
+            "t": 33066.9,
+            "now": 33072.69999998808
+          }
+        ],
+        "longest": [
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.18,
+            "at": 33046.102000027895
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.171,
+            "at": 33037.75800001621
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.162,
+            "at": 33058.60700002313
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.159,
+            "at": 33029.446000009775
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.158,
+            "at": 33041.93500003219
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.157,
+            "at": 33062.77600002289
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.155,
+            "at": 33054.44500002265
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.148,
+            "at": 33025.288000017405
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.147,
+            "at": 33021.135000020266
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.146,
+            "at": 33050.29000002146
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.141,
+            "at": 33033.61100003123
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.137,
+            "at": 33066.94100001454
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "CrRendererMain",
+            "ms": 2.507,
+            "at": 33067.84800001979
+          },
+          {
+            "name": "FireAnimationFrame",
+            "thread": "CrRendererMain",
+            "ms": 2.103,
+            "at": 33067.92300000787
+          },
+          {
+            "name": "v8.callFunction",
+            "thread": "CrRendererMain",
+            "ms": 2.08,
+            "at": 33067.94000002742
+          },
+          {
+            "name": "FunctionCall",
+            "thread": "CrRendererMain",
+            "ms": 2.061,
+            "at": 33067.95400002599
+          }
+        ],
+        "animation": 1,
+        "gc": 0,
+        "beginFrames": 45,
+        "gpu": 0,
+        "hostDelays": [
+          {
+            "start": 1798786795576.8936,
+            "ms": 95.10649999999441
+          }
+        ]
+      },
+      {
+        "frame": 1893,
+        "ms": 133.3000000000029,
+        "timestamp": 37516.9,
+        "previousGpuMs": 12.637708,
+        "cpuMs": 3.2999999821186066,
+        "previousCpuMs": 2.4000000059604645,
+        "callbacks": [
+          {
+            "start": 37387.7,
+            "priorCallback": 37388,
+            "t": 37391.8,
+            "now": 37519.69999998808
+          },
+          {
+            "start": 37391.8,
+            "priorCallback": 37519.69999998808,
+            "t": 37516.9,
+            "now": 37524.19999998808
+          }
+        ],
+        "longest": [
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.551,
+            "at": 37504.96500003338
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.476,
+            "at": 37500.48300001025
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.32,
+            "at": 37479.582000017166
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.308,
+            "at": 37429.39600002766
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.263,
+            "at": 37462.880000025034
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.262,
+            "at": 37454.41400003433
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.251,
+            "at": 37496.224000006914
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.226,
+            "at": 37487.90700003505
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.216,
+            "at": 37471.15400001407
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.213,
+            "at": 37437.83600002527
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.204,
+            "at": 37404.40700003505
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.198,
+            "at": 37475.377000033855
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.193,
+            "at": 37458.68000000715
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.191,
+            "at": 37421.07900002599
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.188,
+            "at": 37446.06100001931
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.173,
+            "at": 37416.90000000596
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.168,
+            "at": 37516.90400001407
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.161,
+            "at": 37391.91400003433
+          }
+        ],
+        "animation": 6,
+        "gc": 0,
+        "beginFrames": 126,
+        "gpu": 2,
+        "hostDelays": []
+      },
+      {
+        "frame": 1897,
+        "ms": 82,
+        "timestamp": 37650.2,
+        "previousGpuMs": 13.388593,
+        "cpuMs": 2.2000000178813934,
+        "previousCpuMs": 5.100000023841858,
+        "callbacks": [
+          {
+            "start": 37576.2,
+            "priorCallback": 37576.59999999404,
+            "t": 37650.2,
+            "now": 37667.80000001192
+          }
+        ],
+        "longest": [
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 8.959,
+            "at": 37650.246000021696
+          },
+          {
+            "name": "WinVSyncProvider::GetVSyncIntervalIfAvailable",
+            "thread": "GpuVSyncThread",
+            "ms": 7.34,
+            "at": 37650.24800002575
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "CrRendererMain",
+            "ms": 5.434,
+            "at": 37569.16700002551
+          },
+          {
+            "name": "FireAnimationFrame",
+            "thread": "CrRendererMain",
+            "ms": 5.128,
+            "at": 37569.19100001454
+          },
+          {
+            "name": "v8.callFunction",
+            "thread": "CrRendererMain",
+            "ms": 5.116,
+            "at": 37569.1970000267
+          },
+          {
+            "name": "FunctionCall",
+            "thread": "CrRendererMain",
+            "ms": 5.105,
+            "at": 37569.20300000906
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.634,
+            "at": 37629.49300003052
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.568,
+            "at": 37571.677000015974
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.23,
+            "at": 37591.996000021696
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.21,
+            "at": 37579.50700002909
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.188,
+            "at": 37625.29800000787
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.168,
+            "at": 37616.9620000124
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.166,
+            "at": 37612.78900003433
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.159,
+            "at": 37583.724000006914
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.157,
+            "at": 37608.6250000298
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.154,
+            "at": 37621.13700002432
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.152,
+            "at": 37604.466000020504
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.143,
+            "at": 37638.18900001049
+          }
+        ],
+        "animation": 12,
+        "gc": 0,
+        "beginFrames": 88,
+        "gpu": 2,
+        "hostDelays": []
+      },
+      {
+        "frame": 1902,
+        "ms": 35.299999999995634,
+        "timestamp": 37757.2,
+        "previousGpuMs": 15.339895,
+        "cpuMs": 2.300000011920929,
+        "previousCpuMs": 10.5,
+        "callbacks": [
+          {
+            "start": 37700.3,
+            "priorCallback": 37704.30000001192,
+            "t": 37721.9,
+            "now": 37756.59999999404
+          },
+          {
+            "start": 37721.9,
+            "priorCallback": 37756.59999999404,
+            "t": 37757.2,
+            "now": 37760.09999999404
+          },
+          {
+            "start": 37757.2,
+            "priorCallback": 37760.09999999404,
+            "t": 37787.7,
+            "now": 37810.69999998808
+          }
+        ],
+        "longest": [
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "CrRendererMain",
+            "ms": 27.064,
+            "at": 37700.77800002694
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 25.034,
+            "at": 37721.888000011444
+          },
+          {
+            "name": "WinVSyncProvider::GetVSyncIntervalIfAvailable",
+            "thread": "GpuVSyncThread",
+            "ms": 24.011,
+            "at": 37721.8900000155
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "CrGpuMain",
+            "ms": 18.607,
+            "at": 37704.130000025034
+          },
+          {
+            "name": "Scheduler::RunTask",
+            "thread": "CrGpuMain",
+            "ms": 18.602,
+            "at": 37704.13300001621
+          },
+          {
+            "name": "GpuChannel::ExecuteDeferredRequest",
+            "thread": "CrGpuMain",
+            "ms": 18.596,
+            "at": 37704.13400003314
+          },
+          {
+            "name": "WebGL",
+            "thread": "CrGpuMain",
+            "ms": 18.576,
+            "at": 37704.141000032425
+          },
+          {
+            "name": "CommandBuffer::Flush",
+            "thread": "CrGpuMain",
+            "ms": 18.574,
+            "at": 37704.14200001955
+          },
+          {
+            "name": "CommandBufferStub::OnAsyncFlush",
+            "thread": "CrGpuMain",
+            "ms": 18.573,
+            "at": 37704.143000006676
+          },
+          {
+            "name": "CommandBufferService:PutChanged",
+            "thread": "CrGpuMain",
+            "ms": 18.561,
+            "at": 37704.14500001073
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 17.477,
+            "at": 37704.405000030994
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "VizCompositorThread",
+            "ms": 17.229,
+            "at": 37704.71400001645
+          },
+          {
+            "name": "ExternalBeginFrameSource::OnBeginFrame",
+            "thread": "VizCompositorThread",
+            "ms": 17.224,
+            "at": 37704.71700000763
+          },
+          {
+            "name": "Graphics.Pipeline",
+            "thread": "VizCompositorThread",
+            "ms": 17.22,
+            "at": 37704.71900001168
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "CrRendererMain",
+            "ms": 10.976,
+            "at": 37745.94200003147
+          },
+          {
+            "name": "FireAnimationFrame",
+            "thread": "CrRendererMain",
+            "ms": 10.644,
+            "at": 37745.99200001359
+          },
+          {
+            "name": "v8.callFunction",
+            "thread": "CrRendererMain",
+            "ms": 10.621,
+            "at": 37746.00600001216
+          },
+          {
+            "name": "FunctionCall",
+            "thread": "CrRendererMain",
+            "ms": 10.605,
+            "at": 37746.018000006676
+          }
+        ],
+        "animation": 4,
+        "gc": 0,
+        "beginFrames": 27,
+        "gpu": 2,
+        "hostDelays": []
+      },
+      {
+        "frame": 1905,
+        "ms": 34.200000000004366,
+        "timestamp": 37842.9,
+        "previousGpuMs": 16.403125,
+        "cpuMs": 5.700000017881393,
+        "previousCpuMs": 4.699999988079071,
+        "callbacks": [
+          {
+            "start": 37757.2,
+            "priorCallback": 37760.09999999404,
+            "t": 37787.7,
+            "now": 37810.69999998808
+          },
+          {
+            "start": 37812.7,
+            "priorCallback": 37816.90000000596,
+            "t": 37821.1,
+            "now": 37843.5
+          }
+        ],
+        "longest": [
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 21.83,
+            "at": 37821.11100003123
+          },
+          {
+            "name": "IOHandler::OnIOCompleted",
+            "thread": "Chrome_ChildIOThread",
+            "ms": 7.898,
+            "at": 37799.24200001359
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "CrRendererMain",
+            "ms": 7.443,
+            "at": 37844.11500000954
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 7.325,
+            "at": 37842.946000009775
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "CrRendererMain",
+            "ms": 7.3,
+            "at": 37804.091000020504
+          },
+          {
+            "name": "FireAnimationFrame",
+            "thread": "CrRendererMain",
+            "ms": 6.467,
+            "at": 37804.221000015736
+          },
+          {
+            "name": "v8.callFunction",
+            "thread": "CrRendererMain",
+            "ms": 6.419,
+            "at": 37804.260000020266
+          },
+          {
+            "name": "FunctionCall",
+            "thread": "CrRendererMain",
+            "ms": 6.398,
+            "at": 37804.27700001001
+          },
+          {
+            "name": "FireAnimationFrame",
+            "thread": "CrRendererMain",
+            "ms": 5.631,
+            "at": 37844.15100002289
+          },
+          {
+            "name": "v8.callFunction",
+            "thread": "CrRendererMain",
+            "ms": 5.615,
+            "at": 37844.15700003505
+          },
+          {
+            "name": "FunctionCall",
+            "thread": "CrRendererMain",
+            "ms": 5.604,
+            "at": 37844.163000017405
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "CrRendererMain",
+            "ms": 5.033,
+            "at": 37811.496000021696
+          },
+          {
+            "name": "FireAnimationFrame",
+            "thread": "CrRendererMain",
+            "ms": 4.729,
+            "at": 37811.52900001407
+          },
+          {
+            "name": "v8.callFunction",
+            "thread": "CrRendererMain",
+            "ms": 4.717,
+            "at": 37811.53600001335
+          },
+          {
+            "name": "FunctionCall",
+            "thread": "CrRendererMain",
+            "ms": 4.704,
+            "at": 37811.544000029564
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.319,
+            "at": 37804.4090000093
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.27,
+            "at": 37812.73900002241
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.09,
+            "at": 37817.0150000155
+          }
+        ],
+        "animation": 13,
+        "gc": 0,
+        "beginFrames": 48,
+        "gpu": 4,
+        "hostDelays": []
+      },
+      {
+        "frame": 1915,
+        "ms": 57.5,
+        "timestamp": 38058.6,
+        "previousGpuMs": 14.504478,
+        "cpuMs": 1.5,
+        "previousCpuMs": 3.5,
+        "callbacks": [
+          {
+            "start": 37984.4,
+            "priorCallback": 38005.40000000596,
+            "t": 38001.1,
+            "now": 38059
+          },
+          {
+            "start": 38001.1,
+            "priorCallback": 38059,
+            "t": 38058.6,
+            "now": 38061.09999999404
+          }
+        ],
+        "longest": [
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 17.337,
+            "at": 38005.03200003505
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 10.86,
+            "at": 38042.14700001478
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 5.066,
+            "at": 37996.07000002265
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "CrRendererMain",
+            "ms": 4.688,
+            "at": 38054.67300000787
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.182,
+            "at": 38058.588000029325
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.178,
+            "at": 38054.405000030994
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 3.884,
+            "at": 38001.14200001955
+          },
+          {
+            "name": "FireAnimationFrame",
+            "thread": "CrRendererMain",
+            "ms": 3.581,
+            "at": 38055.35300001502
+          },
+          {
+            "name": "v8.callFunction",
+            "thread": "CrRendererMain",
+            "ms": 3.554,
+            "at": 38055.3750000298
+          },
+          {
+            "name": "FunctionCall",
+            "thread": "CrRendererMain",
+            "ms": 3.536,
+            "at": 38055.38900002837
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "CrRendererMain",
+            "ms": 1.851,
+            "at": 38059.43500003219
+          },
+          {
+            "name": "FireAnimationFrame",
+            "thread": "CrRendererMain",
+            "ms": 1.607,
+            "at": 38059.46400001645
+          },
+          {
+            "name": "v8.callFunction",
+            "thread": "CrRendererMain",
+            "ms": 1.597,
+            "at": 38059.47000002861
+          },
+          {
+            "name": "FunctionCall",
+            "thread": "CrRendererMain",
+            "ms": 1.586,
+            "at": 38059.477000027895
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 1.384,
+            "at": 38053.016000032425
+          },
+          {
+            "name": "WinVSyncProvider::GetVSyncIntervalIfAvailable",
+            "thread": "GpuVSyncThread",
+            "ms": 1.307,
+            "at": 38054.40800002217
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "CrGpuMain",
+            "ms": 1.285,
+            "at": 38059.86500000954
+          },
+          {
+            "name": "Scheduler::RunTask",
+            "thread": "CrGpuMain",
+            "ms": 1.279,
+            "at": 38059.86800003052
+          }
+        ],
+        "animation": 7,
+        "gc": 0,
+        "beginFrames": 50,
+        "gpu": 4,
+        "hostDelays": [
+          {
+            "start": 1798786800567.3254,
+            "ms": 83.67450000000827
+          }
+        ]
+      },
+      {
+        "frame": 1923,
+        "ms": 78,
+        "timestamp": 38266.9,
+        "previousGpuMs": 13.606301,
+        "cpuMs": 3.199999988079071,
+        "previousCpuMs": 4.5999999940395355,
+        "callbacks": [
+          {
+            "start": 38158.5,
+            "priorCallback": 38160.80000001192,
+            "t": 38163.1,
+            "now": 38190.09999999404
+          },
+          {
+            "start": 38163.1,
+            "priorCallback": 38190.09999999404,
+            "t": 38188.9,
+            "now": 38270.09999999404
+          },
+          {
+            "start": 38188.9,
+            "priorCallback": 38270.09999999404,
+            "t": 38266.9,
+            "now": 38274.80000001192
+          }
+        ],
+        "longest": [
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 25.831,
+            "at": 38163.130000025034
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 8.32,
+            "at": 38200.252000033855
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 7.146,
+            "at": 38188.97300001979
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "CrRendererMain",
+            "ms": 5.629,
+            "at": 38265.294000029564
+          },
+          {
+            "name": "FireAnimationFrame",
+            "thread": "CrRendererMain",
+            "ms": 4.646,
+            "at": 38265.41400003433
+          },
+          {
+            "name": "v8.callFunction",
+            "thread": "CrRendererMain",
+            "ms": 4.615,
+            "at": 38265.43700000644
+          },
+          {
+            "name": "FunctionCall",
+            "thread": "CrRendererMain",
+            "ms": 4.593,
+            "at": 38265.45500001311
+          },
+          {
+            "name": "WinVSyncProvider::GetVSyncIntervalIfAvailable",
+            "thread": "GpuVSyncThread",
+            "ms": 4.544,
+            "at": 38200.254000008106
+          },
+          {
+            "name": "WinVSyncProvider::GetVSyncIntervalIfAvailable",
+            "thread": "GpuVSyncThread",
+            "ms": 4.426,
+            "at": 38188.97800001502
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.298,
+            "at": 38266.90300002694
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.236,
+            "at": 38229.41100001335
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.212,
+            "at": 38221.083000034094
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.186,
+            "at": 38237.75300002098
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.171,
+            "at": 38246.08000001311
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.168,
+            "at": 38212.73700001836
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.168,
+            "at": 38258.563000023365
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.166,
+            "at": 38216.91200003028
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.154,
+            "at": 38208.57800000906
+          }
+        ],
+        "animation": 4,
+        "gc": 0,
+        "beginFrames": 34,
+        "gpu": 3,
+        "hostDelays": []
+      },
+      {
+        "frame": 1927,
+        "ms": 44.89999999999418,
+        "timestamp": 38362.7,
+        "previousGpuMs": 12.52026,
+        "cpuMs": 1.7999999821186066,
+        "previousCpuMs": 4.600000023841858,
+        "callbacks": [
+          {
+            "start": 38325.4,
+            "priorCallback": 38325.69999998808,
+            "t": 38329.4,
+            "now": 38366.59999999404
+          },
+          {
+            "start": 38329.4,
+            "priorCallback": 38366.59999999404,
+            "t": 38362.7,
+            "now": 38369.19999998808
+          }
+        ],
+        "longest": [
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 12.469,
+            "at": 38333.577000021935
+          },
+          {
+            "name": "WinVSyncProvider::GetVSyncIntervalIfAvailable",
+            "thread": "GpuVSyncThread",
+            "ms": 11.354,
+            "at": 38333.57900002599
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 5.106,
+            "at": 38312.71500003338
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "CrRendererMain",
+            "ms": 5.04,
+            "at": 38318.10900002718
+          },
+          {
+            "name": "FireAnimationFrame",
+            "thread": "CrRendererMain",
+            "ms": 4.743,
+            "at": 38318.143000006676
+          },
+          {
+            "name": "v8.callFunction",
+            "thread": "CrRendererMain",
+            "ms": 4.73,
+            "at": 38318.15100002289
+          },
+          {
+            "name": "FunctionCall",
+            "thread": "CrRendererMain",
+            "ms": 4.72,
+            "at": 38318.15800002217
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.22,
+            "at": 38354.49200001359
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.219,
+            "at": 38350.26700001955
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.207,
+            "at": 38346.05100002885
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.151,
+            "at": 38362.74000000954
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.116,
+            "at": 38329.45600003004
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.057,
+            "at": 38325.3940000236
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.016,
+            "at": 38358.71800002456
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 3.97,
+            "at": 38317.82600003481
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 3.59,
+            "at": 38321.80100002885
+          },
+          {
+            "name": "WinVSyncProvider::GetVSyncIntervalIfAvailable",
+            "thread": "GpuVSyncThread",
+            "ms": 1.689,
+            "at": 38329.45900002122
+          },
+          {
+            "name": "CommandBufferHelper::Flush",
+            "thread": "CrRendererMain",
+            "ms": 1.243,
+            "at": 38320.74500003457
+          }
+        ],
+        "animation": 9,
+        "gc": 0,
+        "beginFrames": 32,
+        "gpu": 2,
+        "hostDelays": []
+      },
+      {
+        "frame": 2539,
+        "ms": 562.5,
+        "timestamp": 49108.6,
+        "previousGpuMs": 13.395156,
+        "cpuMs": 2.0999999940395355,
+        "previousCpuMs": 3.0999999940395355,
+        "callbacks": [
+          {
+            "start": 48554.4,
+            "priorCallback": 48555.30000001192,
+            "t": 49108.6,
+            "now": 49112.69999998808
+          }
+        ],
+        "longest": [
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "CrGpuMain",
+            "ms": 559.913,
+            "at": 48547.95400002599
+          },
+          {
+            "name": "gpu_info_collector::CollectDawnInfo",
+            "thread": "CrGpuMain",
+            "ms": 559.792,
+            "at": 48547.98000001907
+          },
+          {
+            "name": "ThreadPool_RunTask",
+            "thread": "ThreadPoolSingleThreadForegroundBlocking",
+            "ms": 193.178,
+            "at": 48582.72300001979
+          },
+          {
+            "name": "ThreadPool_RunTask",
+            "thread": "ThreadPoolSingleThreadForegroundBlocking",
+            "ms": 181.997,
+            "at": 48776.110000014305
+          },
+          {
+            "name": "ThreadPool_RunTask",
+            "thread": "ThreadPoolSingleThreadForegroundBlocking",
+            "ms": 13.621,
+            "at": 48547.860000014305
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 5.046,
+            "at": 49079.424000024796
+          },
+          {
+            "name": "ThreadPool_RunTask",
+            "thread": "ThreadPoolForegroundWorker",
+            "ms": 4.99,
+            "at": 48577.24000000954
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.324,
+            "at": 48704.40700003505
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.27,
+            "at": 49100.266000032425
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.263,
+            "at": 48991.91600000858
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.257,
+            "at": 48596.10000002384
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.254,
+            "at": 48579.4280000329
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.245,
+            "at": 48604.42000001669
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.243,
+            "at": 49050.263000011444
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.236,
+            "at": 48887.74000000954
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.234,
+            "at": 48616.927000015974
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.234,
+            "at": 49008.57600003481
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.225,
+            "at": 48562.755000025034
+          }
+        ],
+        "animation": 10,
+        "gc": 0,
+        "beginFrames": 27,
+        "gpu": 2,
+        "hostDelays": [
+          {
+            "start": 1798786811525.9517,
+            "ms": 144.04830000000948
+          }
+        ]
+      },
+      {
+        "frame": 2593,
+        "ms": 62.599999999998545,
+        "timestamp": 50054.5,
+        "previousGpuMs": 52.196458,
+        "cpuMs": 5.199999988079071,
+        "previousCpuMs": 2.5,
+        "callbacks": [
+          {
+            "start": 49991.9,
+            "priorCallback": 49995,
+            "t": 50054.5,
+            "now": 50061.30000001192
+          }
+        ],
+        "longest": [
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 11.086,
+            "at": 50054.54200002551
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "CrRendererMain",
+            "ms": 6.013,
+            "at": 50055.74000000954
+          },
+          {
+            "name": "FireAnimationFrame",
+            "thread": "CrRendererMain",
+            "ms": 5.405,
+            "at": 50055.82800000906
+          },
+          {
+            "name": "v8.callFunction",
+            "thread": "CrRendererMain",
+            "ms": 5.371,
+            "at": 50055.85100001097
+          },
+          {
+            "name": "FunctionCall",
+            "thread": "CrRendererMain",
+            "ms": 5.346,
+            "at": 50055.87000003457
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.299,
+            "at": 50050.23400002718
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.26,
+            "at": 50012.708000034094
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.228,
+            "at": 50029.37600001693
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.196,
+            "at": 50004.38300001621
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.188,
+            "at": 49991.92900002003
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.182,
+            "at": 50037.710000008345
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.179,
+            "at": 49996.12300002575
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.173,
+            "at": 50021.05500000715
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.166,
+            "at": 50046.05900001526
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.159,
+            "at": 50041.89500001073
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.141,
+            "at": 50025.23200002313
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.12,
+            "at": 50008.58400002122
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.103,
+            "at": 49987.82000002265
+          }
+        ],
+        "animation": 4,
+        "gc": 0,
+        "beginFrames": 35,
+        "gpu": 2,
+        "hostDelays": []
+      },
+      {
+        "frame": 2797,
+        "ms": 71.19999999999709,
+        "timestamp": 53513.1,
+        "previousGpuMs": 11.97651,
+        "cpuMs": 2.800000011920929,
+        "previousCpuMs": 4.600000023841858,
+        "callbacks": [
+          {
+            "start": 53433.5,
+            "priorCallback": 53433.90000000596,
+            "t": 53441.9,
+            "now": 53515.40000000596
+          },
+          {
+            "start": 53441.9,
+            "priorCallback": 53515.40000000596,
+            "t": 53513.1,
+            "now": 53518.90000000596
+          }
+        ],
+        "longest": [
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "CrRendererMain",
+            "ms": 5.22,
+            "at": 53510.496000021696
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.766,
+            "at": 53513.10900002718
+          },
+          {
+            "name": "FireAnimationFrame",
+            "thread": "CrRendererMain",
+            "ms": 4.762,
+            "at": 53510.588000029325
+          },
+          {
+            "name": "v8.callFunction",
+            "thread": "CrRendererMain",
+            "ms": 4.732,
+            "at": 53510.61100003123
+          },
+          {
+            "name": "FunctionCall",
+            "thread": "CrRendererMain",
+            "ms": 4.708,
+            "at": 53510.62800002098
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.542,
+            "at": 53508.56100001931
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.224,
+            "at": 53466.92600002885
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.219,
+            "at": 53487.73800000548
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.209,
+            "at": 53441.92100003362
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.193,
+            "at": 53458.59400001168
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.169,
+            "at": 53491.960000008345
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.161,
+            "at": 53479.41600000858
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.159,
+            "at": 53454.43100002408
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.151,
+            "at": 53483.58100003004
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.151,
+            "at": 53504.40400001407
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.147,
+            "at": 53475.26400002837
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.139,
+            "at": 53446.1400000155
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.138,
+            "at": 53450.28900003433
+          }
+        ],
+        "animation": 1,
+        "gc": 0,
+        "beginFrames": 64,
+        "gpu": 0,
+        "hostDelays": []
+      },
+      {
+        "frame": 3391,
+        "ms": 41.69999999999709,
+        "timestamp": 63437.7,
+        "previousGpuMs": 10.725885,
+        "cpuMs": 1.9000000059604645,
+        "previousCpuMs": 3.0999999940395355,
+        "callbacks": [
+          {
+            "start": 63404.4,
+            "priorCallback": 63405.19999998808,
+            "t": 63408.5,
+            "now": 63438.30000001192
+          },
+          {
+            "start": 63408.5,
+            "priorCallback": 63438.30000001192,
+            "t": 63437.7,
+            "now": 63440.69999998808
+          },
+          {
+            "start": 63437.7,
+            "priorCallback": 63440.69999998808,
+            "t": 63441.9,
+            "now": 63483.09999999404
+          }
+        ],
+        "longest": [
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.189,
+            "at": 63396.074000030756
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.184,
+            "at": 63412.754000008106
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.164,
+            "at": 63400.27000001073
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.163,
+            "at": 63429.427000015974
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.161,
+            "at": 63425.25700002909
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.157,
+            "at": 63391.91200003028
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.156,
+            "at": 63437.760000020266
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.154,
+            "at": 63433.59800001979
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.152,
+            "at": 63408.59400001168
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.149,
+            "at": 63421.10000002384
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.145,
+            "at": 63404.44200003147
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.145,
+            "at": 63416.946000009775
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "CrRendererMain",
+            "ms": 3.484,
+            "at": 63396.3560000062
+          },
+          {
+            "name": "FireAnimationFrame",
+            "thread": "CrRendererMain",
+            "ms": 3.198,
+            "at": 63396.3900000155
+          },
+          {
+            "name": "v8.callFunction",
+            "thread": "CrRendererMain",
+            "ms": 3.184,
+            "at": 63396.399000018835
+          },
+          {
+            "name": "FunctionCall",
+            "thread": "CrRendererMain",
+            "ms": 3.173,
+            "at": 63396.40700003505
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "CrRendererMain",
+            "ms": 2.208,
+            "at": 63438.64500001073
+          },
+          {
+            "name": "FireAnimationFrame",
+            "thread": "CrRendererMain",
+            "ms": 1.936,
+            "at": 63438.67300000787
+          }
+        ],
+        "animation": 13,
+        "gc": 0,
+        "beginFrames": 61,
+        "gpu": 2,
+        "hostDelays": [
+          {
+            "start": 1798786826006.6743,
+            "ms": 52.32569999998668
+          }
+        ]
+      },
+      {
+        "frame": 3392,
+        "ms": 41.700000000004366,
+        "timestamp": 63479.4,
+        "previousGpuMs": 11.8525,
+        "cpuMs": 5,
+        "previousCpuMs": 1.9000000059604645,
+        "callbacks": [
+          {
+            "start": 63404.4,
+            "priorCallback": 63405.19999998808,
+            "t": 63408.5,
+            "now": 63438.30000001192
+          },
+          {
+            "start": 63408.5,
+            "priorCallback": 63438.30000001192,
+            "t": 63437.7,
+            "now": 63440.69999998808
+          },
+          {
+            "start": 63437.7,
+            "priorCallback": 63440.69999998808,
+            "t": 63441.9,
+            "now": 63483.09999999404
+          },
+          {
+            "start": 63441.9,
+            "priorCallback": 63483.09999999404,
+            "t": 63479.4,
+            "now": 63491.30000001192
+          }
+        ],
+        "longest": [
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "CrRendererMain",
+            "ms": 20.643,
+            "at": 63462.64500001073
+          },
+          {
+            "name": "FireAnimationFrame",
+            "thread": "CrRendererMain",
+            "ms": 6.72,
+            "at": 63476.35900002718
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "CrRendererMain",
+            "ms": 4.869,
+            "at": 63453.574000030756
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.178,
+            "at": 63458.5720000267
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.166,
+            "at": 63479.42600002885
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.162,
+            "at": 63441.92300000787
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.162,
+            "at": 63446.09200000763
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.162,
+            "at": 63466.92100003362
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.157,
+            "at": 63475.260000020266
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.156,
+            "at": 63437.760000020266
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.156,
+            "at": 63471.09300002456
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.154,
+            "at": 63433.59800001979
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.154,
+            "at": 63462.75900003314
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.149,
+            "at": 63450.26100000739
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.149,
+            "at": 63454.418000012636
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "CrGpuMain",
+            "ms": 2.509,
+            "at": 63441.2500000298
+          },
+          {
+            "name": "Scheduler::RunTask",
+            "thread": "CrGpuMain",
+            "ms": 2.502,
+            "at": 63441.25300002098
+          },
+          {
+            "name": "GpuChannel::ExecuteDeferredRequest",
+            "thread": "CrGpuMain",
+            "ms": 2.494,
+            "at": 63441.254000008106
+          }
+        ],
+        "animation": 7,
+        "gc": 0,
+        "beginFrames": 59,
+        "gpu": 4,
+        "hostDelays": [
+          {
+            "start": 1798786826006.6743,
+            "ms": 52.32569999998668
+          }
+        ]
+      }
+    ]
+  },
+  "mainThread": {
+    "metrics": {
+      "Timestamp": 197039.984213,
+      "AudioHandlers": 0,
+      "AudioWorkletProcessors": 0,
+      "Documents": 3,
+      "Frames": 2,
+      "JSEventListeners": 190,
+      "LayoutObjects": 91,
+      "MediaKeySessions": 0,
+      "MediaKeys": 0,
+      "Nodes": 439,
+      "Resources": 78,
+      "ContextLifecycleStateObservers": 12,
+      "V8PerContextDatas": 2,
+      "WorkerGlobalScopes": 2,
+      "UACSSResources": 0,
+      "RTCPeerConnections": 0,
+      "ResourceFetchers": 5,
+      "AdSubframes": 0,
+      "DetachedScriptStates": 0,
+      "ArrayBufferContents": 2382,
+      "LayoutCount": 0,
+      "RecalcStyleCount": 0,
+      "LayoutDuration": 0,
+      "RecalcStyleDuration": 0,
+      "DevToolsCommandDuration": 0.000027,
+      "ScriptDuration": 0,
+      "V8CompileDuration": 0,
+      "TaskDuration": 0.001155,
+      "TaskOtherDuration": 0.001128,
+      "ThreadTime": 0.000874,
+      "ProcessTime": 3.486534,
+      "JSHeapUsedSize": 12419220,
+      "JSHeapTotalSize": 34226176,
+      "FirstMeaningfulPaint": 0,
+      "DomContentLoaded": 197037.376348,
+      "NavigationStart": 197037.252498
+    },
+    "last": {
+      "Timestamp": 197147.871046,
+      "AudioHandlers": 0,
+      "AudioWorkletProcessors": 0,
+      "Documents": 1,
+      "Frames": 1,
+      "JSEventListeners": 68,
+      "LayoutObjects": 165,
+      "MediaKeySessions": 0,
+      "MediaKeys": 0,
+      "Nodes": 409,
+      "Resources": 13,
+      "ContextLifecycleStateObservers": 11,
+      "V8PerContextDatas": 2,
+      "WorkerGlobalScopes": 2,
+      "UACSSResources": 0,
+      "RTCPeerConnections": 0,
+      "ResourceFetchers": 1,
+      "AdSubframes": 0,
+      "DetachedScriptStates": 0,
+      "ArrayBufferContents": 631,
+      "LayoutCount": 20,
+      "RecalcStyleCount": 21,
+      "LayoutDuration": 0.009589,
+      "RecalcStyleDuration": 0.003725,
+      "DevToolsCommandDuration": 0.003856,
+      "ScriptDuration": 19.562306,
+      "V8CompileDuration": 0,
+      "TaskDuration": 27.555521,
+      "TaskOtherDuration": 7.976045,
+      "ThreadTime": 24.61355,
+      "ProcessTime": 39.189403,
+      "JSHeapUsedSize": 24759796,
+      "JSHeapTotalSize": 44711936,
+      "FirstMeaningfulPaint": 197037.411087,
+      "DomContentLoaded": 197037.376348,
+      "NavigationStart": 197037.252498
+    },
+    "mainDutyPct": 25.5400638185392
+  },
+  "gpuMsPerSecond": 654.1078161325638,
+  "end": {
+    "now": 110622.19999998808,
+    "resources": 31,
+    "heap": 51800192,
+    "runtime": {
+      "stage": "ready",
+      "interactive": true,
+      "complete": true,
+      "lost": false,
+      "finishes": {
+        "salon": "ktx2",
+        "merino": "ktx2",
+        "oak": "ktx2",
+        "normal": "ktx2",
+        "finish": "ktx2"
+      },
+      "jobs": {
+        "/assets/hearth/phase2b3f/v1/oak.webp": {
+          "zone": "fireside",
+          "priority": 50,
+          "status": "ready",
+          "attempts": 1,
+          "start": 679.4000000059605,
+          "end": 1127.9000000059605
+        },
+        "/assets/hearth/phase2b3f/v1/normal.webp": {
+          "zone": "fireside",
+          "priority": 50,
+          "status": "ready",
+          "attempts": 1,
+          "start": 680.5999999940395,
+          "end": 1129.199999988079
+        },
+        "/assets/hearth/phase2b3f/v1/finish.webp": {
+          "zone": "fireside",
+          "priority": 50,
+          "status": "ready",
+          "attempts": 1,
+          "start": 680.8000000119209,
+          "end": 1130
+        },
+        "/assets/hearth/phase2b3d1/v1/silk.webp": {
+          "zone": "fireside",
+          "priority": 50,
+          "status": "ready",
+          "attempts": 1,
+          "start": 681.0999999940395,
+          "end": 1130.800000011921
+        },
+        "/assets/hearth/phase2b3d1/v1/lighting/indirect.png": {
+          "zone": "fireside",
+          "priority": 50,
+          "status": "ready",
+          "attempts": 1,
+          "start": 1130.5999999940395,
+          "end": 1238.4000000059605
+        },
+        "/assets/hearth/phase2b3d/v2/contact.png": {
+          "zone": "fireside",
+          "priority": 50,
+          "status": "ready",
+          "attempts": 1,
+          "start": 1174.199999988079,
+          "end": 1256.0999999940395
+        },
+        "/assets/hearth/phase2b3d1/v1/lighting/fen.png": {
+          "zone": "fireside",
+          "priority": 50,
+          "status": "ready",
+          "attempts": 1,
+          "start": 1178,
+          "end": 1256.800000011921
+        },
+        "/assets/hearth/phase2b3d1/v1/extension/fen-contact.png": {
+          "zone": "fireside",
+          "priority": 50,
+          "status": "ready",
+          "attempts": 1,
+          "start": 1238.0999999940395,
+          "end": 1278.300000011921
+        },
+        "/assets/hearth/phase2b3d1/v1/extension/east.png": {
+          "zone": "fireside",
+          "priority": 50,
+          "status": "ready",
+          "attempts": 1,
+          "start": 1255.800000011921,
+          "end": 1318.300000011921
+        },
+        "/assets/hearth/phase2b3f/v1/merino.webp": {
+          "zone": "fireside",
+          "priority": 50,
+          "status": "ready",
+          "attempts": 1,
+          "start": 1256.5999999940395,
+          "end": 1316.800000011921
+        },
+        "/assets/hearth/phase2b3f/v1/salon.webp": {
+          "zone": "fireside",
+          "priority": 50,
+          "status": "ready",
+          "attempts": 1,
+          "start": 1278,
+          "end": 1323.9000000059605
+        },
+        "/assets/hearth/phase2b3e/v1/veneer.webp": {
+          "zone": "fireside",
+          "priority": 50,
+          "status": "ready",
+          "attempts": 1,
+          "start": 1305.5999999940395,
+          "end": 1329.9000000059605
+        },
+        "/assets/hearth/phase2b3e/v1/cut.webp": {
+          "zone": "fireside",
+          "priority": 50,
+          "status": "ready",
+          "attempts": 1,
+          "start": 1316.5,
+          "end": 1333.300000011921
+        },
+        "/assets/fireplace/fireplace-v1.glb": {
+          "zone": "fireside",
+          "priority": 100,
+          "status": "ready",
+          "attempts": 1,
+          "start": 1127.4000000059605,
+          "end": 1305.9000000059605
+        },
+        "/assets/hearth/phase2b3d1/v1/pair.glb": {
+          "zone": "fireside",
+          "priority": 100,
+          "status": "ready",
+          "attempts": 1,
+          "start": 1128.699999988079,
+          "end": 1178.300000011921
+        },
+        "/assets/hearth/phase2b3d1/v1/extension/east.glb": {
+          "zone": "fireside",
+          "priority": 100,
+          "status": "ready",
+          "attempts": 1,
+          "start": 1129.5999999940395,
+          "end": 1174.5999999940395
+        },
+        "basis": {
+          "zone": "fireside",
+          "priority": 20,
+          "status": "ready",
+          "attempts": 1,
+          "start": 1972.300000011921,
+          "end": 2001.9000000059605
+        },
+        "/assets/hearth/phase2b3e/v1/salon.ktx2": {
+          "zone": "fireside",
+          "priority": 10,
+          "status": "ready",
+          "attempts": 1,
+          "start": 2010.5,
+          "end": 2363.5999999940395
+        },
+        "/assets/hearth/phase2b3e/v1/merino.ktx2": {
+          "zone": "fireside",
+          "priority": 10,
+          "status": "ready",
+          "attempts": 1,
+          "start": 2010.9000000059605,
+          "end": 2601.800000011921
+        },
+        "/assets/hearth/phase2b3d1/v1/oak.ktx2": {
+          "zone": "fireside",
+          "priority": 10,
+          "status": "ready",
+          "attempts": 1,
+          "start": 2011.0999999940395,
+          "end": 2486.9000000059605
+        },
+        "/assets/hearth/phase2b3d1/v1/normal.ktx2": {
+          "zone": "fireside",
+          "priority": 10,
+          "status": "ready",
+          "attempts": 1,
+          "start": 2011.0999999940395,
+          "end": 2524.5
+        },
+        "/assets/hearth/phase2b3d1/v1/finish.ktx2": {
+          "zone": "fireside",
+          "priority": 10,
+          "status": "ready",
+          "attempts": 1,
+          "start": 2362.800000011921,
+          "end": 2556.9000000059605
+        }
+      },
+      "budget": 1296000,
+      "changes": [],
+      "limit": "high",
+      "rate": 60,
+      "programs": 45,
+      "frozen": true
+    },
+    "snapshot": {
+      "mode": "walking",
+      "position": [
+        0,
+        0,
+        0.12442901174335143
+      ],
+      "camera": [
+        0,
+        1.66,
+        0.12442901174335143
+      ],
+      "yaw": 0,
+      "pitch": -0.065,
+      "velocity": [
+        0,
+        0,
+        3.7487314829051706e-271
+      ],
+      "keys": [],
+      "active": true,
+      "seat": null,
+      "nearby": null,
+      "colliding": null,
+      "calls": 105,
+      "triangles": 311646,
+      "fps": 59.99612928198214,
+      "reducedMotion": false,
+      "quality": "auto",
+      "pixelRatio": 1,
+      "pointerLocked": true,
+      "gpu": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    }
+  }
+}

@@ -1,6 +1,6 @@
 {
-  "milestone": "2B.3C.1",
-  "source": "Stage 3 verified restoration and historical originals with Phase 2B.3C.1 per artifacts/phase2b3c/asset-manifest.v1.json",
+  "milestone": "2B.3E",
+  "source": "Stage 3 verified restoration and historical originals with Phase 2B.3C.1 per artifacts/phase2b3c/asset-manifest.v1.json and the verified lamp edition per artifacts/phase2b3e/reference/edition.json",
   "assets": {
     ".local/recover/blender/authored/phase2b2/sources/bark_brown_01_diff_2k.jpg": "0cdd066f34d357fdbf7eb99159e668a6dc346bb7fd093a9e27058eb827d09b9a",
     ".local/recover/blender/authored/phase2b2/sources/bark_brown_01_disp_2k.png": "7d2c56b93806701c4260e8d353949d01010301a6daa6e465d5e5e1a18d4b1465",
@@ -106,6 +106,7 @@
     "blender/source-assets/phase2b3c/origin0.png": "9087b3d135d7d85c231d81e6fa08321413fcf9ede10d06ae1c61442065cfac4c",
     "blender/source-assets/phase2b3c/origin1.png": "28cd571b453feb7552d24f23c77dd89cc8b835daadba6a3a10bb1c695a964eb9",
     "blender/source-assets/phase2b3c/plaque.png": "611619dcf55d0cd47a45e6b52975cc8f02891664aee1f60e439bd22aea5f87e2",
-    "blender/source-assets/phase2b3c/steam.png": "dc922ae30bdde6e68c82732d7a18a3b92a851600322805be703f0437799d73c2"
+    "blender/source-assets/phase2b3c/steam.png": "dc922ae30bdde6e68c82732d7a18a3b92a851600322805be703f0437799d73c2",
+    "blender/authored/phase2b3e/Winter-Cafe-2B3E-r2.blend": "f5ea3246a8a1b466bcc481d9b470c1251b404dc9944f1c37cdb5d9743f449776"
   }
 }

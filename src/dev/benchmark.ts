@@ -20,7 +20,7 @@ interface TimerExtension {
 }
 
 // Query the GPU asynchronously. Never force a pipeline flush or infer GPU time from FPS.
-class GpuTimer {
+export class GpuTimer {
   private readonly ext: TimerExtension | null;
   private pending: WebGLQuery[] = [];
   private current: WebGLQuery | null = null;
@@ -120,6 +120,8 @@ export class Benchmark {
     const r = this.run;
     if (r && r.remaining === 0 && Number.isFinite(r.previous) && !r.done) r.gpu.begin();
   }
+
+  get lastGpu() { return this.run?.gpu.times.at(-1); }
 
   afterDraw(timestamp: number, cpuMs: number) {
     const r = this.run;

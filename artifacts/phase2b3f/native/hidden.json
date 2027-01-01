@@ -1,0 +1,199 @@
+{
+  "commit": "6484efa6825343333952c1154e5cb94623701f1d",
+  "power": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)",
+  "createdUTC": "2027-01-01T06:41:12.325Z",
+  "powerSupply": "Online",
+  "system": "10.0.26300",
+  "logicalCores": 22,
+  "ram": 33736097792,
+  "sourceDirty": true,
+  "assetVersion": "2B.3F / entry v1 + 3E v1 + 3D.1 v1",
+  "release": "1855f61e3ff26436def8decc090d28d5d064142173b4d0bc54c79681e6dbe7b7",
+  "headless": false,
+  "backgroundDesktop": true,
+  "platform": "win32",
+  "cpu": "Intel(R) Core(TM) Ultra 9 185H",
+  "browser": "161.0.8219.4",
+  "size": {
+    "width": 1440,
+    "height": 900
+  },
+  "ratio": 1,
+  "productionHash": "1421e5511682015361ebe384329eeeec9421dfd232621ba904ae83fedea1da34",
+  "duration": 0,
+  "rounds": 1,
+  "variants": "B",
+  "gpu": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "version": "Chrome/161.0.8219.4",
+  "first": {
+    "duty": 0.000557,
+    "seconds": 195958.238446,
+    "stats": {
+      "mode": "seated",
+      "seat": "D",
+      "quality": "balanced",
+      "active": true,
+      "seatedRate": 60,
+      "benchmark": false,
+      "uncapped": false,
+      "fps": 59.98800239952027,
+      "frameMs": 16.669999999999952,
+      "cpuMs": 2.1,
+      "draws": 128,
+      "simulationTime": 2.1375,
+      "calls": 95,
+      "triangles": 308032,
+      "geometries": 71,
+      "textures": 63,
+      "width": 1440,
+      "height": 900
+    },
+    "hidden": false,
+    "phase": 5.237500000000012,
+    "requests": 31,
+    "dom": {
+      "documents": 1,
+      "nodes": 429,
+      "jsEventListeners": 165
+    },
+    "memory": {
+      "usedSize": 13398316,
+      "totalSize": 33030144,
+      "embedderHeapUsedSize": 18606616,
+      "backingStorageSize": 36905477
+    }
+  },
+  "samples": [
+    {
+      "label": "hidden",
+      "before": {
+        "duty": 0.055721,
+        "seconds": 195958.939668,
+        "stats": {
+          "mode": "seated",
+          "seat": "D",
+          "quality": "balanced",
+          "active": false,
+          "seatedRate": 60,
+          "benchmark": false,
+          "uncapped": false,
+          "fps": 0,
+          "frameMs": null,
+          "cpuMs": null,
+          "draws": 129,
+          "simulationTime": 2.1550000000000002,
+          "calls": 0,
+          "triangles": 0,
+          "geometries": 71,
+          "textures": 63,
+          "width": 1440,
+          "height": 900
+        },
+        "hidden": true,
+        "phase": 5.255000000000012,
+        "requests": 31,
+        "dom": {
+          "documents": 1,
+          "nodes": 429,
+          "jsEventListeners": 165
+        },
+        "memory": {
+          "usedSize": 13454624,
+          "totalSize": 33030144,
+          "embedderHeapUsedSize": 18608840,
+          "backingStorageSize": 36905477
+        }
+      },
+      "after": {
+        "duty": 0.076731,
+        "seconds": 195970.995578,
+        "stats": {
+          "mode": "seated",
+          "seat": "D",
+          "quality": "balanced",
+          "active": false,
+          "seatedRate": 60,
+          "benchmark": false,
+          "uncapped": false,
+          "fps": 0,
+          "frameMs": null,
+          "cpuMs": null,
+          "draws": 129,
+          "simulationTime": 2.1550000000000002,
+          "calls": 0,
+          "triangles": 0,
+          "geometries": 71,
+          "textures": 63,
+          "width": 1440,
+          "height": 900
+        },
+        "hidden": true,
+        "phase": 5.255000000000012,
+        "requests": 31,
+        "dom": {
+          "documents": 1,
+          "nodes": 429,
+          "jsEventListeners": 165
+        },
+        "memory": {
+          "usedSize": 13468652,
+          "totalSize": 33030144,
+          "embedderHeapUsedSize": 18608840,
+          "backingStorageSize": 36905477
+        }
+      },
+      "draws": 0,
+      "mainDutyPct": 0.17427137395690454
+    }
+  ],
+  "changes": [
+    [
+      "hidden",
+      129,
+      9832.100000023842
+    ],
+    [
+      "visible",
+      129,
+      22543.90000000596
+    ]
+  ],
+  "resumed": {
+    "duty": 0.13182,
+    "seconds": 195971.223979,
+    "stats": {
+      "mode": "seated",
+      "seat": "D",
+      "quality": "balanced",
+      "active": true,
+      "seatedRate": 60,
+      "benchmark": false,
+      "uncapped": false,
+      "fps": 0,
+      "frameMs": null,
+      "cpuMs": null,
+      "draws": 142,
+      "simulationTime": 2.354900000000002,
+      "calls": 95,
+      "triangles": 308032,
+      "geometries": 71,
+      "textures": 63,
+      "width": 1440,
+      "height": 900
+    },
+    "hidden": false,
+    "phase": 5.4549000000000145,
+    "requests": 31,
+    "dom": {
+      "documents": 1,
+      "nodes": 429,
+      "jsEventListeners": 165
+    },
+    "memory": {
+      "usedSize": 14016456,
+      "totalSize": 33030144,
+      "embedderHeapUsedSize": 18646256,
+      "backingStorageSize": 36905477
+    }
+  }
+}

@@ -1,3 +1,4 @@
+import { Delivery, deadline, mark } from './delivery';
 import {
   LinearSRGBColorSpace, MeshStandardMaterial, NoColorSpace, RepeatWrapping, SRGBColorSpace,
   TextureLoader, type ColorRepresentation, type Object3D, type Texture, type WebGLRenderer,
@@ -45,7 +46,32 @@ export class AssetLibrary {
   private loaders?: Promise<ReturnType<typeof import('./loaders').createLoaders>>;
   private disposed = false;
 
-  constructor(private renderer: WebGLRenderer) {}
+  constructor(private renderer: WebGLRenderer, readonly delivery?: Delivery) {}
+
+  private request<T>(url: string, decode: (bytes: ArrayBuffer) => Promise<T>) {
+    const detail = /\.ktx2$/.test(url);
+    const priority = url.endsWith('.glb') ? 100 : detail ? 10 : 50;
+    return this.delivery!.run(url, { zone: 'fireside', priority, retries: detail ? 0 : 1 }, parent =>
+      deadline(parent, async signal => {
+        const response = await fetch(url, { signal, priority: priority === 100 ? 'high' : detail ? 'low' : 'auto' });
+        if (!response.ok) throw Error(url + ' HTTP ' + response.status);
+        const bytes = await response.arrayBuffer();
+        signal.throwIfAborted();
+        const name = url.split('/').pop()!;
+        mark('decode:' + name);
+        const value = await decode(bytes);
+        mark('decoded:' + name);
+        return value;
+      }));
+  }
+
+  // Only for an exclusive sampler after all of its material slots have moved.
+  retire(url: string, texture: Texture) {
+    this.delivery?.forget(url);
+    this.sources.delete(url);
+    this.textures.delete(JSON.stringify([url, texture.colorSpace, null]));
+    this.resources.release(texture);
+  }
 
   private check() {
     if (this.disposed) {
@@ -76,8 +102,16 @@ export class AssetLibrary {
     const { gltf, clone } = await this.formats();
     this.check();
     const model = await cached(this.models, url, async () => {
-      const result = await gltf.loadAsync(url);
-      result.scenes.forEach(scene => this.resources.collect(scene));
+      const result = this.delivery
+        ? await this.request(url, async bytes => {
+            const data = await gltf.parseAsync(bytes, url.slice(0, url.lastIndexOf('/') + 1));
+            // A parse may complete after cancellation.
+            data.scenes.forEach(scene => this.resources.collect(scene));
+            this.check();
+            return data;
+          })
+        : await gltf.loadAsync(url);
+      if (!this.delivery) result.scenes.forEach(scene => this.resources.collect(scene));
       this.check();
       return result;
     });
@@ -102,6 +136,23 @@ export class AssetLibrary {
     const repeat = scale && !baked ? textureRepeat(scale) : null;
     return cached(this.textures, JSON.stringify([url, space, repeat]), async () => {
       const source = await cached(this.sources, url, async () => {
+        if (this.delivery) {
+          return this.request<Texture>(url, async bytes => {
+            let image: Texture;
+            if (url.endsWith('.ktx2')) {
+              const { ktx } = await this.formats();
+              this.check();
+              image = await new Promise<Texture>((resolve,reject) => ktx.parse(bytes,resolve,reject));
+            } else {
+              const local = URL.createObjectURL(new Blob([bytes]));
+              try { image = await this.images.loadAsync(local); }
+              finally { URL.revokeObjectURL(local); }
+            }
+            // Only cloned samplers are submitted. A retired CPU source can be collected.
+            if (this.disposed) { image.dispose(); this.check(); }
+            return image;
+          });
+        }
         const loader = /\.ktx2(?:[?#]|$)/i.test(url) ? (await this.formats()).ktx : this.images;
         this.check();
         const image = await loader.loadAsync(url);
@@ -112,6 +163,7 @@ export class AssetLibrary {
       this.check();
       // Each sampler has its own transform, UV set and transfer function.
       const texture = source.clone();
+      if (this.delivery) texture.userData.sourceURL = url;
       texture.colorSpace = space;
       texture.channel = baked ? 1 : 0;
       texture.flipY = false; // glTF UV orientation
@@ -140,6 +192,7 @@ export class AssetLibrary {
   dispose(scene?: Object3D) {
     if (this.disposed) return;
     this.disposed = true;
+    this.delivery?.dispose();
     this.instances.forEach(root => this.release(root));
     if (scene) this.resources.collect(scene);
     this.resources.dispose();

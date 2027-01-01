@@ -2,6 +2,16 @@
 
 This directory contains development tools for exporting the existing café, constructing a Blender master, importing the five seated cameras, rendering Camera D and checking alignment. It does not supply browser runtime assets. The original procedural constructors, room dimensions, seat poses and public controls remain the source of truth. No art pass is included.
 
+## Browser runtime · Phase 2B.3F
+
+[Runtime guide](../PHASE2B3F.md) · [Private Windows benchmark](phase2b3f/README.md) · [Entry assets](../public/assets/hearth/phase2b3f/v1/edition.json)
+
+This pass creates browser derivatives from a measured 3E entrance and existing maps. The 3E r2 Blender reference, authored geometry, cameras, receivers and reconstruction inputs stay unchanged.
+
+## Fireside study · Phase 2B.3E
+
+The [edition recipe](phase2b3e/README.md) preserves the 3C master and adds an inset-lamp reference. Its two sets of Cycles views use live browser matrices. The runtime foreground and corrected fuel stack are independent derivatives. Use the [manifest](../artifacts/phase2b3e/release.json) to verify protected sources and Git assets separately.
+
 ## Shared surfaces and support checks · Phase 2B.3D.1
 
 The [versioned conversion and validation tools](phase2b3d1/README.md) reuse the corrected 3D pair. A new low-detail bay comes from the adjacent 3C collection. The left chair shares the right chair's geometry. No artist master is written. See the [release and testing record](../PHASE2B3D1.md).

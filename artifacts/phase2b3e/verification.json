@@ -1,0 +1,288 @@
+{
+  "phase": "2B.3E",
+  "date": "2026-12-31",
+  "base": "6484efa6825343333952c1154e5cb94623701f1d",
+  "dirty": true,
+  "indexSHA256": "7aa18bc729a06215b74c1f0173be12849b0b8233d609f4336f10470b44e11462",
+  "git": {
+    "initialClean": true,
+    "objectCheck": "passed",
+    "branch": "main",
+    "upstream": "origin/main",
+    "ahead": 0,
+    "behind": 0,
+    "pushed": false
+  },
+  "tests": {
+    "typecheck": true,
+    "production": true,
+    "unit": 26,
+    "browser": 32,
+    "handoff": 23,
+    "preservation": 7,
+    "placement": 8,
+    "powerHistories": 4,
+    "retainedContacts": 180,
+    "newRelationships": 11,
+    "woodPieces": 5,
+    "injectedRejected": 6
+  },
+  "assets": {
+    "unchangedRuntimeChecks": 15,
+    "protectedFiles": 126,
+    "deep": "passed",
+    "offlinePackedImages": {
+      "2B.3B": 46,
+      "2B.3C": 56
+    },
+    "separateEdition": {
+      "file": "blender/authored/phase2b3e/Winter-Cafe-2B3E-r2.blend",
+      "sha256": "f5ea3246a8a1b466bcc481d9b470c1251b404dc9944f1c37cdb5d9743f449776",
+      "packedImages": 56,
+      "correctionTransformMaxError": 0,
+      "reference": "artifacts/phase2b3e/reference/edition.json"
+    },
+    "historicalFilesOverwritten": false,
+    "issues": [
+      "First new Blender draft omitted one unused packed image. Retained separately outside the active checkout. r2 verifies all 56 images."
+    ]
+  },
+  "handoff": {
+    "accepted": null,
+    "latest": null,
+    "verifiedReceivingComputers": [],
+    "pendingSendBytes": 1356655865,
+    "pendingRestoreBytes": 0,
+    "uncovered": [],
+    "missingOrChangedApproved": [],
+    "unreadable": [],
+    "sendDryRunExit": 1,
+    "reason": "Review, commit and push source changes before switching computers",
+    "published": false
+  },
+  "viewer": {
+    "matchedPoses": 12,
+    "browserPoses": 18,
+    "sources": 10,
+    "verifiedImages": 120,
+    "motionFrames": 16,
+    "wideCaptures": 2,
+    "controls": [
+      "swap",
+      "divider",
+      "actual pixels",
+      "mobile width"
+    ],
+    "result": "passed"
+  },
+  "limits": [
+    "Local computer only. Renderer timings exclude headless regressions.",
+    "Full WebGL recovery test reloads after restoration.",
+    "Cold start is fresh Chromium with OS and driver caches retained.",
+    "ANGLE reported X4122 arithmetic precision warnings. No shader link failures."
+  ],
+  "browserRun": {
+    "stats": {
+      "startTime": "2027-01-01T01:20:59.075Z",
+      "duration": 197569.71699999998,
+      "expected": 32,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "checks": [
+      {
+        "file": "assets.browser.ts",
+        "name": "lazy GLB, PBR maps, KTX2 transcoding, cache reuse and disposal leave colliders intact",
+        "ok": true,
+        "durationMs": 13302
+      },
+      {
+        "file": "hearth.browser.ts",
+        "name": "geometry preserves six views, paired batches, both stair directions and seated lifecycle",
+        "ok": true,
+        "durationMs": 8061
+      },
+      {
+        "file": "hearth.browser.ts",
+        "name": "baked preserves six views, paired batches, both stair directions and seated lifecycle",
+        "ok": true,
+        "durationMs": 4215
+      },
+      {
+        "file": "hearth.browser.ts",
+        "name": "optimized preserves six views, paired batches, both stair directions and seated lifecycle",
+        "ok": true,
+        "durationMs": 4480
+      },
+      {
+        "file": "hearth.browser.ts",
+        "name": "expanded preserves six views, paired batches, both stair directions and seated lifecycle",
+        "ok": true,
+        "durationMs": 4193
+      },
+      {
+        "file": "hearth.browser.ts",
+        "name": "fireside preserves six views, paired batches, both stair directions and seated lifecycle",
+        "ok": true,
+        "durationMs": 30064
+      },
+      {
+        "file": "hearth.browser.ts",
+        "name": "still preserves six views, paired batches, both stair directions and seated lifecycle",
+        "ok": true,
+        "durationMs": 4288
+      },
+      {
+        "file": "hearth.browser.ts",
+        "name": "failed model or light texture keeps the procedural pair and authored fireplace on re-entry",
+        "ok": true,
+        "durationMs": 7677
+      },
+      {
+        "file": "hearth.browser.ts",
+        "name": "codec failure retries only the surfaces with WebP and keeps the authored shelf lighting",
+        "ok": true,
+        "durationMs": 2125
+      },
+      {
+        "file": "hearth.browser.ts",
+        "name": "incomplete extensions restore the entire procedural set and allow subsequent re-entry",
+        "ok": true,
+        "durationMs": 13701
+      },
+      {
+        "file": "hearth.browser.ts",
+        "name": "expanded context loss stops drawing and reload recovers the same scene",
+        "ok": true,
+        "durationMs": 4133
+      },
+      {
+        "file": "hearth.browser.ts",
+        "name": "fireside context loss stops drawing and reload recovers the same scene",
+        "ok": true,
+        "durationMs": 5167
+      },
+      {
+        "file": "hearth.browser.ts",
+        "name": "a single rejected salon plate retries WebP, missing finish and unavailable lighting restore intact tiers",
+        "ok": true,
+        "durationMs": 11617
+      },
+      {
+        "file": "hearth.browser.ts",
+        "name": "active steam, suspension, resume, reduced motion and static comparison use one local clock",
+        "ok": true,
+        "durationMs": 9342
+      },
+      {
+        "file": "phase2a.browser.ts",
+        "name": "the normal production URL exposes no developer controls",
+        "ok": true,
+        "durationMs": 1640
+      },
+      {
+        "file": "phase2a.browser.ts",
+        "name": "F3 metrics, F4 canvas-only capture and F6 camera download work on the developer URL",
+        "ok": true,
+        "durationMs": 3674
+      },
+      {
+        "file": "phase2a.browser.ts",
+        "name": "seated limiter, suspension, benchmark cancellation and standing restore the correct state",
+        "ok": true,
+        "durationMs": 7493
+      },
+      {
+        "file": "phase2b.browser.ts",
+        "name": "the production Camera D frame matches the isolated exporter and preserves collision geometry",
+        "ok": true,
+        "durationMs": 1549
+      },
+      {
+        "file": "phase2b2.browser.ts",
+        "name": "authored fireplace round trip preserves D, landmarks, collisions and suspend/resume/stand",
+        "ok": true,
+        "durationMs": 2875
+      },
+      {
+        "file": "phase2b2.browser.ts",
+        "name": "missing authored GLB restores the exact original visible fireplace",
+        "ok": true,
+        "durationMs": 1708
+      },
+      {
+        "file": "phase2b2.browser.ts",
+        "name": "authored GLB PBR channels and cached resources survive instance release and dispose once",
+        "ok": true,
+        "durationMs": 1760
+      },
+      {
+        "file": "world.browser.ts",
+        "name": "complete A → B → E → upstairs C → downstairs D walk and seating circuit",
+        "ok": true,
+        "durationMs": 15804
+      },
+      {
+        "file": "world.browser.ts",
+        "name": "west windows wrap the corner around a solid espresso bar",
+        "ok": true,
+        "durationMs": 3367
+      },
+      {
+        "file": "world.browser.ts",
+        "name": "the two window prompts follow the closest chair on each side of the table",
+        "ok": true,
+        "durationMs": 2529
+      },
+      {
+        "file": "world.browser.ts",
+        "name": "green lamp view is reachable directly from the entrance and listed in the field guide",
+        "ok": true,
+        "durationMs": 3244
+      },
+      {
+        "file": "world.browser.ts",
+        "name": "gallery tables have opposing chairs and an open walkway to the bar overlook",
+        "ok": true,
+        "durationMs": 3150
+      },
+      {
+        "file": "world.browser.ts",
+        "name": "the hearth is discoverable by walking straight ahead and from either side of the chair",
+        "ok": true,
+        "durationMs": 6691
+      },
+      {
+        "file": "world.browser.ts",
+        "name": "both table rows allow cross-traffic and leave the windows and stair clear",
+        "ok": true,
+        "durationMs": 3222
+      },
+      {
+        "file": "world.browser.ts",
+        "name": "standing keeps movement and drag look available if mouse recapture fails",
+        "ok": true,
+        "durationMs": 2948
+      },
+      {
+        "file": "world.browser.ts",
+        "name": "real keyboard movement, mouse look, collision, pointer release and blur",
+        "ok": true,
+        "durationMs": 3545
+      },
+      {
+        "file": "world.browser.ts",
+        "name": "reduced-motion seating, settings and isolated furniture collisions",
+        "ok": true,
+        "durationMs": 3528
+      },
+      {
+        "file": "world.browser.ts",
+        "name": "candlelit corner seat faces across the hall",
+        "ok": true,
+        "durationMs": 3292
+      }
+    ]
+  }
+}

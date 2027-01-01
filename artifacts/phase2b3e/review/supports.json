@@ -1,0 +1,349 @@
+{
+  "contacts": [
+    {
+      "object": "Merino",
+      "kind": "resting",
+      "offsetMm": 0,
+      "permittedDepthMm": 0,
+      "toleranceMm": 0.5,
+      "vertices": 6,
+      "hits": 6,
+      "support": "floor",
+      "gapMm": 0.0,
+      "status": "pass"
+    },
+    {
+      "object": "pedestal",
+      "kind": "resting",
+      "offsetMm": 0,
+      "permittedDepthMm": 0,
+      "toleranceMm": 0.5,
+      "vertices": 129,
+      "hits": 129,
+      "support": "Merino",
+      "gapMm": 0.0,
+      "status": "pass"
+    },
+    {
+      "object": "table",
+      "kind": "resting",
+      "offsetMm": 0,
+      "permittedDepthMm": 0,
+      "toleranceMm": 0.5,
+      "vertices": 193,
+      "hits": 1,
+      "support": "pedestal",
+      "gapMm": 0.0,
+      "status": "pass"
+    },
+    {
+      "object": "urn",
+      "kind": "resting",
+      "offsetMm": 0,
+      "permittedDepthMm": 0,
+      "toleranceMm": 0.5,
+      "vertices": 73,
+      "hits": 73,
+      "support": "floor",
+      "gapMm": 0.0,
+      "status": "pass"
+    },
+    {
+      "object": "saucer",
+      "kind": "resting",
+      "offsetMm": 0,
+      "permittedDepthMm": 0,
+      "toleranceMm": 0.5,
+      "vertices": 129,
+      "hits": 129,
+      "support": "table",
+      "gapMm": 0.0,
+      "status": "pass"
+    },
+    {
+      "object": "cup",
+      "kind": "resting",
+      "offsetMm": 0,
+      "permittedDepthMm": 0,
+      "toleranceMm": 0.5,
+      "vertices": 129,
+      "hits": 129,
+      "support": "saucer",
+      "gapMm": 0.0,
+      "status": "pass"
+    },
+    {
+      "object": "boards",
+      "kind": "resting",
+      "offsetMm": 0,
+      "permittedDepthMm": 0,
+      "toleranceMm": 0.5,
+      "vertices": 6,
+      "hits": 6,
+      "support": "table",
+      "gapMm": 0.0,
+      "status": "pass"
+    },
+    {
+      "object": "pages",
+      "kind": "resting",
+      "offsetMm": 0,
+      "permittedDepthMm": 0,
+      "toleranceMm": 0.5,
+      "vertices": 6,
+      "hits": 6,
+      "support": "boards",
+      "gapMm": 0.0,
+      "status": "pass"
+    },
+    {
+      "object": "temple",
+      "kind": "resting",
+      "offsetMm": 0,
+      "permittedDepthMm": 0,
+      "toleranceMm": 0.5,
+      "vertices": 6,
+      "hits": 6,
+      "support": "table",
+      "gapMm": -0.6056,
+      "status": "penetration"
+    },
+    {
+      "object": "temple",
+      "kind": "resting",
+      "offsetMm": 0,
+      "permittedDepthMm": 0,
+      "toleranceMm": 0.5,
+      "vertices": 6,
+      "hits": 6,
+      "support": "table",
+      "gapMm": -0.6056,
+      "status": "penetration"
+    },
+    {
+      "object": "Les neiges",
+      "kind": "offset",
+      "offsetMm": 0.13999999999999999,
+      "permittedDepthMm": 0,
+      "toleranceMm": 0.1,
+      "vertices": 6,
+      "hits": 6,
+      "support": "boards",
+      "gapMm": 0.14,
+      "status": "pass"
+    }
+  ],
+  "regressions": 6,
+  "retained": 180,
+  "books": 160,
+  "lamp": {
+    "scale": 0.59,
+    "shelfTop": 1.2545000314712524,
+    "footBottom": 1.2545000314712524,
+    "footSetback": 0.03289985656738281,
+    "shadeWidth": 0.1628398895263672,
+    "height": 0.29499995708465576,
+    "leftClearance": 0.029967546463012695,
+    "rightClearance": 0.029967546463012695,
+    "headroom": 0.17599999904632568,
+    "setback": 0.004580020904541016,
+    "light": [
+      2.430933952331543,
+      5.563499927520752,
+      1.4254001379013062
+    ],
+    "shiftX": {
+      "Volume.283": -0.023,
+      "Volume.284": -0.023,
+      "Volume.285": -0.023,
+      "Volume.286": -0.023,
+      "Volume.287": 0.036
+    }
+  },
+  "fuel": [
+    {
+      "object": "split 1",
+      "bounds": [
+        [
+          -0.73178,
+          0.30832
+        ],
+        [
+          5.25329,
+          5.74391
+        ],
+        [
+          0.25449,
+          0.4928
+        ]
+      ],
+      "gaps": {
+        "Runtime_Iron": -44.28
+      }
+    },
+    {
+      "object": "split 2",
+      "bounds": [
+        [
+          -0.4037,
+          0.696
+        ],
+        [
+          5.24519,
+          5.79975
+        ],
+        [
+          0.30641,
+          0.48995
+        ]
+      ],
+      "gaps": {
+        "Runtime_Iron": 0.29,
+        "split 1": -151.35
+      }
+    },
+    {
+      "object": "split 4",
+      "bounds": [
+        [
+          -0.45583,
+          0.33538
+        ],
+        [
+          5.48376,
+          5.86577
+        ],
+        [
+          0.36116,
+          0.53685
+        ]
+      ],
+      "gaps": {
+        "Runtime_Iron": 54.53,
+        "split 1": -57.86,
+        "split 2": -101.85
+      }
+    },
+    {
+      "object": "split 3",
+      "bounds": [
+        [
+          -0.56514,
+          0.49373
+        ],
+        [
+          5.33524,
+          5.6557
+        ],
+        [
+          0.38928,
+          0.61367
+        ]
+      ],
+      "gaps": {
+        "Runtime_Iron": 110.93,
+        "split 1": -18.49,
+        "split 2": -64.07,
+        "split 4": -66.58
+      }
+    },
+    {
+      "object": "split 5",
+      "bounds": [
+        [
+          0.13397,
+          0.65278
+        ],
+        [
+          5.41966,
+          5.7412
+        ],
+        [
+          0.41533,
+          0.56114
+        ]
+      ],
+      "gaps": {
+        "Runtime_Iron": 118.9,
+        "split 1": -1.12,
+        "split 2": 3.97,
+        "split 4": -62.46,
+        "split 3": -109.76
+      }
+    }
+  ],
+  "placements": {
+    "Fauteuil": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "Fen": [
+      0.48887208186052755,
+      0,
+      0.8723554823449863,
+      0,
+      0,
+      1,
+      0,
+      0,
+      -0.8723554823449863,
+      0,
+      0.48887208186052755,
+      0,
+      -5.585375115708915,
+      0,
+      -3.272566302038006,
+      1
+    ],
+    "Est": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "Rayon": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ]
+  }
+}

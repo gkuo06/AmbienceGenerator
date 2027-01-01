@@ -1,0 +1,2466 @@
+{
+  "commit": "6484efa6825343333952c1154e5cb94623701f1d",
+  "power": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)",
+  "createdUTC": "2027-01-01T05:40:27.622Z",
+  "powerSupply": "Online",
+  "system": "10.0.26300",
+  "logicalCores": 22,
+  "ram": 33736097792,
+  "sourceDirty": true,
+  "assetVersion": "2B.3F / entry v1 + 3E v1 + 3D.1 v1",
+  "release": "1855f61e3ff26436def8decc090d28d5d064142173b4d0bc54c79681e6dbe7b7",
+  "headless": false,
+  "backgroundDesktop": true,
+  "platform": "win32",
+  "cpu": "Intel(R) Core(TM) Ultra 9 185H",
+  "browser": "161.0.8219.4",
+  "size": {
+    "width": 1440,
+    "height": 900
+  },
+  "ratio": 1,
+  "productionHash": "1421e5511682015361ebe384329eeeec9421dfd232621ba904ae83fedea1da34",
+  "duration": 60000,
+  "rounds": 30,
+  "variants": "D",
+  "info": {
+    "gpu": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "hardware": {
+      "width": 1440,
+      "height": 900,
+      "api": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+    },
+    "runtime": {
+      "stage": "ready",
+      "interactive": true,
+      "complete": true,
+      "lost": false,
+      "finishes": {
+        "salon": "ktx2",
+        "merino": "ktx2",
+        "oak": "ktx2",
+        "normal": "ktx2",
+        "finish": "ktx2"
+      },
+      "jobs": {
+        "/assets/hearth/phase2b3f/v1/oak.webp": {
+          "zone": "fireside",
+          "priority": 50,
+          "status": "ready",
+          "attempts": 1,
+          "start": 651.2999999821186,
+          "end": 2120.5999999940395
+        },
+        "/assets/hearth/phase2b3f/v1/normal.webp": {
+          "zone": "fireside",
+          "priority": 50,
+          "status": "ready",
+          "attempts": 1,
+          "start": 652.5999999940395,
+          "end": 2120.2999999821186
+        },
+        "/assets/hearth/phase2b3f/v1/finish.webp": {
+          "zone": "fireside",
+          "priority": 50,
+          "status": "ready",
+          "attempts": 1,
+          "start": 652.7999999821186,
+          "end": 2119.5999999940395
+        },
+        "/assets/hearth/phase2b3d1/v1/silk.webp": {
+          "zone": "fireside",
+          "priority": 50,
+          "status": "ready",
+          "attempts": 1,
+          "start": 653,
+          "end": 2121
+        },
+        "/assets/hearth/phase2b3d1/v1/lighting/indirect.png": {
+          "zone": "fireside",
+          "priority": 50,
+          "status": "ready",
+          "attempts": 1,
+          "start": 2120.9000000059605,
+          "end": 2206.5
+        },
+        "/assets/hearth/phase2b3d/v2/contact.png": {
+          "zone": "fireside",
+          "priority": 50,
+          "status": "ready",
+          "attempts": 1,
+          "start": 2188.7999999821186,
+          "end": 2263
+        },
+        "/assets/hearth/phase2b3d1/v1/lighting/fen.png": {
+          "zone": "fireside",
+          "priority": 50,
+          "status": "ready",
+          "attempts": 1,
+          "start": 2192.199999988079,
+          "end": 2264.7999999821186
+        },
+        "/assets/hearth/phase2b3d1/v1/extension/fen-contact.png": {
+          "zone": "fireside",
+          "priority": 50,
+          "status": "ready",
+          "attempts": 1,
+          "start": 2206.0999999940395,
+          "end": 2271.4000000059605
+        },
+        "/assets/hearth/phase2b3d1/v1/extension/east.png": {
+          "zone": "fireside",
+          "priority": 50,
+          "status": "ready",
+          "attempts": 1,
+          "start": 2262.5999999940395,
+          "end": 2336.199999988079
+        },
+        "/assets/hearth/phase2b3f/v1/merino.webp": {
+          "zone": "fireside",
+          "priority": 50,
+          "status": "ready",
+          "attempts": 1,
+          "start": 2264.5999999940395,
+          "end": 2341.7999999821186
+        },
+        "/assets/hearth/phase2b3f/v1/salon.webp": {
+          "zone": "fireside",
+          "priority": 50,
+          "status": "ready",
+          "attempts": 1,
+          "start": 2271.0999999940395,
+          "end": 2342.4000000059605
+        },
+        "/assets/hearth/phase2b3e/v1/veneer.webp": {
+          "zone": "fireside",
+          "priority": 50,
+          "status": "ready",
+          "attempts": 1,
+          "start": 2319.7999999821186,
+          "end": 2349.699999988079
+        },
+        "/assets/hearth/phase2b3e/v1/cut.webp": {
+          "zone": "fireside",
+          "priority": 50,
+          "status": "ready",
+          "attempts": 1,
+          "start": 2335.9000000059605,
+          "end": 2353
+        },
+        "/assets/fireplace/fireplace-v1.glb": {
+          "zone": "fireside",
+          "priority": 100,
+          "status": "ready",
+          "attempts": 1,
+          "start": 2119.2999999821186,
+          "end": 2320.0999999940395
+        },
+        "/assets/hearth/phase2b3d1/v1/pair.glb": {
+          "zone": "fireside",
+          "priority": 100,
+          "status": "ready",
+          "attempts": 1,
+          "start": 2120,
+          "end": 2189.4000000059605
+        },
+        "/assets/hearth/phase2b3d1/v1/extension/east.glb": {
+          "zone": "fireside",
+          "priority": 100,
+          "status": "ready",
+          "attempts": 1,
+          "start": 2120.4000000059605,
+          "end": 2192.5999999940395
+        },
+        "basis": {
+          "zone": "fireside",
+          "priority": 20,
+          "status": "ready",
+          "attempts": 1,
+          "start": 5945.799999982119,
+          "end": 5974.299999982119
+        },
+        "/assets/hearth/phase2b3e/v1/salon.ktx2": {
+          "zone": "fireside",
+          "priority": 10,
+          "status": "ready",
+          "attempts": 1,
+          "start": 5984.199999988079,
+          "end": 6332.799999982119
+        },
+        "/assets/hearth/phase2b3e/v1/merino.ktx2": {
+          "zone": "fireside",
+          "priority": 10,
+          "status": "ready",
+          "attempts": 1,
+          "start": 5984.699999988079,
+          "end": 6475.5
+        },
+        "/assets/hearth/phase2b3d1/v1/oak.ktx2": {
+          "zone": "fireside",
+          "priority": 10,
+          "status": "ready",
+          "attempts": 1,
+          "start": 5985.699999988079,
+          "end": 6387.299999982119
+        },
+        "/assets/hearth/phase2b3d1/v1/normal.ktx2": {
+          "zone": "fireside",
+          "priority": 10,
+          "status": "ready",
+          "attempts": 1,
+          "start": 5986,
+          "end": 6436.9000000059605
+        },
+        "/assets/hearth/phase2b3d1/v1/finish.ktx2": {
+          "zone": "fireside",
+          "priority": 10,
+          "status": "ready",
+          "attempts": 1,
+          "start": 6332.4000000059605,
+          "end": 6463.4000000059605
+        }
+      },
+      "budget": 1296000,
+      "changes": [],
+      "limit": "high",
+      "rate": 30,
+      "programs": 45,
+      "frozen": true
+    },
+    "buffer": [
+      1440,
+      900
+    ],
+    "gpuName": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "dpr": 1.0000000298023224,
+    "quality": "balanced",
+    "ratio": 1,
+    "visibility": "visible",
+    "readyDraw": 6503.0999999940395,
+    "fireplace": "authored",
+    "hearth": {
+      "state": "progressive",
+      "error": null,
+      "loading": {
+        "codec": "entry",
+        "decoderMs": 0,
+        "surfacesMs": 1488,
+        "installMs": 1708.5999999940395
+      },
+      "removed": 490,
+      "metrics": {
+        "meshes": 4,
+        "triangles": 35658,
+        "geometries": 3,
+        "materials": 3,
+        "textures": 7,
+        "estimatedAllocations": 7,
+        "estimatedTextureBytes": 14068507,
+        "textureEstimate": "Block payloads or RGBA8 plus mip overhead, deduplicated by shared image source and upload/sampler state. Excludes driver allocations and render targets.",
+        "maps": [
+          {
+            "name": "",
+            "width": 2048,
+            "height": 1024,
+            "colorSpace": "srgb",
+            "format": 36492,
+            "levels": 12,
+            "estimatedBytes": 2796240
+          },
+          {
+            "name": "",
+            "width": 768,
+            "height": 768,
+            "colorSpace": "srgb-linear",
+            "format": 1023,
+            "levels": 1,
+            "estimatedBytes": 2359296
+          },
+          {
+            "name": "",
+            "width": 512,
+            "height": 256,
+            "colorSpace": "srgb",
+            "format": 1023,
+            "levels": 10,
+            "estimatedBytes": 699051
+          },
+          {
+            "name": "",
+            "width": 2048,
+            "height": 1024,
+            "colorSpace": "",
+            "format": 36492,
+            "levels": 12,
+            "estimatedBytes": 2796240
+          },
+          {
+            "name": "",
+            "width": 1024,
+            "height": 512,
+            "colorSpace": "",
+            "format": 36492,
+            "levels": 11,
+            "estimatedBytes": 699088
+          },
+          {
+            "name": "",
+            "width": 768,
+            "height": 768,
+            "colorSpace": "srgb-linear",
+            "format": 1023,
+            "levels": 1,
+            "estimatedBytes": 2359296
+          },
+          {
+            "name": "",
+            "width": 768,
+            "height": 768,
+            "colorSpace": "srgb-linear",
+            "format": 1023,
+            "levels": 1,
+            "estimatedBytes": 2359296
+          }
+        ]
+      },
+      "detail": {
+        "removed": 10,
+        "ms": 256.80000001192093,
+        "static": false,
+        "seconds": 3.6500000000000012,
+        "glow": 1.0393188494286434
+      }
+    },
+    "resources": [
+      {
+        "name": "/",
+        "bytes": 2903,
+        "transfer": 3203,
+        "duration": 146.5
+      },
+      {
+        "name": "/assets/index-ymrZnTpj.js",
+        "bytes": 37119,
+        "transfer": 37419,
+        "duration": 23
+      },
+      {
+        "name": "/assets/three-CSYx-et7.js",
+        "bytes": 151228,
+        "transfer": 151528,
+        "duration": 44.900000005960464
+      },
+      {
+        "name": "/assets/index-ZoWXU0Nv.css",
+        "bytes": 2764,
+        "transfer": 3064,
+        "duration": 18.100000023841858
+      },
+      {
+        "name": "/assets/hearth/phase2b3f/v1/entrance.webp",
+        "bytes": 285998,
+        "transfer": 286298,
+        "duration": 8.099999994039536
+      },
+      {
+        "name": "/assets/loaders-Dqt5Gp2d.js",
+        "bytes": 37803,
+        "transfer": 38103,
+        "duration": 14.400000005960464
+      },
+      {
+        "name": "/assets/BufferGeometryUtils-BZbr2CcF.js",
+        "bytes": 1462,
+        "transfer": 1762,
+        "duration": 8.699999988079071
+      },
+      {
+        "name": "/assets/fireside-BUZqatel.js",
+        "bytes": 9659,
+        "transfer": 9959,
+        "duration": 7.0999999940395355
+      },
+      {
+        "name": "/assets/hearth/phase2b3f/v1/oak.webp",
+        "bytes": 24052,
+        "transfer": 24352,
+        "duration": 17
+      },
+      {
+        "name": "/assets/hearth/phase2b3f/v1/normal.webp",
+        "bytes": 5398,
+        "transfer": 5698,
+        "duration": 13
+      },
+      {
+        "name": "/assets/hearth/phase2b3f/v1/finish.webp",
+        "bytes": 1888,
+        "transfer": 2188,
+        "duration": 16
+      },
+      {
+        "name": "/assets/hearth/phase2b3d1/v1/silk.webp",
+        "bytes": 1982,
+        "transfer": 2282,
+        "duration": 12.300000011920929
+      },
+      {
+        "name": "/favicon.svg",
+        "bytes": 246,
+        "transfer": 546,
+        "duration": 5.4000000059604645
+      },
+      {
+        "name": "/assets/fireplace/fireplace-v1.glb",
+        "bytes": 4845056,
+        "transfer": 4845356,
+        "duration": 64.59999999403954
+      },
+      {
+        "name": "/assets/hearth/phase2b3d1/v1/pair.glb",
+        "bytes": 585036,
+        "transfer": 585336,
+        "duration": 40.80000001192093
+      },
+      {
+        "name": "/assets/hearth/phase2b3d1/v1/extension/east.glb",
+        "bytes": 263188,
+        "transfer": 263488,
+        "duration": 37.69999998807907
+      },
+      {
+        "name": "/assets/hearth/phase2b3d1/v1/lighting/indirect.png",
+        "bytes": 385984,
+        "transfer": 386284,
+        "duration": 38.099999994039536
+      },
+      {
+        "name": "/assets/hearth/phase2b3d/v2/contact.png",
+        "bytes": 10176,
+        "transfer": 10476,
+        "duration": 6.300000011920929
+      },
+      {
+        "name": "/assets/hearth/phase2b3d1/v1/lighting/fen.png",
+        "bytes": 123006,
+        "transfer": 123306,
+        "duration": 4.699999988079071
+      },
+      {
+        "name": "/assets/hearth/phase2b3d1/v1/extension/fen-contact.png",
+        "bytes": 10280,
+        "transfer": 10580,
+        "duration": 5.899999976158142
+      },
+      {
+        "name": "/assets/hearth/phase2b3d1/v1/extension/east.png",
+        "bytes": 347669,
+        "transfer": 347969,
+        "duration": 43.599999994039536
+      },
+      {
+        "name": "/assets/hearth/phase2b3f/v1/merino.webp",
+        "bytes": 103630,
+        "transfer": 103930,
+        "duration": 38.30000001192093
+      },
+      {
+        "name": "/assets/hearth/phase2b3f/v1/salon.webp",
+        "bytes": 126808,
+        "transfer": 127108,
+        "duration": 34.900000005960464
+      },
+      {
+        "name": "/assets/hearth/phase2b3e/v1/veneer.webp",
+        "bytes": 121300,
+        "transfer": 121600,
+        "duration": 17.5
+      },
+      {
+        "name": "/assets/hearth/phase2b3e/v1/cut.webp",
+        "bytes": 453160,
+        "transfer": 453460,
+        "duration": 8.599999994039536
+      },
+      {
+        "name": "/assets/basis_transcoder-o4Hde_L7.js",
+        "bytes": 15169,
+        "transfer": 15469,
+        "duration": 14.900000005960464
+      },
+      {
+        "name": "/assets/basis_transcoder-VXdx5NbI.wasm",
+        "bytes": 527333,
+        "transfer": 527633,
+        "duration": 15
+      },
+      {
+        "name": "/assets/hearth/phase2b3e/v1/salon.ktx2",
+        "bytes": 662481,
+        "transfer": 662781,
+        "duration": 20.69999998807907
+      },
+      {
+        "name": "/assets/hearth/phase2b3e/v1/merino.ktx2",
+        "bytes": 2207715,
+        "transfer": 2208015,
+        "duration": 61.400000005960464
+      },
+      {
+        "name": "/assets/hearth/phase2b3d1/v1/oak.ktx2",
+        "bytes": 2172666,
+        "transfer": 2172966,
+        "duration": 38.400000005960464
+      },
+      {
+        "name": "/assets/hearth/phase2b3d1/v1/normal.ktx2",
+        "bytes": 1452366,
+        "transfer": 1452666,
+        "duration": 35.69999998807907
+      },
+      {
+        "name": "/assets/hearth/phase2b3d1/v1/finish.ktx2",
+        "bytes": 264156,
+        "transfer": 264456,
+        "duration": 7.200000017881393
+      }
+    ],
+    "bodyBytes": 15239681,
+    "transferBytes": 15249281,
+    "assetBytes": 14981328,
+    "inventory": {
+      "parts": [
+        {
+          "name": "Fauteuil",
+          "geometry": 165,
+          "material": 156,
+          "bindings": {
+            "map": 155,
+            "lightMap": 158,
+            "emissiveMap": 160,
+            "normalMap": 162,
+            "roughnessMap": 164,
+            "metalnessMap": 164
+          },
+          "triangles": 11856,
+          "world": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "name": "Rayon",
+          "geometry": 166,
+          "material": 156,
+          "bindings": {
+            "map": 155,
+            "lightMap": 158,
+            "emissiveMap": 160,
+            "normalMap": 162,
+            "roughnessMap": 164,
+            "metalnessMap": 164
+          },
+          "triangles": 6434,
+          "world": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "name": "Fen",
+          "geometry": 165,
+          "material": 167,
+          "bindings": {
+            "map": 155,
+            "lightMap": 169,
+            "emissiveMap": 160,
+            "normalMap": 162,
+            "roughnessMap": 164,
+            "metalnessMap": 164
+          },
+          "triangles": 11856,
+          "world": [
+            0.48887208186052755,
+            0,
+            0.8723554823449863,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -0.8723554823449863,
+            0,
+            0.48887208186052755,
+            0,
+            -5.585375115708915,
+            0,
+            -3.272566302038006,
+            1
+          ]
+        },
+        {
+          "name": "Est",
+          "geometry": 173,
+          "material": 170,
+          "bindings": {
+            "map": 155,
+            "lightMap": 172,
+            "emissiveMap": 160,
+            "normalMap": 162,
+            "roughnessMap": 164,
+            "metalnessMap": 164
+          },
+          "triangles": 5512,
+          "world": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "maps": [
+        {
+          "key": 2,
+          "image": 1,
+          "name": "generated",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/3/map",
+            "MeshStandardMaterial/57/map"
+          ]
+        },
+        {
+          "key": 5,
+          "image": 4,
+          "name": "generated",
+          "width": 1024,
+          "height": 512,
+          "levels": 11,
+          "bytes": 2796204,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/6/map"
+          ]
+        },
+        {
+          "key": 8,
+          "image": 7,
+          "name": "generated",
+          "width": 1024,
+          "height": 512,
+          "levels": 11,
+          "bytes": 2796204,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/9/map"
+          ]
+        },
+        {
+          "key": 11,
+          "image": 10,
+          "name": "generated",
+          "width": 1024,
+          "height": 512,
+          "levels": 11,
+          "bytes": 2796204,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/12/map"
+          ]
+        },
+        {
+          "key": 14,
+          "image": 13,
+          "name": "generated",
+          "width": 1024,
+          "height": 512,
+          "levels": 11,
+          "bytes": 2796204,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/15/map"
+          ]
+        },
+        {
+          "key": 17,
+          "image": 16,
+          "name": "generated",
+          "width": 1024,
+          "height": 512,
+          "levels": 11,
+          "bytes": 2796204,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/18/map"
+          ]
+        },
+        {
+          "key": 20,
+          "image": 19,
+          "name": "generated",
+          "width": 1024,
+          "height": 128,
+          "levels": 11,
+          "bytes": 699068,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/21/map"
+          ]
+        },
+        {
+          "key": 23,
+          "image": 22,
+          "name": "generated",
+          "width": 1024,
+          "height": 128,
+          "levels": 11,
+          "bytes": 699068,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/24/map"
+          ]
+        },
+        {
+          "key": 26,
+          "image": 25,
+          "name": "generated",
+          "width": 1024,
+          "height": 128,
+          "levels": 11,
+          "bytes": 699068,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/27/map"
+          ]
+        },
+        {
+          "key": 29,
+          "image": 28,
+          "name": "generated",
+          "width": 1024,
+          "height": 128,
+          "levels": 11,
+          "bytes": 699068,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/30/map"
+          ]
+        },
+        {
+          "key": 32,
+          "image": 31,
+          "name": "generated",
+          "width": 1024,
+          "height": 128,
+          "levels": 11,
+          "bytes": 699068,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/33/map"
+          ]
+        },
+        {
+          "key": 35,
+          "image": 34,
+          "name": "generated",
+          "width": 1024,
+          "height": 128,
+          "levels": 11,
+          "bytes": 699068,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/36/map"
+          ]
+        },
+        {
+          "key": 38,
+          "image": 37,
+          "name": "generated",
+          "width": 1024,
+          "height": 128,
+          "levels": 11,
+          "bytes": 699068,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/39/map"
+          ]
+        },
+        {
+          "key": 41,
+          "image": 40,
+          "name": "generated",
+          "width": 64,
+          "height": 64,
+          "levels": 7,
+          "bytes": 21844,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "MeshBasicMaterial/42/map"
+          ]
+        },
+        {
+          "key": 44,
+          "image": 43,
+          "name": "3a2982ee-4500-43c0-af8f-cb644511b916",
+          "width": 192,
+          "height": 192,
+          "levels": 8,
+          "bytes": 196600,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "MeshBasicMaterial/45/alphaMap"
+          ]
+        },
+        {
+          "key": 47,
+          "image": 46,
+          "name": "79afeb5f-5d99-4aaf-8282-12730e30efbf",
+          "width": 192,
+          "height": 192,
+          "levels": 8,
+          "bytes": 196600,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "MeshBasicMaterial/48/alphaMap"
+          ]
+        },
+        {
+          "key": 50,
+          "image": 49,
+          "name": "Salon / boards",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "bytes": 1398128,
+          "format": "BC7",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/51/map"
+          ]
+        },
+        {
+          "key": 53,
+          "image": 52,
+          "name": "Salon / cut",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "bytes": 5592404,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "MeshStandardMaterial/51/normalMap"
+          ]
+        },
+        {
+          "key": 55,
+          "image": 54,
+          "name": "generated",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "bytes": 1398100,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/56/map",
+            "MeshStandardMaterial/58/map",
+            "MeshStandardMaterial/59/map"
+          ]
+        },
+        {
+          "key": 61,
+          "image": 60,
+          "name": "generated",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "bytes": 1398100,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/62/map"
+          ]
+        },
+        {
+          "key": 64,
+          "image": 63,
+          "name": "generated",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "bytes": 1398100,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshLambertMaterial/65/map"
+          ]
+        },
+        {
+          "key": 67,
+          "image": 66,
+          "name": "generated",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshBasicMaterial/68/map"
+          ]
+        },
+        {
+          "key": 70,
+          "image": 69,
+          "name": "generated",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshBasicMaterial/71/map"
+          ]
+        },
+        {
+          "key": 73,
+          "image": 72,
+          "name": "generated",
+          "width": 32,
+          "height": 32,
+          "levels": 6,
+          "bytes": 5460,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "PointsMaterial/74/map"
+          ]
+        },
+        {
+          "key": 76,
+          "image": 75,
+          "name": "limestone-basecolor",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "bytes": 5592404,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "Runtime_Limestone/77/map"
+          ]
+        },
+        {
+          "key": 79,
+          "image": 78,
+          "name": "contact-occlusion",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "bytes": 5592404,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Limestone/77/aoMap",
+            "Runtime_Mortar/86/aoMap",
+            "Runtime_Charcoal/93/aoMap",
+            "Runtime_Firebrick/100/aoMap",
+            "Runtime_Iron/107/aoMap",
+            "Runtime_Brass/114/aoMap",
+            "Runtime_SplitOak/121/aoMap",
+            "Runtime_Bark/128/aoMap",
+            "Runtime_EndGrain/135/aoMap",
+            "Runtime_Ash/142/aoMap",
+            "Runtime_Ember/149/aoMap"
+          ]
+        },
+        {
+          "key": 81,
+          "image": 80,
+          "name": "limestone-normal",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "bytes": 1398100,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Limestone/77/normalMap"
+          ]
+        },
+        {
+          "key": 83,
+          "image": 82,
+          "name": "Hearth_contact_occlusion-limestone-orm",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Limestone/77/roughnessMap",
+            "Runtime_Limestone/77/metalnessMap"
+          ]
+        },
+        {
+          "key": 85,
+          "image": 84,
+          "name": "mortar-basecolor",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "Runtime_Mortar/86/map"
+          ]
+        },
+        {
+          "key": 88,
+          "image": 87,
+          "name": "mortar-normal",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Mortar/86/normalMap"
+          ]
+        },
+        {
+          "key": 90,
+          "image": 89,
+          "name": "mortar-orm",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Mortar/86/roughnessMap",
+            "Runtime_Mortar/86/metalnessMap"
+          ]
+        },
+        {
+          "key": 92,
+          "image": 91,
+          "name": "charcoal-basecolor",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "bytes": 1398100,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "Runtime_Charcoal/93/map"
+          ]
+        },
+        {
+          "key": 95,
+          "image": 94,
+          "name": "charcoal-normal",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "bytes": 1398100,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Charcoal/93/normalMap"
+          ]
+        },
+        {
+          "key": 97,
+          "image": 96,
+          "name": "charcoal-orm",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Charcoal/93/roughnessMap",
+            "Runtime_Charcoal/93/metalnessMap"
+          ]
+        },
+        {
+          "key": 99,
+          "image": 98,
+          "name": "firebrick-basecolor",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "bytes": 1398100,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "Runtime_Firebrick/100/map"
+          ]
+        },
+        {
+          "key": 102,
+          "image": 101,
+          "name": "firebrick-normal",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "bytes": 1398100,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Firebrick/100/normalMap"
+          ]
+        },
+        {
+          "key": 104,
+          "image": 103,
+          "name": "Hearth_contact_occlusion-firebrick-orm",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Firebrick/100/roughnessMap",
+            "Runtime_Firebrick/100/metalnessMap"
+          ]
+        },
+        {
+          "key": 106,
+          "image": 105,
+          "name": "iron-basecolor",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "Runtime_Iron/107/map"
+          ]
+        },
+        {
+          "key": 109,
+          "image": 108,
+          "name": "iron-normal",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Iron/107/normalMap"
+          ]
+        },
+        {
+          "key": 111,
+          "image": 110,
+          "name": "iron-orm",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Iron/107/roughnessMap",
+            "Runtime_Iron/107/metalnessMap"
+          ]
+        },
+        {
+          "key": 113,
+          "image": 112,
+          "name": "brass-basecolor",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "Runtime_Brass/114/map"
+          ]
+        },
+        {
+          "key": 116,
+          "image": 115,
+          "name": "brass-normal",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Brass/114/normalMap"
+          ]
+        },
+        {
+          "key": 118,
+          "image": 117,
+          "name": "brass-orm",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Brass/114/roughnessMap",
+            "Runtime_Brass/114/metalnessMap"
+          ]
+        },
+        {
+          "key": 120,
+          "image": 119,
+          "name": "splitoak-basecolor",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "bytes": 5592404,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "Runtime_SplitOak/121/map"
+          ]
+        },
+        {
+          "key": 123,
+          "image": 122,
+          "name": "splitoak-normal",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "bytes": 1398100,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_SplitOak/121/normalMap"
+          ]
+        },
+        {
+          "key": 125,
+          "image": 124,
+          "name": "Hearth_contact_occlusion-splitoak-orm",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_SplitOak/121/roughnessMap",
+            "Runtime_SplitOak/121/metalnessMap"
+          ]
+        },
+        {
+          "key": 127,
+          "image": 126,
+          "name": "bark-basecolor",
+          "width": 1024,
+          "height": 1024,
+          "levels": 11,
+          "bytes": 5592404,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "Runtime_Bark/128/map"
+          ]
+        },
+        {
+          "key": 130,
+          "image": 129,
+          "name": "bark-normal",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "bytes": 1398100,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Bark/128/normalMap"
+          ]
+        },
+        {
+          "key": 132,
+          "image": 131,
+          "name": "Hearth_contact_occlusion-bark-orm",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Bark/128/roughnessMap",
+            "Runtime_Bark/128/metalnessMap"
+          ]
+        },
+        {
+          "key": 134,
+          "image": 133,
+          "name": "endgrain-basecolor",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "bytes": 1398100,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "Runtime_EndGrain/135/map"
+          ]
+        },
+        {
+          "key": 137,
+          "image": 136,
+          "name": "endgrain-normal",
+          "width": 512,
+          "height": 512,
+          "levels": 10,
+          "bytes": 1398100,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_EndGrain/135/normalMap"
+          ]
+        },
+        {
+          "key": 139,
+          "image": 138,
+          "name": "endgrain-orm",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_EndGrain/135/roughnessMap",
+            "Runtime_EndGrain/135/metalnessMap"
+          ]
+        },
+        {
+          "key": 141,
+          "image": 140,
+          "name": "ash-basecolor",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "Runtime_Ash/142/map"
+          ]
+        },
+        {
+          "key": 144,
+          "image": 143,
+          "name": "ash-normal",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Ash/142/normalMap"
+          ]
+        },
+        {
+          "key": 146,
+          "image": 145,
+          "name": "ash-orm",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Ash/142/roughnessMap",
+            "Runtime_Ash/142/metalnessMap"
+          ]
+        },
+        {
+          "key": 148,
+          "image": 147,
+          "name": "ember-basecolor",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "Runtime_Ember/149/map",
+            "Runtime_Ember/149/emissiveMap"
+          ]
+        },
+        {
+          "key": 151,
+          "image": 150,
+          "name": "ember-normal",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Ember/149/normalMap"
+          ]
+        },
+        {
+          "key": 153,
+          "image": 152,
+          "name": "ember-orm",
+          "width": 256,
+          "height": 256,
+          "levels": 9,
+          "bytes": 349524,
+          "format": "RGBA8",
+          "space": "data",
+          "refs": [
+            "Runtime_Ember/149/roughnessMap",
+            "Runtime_Ember/149/metalnessMap"
+          ]
+        },
+        {
+          "key": 155,
+          "image": 154,
+          "name": "generated",
+          "width": 2048,
+          "height": 1024,
+          "levels": 12,
+          "bytes": 2796240,
+          "format": "BC7",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/156/map",
+            "MeshStandardMaterial/167/map",
+            "MeshStandardMaterial/170/map"
+          ]
+        },
+        {
+          "key": 158,
+          "image": 157,
+          "name": "f610a8a2-3666-46d0-b59c-79ebb648be8a",
+          "width": 768,
+          "height": 768,
+          "levels": 1,
+          "bytes": 2359296,
+          "format": "RGBA8",
+          "space": "srgb-linear",
+          "refs": [
+            "MeshStandardMaterial/156/lightMap"
+          ]
+        },
+        {
+          "key": 160,
+          "image": 159,
+          "name": "c50d71f1-9e60-442f-8d0c-8c7c466dec71",
+          "width": 512,
+          "height": 256,
+          "levels": 10,
+          "bytes": 699052,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "MeshStandardMaterial/156/emissiveMap",
+            "MeshStandardMaterial/167/emissiveMap",
+            "MeshStandardMaterial/170/emissiveMap"
+          ]
+        },
+        {
+          "key": 162,
+          "image": 161,
+          "name": "generated",
+          "width": 2048,
+          "height": 1024,
+          "levels": 12,
+          "bytes": 2796240,
+          "format": "BC7",
+          "space": "data",
+          "refs": [
+            "MeshStandardMaterial/156/normalMap",
+            "MeshStandardMaterial/167/normalMap",
+            "MeshStandardMaterial/170/normalMap"
+          ]
+        },
+        {
+          "key": 164,
+          "image": 163,
+          "name": "generated",
+          "width": 1024,
+          "height": 512,
+          "levels": 11,
+          "bytes": 699088,
+          "format": "BC7",
+          "space": "data",
+          "refs": [
+            "MeshStandardMaterial/156/roughnessMap",
+            "MeshStandardMaterial/156/metalnessMap",
+            "MeshStandardMaterial/167/roughnessMap",
+            "MeshStandardMaterial/167/metalnessMap",
+            "MeshStandardMaterial/170/roughnessMap",
+            "MeshStandardMaterial/170/metalnessMap"
+          ]
+        },
+        {
+          "key": 169,
+          "image": 168,
+          "name": "1e1c416b-e16d-47c8-8f8c-72a9a98d2f42",
+          "width": 768,
+          "height": 768,
+          "levels": 1,
+          "bytes": 2359296,
+          "format": "RGBA8",
+          "space": "srgb-linear",
+          "refs": [
+            "MeshStandardMaterial/167/lightMap"
+          ]
+        },
+        {
+          "key": 172,
+          "image": 171,
+          "name": "d7c84b3a-a8df-400a-9e72-e33abe93b8f6",
+          "width": 768,
+          "height": 768,
+          "levels": 1,
+          "bytes": 2359296,
+          "format": "RGBA8",
+          "space": "srgb-linear",
+          "refs": [
+            "MeshStandardMaterial/170/lightMap"
+          ]
+        },
+        {
+          "key": 175,
+          "image": 174,
+          "name": "Salon / wood",
+          "width": 768,
+          "height": 768,
+          "levels": 10,
+          "bytes": 3145720,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "Marquetry/176/map",
+            "Stiles/183/map"
+          ]
+        },
+        {
+          "key": 178,
+          "image": 177,
+          "name": "Les neiges • green cloth",
+          "width": 384,
+          "height": 512,
+          "levels": 10,
+          "bytes": 1048572,
+          "format": "RGBA8",
+          "space": "srgb",
+          "refs": [
+            "Winter cloth/179/map"
+          ]
+        },
+        {
+          "key": 181,
+          "image": 180,
+          "name": "Salon / field",
+          "width": 2048,
+          "height": 848,
+          "levels": 12,
+          "bytes": 2316752,
+          "format": "BC7",
+          "space": "srgb",
+          "refs": [
+            "Knot field/182/map"
+          ]
+        }
+      ],
+      "bytes": 94400476,
+      "extensions": [
+        "EXT_disjoint_timer_query_webgl2",
+        "EXT_texture_compression_bptc",
+        "EXT_texture_compression_rgtc",
+        "WEBGL_compressed_texture_s3tc",
+        "WEBGL_compressed_texture_s3tc_srgb",
+        "WEBGL_lose_context"
+      ],
+      "gpuUploads": [],
+      "sceneRevision": "winter-cafe/runtime-2b3f-v1"
+    }
+  },
+  "points": [
+    {
+      "at": 67514,
+      "textures": 63,
+      "geometries": 71,
+      "gpu": 12.3151815,
+      "fps": 29.999999999999996,
+      "p99": 34.400000000001455,
+      "max": 62.400000000001455,
+      "over33": 1057,
+      "requests": 31,
+      "triangles": 308032,
+      "calls": 95,
+      "usedSize": 11793916,
+      "totalSize": 14041088,
+      "embedderHeapUsedSize": 9096152,
+      "backingStorageSize": 27036504,
+      "documents": 1,
+      "nodes": 409,
+      "jsEventListeners": 67
+    },
+    {
+      "at": 127961.19999998808,
+      "textures": 63,
+      "geometries": 71,
+      "gpu": 12.245572,
+      "fps": 29.745488600895527,
+      "p99": 35.19999999999709,
+      "max": 541.8000000000029,
+      "over33": 1192,
+      "requests": 31,
+      "triangles": 308032,
+      "calls": 95,
+      "usedSize": 11371688,
+      "totalSize": 16400384,
+      "embedderHeapUsedSize": 8607432,
+      "backingStorageSize": 27036504,
+      "documents": 1,
+      "nodes": 409,
+      "jsEventListeners": 67
+    },
+    {
+      "at": 188393,
+      "textures": 63,
+      "geometries": 71,
+      "gpu": 12.7062235,
+      "fps": 29.999700002999965,
+      "p99": 35.79999999998836,
+      "max": 65,
+      "over33": 1027,
+      "requests": 31,
+      "triangles": 308032,
+      "calls": 95,
+      "usedSize": 12095716,
+      "totalSize": 16400384,
+      "embedderHeapUsedSize": 6622152,
+      "backingStorageSize": 27036504,
+      "documents": 1,
+      "nodes": 409,
+      "jsEventListeners": 67
+    },
+    {
+      "at": 248817.59999999404,
+      "textures": 63,
+      "geometries": 71,
+      "gpu": 12.608515,
+      "fps": 29.99995000008333,
+      "p99": 34.30000000001746,
+      "max": 45.70000000001164,
+      "over33": 1020,
+      "requests": 31,
+      "triangles": 308032,
+      "calls": 95,
+      "usedSize": 10397496,
+      "totalSize": 20070400,
+      "embedderHeapUsedSize": 4960712,
+      "backingStorageSize": 27034775,
+      "documents": 1,
+      "nodes": 409,
+      "jsEventListeners": 67
+    },
+    {
+      "at": 309253,
+      "textures": 63,
+      "geometries": 71,
+      "gpu": 12.618072,
+      "fps": 30.000016657421803,
+      "p99": 34.70000000001164,
+      "max": 63.10000000000582,
+      "over33": 885,
+      "requests": 31,
+      "triangles": 308032,
+      "calls": 95,
+      "usedSize": 10343128,
+      "totalSize": 20332544,
+      "embedderHeapUsedSize": 5003032,
+      "backingStorageSize": 27032816,
+      "documents": 1,
+      "nodes": 409,
+      "jsEventListeners": 67
+    },
+    {
+      "at": 369695.2999999821,
+      "textures": 63,
+      "geometries": 71,
+      "gpu": 13.1882545,
+      "fps": 29.960424911476778,
+      "p99": 37.699999999953434,
+      "max": 76.09999999997672,
+      "over33": 825,
+      "requests": 31,
+      "triangles": 308032,
+      "calls": 95,
+      "usedSize": 12539668,
+      "totalSize": 20332544,
+      "embedderHeapUsedSize": 2974848,
+      "backingStorageSize": 27032816,
+      "documents": 1,
+      "nodes": 409,
+      "jsEventListeners": 67
+    },
+    {
+      "at": 430171.6999999881,
+      "textures": 63,
+      "geometries": 71,
+      "gpu": 13.139635,
+      "fps": 30.00001665742177,
+      "p99": 36.40000000002328,
+      "max": 45.79999999998836,
+      "over33": 862,
+      "requests": 31,
+      "triangles": 308032,
+      "calls": 95,
+      "usedSize": 12171592,
+      "totalSize": 20332544,
+      "embedderHeapUsedSize": 14269696,
+      "backingStorageSize": 27032816,
+      "documents": 1,
+      "nodes": 409,
+      "jsEventListeners": 67
+    },
+    {
+      "at": 490593.1999999881,
+      "textures": 63,
+      "geometries": 71,
+      "gpu": 13.097682,
+      "fps": 29.99985000075,
+      "p99": 36.29999999998836,
+      "max": 58,
+      "over33": 857,
+      "requests": 31,
+      "triangles": 308032,
+      "calls": 95,
+      "usedSize": 11763604,
+      "totalSize": 20332544,
+      "embedderHeapUsedSize": 12374728,
+      "backingStorageSize": 27032816,
+      "documents": 1,
+      "nodes": 409,
+      "jsEventListeners": 67
+    },
+    {
+      "at": 551035.400000006,
+      "textures": 63,
+      "geometries": 71,
+      "gpu": 13.187708,
+      "fps": 29.999966685211888,
+      "p99": 35.300000000046566,
+      "max": 52.5,
+      "over33": 992,
+      "requests": 31,
+      "triangles": 308032,
+      "calls": 95,
+      "usedSize": 12288892,
+      "totalSize": 20332544,
+      "embedderHeapUsedSize": 10484816,
+      "backingStorageSize": 27032816,
+      "documents": 1,
+      "nodes": 409,
+      "jsEventListeners": 67
+    },
+    {
+      "at": 611475.2999999821,
+      "textures": 63,
+      "geometries": 71,
+      "gpu": 13.154400500000001,
+      "fps": 29.92924300345622,
+      "p99": 34.699999999953434,
+      "max": 137.79999999993015,
+      "over33": 1109,
+      "requests": 31,
+      "triangles": 308032,
+      "calls": 95,
+      "usedSize": 10587304,
+      "totalSize": 20594688,
+      "embedderHeapUsedSize": 8846032,
+      "backingStorageSize": 27032816,
+      "documents": 1,
+      "nodes": 409,
+      "jsEventListeners": 67
+    },
+    {
+      "at": 671908.6999999881,
+      "textures": 63,
+      "geometries": 71,
+      "gpu": 12.249505,
+      "fps": 29.999950000083345,
+      "p99": 35.09999999997672,
+      "max": 46.90000000002328,
+      "over33": 1105,
+      "requests": 31,
+      "triangles": 308032,
+      "calls": 95,
+      "usedSize": 17157984,
+      "totalSize": 28983296,
+      "embedderHeapUsedSize": 6791056,
+      "backingStorageSize": 27032816,
+      "documents": 1,
+      "nodes": 409,
+      "jsEventListeners": 67
+    },
+    {
+      "at": 732375,
+      "textures": 63,
+      "geometries": 71,
+      "gpu": 12.24026,
+      "fps": 30.00016657505039,
+      "p99": 34.5,
+      "max": 44,
+      "over33": 1090,
+      "requests": 31,
+      "triangles": 308032,
+      "calls": 95,
+      "usedSize": 11696220,
+      "totalSize": 28983296,
+      "embedderHeapUsedSize": 8985688,
+      "backingStorageSize": 27032816,
+      "documents": 1,
+      "nodes": 409,
+      "jsEventListeners": 67
+    },
+    {
+      "at": 792838.400000006,
+      "textures": 63,
+      "geometries": 71,
+      "gpu": 12.247187,
+      "fps": 30.000466414802663,
+      "p99": 34.300000000046566,
+      "max": 40.79999999993015,
+      "over33": 1114,
+      "requests": 31,
+      "triangles": 308032,
+      "calls": 95,
+      "usedSize": 11066000,
+      "totalSize": 28983296,
+      "embedderHeapUsedSize": 6943480,
+      "backingStorageSize": 27032816,
+      "documents": 1,
+      "nodes": 409,
+      "jsEventListeners": 67
+    },
+    {
+      "at": 853241.7999999821,
+      "textures": 63,
+      "geometries": 71,
+      "gpu": 12.1589315,
+      "fps": 29.999950000083345,
+      "p99": 34.40000000002328,
+      "max": 39.09999999997672,
+      "over33": 1111,
+      "requests": 31,
+      "triangles": 308032,
+      "calls": 95,
+      "usedSize": 15068664,
+      "totalSize": 28983296,
+      "embedderHeapUsedSize": 4962816,
+      "backingStorageSize": 27032816,
+      "documents": 1,
+      "nodes": 409,
+      "jsEventListeners": 67
+    },
+    {
+      "at": 913690.1999999881,
+      "textures": 63,
+      "geometries": 71,
+      "gpu": 12.4050255,
+      "fps": 29.95842809893946,
+      "p99": 37.800000000046566,
+      "max": 75.39999999990687,
+      "over33": 1133,
+      "requests": 31,
+      "triangles": 308032,
+      "calls": 95,
+      "usedSize": 15159980,
+      "totalSize": 29245440,
+      "embedderHeapUsedSize": 2654368,
+      "backingStorageSize": 27032816,
+      "documents": 1,
+      "nodes": 409,
+      "jsEventListeners": 67
+    },
+    {
+      "at": 974132.099999994,
+      "textures": 63,
+      "geometries": 71,
+      "gpu": 13.3535935,
+      "fps": 29.999999999999996,
+      "p99": 37.40000000002328,
+      "max": 58.29999999993015,
+      "over33": 1109,
+      "requests": 31,
+      "triangles": 308032,
+      "calls": 95,
+      "usedSize": 15851748,
+      "totalSize": 29245440,
+      "embedderHeapUsedSize": 14149864,
+      "backingStorageSize": 27032816,
+      "documents": 1,
+      "nodes": 409,
+      "jsEventListeners": 67
+    },
+    {
+      "at": 1034591.5,
+      "textures": 63,
+      "geometries": 71,
+      "gpu": 13.487812,
+      "fps": 30.000016657421835,
+      "p99": 37.5,
+      "max": 42.20000000006985,
+      "over33": 1109,
+      "requests": 31,
+      "triangles": 308032,
+      "calls": 95,
+      "usedSize": 15973404,
+      "totalSize": 28983296,
+      "embedderHeapUsedSize": 12365304,
+      "backingStorageSize": 27032816,
+      "documents": 1,
+      "nodes": 409,
+      "jsEventListeners": 67
+    },
+    {
+      "at": 1095064.099999994,
+      "textures": 63,
+      "geometries": 71,
+      "gpu": 13.344531,
+      "fps": 30.000016657421835,
+      "p99": 37.300000000046566,
+      "max": 50,
+      "over33": 1258,
+      "requests": 31,
+      "triangles": 308032,
+      "calls": 95,
+      "usedSize": 18611388,
+      "totalSize": 28983296,
+      "embedderHeapUsedSize": 10350008,
+      "backingStorageSize": 27032816,
+      "documents": 1,
+      "nodes": 409,
+      "jsEventListeners": 67
+    },
+    {
+      "at": 1155492.5,
+      "textures": 63,
+      "geometries": 71,
+      "gpu": 13.479478499999999,
+      "fps": 29.999950000083288,
+      "p99": 37.5,
+      "max": 39,
+      "over33": 1235,
+      "requests": 31,
+      "triangles": 308032,
+      "calls": 95,
+      "usedSize": 16672468,
+      "totalSize": 28983296,
+      "embedderHeapUsedSize": 8472944,
+      "backingStorageSize": 27032816,
+      "documents": 1,
+      "nodes": 409,
+      "jsEventListeners": 67
+    },
+    {
+      "at": 1215951.099999994,
+      "textures": 63,
+      "geometries": 71,
+      "gpu": 12.6005985,
+      "fps": 29.954085950567453,
+      "p99": 37.4000000001397,
+      "max": 79.19999999995343,
+      "over33": 1216,
+      "requests": 31,
+      "triangles": 308032,
+      "calls": 95,
+      "usedSize": 16901360,
+      "totalSize": 28983296,
+      "embedderHeapUsedSize": 6436368,
+      "backingStorageSize": 27032816,
+      "documents": 1,
+      "nodes": 409,
+      "jsEventListeners": 67
+    },
+    {
+      "at": 1276384.099999994,
+      "textures": 63,
+      "geometries": 71,
+      "gpu": 12.344687,
+      "fps": 29.999950000083288,
+      "p99": 37.5,
+      "max": 41.300000000046566,
+      "over33": 1188,
+      "requests": 31,
+      "triangles": 308032,
+      "calls": 95,
+      "usedSize": 13757488,
+      "totalSize": 28983296,
+      "embedderHeapUsedSize": 4260784,
+      "backingStorageSize": 27032816,
+      "documents": 1,
+      "nodes": 409,
+      "jsEventListeners": 67
+    },
+    {
+      "at": 1336866.199999988,
+      "textures": 63,
+      "geometries": 71,
+      "gpu": 12.259427,
+      "fps": 30.00001665742189,
+      "p99": 37.5,
+      "max": 41.5999999998603,
+      "over33": 1148,
+      "requests": 31,
+      "triangles": 308032,
+      "calls": 95,
+      "usedSize": 10825568,
+      "totalSize": 28983296,
+      "embedderHeapUsedSize": 2481824,
+      "backingStorageSize": 27032816,
+      "documents": 1,
+      "nodes": 409,
+      "jsEventListeners": 67
+    },
+    {
+      "at": 1397296.099999994,
+      "textures": 63,
+      "geometries": 71,
+      "gpu": 12.3654425,
+      "fps": 29.960574683147783,
+      "p99": 37.5999999998603,
+      "max": 112.0999999998603,
+      "over33": 1133,
+      "requests": 31,
+      "triangles": 308032,
+      "calls": 95,
+      "usedSize": 12961940,
+      "totalSize": 28983296,
+      "embedderHeapUsedSize": 13769064,
+      "backingStorageSize": 27032816,
+      "documents": 1,
+      "nodes": 409,
+      "jsEventListeners": 67
+    },
+    {
+      "at": 1457767.900000006,
+      "textures": 63,
+      "geometries": 71,
+      "gpu": 13.198281,
+      "fps": 30.0000666297982,
+      "p99": 37.200000000186265,
+      "max": 46.699999999953434,
+      "over33": 1192,
+      "requests": 31,
+      "triangles": 308032,
+      "calls": 95,
+      "usedSize": 14746072,
+      "totalSize": 28983296,
+      "embedderHeapUsedSize": 11847808,
+      "backingStorageSize": 27032816,
+      "documents": 1,
+      "nodes": 409,
+      "jsEventListeners": 67
+    },
+    {
+      "at": 1518196.599999994,
+      "textures": 63,
+      "geometries": 71,
+      "gpu": 13.3166145,
+      "fps": 29.999999999999996,
+      "p99": 35.5,
+      "max": 62.60000000009313,
+      "over33": 1213,
+      "requests": 31,
+      "triangles": 308032,
+      "calls": 95,
+      "usedSize": 12280028,
+      "totalSize": 28983296,
+      "embedderHeapUsedSize": 9836848,
+      "backingStorageSize": 27032816,
+      "documents": 1,
+      "nodes": 409,
+      "jsEventListeners": 67
+    },
+    {
+      "at": 1578665.599999994,
+      "textures": 63,
+      "geometries": 71,
+      "gpu": 13.265937000000001,
+      "fps": 29.983409180253613,
+      "p99": 34.800000000046566,
+      "max": 55.5,
+      "over33": 1224,
+      "requests": 31,
+      "triangles": 308032,
+      "calls": 95,
+      "usedSize": 10203368,
+      "totalSize": 28721152,
+      "embedderHeapUsedSize": 2225264,
+      "backingStorageSize": 27032816,
+      "documents": 1,
+      "nodes": 409,
+      "jsEventListeners": 67
+    },
+    {
+      "at": 1639102.7999999821,
+      "textures": 63,
+      "geometries": 71,
+      "gpu": 13.313229,
+      "fps": 29.98333333333333,
+      "p99": 35.300000000046566,
+      "max": 66.69999999995343,
+      "over33": 1227,
+      "requests": 31,
+      "triangles": 308032,
+      "calls": 95,
+      "usedSize": 14320724,
+      "totalSize": 45498368,
+      "embedderHeapUsedSize": 13496960,
+      "backingStorageSize": 27032816,
+      "documents": 1,
+      "nodes": 409,
+      "jsEventListeners": 67
+    },
+    {
+      "at": 1699531.400000006,
+      "textures": 63,
+      "geometries": 71,
+      "gpu": 13.219530500000001,
+      "fps": 29.999950000083288,
+      "p99": 34.799999999813735,
+      "max": 45.699999999953434,
+      "over33": 1276,
+      "requests": 31,
+      "triangles": 308032,
+      "calls": 95,
+      "usedSize": 15987564,
+      "totalSize": 45498368,
+      "embedderHeapUsedSize": 11734688,
+      "backingStorageSize": 27032816,
+      "documents": 1,
+      "nodes": 409,
+      "jsEventListeners": 67
+    },
+    {
+      "at": 1759998.599999994,
+      "textures": 63,
+      "geometries": 71,
+      "gpu": 13.426406,
+      "fps": 30.0000666297982,
+      "p99": 34.300000000046566,
+      "max": 42.0999999998603,
+      "over33": 1269,
+      "requests": 31,
+      "triangles": 308032,
+      "calls": 95,
+      "usedSize": 16579108,
+      "totalSize": 45760512,
+      "embedderHeapUsedSize": 9961192,
+      "backingStorageSize": 27032816,
+      "documents": 1,
+      "nodes": 409,
+      "jsEventListeners": 67
+    },
+    {
+      "at": 1820464.199999988,
+      "textures": 63,
+      "geometries": 71,
+      "gpu": 13.25677,
+      "fps": 29.9333869702315,
+      "p99": 38.39999999990687,
+      "max": 100.19999999995343,
+      "over33": 1276,
+      "requests": 31,
+      "triangles": 308032,
+      "calls": 95,
+      "usedSize": 13789412,
+      "totalSize": 45760512,
+      "embedderHeapUsedSize": 7656184,
+      "backingStorageSize": 27032816,
+      "documents": 1,
+      "nodes": 409,
+      "jsEventListeners": 67
+    }
+  ],
+  "finishedPower": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)",
+  "runtime": {
+    "stage": "ready",
+    "interactive": true,
+    "complete": true,
+    "lost": false,
+    "finishes": {
+      "salon": "ktx2",
+      "merino": "ktx2",
+      "oak": "ktx2",
+      "normal": "ktx2",
+      "finish": "ktx2"
+    },
+    "jobs": {
+      "/assets/hearth/phase2b3f/v1/oak.webp": {
+        "zone": "fireside",
+        "priority": 50,
+        "status": "ready",
+        "attempts": 1,
+        "start": 651.2999999821186,
+        "end": 2120.5999999940395
+      },
+      "/assets/hearth/phase2b3f/v1/normal.webp": {
+        "zone": "fireside",
+        "priority": 50,
+        "status": "ready",
+        "attempts": 1,
+        "start": 652.5999999940395,
+        "end": 2120.2999999821186
+      },
+      "/assets/hearth/phase2b3f/v1/finish.webp": {
+        "zone": "fireside",
+        "priority": 50,
+        "status": "ready",
+        "attempts": 1,
+        "start": 652.7999999821186,
+        "end": 2119.5999999940395
+      },
+      "/assets/hearth/phase2b3d1/v1/silk.webp": {
+        "zone": "fireside",
+        "priority": 50,
+        "status": "ready",
+        "attempts": 1,
+        "start": 653,
+        "end": 2121
+      },
+      "/assets/hearth/phase2b3d1/v1/lighting/indirect.png": {
+        "zone": "fireside",
+        "priority": 50,
+        "status": "ready",
+        "attempts": 1,
+        "start": 2120.9000000059605,
+        "end": 2206.5
+      },
+      "/assets/hearth/phase2b3d/v2/contact.png": {
+        "zone": "fireside",
+        "priority": 50,
+        "status": "ready",
+        "attempts": 1,
+        "start": 2188.7999999821186,
+        "end": 2263
+      },
+      "/assets/hearth/phase2b3d1/v1/lighting/fen.png": {
+        "zone": "fireside",
+        "priority": 50,
+        "status": "ready",
+        "attempts": 1,
+        "start": 2192.199999988079,
+        "end": 2264.7999999821186
+      },
+      "/assets/hearth/phase2b3d1/v1/extension/fen-contact.png": {
+        "zone": "fireside",
+        "priority": 50,
+        "status": "ready",
+        "attempts": 1,
+        "start": 2206.0999999940395,
+        "end": 2271.4000000059605
+      },
+      "/assets/hearth/phase2b3d1/v1/extension/east.png": {
+        "zone": "fireside",
+        "priority": 50,
+        "status": "ready",
+        "attempts": 1,
+        "start": 2262.5999999940395,
+        "end": 2336.199999988079
+      },
+      "/assets/hearth/phase2b3f/v1/merino.webp": {
+        "zone": "fireside",
+        "priority": 50,
+        "status": "ready",
+        "attempts": 1,
+        "start": 2264.5999999940395,
+        "end": 2341.7999999821186
+      },
+      "/assets/hearth/phase2b3f/v1/salon.webp": {
+        "zone": "fireside",
+        "priority": 50,
+        "status": "ready",
+        "attempts": 1,
+        "start": 2271.0999999940395,
+        "end": 2342.4000000059605
+      },
+      "/assets/hearth/phase2b3e/v1/veneer.webp": {
+        "zone": "fireside",
+        "priority": 50,
+        "status": "ready",
+        "attempts": 1,
+        "start": 2319.7999999821186,
+        "end": 2349.699999988079
+      },
+      "/assets/hearth/phase2b3e/v1/cut.webp": {
+        "zone": "fireside",
+        "priority": 50,
+        "status": "ready",
+        "attempts": 1,
+        "start": 2335.9000000059605,
+        "end": 2353
+      },
+      "/assets/fireplace/fireplace-v1.glb": {
+        "zone": "fireside",
+        "priority": 100,
+        "status": "ready",
+        "attempts": 1,
+        "start": 2119.2999999821186,
+        "end": 2320.0999999940395
+      },
+      "/assets/hearth/phase2b3d1/v1/pair.glb": {
+        "zone": "fireside",
+        "priority": 100,
+        "status": "ready",
+        "attempts": 1,
+        "start": 2120,
+        "end": 2189.4000000059605
+      },
+      "/assets/hearth/phase2b3d1/v1/extension/east.glb": {
+        "zone": "fireside",
+        "priority": 100,
+        "status": "ready",
+        "attempts": 1,
+        "start": 2120.4000000059605,
+        "end": 2192.5999999940395
+      },
+      "basis": {
+        "zone": "fireside",
+        "priority": 20,
+        "status": "ready",
+        "attempts": 1,
+        "start": 5945.799999982119,
+        "end": 5974.299999982119
+      },
+      "/assets/hearth/phase2b3e/v1/salon.ktx2": {
+        "zone": "fireside",
+        "priority": 10,
+        "status": "ready",
+        "attempts": 1,
+        "start": 5984.199999988079,
+        "end": 6332.799999982119
+      },
+      "/assets/hearth/phase2b3e/v1/merino.ktx2": {
+        "zone": "fireside",
+        "priority": 10,
+        "status": "ready",
+        "attempts": 1,
+        "start": 5984.699999988079,
+        "end": 6475.5
+      },
+      "/assets/hearth/phase2b3d1/v1/oak.ktx2": {
+        "zone": "fireside",
+        "priority": 10,
+        "status": "ready",
+        "attempts": 1,
+        "start": 5985.699999988079,
+        "end": 6387.299999982119
+      },
+      "/assets/hearth/phase2b3d1/v1/normal.ktx2": {
+        "zone": "fireside",
+        "priority": 10,
+        "status": "ready",
+        "attempts": 1,
+        "start": 5986,
+        "end": 6436.9000000059605
+      },
+      "/assets/hearth/phase2b3d1/v1/finish.ktx2": {
+        "zone": "fireside",
+        "priority": 10,
+        "status": "ready",
+        "attempts": 1,
+        "start": 6332.4000000059605,
+        "end": 6463.4000000059605
+      }
+    },
+    "budget": 1296000,
+    "changes": [],
+    "limit": "high",
+    "rate": 30,
+    "programs": 45,
+    "frozen": true
+  }
+}

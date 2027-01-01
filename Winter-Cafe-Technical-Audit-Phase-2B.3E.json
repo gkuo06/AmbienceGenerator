@@ -1,0 +1,5138 @@
+{
+  "machine": {
+    "cpu": "Intel(R) Core(TM) Ultra 9 185H",
+    "browser": "161.0.8219.4",
+    "commit": "6484efa6825343333952c1154e5cb94623701f1d",
+    "release": "1855f61e3ff26436def8decc090d28d5d064142173b4d0bc54c79681e6dbe7b7",
+    "productionHash": "7aa18bc729a06215b74c1f0173be12849b0b8233d609f4336f10470b44e11462",
+    "size": {
+      "width": 1440,
+      "height": 900
+    },
+    "ratio": 1,
+    "duration": 60000,
+    "power": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)",
+    "powerSupply": "Online",
+    "system": "10.0.26300",
+    "logicalCores": 22,
+    "ram": 33736097792,
+    "sourceDirty": true,
+    "assetVersion": "2B.3E / fireside v1 + 3D.1 v1",
+    "headless": false,
+    "backgroundDesktop": true,
+    "gpu": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "formats": [
+      "EXT_disjoint_timer_query_webgl2",
+      "EXT_texture_compression_bptc",
+      "EXT_texture_compression_rgtc",
+      "WEBGL_compressed_texture_s3tc",
+      "WEBGL_compressed_texture_s3tc_srgb",
+      "WEBGL_lose_context"
+    ],
+    "quality": "balanced",
+    "started": "2027-01-01T00:29:35.313Z",
+    "display": [
+      {
+        "Name": "NVIDIA GeForce RTX 4080 Laptop GPU",
+        "DriverVersion": "32.0.16.2124",
+        "CurrentHorizontalResolution": null,
+        "CurrentVerticalResolution": null,
+        "CurrentRefreshRate": null
+      },
+      {
+        "Name": "Intel(R) Arc(TM) Graphics",
+        "DriverVersion": "32.0.101.8626",
+        "CurrentHorizontalResolution": 2560,
+        "CurrentVerticalResolution": 1600,
+        "CurrentRefreshRate": 240
+      }
+    ]
+  },
+  "rows": [
+    {
+      "mode": "B",
+      "view": "D",
+      "trial": 1,
+      "ms": 60008.200000000004,
+      "samples": 3593,
+      "fps": 59.87515039611253,
+      "median": 16.69999999999709,
+      "p95": 16.80000000000291,
+      "p99": 17.10000000000582,
+      "worst": 60.10000000000582,
+      "over20": 7,
+      "over33": 3,
+      "cpu": 1.600000023841858,
+      "cpu95": 2.9000000059604645,
+      "cpu99": 4.5,
+      "cpuMax": 62.39999997615814,
+      "gpu": 10.819062,
+      "gpu95": 12.132604,
+      "gpu99": 13.054843,
+      "gpuMax": 25.147083,
+      "calls": 96,
+      "triangles": 273620,
+      "peakCalls": 96,
+      "peakTriangles": 273620,
+      "geometries": 61,
+      "textures": 59,
+      "sceneGeometries": 74,
+      "sceneMaterials": 60,
+      "sceneTextures": 63,
+      "memory": 82.47930431365967,
+      "includingPoints": 82.48453521728516,
+      "placed": 278687,
+      "transfer": 10.717779159545898,
+      "payload": 10.711771011352539,
+      "decoderKiB": 529.787109375,
+      "decoderMs": 4715.9000000059605,
+      "surfacesMs": 11378.800000011921,
+      "installMs": 11383.600000023842,
+      "ready": 14383.700000017881,
+      "turns": 0,
+      "longTasks": 2,
+      "source": "B-D-1.json",
+      "layerMs": 0,
+      "startUTC": "2027-01-01T00:29:52.116000+00:00"
+    },
+    {
+      "mode": "B",
+      "view": "Walk",
+      "trial": 1,
+      "ms": 60004.100000000006,
+      "samples": 3548,
+      "fps": 59.12929283165649,
+      "median": 16.69999999999709,
+      "p95": 16.80000000000291,
+      "p99": 17.200000000004366,
+      "worst": 529.2999999999956,
+      "over20": 10,
+      "over33": 4,
+      "cpu": 1.9000000059604645,
+      "cpu95": 3.7999999821186066,
+      "cpu99": 5,
+      "cpuMax": 41,
+      "gpu": 8.9589315,
+      "gpu95": 12.055416,
+      "gpu99": 12.85776,
+      "gpuMax": 34.008072,
+      "calls": 106.80722891566265,
+      "triangles": 276894.9236947791,
+      "peakCalls": 119,
+      "peakTriangles": 279018,
+      "geometries": 61,
+      "textures": 59,
+      "sceneGeometries": 74,
+      "sceneMaterials": 60,
+      "sceneTextures": 63,
+      "memory": 82.47930431365967,
+      "includingPoints": 82.48453521728516,
+      "placed": 278687,
+      "transfer": 10.717779159545898,
+      "payload": 10.711771011352539,
+      "decoderKiB": 529.787109375,
+      "decoderMs": 670.5999999940395,
+      "surfacesMs": 1467.3999999761581,
+      "installMs": 1473.9000000059605,
+      "ready": 2092.5,
+      "turns": 19,
+      "longTasks": 0,
+      "source": "B-Walk-1.json",
+      "layerMs": 0,
+      "startUTC": "2027-01-01T00:30:57.626000+00:00"
+    },
+    {
+      "mode": "C",
+      "view": "D",
+      "trial": 1,
+      "ms": 60008.3,
+      "samples": 3597,
+      "fps": 59.941708063717854,
+      "median": 16.69999999999709,
+      "p95": 16.80000000000291,
+      "p99": 17,
+      "worst": 72.5,
+      "over20": 2,
+      "over33": 1,
+      "cpu": 2.100000023841858,
+      "cpu95": 3.4000000059604645,
+      "cpu99": 5.100000023841858,
+      "cpuMax": 71.89999997615814,
+      "gpu": 12.53151,
+      "gpu95": 13.891875,
+      "gpu99": 15.087083,
+      "gpuMax": 82.975104,
+      "calls": 95,
+      "triangles": 311872,
+      "peakCalls": 95,
+      "peakTriangles": 311872,
+      "geometries": 76,
+      "textures": 64,
+      "sceneGeometries": 85,
+      "sceneMaterials": 71,
+      "sceneTextures": 67,
+      "memory": 90.02208995819092,
+      "includingPoints": 90.02730941772461,
+      "placed": 316957,
+      "transfer": 14.01341724395752,
+      "payload": 14.00597858428955,
+      "decoderKiB": 529.787109375,
+      "decoderMs": 682.5,
+      "surfacesMs": 1433.5,
+      "installMs": 1438.0999999940395,
+      "ready": 16757.40000000596,
+      "turns": 0,
+      "longTasks": 1,
+      "source": "C-D-1.json",
+      "layerMs": 822.7999999821186,
+      "startUTC": "2027-01-01T00:32:18.370000+00:00"
+    },
+    {
+      "mode": "C",
+      "view": "Walk",
+      "trial": 1,
+      "ms": 60016.799999999996,
+      "samples": 3601,
+      "fps": 59.999866703989554,
+      "median": 16.69999999999709,
+      "p95": 16.80000000000291,
+      "p99": 16.900000000001455,
+      "worst": 29.100000000000364,
+      "over20": 1,
+      "over33": 0,
+      "cpu": 2.300000011920929,
+      "cpu95": 4.4000000059604645,
+      "cpu99": 5.5999999940395355,
+      "cpuMax": 31.400000005960464,
+      "gpu": 9.995208,
+      "gpu95": 13.15052,
+      "gpu99": 13.598281,
+      "gpuMax": 14.307968,
+      "calls": 105.55952380952381,
+      "triangles": 314098.88095238095,
+      "peakCalls": 118,
+      "peakTriangles": 317270,
+      "geometries": 76,
+      "textures": 64,
+      "sceneGeometries": 85,
+      "sceneMaterials": 71,
+      "sceneTextures": 67,
+      "memory": 90.02208995819092,
+      "includingPoints": 90.02730941772461,
+      "placed": 316957,
+      "transfer": 14.01341724395752,
+      "payload": 14.00597858428955,
+      "decoderKiB": 529.787109375,
+      "decoderMs": 697.9000000059605,
+      "surfacesMs": 1313.7000000178814,
+      "installMs": 1318.300000011921,
+      "ready": 2430.5999999940395,
+      "turns": 19,
+      "longTasks": 0,
+      "source": "C-Walk-1.json",
+      "layerMs": 634.4000000059605,
+      "startUTC": "2027-01-01T00:33:24.345000+00:00"
+    },
+    {
+      "mode": "D",
+      "view": "D",
+      "trial": 1,
+      "ms": 60000.1,
+      "samples": 3600,
+      "fps": 59.99990000016666,
+      "median": 16.69999999999709,
+      "p95": 16.80000000000291,
+      "p99": 17.099999999998545,
+      "worst": 21,
+      "over20": 2,
+      "over33": 0,
+      "cpu": 2.300000011920929,
+      "cpu95": 4.799999982118607,
+      "cpu99": 5.9000000059604645,
+      "cpuMax": 21.599999994039536,
+      "gpu": 12.261666,
+      "gpu95": 13.325781,
+      "gpu99": 14.076875,
+      "gpuMax": 16.079583,
+      "calls": 94,
+      "triangles": 311870,
+      "peakCalls": 94,
+      "peakTriangles": 311870,
+      "geometries": 75,
+      "textures": 64,
+      "sceneGeometries": 85,
+      "sceneMaterials": 71,
+      "sceneTextures": 67,
+      "memory": 90.02208995819092,
+      "includingPoints": 90.02730941772461,
+      "placed": 316957,
+      "transfer": 14.01341724395752,
+      "payload": 14.00597858428955,
+      "decoderKiB": 529.787109375,
+      "decoderMs": 800,
+      "surfacesMs": 1295.5999999940395,
+      "installMs": 1300.5999999940395,
+      "ready": 2405.300000011921,
+      "turns": 0,
+      "longTasks": 0,
+      "source": "D-D-1.json",
+      "layerMs": 596.4000000059605,
+      "startUTC": "2027-01-01T00:34:30.762000+00:00"
+    },
+    {
+      "mode": "D",
+      "view": "Walk",
+      "trial": 1,
+      "ms": 60016.69999999999,
+      "samples": 3601,
+      "fps": 59.99996667594187,
+      "median": 16.69999999999709,
+      "p95": 16.80000000000291,
+      "p99": 16.900000000001455,
+      "worst": 25.100000000000364,
+      "over20": 2,
+      "over33": 0,
+      "cpu": 2.5,
+      "cpu95": 4.799999982118607,
+      "cpu99": 5.9000000059604645,
+      "cpuMax": 14.300000011920929,
+      "gpu": 10.003802,
+      "gpu95": 12.843854,
+      "gpu99": 13.329166,
+      "gpuMax": 23.300052,
+      "calls": 104.55952380952381,
+      "triangles": 314096.88095238095,
+      "peakCalls": 117,
+      "peakTriangles": 317268,
+      "geometries": 75,
+      "textures": 64,
+      "sceneGeometries": 85,
+      "sceneMaterials": 71,
+      "sceneTextures": 67,
+      "memory": 90.02208995819092,
+      "includingPoints": 90.02730941772461,
+      "placed": 316957,
+      "transfer": 14.01341724395752,
+      "payload": 14.00597858428955,
+      "decoderKiB": 529.787109375,
+      "decoderMs": 731.6999999880791,
+      "surfacesMs": 1312.199999988079,
+      "installMs": 1316.5999999940395,
+      "ready": 2418.7999999821186,
+      "turns": 19,
+      "longTasks": 0,
+      "source": "D-Walk-1.json",
+      "layerMs": 602.4000000059605,
+      "startUTC": "2027-01-01T00:35:36.704000+00:00"
+    },
+    {
+      "mode": "C",
+      "view": "Walk",
+      "trial": 2,
+      "ms": 60016.600000000006,
+      "samples": 3595,
+      "fps": 59.90009430724166,
+      "median": 16.69999999999709,
+      "p95": 16.80000000000291,
+      "p99": 16.900000000001455,
+      "worst": 45.80000000000291,
+      "over20": 9,
+      "over33": 4,
+      "cpu": 2.4000000059604645,
+      "cpu95": 3.5,
+      "cpu99": 4.800000011920929,
+      "cpuMax": 45.80000001192093,
+      "gpu": 10.342916,
+      "gpu95": 13.174062,
+      "gpu99": 14.009114,
+      "gpuMax": 49.741302,
+      "calls": 105.54581673306772,
+      "triangles": 314049.40239043825,
+      "peakCalls": 118,
+      "peakTriangles": 317270,
+      "geometries": 76,
+      "textures": 64,
+      "sceneGeometries": 85,
+      "sceneMaterials": 71,
+      "sceneTextures": 67,
+      "memory": 90.02208995819092,
+      "includingPoints": 90.02730941772461,
+      "placed": 316957,
+      "transfer": 14.01341724395752,
+      "payload": 14.00597858428955,
+      "decoderKiB": 529.787109375,
+      "decoderMs": 717.7999999821186,
+      "surfacesMs": 1309.5999999940395,
+      "installMs": 1314.5,
+      "ready": 2431.199999988079,
+      "turns": 19,
+      "longTasks": 0,
+      "source": "C-Walk-2.json",
+      "layerMs": 647.2000000178814,
+      "startUTC": "2027-01-01T00:36:42.596000+00:00"
+    },
+    {
+      "mode": "C",
+      "view": "D",
+      "trial": 2,
+      "ms": 60000,
+      "samples": 3597,
+      "fps": 59.949999999999996,
+      "median": 16.69999999999709,
+      "p95": 16.80000000000291,
+      "p99": 16.900000000001455,
+      "worst": 50.099999999998545,
+      "over20": 2,
+      "over33": 1,
+      "cpu": 1.9000000059604645,
+      "cpu95": 3.4000000059604645,
+      "cpu99": 5.600000023841858,
+      "cpuMax": 51.70000001788139,
+      "gpu": 12.510729,
+      "gpu95": 13.38151,
+      "gpu99": 13.930156,
+      "gpuMax": 14.860989,
+      "calls": 95,
+      "triangles": 311872,
+      "peakCalls": 95,
+      "peakTriangles": 311872,
+      "geometries": 76,
+      "textures": 64,
+      "sceneGeometries": 85,
+      "sceneMaterials": 71,
+      "sceneTextures": 67,
+      "memory": 90.02208995819092,
+      "includingPoints": 90.02730941772461,
+      "placed": 316957,
+      "transfer": 14.01341724395752,
+      "payload": 14.00597858428955,
+      "decoderKiB": 529.787109375,
+      "decoderMs": 679.8000000119209,
+      "surfacesMs": 1316.7000000178814,
+      "installMs": 1321,
+      "ready": 2436.4000000059605,
+      "turns": 0,
+      "longTasks": 1,
+      "source": "C-D-2.json",
+      "layerMs": 605.0999999940395,
+      "startUTC": "2027-01-01T00:37:48.973000+00:00"
+    },
+    {
+      "mode": "D",
+      "view": "Walk",
+      "trial": 2,
+      "ms": 60016.5,
+      "samples": 3598,
+      "fps": 59.95018036706572,
+      "median": 16.69999999999709,
+      "p95": 16.80000000000109,
+      "p99": 16.900000000001455,
+      "worst": 66.69999999999709,
+      "over20": 1,
+      "over33": 1,
+      "cpu": 2.5,
+      "cpu95": 4.700000017881393,
+      "cpu99": 5.700000017881393,
+      "cpuMax": 10.199999988079071,
+      "gpu": 10.082708,
+      "gpu95": 12.857031,
+      "gpu99": 13.447135,
+      "gpuMax": 15.748437,
+      "calls": 104.55555555555556,
+      "triangles": 314056.57936507935,
+      "peakCalls": 117,
+      "peakTriangles": 317268,
+      "geometries": 75,
+      "textures": 64,
+      "sceneGeometries": 85,
+      "sceneMaterials": 71,
+      "sceneTextures": 67,
+      "memory": 90.02208995819092,
+      "includingPoints": 90.02730941772461,
+      "placed": 316957,
+      "transfer": 14.01341724395752,
+      "payload": 14.00597858428955,
+      "decoderKiB": 529.787109375,
+      "decoderMs": 691.5,
+      "surfacesMs": 1323,
+      "installMs": 1327.5,
+      "ready": 2436.7000000178814,
+      "turns": 19,
+      "longTasks": 1,
+      "source": "D-Walk-2.json",
+      "layerMs": 626.5999999940395,
+      "startUTC": "2027-01-01T00:38:55.171000+00:00"
+    },
+    {
+      "mode": "D",
+      "view": "D",
+      "trial": 2,
+      "ms": 60008.4,
+      "samples": 3599,
+      "fps": 59.97493684217543,
+      "median": 16.69999999999709,
+      "p95": 16.80000000000291,
+      "p99": 16.900000000001455,
+      "worst": 41.70000000000073,
+      "over20": 3,
+      "over33": 2,
+      "cpu": 1.9000000059604645,
+      "cpu95": 3.100000023841858,
+      "cpu99": 4.5999999940395355,
+      "cpuMax": 40,
+      "gpu": 12.557239,
+      "gpu95": 13.530156,
+      "gpu99": 14.08776,
+      "gpuMax": 48.511979,
+      "calls": 94,
+      "triangles": 311870,
+      "peakCalls": 94,
+      "peakTriangles": 311870,
+      "geometries": 75,
+      "textures": 64,
+      "sceneGeometries": 85,
+      "sceneMaterials": 71,
+      "sceneTextures": 67,
+      "memory": 90.02208995819092,
+      "includingPoints": 90.02730941772461,
+      "placed": 316957,
+      "transfer": 14.01341724395752,
+      "payload": 14.00597858428955,
+      "decoderKiB": 529.787109375,
+      "decoderMs": 762.0999999940395,
+      "surfacesMs": 1396,
+      "installMs": 1400.800000011921,
+      "ready": 2480.199999988079,
+      "turns": 0,
+      "longTasks": 0,
+      "source": "D-D-2.json",
+      "layerMs": 650.1999999880791,
+      "startUTC": "2027-01-01T00:40:01.575000+00:00"
+    },
+    {
+      "mode": "B",
+      "view": "Walk",
+      "trial": 2,
+      "ms": 60000,
+      "samples": 3600,
+      "fps": 59.99999999999999,
+      "median": 16.69999999999709,
+      "p95": 16.80000000000291,
+      "p99": 16.900000000001455,
+      "worst": 18.399999999999636,
+      "over20": 0,
+      "over33": 0,
+      "cpu": 2.0999999940395355,
+      "cpu95": 3.7999999821186066,
+      "cpu99": 5.100000023841858,
+      "cpuMax": 7.200000017881393,
+      "gpu": 8.845493999999999,
+      "gpu95": 11.490312,
+      "gpu99": 12.29401,
+      "gpuMax": 13.474635,
+      "calls": 106.80237154150197,
+      "triangles": 276908.50592885376,
+      "peakCalls": 120,
+      "peakTriangles": 279306,
+      "geometries": 61,
+      "textures": 59,
+      "sceneGeometries": 74,
+      "sceneMaterials": 60,
+      "sceneTextures": 63,
+      "memory": 82.47930431365967,
+      "includingPoints": 82.48453521728516,
+      "placed": 278687,
+      "transfer": 10.717779159545898,
+      "payload": 10.711771011352539,
+      "decoderKiB": 529.787109375,
+      "decoderMs": 732.2999999821186,
+      "surfacesMs": 1333.199999988079,
+      "installMs": 1339.5,
+      "ready": 1992.0999999940395,
+      "turns": 19,
+      "longTasks": 0,
+      "source": "B-Walk-2.json",
+      "layerMs": 0,
+      "startUTC": "2027-01-01T00:41:06.994000+00:00"
+    },
+    {
+      "mode": "B",
+      "view": "D",
+      "trial": 2,
+      "ms": 60004.3,
+      "samples": 3598,
+      "fps": 59.96236936352894,
+      "median": 16.69999999999709,
+      "p95": 16.80000000000291,
+      "p99": 17.200000000000728,
+      "worst": 38.900000000001455,
+      "over20": 16,
+      "over33": 1,
+      "cpu": 1.7000000178813934,
+      "cpu95": 3.0999999940395355,
+      "cpu99": 5.100000023841858,
+      "cpuMax": 28.80000001192093,
+      "gpu": 10.317942500000001,
+      "gpu95": 12.39875,
+      "gpu99": 13.704947,
+      "gpuMax": 26.067916,
+      "calls": 96,
+      "triangles": 273620,
+      "peakCalls": 96,
+      "peakTriangles": 273620,
+      "geometries": 61,
+      "textures": 59,
+      "sceneGeometries": 74,
+      "sceneMaterials": 60,
+      "sceneTextures": 63,
+      "memory": 82.47930431365967,
+      "includingPoints": 82.48453521728516,
+      "placed": 278687,
+      "transfer": 10.717779159545898,
+      "payload": 10.711771011352539,
+      "decoderKiB": 529.787109375,
+      "decoderMs": 688,
+      "surfacesMs": 1246.800000011921,
+      "installMs": 1252.0999999940395,
+      "ready": 1872.7000000178814,
+      "turns": 0,
+      "longTasks": 0,
+      "source": "B-D-2.json",
+      "layerMs": 0,
+      "startUTC": "2027-01-01T00:42:12.820000+00:00"
+    },
+    {
+      "mode": "D",
+      "view": "D",
+      "trial": 3,
+      "ms": 60016.7,
+      "samples": 3601,
+      "fps": 59.99996667594186,
+      "median": 16.69999999999709,
+      "p95": 20.89999999999418,
+      "p99": 20.900000000001455,
+      "worst": 22.400000000001455,
+      "over20": 736,
+      "over33": 0,
+      "cpu": 2.0999999940395355,
+      "cpu95": 4.4000000059604645,
+      "cpu99": 5.600000023841858,
+      "cpuMax": 14.100000023841858,
+      "gpu": 12.368333,
+      "gpu95": 13.346354,
+      "gpu99": 13.990364,
+      "gpuMax": 15.250729,
+      "calls": 94,
+      "triangles": 311870,
+      "peakCalls": 94,
+      "peakTriangles": 311870,
+      "geometries": 75,
+      "textures": 64,
+      "sceneGeometries": 85,
+      "sceneMaterials": 71,
+      "sceneTextures": 67,
+      "memory": 90.02208995819092,
+      "includingPoints": 90.02730941772461,
+      "placed": 316957,
+      "transfer": 14.01341724395752,
+      "payload": 14.00597858428955,
+      "decoderKiB": 529.787109375,
+      "decoderMs": 745.5,
+      "surfacesMs": 1374,
+      "installMs": 1378.4000000059605,
+      "ready": 2491.4000000059605,
+      "turns": 0,
+      "longTasks": 0,
+      "source": "D-D-3.json",
+      "layerMs": 630,
+      "startUTC": "2027-01-01T00:43:19.245000+00:00"
+    },
+    {
+      "mode": "D",
+      "view": "Walk",
+      "trial": 3,
+      "ms": 60008.1,
+      "samples": 3598,
+      "fps": 59.958572259411646,
+      "median": 16.69999999999709,
+      "p95": 16.80000000000291,
+      "p99": 16.900000000001455,
+      "worst": 41.69999999999709,
+      "over20": 2,
+      "over33": 2,
+      "cpu": 2.4000000059604645,
+      "cpu95": 3.7999999821186066,
+      "cpu99": 5.199999988079071,
+      "cpuMax": 41,
+      "gpu": 10.094479,
+      "gpu95": 13.032968,
+      "gpu99": 13.684634,
+      "gpuMax": 14.982291,
+      "calls": 104.5952380952381,
+      "triangles": 314105.55555555556,
+      "peakCalls": 117,
+      "peakTriangles": 317268,
+      "geometries": 75,
+      "textures": 64,
+      "sceneGeometries": 85,
+      "sceneMaterials": 71,
+      "sceneTextures": 67,
+      "memory": 90.02208995819092,
+      "includingPoints": 90.02730941772461,
+      "placed": 316957,
+      "transfer": 14.01341724395752,
+      "payload": 14.00597858428955,
+      "decoderKiB": 529.787109375,
+      "decoderMs": 707,
+      "surfacesMs": 1313.300000011921,
+      "installMs": 1317.9000000059605,
+      "ready": 2423.2000000178814,
+      "turns": 19,
+      "longTasks": 0,
+      "source": "D-Walk-3.json",
+      "layerMs": 603.6999999880791,
+      "startUTC": "2027-01-01T00:44:25.139000+00:00"
+    },
+    {
+      "mode": "B",
+      "view": "D",
+      "trial": 3,
+      "ms": 60016.600000000006,
+      "samples": 3596,
+      "fps": 59.9167563640726,
+      "median": 16.69999999999709,
+      "p95": 16.80000000000291,
+      "p99": 16.900000000001455,
+      "worst": 53.79999999999927,
+      "over20": 6,
+      "over33": 3,
+      "cpu": 1.7999999821186066,
+      "cpu95": 3.0999999940395355,
+      "cpu99": 4.600000023841858,
+      "cpuMax": 13.099999994039536,
+      "gpu": 10.75625,
+      "gpu95": 11.796614,
+      "gpu99": 12.584218,
+      "gpuMax": 24.715468,
+      "calls": 96,
+      "triangles": 273620,
+      "peakCalls": 96,
+      "peakTriangles": 273620,
+      "geometries": 61,
+      "textures": 59,
+      "sceneGeometries": 74,
+      "sceneMaterials": 60,
+      "sceneTextures": 63,
+      "memory": 82.47930431365967,
+      "includingPoints": 82.48453521728516,
+      "placed": 278687,
+      "transfer": 10.717779159545898,
+      "payload": 10.711771011352539,
+      "decoderKiB": 529.787109375,
+      "decoderMs": 660.3000000119209,
+      "surfacesMs": 1299.300000011921,
+      "installMs": 1304.800000011921,
+      "ready": 1953.199999988079,
+      "turns": 0,
+      "longTasks": 0,
+      "source": "B-D-3.json",
+      "layerMs": 0,
+      "startUTC": "2027-01-01T00:45:31.077000+00:00"
+    },
+    {
+      "mode": "B",
+      "view": "Walk",
+      "trial": 3,
+      "ms": 60000.00000000001,
+      "samples": 3600,
+      "fps": 59.99999999999999,
+      "median": 16.69999999999709,
+      "p95": 16.80000000000291,
+      "p99": 16.900000000001455,
+      "worst": 19.099999999998545,
+      "over20": 0,
+      "over33": 0,
+      "cpu": 1.7000000178813934,
+      "cpu95": 3.2999999821186066,
+      "cpu99": 4.699999988079071,
+      "cpuMax": 9.699999988079071,
+      "gpu": 9.224765000000001,
+      "gpu95": 11.753802,
+      "gpu99": 12.48927,
+      "gpuMax": 16.146666,
+      "calls": 106.75,
+      "triangles": 276896.6111111111,
+      "peakCalls": 119,
+      "peakTriangles": 279018,
+      "geometries": 61,
+      "textures": 59,
+      "sceneGeometries": 74,
+      "sceneMaterials": 60,
+      "sceneTextures": 63,
+      "memory": 82.47930431365967,
+      "includingPoints": 82.48453521728516,
+      "placed": 278687,
+      "transfer": 10.717779159545898,
+      "payload": 10.711771011352539,
+      "decoderKiB": 529.787109375,
+      "decoderMs": 697.2000000178814,
+      "surfacesMs": 1342.5,
+      "installMs": 1346.7000000178814,
+      "ready": 1951.0999999940395,
+      "turns": 19,
+      "longTasks": 0,
+      "source": "B-Walk-3.json",
+      "layerMs": 0,
+      "startUTC": "2027-01-01T00:46:36.544000+00:00"
+    },
+    {
+      "mode": "C",
+      "view": "D",
+      "trial": 3,
+      "ms": 60008.4,
+      "samples": 3599,
+      "fps": 59.97493684217543,
+      "median": 16.69999999999709,
+      "p95": 16.80000000000291,
+      "p99": 17,
+      "worst": 29.30000000000291,
+      "over20": 4,
+      "over33": 0,
+      "cpu": 2.199999988079071,
+      "cpu95": 3.7999999821186066,
+      "cpu99": 5.600000023841858,
+      "cpuMax": 17.69999998807907,
+      "gpu": 12.566406,
+      "gpu95": 13.547083,
+      "gpu99": 14.149166,
+      "gpuMax": 34.631614,
+      "calls": 95,
+      "triangles": 311872,
+      "peakCalls": 95,
+      "peakTriangles": 311872,
+      "geometries": 76,
+      "textures": 64,
+      "sceneGeometries": 85,
+      "sceneMaterials": 71,
+      "sceneTextures": 67,
+      "memory": 90.02208995819092,
+      "includingPoints": 90.02730941772461,
+      "placed": 316957,
+      "transfer": 14.01341724395752,
+      "payload": 14.00597858428955,
+      "decoderKiB": 529.787109375,
+      "decoderMs": 759.9000000059605,
+      "surfacesMs": 1419.0999999940395,
+      "installMs": 1423.300000011921,
+      "ready": 2537.300000011921,
+      "turns": 0,
+      "longTasks": 0,
+      "source": "C-D-3.json",
+      "layerMs": 643.7000000178814,
+      "startUTC": "2027-01-01T00:47:43.029000+00:00"
+    },
+    {
+      "mode": "C",
+      "view": "Walk",
+      "trial": 3,
+      "ms": 60016.6,
+      "samples": 3601,
+      "fps": 60.00006664822733,
+      "median": 16.69999999999709,
+      "p95": 16.80000000000291,
+      "p99": 16.900000000001455,
+      "worst": 17.900000000000546,
+      "over20": 0,
+      "over33": 0,
+      "cpu": 2.5,
+      "cpu95": 4.299999982118607,
+      "cpu99": 5.5,
+      "cpuMax": 9.099999994039536,
+      "gpu": 10.352604,
+      "gpu95": 13.315156,
+      "gpu99": 14.044947,
+      "gpuMax": 15.593645,
+      "calls": 105.52777777777777,
+      "triangles": 314001.3253968254,
+      "peakCalls": 118,
+      "peakTriangles": 317270,
+      "geometries": 76,
+      "textures": 64,
+      "sceneGeometries": 85,
+      "sceneMaterials": 71,
+      "sceneTextures": 67,
+      "memory": 90.02208995819092,
+      "includingPoints": 90.02730941772461,
+      "placed": 316957,
+      "transfer": 14.01341724395752,
+      "payload": 14.00597858428955,
+      "decoderKiB": 529.787109375,
+      "decoderMs": 695,
+      "surfacesMs": 1360.4000000059605,
+      "installMs": 1365.5,
+      "ready": 2520.5999999940395,
+      "turns": 19,
+      "longTasks": 0,
+      "source": "C-Walk-3.json",
+      "layerMs": 641.1000000238419,
+      "startUTC": "2027-01-01T00:48:48.981000+00:00"
+    }
+  ],
+  "groups": {
+    "B-D": {
+      "ms": 180029.1,
+      "samples": 10787,
+      "fps": 59.91809101972959,
+      "median": 16.69999999999709,
+      "p95": 16.80000000000291,
+      "p99": 17.10000000000582,
+      "worst": 60.10000000000582,
+      "over20": 29,
+      "over33": 7,
+      "cpu": 1.7000000178813934,
+      "cpu95": 3.0999999940395355,
+      "cpu99": 4.600000023841858,
+      "cpuMax": 62.39999997615814,
+      "gpu": 10.75625,
+      "gpu95": 12.132604,
+      "gpu99": 13.054843,
+      "gpuMax": 26.067916,
+      "calls": 96,
+      "triangles": 273620,
+      "peakCalls": 96,
+      "peakTriangles": 273620,
+      "geometries": 61,
+      "textures": 59,
+      "sceneGeometries": 74,
+      "sceneMaterials": 60,
+      "sceneTextures": 63,
+      "memory": 82.47930431365967,
+      "includingPoints": 82.48453521728516,
+      "placed": 278687,
+      "transfer": 10.717779159545898,
+      "payload": 10.711771011352539,
+      "decoderKiB": 529.787109375,
+      "decoderMs": 688,
+      "surfacesMs": 1299.300000011921,
+      "installMs": 1304.800000011921,
+      "ready": 1953.199999988079,
+      "turns": 0,
+      "longTasks": 2,
+      "layerMs": 0,
+      "worstP99": 17.200000000000728,
+      "runs": 3,
+      "over20PerMinute": 9.665104141497125,
+      "over33PerMinute": 2.3329561720855128
+    },
+    "B-Walk": {
+      "ms": 180004.1,
+      "samples": 10748,
+      "fps": 59.709751055670395,
+      "median": 16.69999999999709,
+      "p95": 16.80000000000291,
+      "p99": 16.900000000001455,
+      "worst": 529.2999999999956,
+      "over20": 10,
+      "over33": 4,
+      "cpu": 1.9000000059604645,
+      "cpu95": 3.7999999821186066,
+      "cpu99": 5,
+      "cpuMax": 41,
+      "gpu": 8.9589315,
+      "gpu95": 11.753802,
+      "gpu99": 12.48927,
+      "gpuMax": 34.008072,
+      "calls": 106.80237154150197,
+      "triangles": 276896.6111111111,
+      "peakCalls": 120,
+      "peakTriangles": 279306,
+      "geometries": 61,
+      "textures": 59,
+      "sceneGeometries": 74,
+      "sceneMaterials": 60,
+      "sceneTextures": 63,
+      "memory": 82.47930431365967,
+      "includingPoints": 82.48453521728516,
+      "placed": 278687,
+      "transfer": 10.717779159545898,
+      "payload": 10.711771011352539,
+      "decoderKiB": 529.787109375,
+      "decoderMs": 697.2000000178814,
+      "surfacesMs": 1342.5,
+      "installMs": 1346.7000000178814,
+      "ready": 1992.0999999940395,
+      "turns": 19,
+      "longTasks": 0,
+      "layerMs": 0,
+      "worstP99": 17.200000000004366,
+      "runs": 3,
+      "over20PerMinute": 3.3332574091367917,
+      "over33PerMinute": 1.3333029636547167
+    },
+    "C-D": {
+      "ms": 180016.7,
+      "samples": 10793,
+      "fps": 59.95554856854947,
+      "median": 16.69999999999709,
+      "p95": 16.80000000000291,
+      "p99": 17,
+      "worst": 72.5,
+      "over20": 8,
+      "over33": 2,
+      "cpu": 2.100000023841858,
+      "cpu95": 3.4000000059604645,
+      "cpu99": 5.600000023841858,
+      "cpuMax": 71.89999997615814,
+      "gpu": 12.53151,
+      "gpu95": 13.547083,
+      "gpu99": 14.149166,
+      "gpuMax": 82.975104,
+      "calls": 95,
+      "triangles": 311872,
+      "peakCalls": 95,
+      "peakTriangles": 311872,
+      "geometries": 76,
+      "textures": 64,
+      "sceneGeometries": 85,
+      "sceneMaterials": 71,
+      "sceneTextures": 67,
+      "memory": 90.02208995819092,
+      "includingPoints": 90.02730941772461,
+      "placed": 316957,
+      "transfer": 14.01341724395752,
+      "payload": 14.00597858428955,
+      "decoderKiB": 529.787109375,
+      "decoderMs": 682.5,
+      "surfacesMs": 1419.0999999940395,
+      "installMs": 1423.300000011921,
+      "ready": 2537.300000011921,
+      "turns": 0,
+      "longTasks": 2,
+      "layerMs": 643.7000000178814,
+      "worstP99": 17,
+      "runs": 3,
+      "over20PerMinute": 2.6664192822110393,
+      "over33PerMinute": 0.6666048205527598
+    },
+    "C-Walk": {
+      "ms": 180050.0,
+      "samples": 10797,
+      "fps": 59.96667592335462,
+      "median": 16.69999999999709,
+      "p95": 16.80000000000291,
+      "p99": 16.900000000001455,
+      "worst": 45.80000000000291,
+      "over20": 10,
+      "over33": 4,
+      "cpu": 2.4000000059604645,
+      "cpu95": 4.299999982118607,
+      "cpu99": 5.5,
+      "cpuMax": 45.80000001192093,
+      "gpu": 10.342916,
+      "gpu95": 13.174062,
+      "gpu99": 14.009114,
+      "gpuMax": 49.741302,
+      "calls": 105.54581673306772,
+      "triangles": 314049.40239043825,
+      "peakCalls": 118,
+      "peakTriangles": 317270,
+      "geometries": 76,
+      "textures": 64,
+      "sceneGeometries": 85,
+      "sceneMaterials": 71,
+      "sceneTextures": 67,
+      "memory": 90.02208995819092,
+      "includingPoints": 90.02730941772461,
+      "placed": 316957,
+      "transfer": 14.01341724395752,
+      "payload": 14.00597858428955,
+      "decoderKiB": 529.787109375,
+      "decoderMs": 697.9000000059605,
+      "surfacesMs": 1313.7000000178814,
+      "installMs": 1318.300000011921,
+      "ready": 2431.199999988079,
+      "turns": 19,
+      "longTasks": 0,
+      "layerMs": 641.1000000238419,
+      "worstP99": 16.900000000001455,
+      "runs": 3,
+      "over20PerMinute": 3.3324076645376284,
+      "over33PerMinute": 1.3329630658150513
+    },
+    "D-D": {
+      "ms": 180025.2,
+      "samples": 10800,
+      "fps": 59.99160117583538,
+      "median": 16.69999999999709,
+      "p95": 16.80000000000291,
+      "p99": 17.099999999998545,
+      "worst": 41.70000000000073,
+      "over20": 741,
+      "over33": 2,
+      "cpu": 2.0999999940395355,
+      "cpu95": 4.4000000059604645,
+      "cpu99": 5.600000023841858,
+      "cpuMax": 40,
+      "gpu": 12.368333,
+      "gpu95": 13.346354,
+      "gpu99": 14.076875,
+      "gpuMax": 48.511979,
+      "calls": 94,
+      "triangles": 311870,
+      "peakCalls": 94,
+      "peakTriangles": 311870,
+      "geometries": 75,
+      "textures": 64,
+      "sceneGeometries": 85,
+      "sceneMaterials": 71,
+      "sceneTextures": 67,
+      "memory": 90.02208995819092,
+      "includingPoints": 90.02730941772461,
+      "placed": 316957,
+      "transfer": 14.01341724395752,
+      "payload": 14.00597858428955,
+      "decoderKiB": 529.787109375,
+      "decoderMs": 762.0999999940395,
+      "surfacesMs": 1374,
+      "installMs": 1378.4000000059605,
+      "ready": 2480.199999988079,
+      "turns": 0,
+      "longTasks": 0,
+      "layerMs": 630,
+      "worstP99": 20.900000000001455,
+      "runs": 3,
+      "over20PerMinute": 246.9654248405223,
+      "over33PerMinute": 0.6665733463981709
+    },
+    "D-Walk": {
+      "ms": 180041.3,
+      "samples": 10797,
+      "fps": 59.96957364782414,
+      "median": 16.69999999999709,
+      "p95": 16.80000000000291,
+      "p99": 16.900000000001455,
+      "worst": 66.69999999999709,
+      "over20": 5,
+      "over33": 3,
+      "cpu": 2.5,
+      "cpu95": 4.700000017881393,
+      "cpu99": 5.700000017881393,
+      "cpuMax": 41,
+      "gpu": 10.082708,
+      "gpu95": 12.857031,
+      "gpu99": 13.447135,
+      "gpuMax": 23.300052,
+      "calls": 104.55952380952381,
+      "triangles": 314096.88095238095,
+      "peakCalls": 117,
+      "peakTriangles": 317268,
+      "geometries": 75,
+      "textures": 64,
+      "sceneGeometries": 85,
+      "sceneMaterials": 71,
+      "sceneTextures": 67,
+      "memory": 90.02208995819092,
+      "includingPoints": 90.02730941772461,
+      "placed": 316957,
+      "transfer": 14.01341724395752,
+      "payload": 14.00597858428955,
+      "decoderKiB": 529.787109375,
+      "decoderMs": 707,
+      "surfacesMs": 1313.300000011921,
+      "installMs": 1317.9000000059605,
+      "ready": 2423.2000000178814,
+      "turns": 19,
+      "longTasks": 1,
+      "layerMs": 603.6999999880791,
+      "worstP99": 16.900000000001455,
+      "runs": 3,
+      "over20PerMinute": 1.6662843469803874,
+      "over33PerMinute": 0.9997706081882324
+    }
+  },
+  "load": {
+    "B": {
+      "first": 14383.700000017881,
+      "laterMedian": 1953.199999988079,
+      "decoder": 688,
+      "newMaps": 0
+    },
+    "C": {
+      "first": 16757.40000000596,
+      "laterMedian": 2436.4000000059605,
+      "decoder": 697.9000000059605,
+      "newMaps": 641.1000000238419
+    },
+    "D": {
+      "first": 2405.300000011921,
+      "laterMedian": 2436.7000000178814,
+      "decoder": 731.6999999880791,
+      "newMaps": 626.5999999940395
+    }
+  },
+  "outliers": [
+    {
+      "run": "B-Walk-1",
+      "secondsFromStartApprox": 120.0964,
+      "frame": 2054,
+      "ms": 529.2999999999956,
+      "timestamp": 40005.700000000004,
+      "previousGpuMs": 15.536197,
+      "cpuMs": 1.800000011920929,
+      "previousCpuMs": 2.5
+    },
+    {
+      "run": "B-Walk-1",
+      "secondsFromStartApprox": 122.1087,
+      "frame": 2164,
+      "ms": 195.6999999999971,
+      "timestamp": 42018.00000000001,
+      "previousGpuMs": 7.570416,
+      "cpuMs": 2.0999999940395355,
+      "previousCpuMs": 1.5999999940395355
+    },
+    {
+      "run": "B-Walk-1",
+      "secondsFromStartApprox": 124.28050000000002,
+      "frame": 2286,
+      "ms": 138.40000000000146,
+      "timestamp": 44189.80000000001,
+      "previousGpuMs": 11.811875,
+      "cpuMs": 3.5,
+      "previousCpuMs": 2.300000011920929
+    },
+    {
+      "run": "C-D-1",
+      "secondsFromStartApprox": 180.69629999999998,
+      "frame": 874,
+      "ms": 72.5,
+      "timestamp": 35045.1,
+      "previousGpuMs": 82.975104,
+      "cpuMs": 3.0999999940395355,
+      "previousCpuMs": 71.89999997615814
+    },
+    {
+      "run": "D-Walk-2",
+      "secondsFromStartApprox": 601.8913,
+      "frame": 2338,
+      "ms": 66.69999999999709,
+      "timestamp": 44580.1,
+      "previousGpuMs": 10.352812,
+      "cpuMs": 2,
+      "previousCpuMs": 5.5
+    },
+    {
+      "run": "B-D-1",
+      "secondsFromStartApprox": 69.7445,
+      "frame": 2988,
+      "ms": 60.10000000000582,
+      "timestamp": 67928.1,
+      "previousGpuMs": 12.342291,
+      "cpuMs": 2.2000000178813934,
+      "previousCpuMs": 62.39999997615814
+    },
+    {
+      "run": "B-D-1",
+      "secondsFromStartApprox": 68.632,
+      "frame": 2924,
+      "ms": 57.90000000000873,
+      "timestamp": 66815.6,
+      "previousGpuMs": 10.809062,
+      "cpuMs": 4.699999988079071,
+      "previousCpuMs": 1.699999988079071
+    },
+    {
+      "run": "B-D-1",
+      "secondsFromStartApprox": 50.1071,
+      "frame": 1815,
+      "ms": 54.299999999995634,
+      "timestamp": 48290.7,
+      "previousGpuMs": 12.13052,
+      "cpuMs": 1.9000000059604645,
+      "previousCpuMs": 55.39999997615814
+    },
+    {
+      "run": "B-D-3",
+      "secondsFromStartApprox": 968.0639,
+      "frame": 552,
+      "ms": 53.79999999999927,
+      "timestamp": 14914.9,
+      "previousGpuMs": 13.931614,
+      "cpuMs": 2.399999976158142,
+      "previousCpuMs": 1.7999999821186066
+    },
+    {
+      "run": "C-D-2",
+      "secondsFromStartApprox": 543.6101,
+      "frame": 2813,
+      "ms": 50.099999999998545,
+      "timestamp": 53003.9,
+      "previousGpuMs": 13.052031,
+      "cpuMs": 1.5999999940395355,
+      "previousCpuMs": 51.70000001788139
+    },
+    {
+      "run": "C-Walk-2",
+      "secondsFromStartApprox": 474.9664,
+      "frame": 2674,
+      "ms": 45.80000000000291,
+      "timestamp": 50258.9,
+      "previousGpuMs": 49.741302,
+      "cpuMs": 2.5,
+      "previousCpuMs": 45.80000001192093
+    },
+    {
+      "run": "C-Walk-2",
+      "secondsFromStartApprox": 464.8954,
+      "frame": 2073,
+      "ms": 45.700000000004366,
+      "timestamp": 40187.9,
+      "previousGpuMs": 9.52578,
+      "cpuMs": 2,
+      "previousCpuMs": 1.800000011920929
+    },
+    {
+      "run": "D-D-2",
+      "secondsFromStartApprox": 649.7370999999999,
+      "frame": 1226,
+      "ms": 41.70000000000073,
+      "timestamp": 26551.9,
+      "previousGpuMs": 48.511979,
+      "cpuMs": 2,
+      "previousCpuMs": 40
+    },
+    {
+      "run": "C-Walk-2",
+      "secondsFromStartApprox": 466.6705,
+      "frame": 2178,
+      "ms": 41.69999999999709,
+      "timestamp": 41963,
+      "previousGpuMs": 9.002968,
+      "cpuMs": 2.100000023841858,
+      "previousCpuMs": 2.300000011920929
+    },
+    {
+      "run": "D-Walk-3",
+      "secondsFromStartApprox": 943.9509,
+      "frame": 3064,
+      "ms": 41.69999999999709,
+      "timestamp": 56684.700000000004,
+      "previousGpuMs": 12.61427,
+      "cpuMs": 3.4000000059604645,
+      "previousCpuMs": 41
+    },
+    {
+      "run": "B-D-3",
+      "secondsFromStartApprox": 967.8931,
+      "frame": 544,
+      "ms": 41.600000000000364,
+      "timestamp": 14744.1,
+      "previousGpuMs": 12.836822,
+      "cpuMs": 1.5,
+      "previousCpuMs": 2
+    },
+    {
+      "run": "B-D-2",
+      "secondsFromStartApprox": 765.3756999999999,
+      "frame": 289,
+      "ms": 38.900000000001455,
+      "timestamp": 10333.7,
+      "previousGpuMs": 12.784739,
+      "cpuMs": 1.9000000059604645,
+      "previousCpuMs": 28.80000001192093
+    },
+    {
+      "run": "B-D-3",
+      "secondsFromStartApprox": 967.7349,
+      "frame": 536,
+      "ms": 37.600000000000364,
+      "timestamp": 14585.9,
+      "previousGpuMs": 10.803541,
+      "cpuMs": 2.0999999940395355,
+      "previousCpuMs": 1.7000000178813934
+    },
+    {
+      "run": "B-Walk-1",
+      "secondsFromStartApprox": 96.08380000000001,
+      "frame": 644,
+      "ms": 37.5,
+      "timestamp": 15993.100000000002,
+      "previousGpuMs": 8.806979,
+      "cpuMs": 2,
+      "previousCpuMs": 41
+    },
+    {
+      "run": "C-Walk-2",
+      "secondsFromStartApprox": 459.1164,
+      "frame": 1728,
+      "ms": 33.5,
+      "timestamp": 34408.9,
+      "previousGpuMs": 8.886875,
+      "cpuMs": 2.5999999940395355,
+      "previousCpuMs": 3.199999988079071
+    }
+  ],
+  "definitions": {
+    "fps": "Total samples / total measured seconds",
+    "timing": "Median of three trial quantiles, worst is maximum, counts summed.",
+    "texture": "Estimated material residency including mip levels, excluding render targets and driver overhead.",
+    "transfer": "Local HTTP transfer including headers in each isolated context.",
+    "warm": "Median of the last five navigations for that mode within the same Chromium process, each with a new context.",
+    "clock": "Outlier age estimated from trial timing and page timestamps. Use calibrated trace for attribution."
+  },
+  "phase": "2B.3E",
+  "status": "CONDITIONALLY APPROVE",
+  "secondMachine": "Pending",
+  "modes": {
+    "B": "expanded",
+    "C": "fireside",
+    "D": "still"
+  },
+  "visual": {
+    "landmarks": [
+      {
+        "name": "Sign center",
+        "world": [
+          0,
+          2.48,
+          -5.64
+        ],
+        "pixel": [
+          572.5147706786039,
+          87.25986646674187
+        ],
+        "source": "Fireplace",
+        "errorPx": 0.5504344419451123
+      },
+      {
+        "name": "Left brass finial",
+        "world": [
+          -0.8199999928474426,
+          0.4300000071525574,
+          -5.179999828338623
+        ],
+        "pixel": [
+          440.57140352253117,
+          691.3181249634483
+        ],
+        "source": "Authored GLB anchor: Landmark_LeftBrassFinial",
+        "errorPx": 0.5337587777898252
+      },
+      {
+        "name": "Right brass finial",
+        "world": [
+          0.8199999928474426,
+          0.4300000071525574,
+          -5.179999828338623
+        ],
+        "pixel": [
+          785.0265666608818,
+          583.3759718289208
+        ],
+        "source": "Authored GLB anchor: Landmark_RightBrassFinial",
+        "errorPx": 0.376909277694857
+      },
+      {
+        "name": "Coffee surface",
+        "world": [
+          -0.23,
+          0.686,
+          -4.15
+        ],
+        "pixel": [
+          896.0183469176383,
+          618.16110575296
+        ],
+        "source": "Caf\u00e9 noir",
+        "errorPx": 0.16214707220185373
+      }
+    ],
+    "frames": {
+      "D": {
+        "A": {
+          "file": "artifacts/phase2b3e/baseline/A-D.png",
+          "sha256": "05125848bae57f2467a1eec97072781621ec5f7e92fb726342896365e302acc7"
+        },
+        "B": {
+          "file": "artifacts/phase2b3e/baseline/B-D.png",
+          "sha256": "5a30eaf4cefbff4a671e966ce70ed63a433542543b82f021103d347a9f360b17"
+        },
+        "C": {
+          "file": "artifacts/phase2b3e/release/C-D.png",
+          "sha256": "cb2b7cff6747679b8eee0fc0953ea80885163ea020253fd883d6ad00c28fa6cd"
+        },
+        "D": {
+          "file": "artifacts/phase2b3e/static/D-D.png",
+          "sha256": "83d316d6fe52b638bef3bc731bb974cc9fa52ce17461627a0c937ddaf842e293"
+        },
+        "X": {
+          "file": "artifacts/phase2b3d/reference/Cycles-D.png",
+          "matrixError": 1.4477468790463632e-07,
+          "samples": 32,
+          "sha256": "ec8500e01d2acaf707074ce5d84dc4d0d4d0d963e39ec6701073de3c0998120a",
+          "edition": "191e04bcbd71febfe1d084bd5e4073c6ab5893034cfa75914cecd3b678f9d085"
+        },
+        "Y": {
+          "file": "artifacts/phase2b3e/reference/Cycles-D.png",
+          "matrixError": 1.4477468790463632e-07,
+          "samples": 24,
+          "sha256": "6e216a4cfbf31a51578fc89190524213ed9f0d0de99a690adb613b8702982018",
+          "edition": "f5ea3246a8a1b466bcc481d9b470c1251b404dc9944f1c37cdb5d9743f449776"
+        }
+      },
+      "A": {
+        "A": {
+          "file": "artifacts/phase2b3e/baseline/A-A.png",
+          "sha256": "be2ff36013b952fd7be4c9e81e49a277177f387be36324db6d76de4cd3373b71"
+        },
+        "B": {
+          "file": "artifacts/phase2b3e/baseline/B-A.png",
+          "sha256": "c1d870e8688e15b3648b6d7df363d34658f2cc77a7542fca2422a5eb64f834c2"
+        },
+        "C": {
+          "file": "artifacts/phase2b3e/release/C-A.png",
+          "sha256": "a4268597fc350348e675ea4adc83840d305680a8ae3cf1e4341b9bbc8b69312d"
+        },
+        "D": {
+          "file": "artifacts/phase2b3e/static/D-A.png",
+          "sha256": "2a73aa1cdc29c389e82e11c8793d315214cf6508d3a9e77e275e2953de0950df"
+        },
+        "X": {
+          "file": "artifacts/phase2b3d/reference/Cycles-A.png",
+          "matrixError": 1.3082304341216489e-07,
+          "samples": 32,
+          "sha256": "062eb006d67369c41e503d5861fb6873974d95f4a66b4e8a73aea5a18f9714f6",
+          "edition": "191e04bcbd71febfe1d084bd5e4073c6ab5893034cfa75914cecd3b678f9d085"
+        },
+        "Y": {
+          "file": "artifacts/phase2b3e/reference/Cycles-A.png",
+          "matrixError": 1.3082304341216489e-07,
+          "samples": 24,
+          "sha256": "808b92d3b2468b2bb60c8fc5629fba4aac422ab33d33deb8eaacf079f99e4110",
+          "edition": "f5ea3246a8a1b466bcc481d9b470c1251b404dc9944f1c37cdb5d9743f449776"
+        }
+      },
+      "F": {
+        "A": {
+          "file": "artifacts/phase2b3e/baseline/A-F.png",
+          "sha256": "9233622084891a90f388d592d1f397c52591d66f1c41d8508fd6eec96ea9e9de"
+        },
+        "B": {
+          "file": "artifacts/phase2b3e/baseline/B-F.png",
+          "sha256": "e61327215982a9f487288654b6e7659a774fdfcf49c0dd9539a1279e19f5f57e"
+        },
+        "C": {
+          "file": "artifacts/phase2b3e/release/C-F.png",
+          "sha256": "7ec759e69fbdd23df1d97cfde21535f0d248d74f0a670e166d96b3851616ece2"
+        },
+        "D": {
+          "file": "artifacts/phase2b3e/static/D-F.png",
+          "sha256": "b7a689997ae089707700a5d2d6df6fcb994375a68c5184943288f29dc38f9388"
+        },
+        "X": {
+          "file": "artifacts/phase2b3d1/reference/Cycles-F.png",
+          "matrixError": 1.960200873840634e-07,
+          "samples": 24,
+          "sha256": "ff68aa2bf6f411af1c72011fd5c1cd0b76e82bb55527cec807a7ae85d1e641bb",
+          "edition": "191e04bcbd71febfe1d084bd5e4073c6ab5893034cfa75914cecd3b678f9d085"
+        },
+        "Y": {
+          "file": "artifacts/phase2b3e/reference/Cycles-F.png",
+          "matrixError": 1.960200873840634e-07,
+          "samples": 24,
+          "sha256": "81a190b8fa40a6e9418785e17607c028bd565ac5e3dae00625b6d0bd8c1d8a10",
+          "edition": "f5ea3246a8a1b466bcc481d9b470c1251b404dc9944f1c37cdb5d9743f449776"
+        }
+      },
+      "Aisle": {
+        "A": {
+          "file": "artifacts/phase2b3e/baseline/A-Aisle.png",
+          "sha256": "e2982b52ce1ceaea12e910211918393971f34f10b4aa016a773fead47cdf0691"
+        },
+        "B": {
+          "file": "artifacts/phase2b3e/baseline/B-Aisle.png",
+          "sha256": "c85eb804b21501feb35dabf521a55d4077f78786b5446b0d4f4d5b611bb8c628"
+        },
+        "C": {
+          "file": "artifacts/phase2b3e/release/C-Aisle.png",
+          "sha256": "abef9751665495ce8c8688a606d7c11585099cbf9a8c0ecca10248f745761c51"
+        },
+        "D": {
+          "file": "artifacts/phase2b3e/static/D-Aisle.png",
+          "sha256": "686d2d604e48a7acce4f746127e0804397103e9385dc17466322ce4ed7398c91"
+        },
+        "X": {
+          "file": "artifacts/phase2b3e/approved/Cycles-Aisle.png",
+          "matrixError": 7.689811765132504e-08,
+          "samples": 24,
+          "sha256": "4fe6166d303588360de544417b5464138af7e7bf007dcdf02633ed2042094148",
+          "edition": "191e04bcbd71febfe1d084bd5e4073c6ab5893034cfa75914cecd3b678f9d085"
+        },
+        "Y": {
+          "file": "artifacts/phase2b3e/reference/Cycles-Aisle.png",
+          "matrixError": 7.689811765132504e-08,
+          "samples": 24,
+          "sha256": "4fb270cfb1760c53c09da335b496d7af0f421f28477fd7c5ef21722eb4194630",
+          "edition": "f5ea3246a8a1b466bcc481d9b470c1251b404dc9944f1c37cdb5d9743f449776"
+        }
+      },
+      "Walk": {
+        "A": {
+          "file": "artifacts/phase2b3e/baseline/A-Walk.png",
+          "sha256": "926ae2698dece3dbedeed9ac50250244123cee48ab1370312c81ab6b6e06677f"
+        },
+        "B": {
+          "file": "artifacts/phase2b3e/baseline/B-Walk.png",
+          "sha256": "8c00c6cf276ba78f51552ed41131e884cee1f8914e270b0930542a425428086a"
+        },
+        "C": {
+          "file": "artifacts/phase2b3e/release/C-Walk.png",
+          "sha256": "7323558543ec9d3a9b519c75fef796e583cc703734963d9175133180a3a07a66"
+        },
+        "D": {
+          "file": "artifacts/phase2b3e/static/D-Walk.png",
+          "sha256": "eb1ef9e72c3a62b5cd4997a20b58c29e881519f307a1eec0ccb090e24ffa7871"
+        },
+        "X": {
+          "file": "artifacts/phase2b3d/reference/Cycles-Walk.png",
+          "matrixError": 8.485774349864528e-08,
+          "samples": 32,
+          "sha256": "49afb1eb6f3e282d5dbf44f1a989bbec53fb330822e6aa0032d0a8df91538472",
+          "edition": "191e04bcbd71febfe1d084bd5e4073c6ab5893034cfa75914cecd3b678f9d085"
+        },
+        "Y": {
+          "file": "artifacts/phase2b3e/reference/Cycles-Walk.png",
+          "matrixError": 8.485774349864528e-08,
+          "samples": 24,
+          "sha256": "733f5a1eca369882f302f9516c3ab5717836e04c39bec7c30f9e16ca709b79ae",
+          "edition": "f5ea3246a8a1b466bcc481d9b470c1251b404dc9944f1c37cdb5d9743f449776"
+        }
+      },
+      "Other": {
+        "A": {
+          "file": "artifacts/phase2b3e/baseline/A-Other.png",
+          "sha256": "3397d64c1b063a803a49d2950b1c01cb4f7362157c7832d436af02a81168348f"
+        },
+        "B": {
+          "file": "artifacts/phase2b3e/baseline/B-Other.png",
+          "sha256": "9f0f18373105ec48f0d11ea1108d99322dcf81af0528ce5ece8276edf8d3040c"
+        },
+        "C": {
+          "file": "artifacts/phase2b3e/release/C-Other.png",
+          "sha256": "fff47aaa3f25d13bc58f1137933938590d4ac4b96e1117f223a8dc797127273e"
+        },
+        "D": {
+          "file": "artifacts/phase2b3e/static/D-Other.png",
+          "sha256": "fab5873ef3b8bcb595e22c2ceb0f03b4db6f0756138b19c6020039fd37c2f631"
+        },
+        "X": {
+          "file": "artifacts/phase2b3e/approved/Cycles-Other.png",
+          "matrixError": 1.4477468790463632e-07,
+          "samples": 24,
+          "sha256": "ec2c359777b258d36719c9dabc6434b5bc92f5d0ecbc21fcfa97302e145e1523",
+          "edition": "191e04bcbd71febfe1d084bd5e4073c6ab5893034cfa75914cecd3b678f9d085"
+        },
+        "Y": {
+          "file": "artifacts/phase2b3e/reference/Cycles-Other.png",
+          "matrixError": 1.4477468790463632e-07,
+          "samples": 24,
+          "sha256": "85db70118b83f2bc35a61b3e684c07e0667b3a67162531cb621da6118d0374c5",
+          "edition": "f5ea3246a8a1b466bcc481d9b470c1251b404dc9944f1c37cdb5d9743f449776"
+        }
+      },
+      "Table": {
+        "A": {
+          "file": "artifacts/phase2b3e/baseline/A-Table.png",
+          "sha256": "c7e820d588900d0c86ee9d5e73081539144d9de9ca808c8ada75911cd6527404"
+        },
+        "B": {
+          "file": "artifacts/phase2b3e/baseline/B-Table.png",
+          "sha256": "b38e898311e676d12cc380e6914659f722f96bea67505d93fdc0e0a6caa9e47a"
+        },
+        "C": {
+          "file": "artifacts/phase2b3e/release/C-Table.png",
+          "sha256": "880850f55cfc82389f8927ba1be470426b5130f01f5b9b7c9fe14d05824dd0e7"
+        },
+        "D": {
+          "file": "artifacts/phase2b3e/static/D-Table.png",
+          "sha256": "b5601a36e79025c6413ebcba0f0dc60ffb844815a67fec7835f701840500d4f2"
+        },
+        "X": {
+          "file": "artifacts/phase2b3e/approved/Cycles-Table.png",
+          "matrixError": 1.483902982712948e-07,
+          "samples": 24,
+          "sha256": "6392fbeffaf7c48da8817696fbf104752dcd9abe6ea62331c384fc7371ca3e0c",
+          "edition": "191e04bcbd71febfe1d084bd5e4073c6ab5893034cfa75914cecd3b678f9d085"
+        },
+        "Y": {
+          "file": "artifacts/phase2b3e/reference/Cycles-Table.png",
+          "matrixError": 1.483902982712948e-07,
+          "samples": 24,
+          "sha256": "a2a7123eca6cab375cb25d568e86252fccbe65af97ee4c8c8b89e3a6b4a3a1fc",
+          "edition": "f5ea3246a8a1b466bcc481d9b470c1251b404dc9944f1c37cdb5d9743f449776"
+        }
+      },
+      "Stone": {
+        "A": {
+          "file": "artifacts/phase2b3e/baseline/A-Stone.png",
+          "sha256": "f7161c394d079a671fc25ff0248598b6790e792f20b7d333b509d44696f89dde"
+        },
+        "B": {
+          "file": "artifacts/phase2b3e/baseline/B-Stone.png",
+          "sha256": "fc37d637c2dc69bb1be31837ee7e37a4c4ed56f2ee353113d803437bc190ad25"
+        },
+        "C": {
+          "file": "artifacts/phase2b3e/release/C-Stone.png",
+          "sha256": "3f306a8411e79dcf7941b36f718f558ae21268ae8daf0642be696daedce043c6"
+        },
+        "D": {
+          "file": "artifacts/phase2b3e/static/D-Stone.png",
+          "sha256": "567ca7c3a4211448e90df6190cb9e78c85231d29227d9c57511a1471c1856850"
+        },
+        "X": {
+          "file": "artifacts/phase2b3e/approved/Cycles-Stone.png",
+          "matrixError": 8.57138124921164e-08,
+          "samples": 24,
+          "sha256": "907f4fbb1b62061fae7f3b74fe5ce40bb11765ce72184efd4a9e7c3d3e8de172",
+          "edition": "191e04bcbd71febfe1d084bd5e4073c6ab5893034cfa75914cecd3b678f9d085"
+        },
+        "Y": {
+          "file": "artifacts/phase2b3e/reference/Cycles-Stone.png",
+          "matrixError": 8.57138124921164e-08,
+          "samples": 24,
+          "sha256": "58f37d36c11daac05fe480300df729754bd8dda7c6a41122b3d2c0c6f5045576",
+          "edition": "f5ea3246a8a1b466bcc481d9b470c1251b404dc9944f1c37cdb5d9743f449776"
+        }
+      },
+      "Low": {
+        "A": {
+          "file": "artifacts/phase2b3e/baseline/A-Low.png",
+          "sha256": "4d969b3d81e9061cd63a4f17da8cb9290e7aa5f0df0041ae67016354093b99c5"
+        },
+        "B": {
+          "file": "artifacts/phase2b3e/baseline/B-Low.png",
+          "sha256": "76f0f92056ae96156837733e97501f8c9c3f21fd891f9ad4e4d3a5847079ce05"
+        },
+        "C": {
+          "file": "artifacts/phase2b3e/release/C-Low.png",
+          "sha256": "f115eca46bda678938717e185d0888346ffa7614b4fce86121d437f17f8eb7bf"
+        },
+        "D": {
+          "file": "artifacts/phase2b3e/static/D-Low.png",
+          "sha256": "899ee25effff196eb44111421a060209d7800f826216a65d28afe9a1d6fb05c4"
+        },
+        "X": {
+          "file": "artifacts/phase2b3e/approved/Cycles-Low.png",
+          "matrixError": 1.2534551756260282e-07,
+          "samples": 24,
+          "sha256": "4c0d000f2eca525d2bbcc88b2bc39de548bfd5924b2c209eaeea15c83a6de9e5",
+          "edition": "191e04bcbd71febfe1d084bd5e4073c6ab5893034cfa75914cecd3b678f9d085"
+        },
+        "Y": {
+          "file": "artifacts/phase2b3e/reference/Cycles-Low.png",
+          "matrixError": 1.2534551756260282e-07,
+          "samples": 24,
+          "sha256": "bdceaa97d2463c350aedda3a2c7412d7b0c411c69071f896e4665afede01dde0",
+          "edition": "f5ea3246a8a1b466bcc481d9b470c1251b404dc9944f1c37cdb5d9743f449776"
+        }
+      },
+      "Detail": {
+        "A": {
+          "file": "artifacts/phase2b3e/baseline/A-Detail.png",
+          "sha256": "61d4956acda30ca948874818f3a1ad76124ddc2167f39181efc8092cad93dc30"
+        },
+        "B": {
+          "file": "artifacts/phase2b3e/baseline/B-Detail.png",
+          "sha256": "0df77e4c5722f37c821cfa749d29d9d0a784c1e2ee6ffd8938fddef32c84cc8f"
+        },
+        "C": {
+          "file": "artifacts/phase2b3e/release/C-Detail.png",
+          "sha256": "d59f5ab6cebacab2087ff794a8b823a295187e2b4ab8390a92b03b2934e60f6f"
+        },
+        "D": {
+          "file": "artifacts/phase2b3e/static/D-Detail.png",
+          "sha256": "7fe9f1e2fe3ac1368ed5dfedffe85ae7b96f4f85846d7e7997b4b77e0fcfc7f4"
+        },
+        "X": {
+          "file": "artifacts/phase2b3d1/reference/Cycles-Detail.png",
+          "matrixError": 1.99646168402845e-07,
+          "samples": 24,
+          "sha256": "683817dd01e4bc8417998776e22c477610b9de9be9ddbd4f09598361390840ce",
+          "edition": "191e04bcbd71febfe1d084bd5e4073c6ab5893034cfa75914cecd3b678f9d085"
+        },
+        "Y": {
+          "file": "artifacts/phase2b3e/reference/Cycles-Detail.png",
+          "matrixError": 1.99646168402845e-07,
+          "samples": 24,
+          "sha256": "f91016374e0f37f73e52c3dff3bc23578001966f8935d1e32092bfc12b3cc0e3",
+          "edition": "f5ea3246a8a1b466bcc481d9b470c1251b404dc9944f1c37cdb5d9743f449776"
+        }
+      },
+      "Cloth": {
+        "A": {
+          "file": "artifacts/phase2b3e/baseline/A-Cloth.png",
+          "sha256": "7dff2b0531304b8e538c505d2cb393df4b7dcb598882f1694c70bedd060f473b"
+        },
+        "B": {
+          "file": "artifacts/phase2b3e/baseline/B-Cloth.png",
+          "sha256": "ddb3fd96c114ba59287ff3e91ddfda6fd56df1882faf7d667214a5a589c0362e"
+        },
+        "C": {
+          "file": "artifacts/phase2b3e/release/C-Cloth.png",
+          "sha256": "8be40e52fad4e6dfd0bb335992f0abb6ccf3573d9f4c552c56e00708c8596743"
+        },
+        "D": {
+          "file": "artifacts/phase2b3e/static/D-Cloth.png",
+          "sha256": "4d56b4c4940d2978bfe7766927e71243848f56f6c3313296cb59a1da874f0c93"
+        },
+        "X": {
+          "file": "artifacts/phase2b3d1/reference/Cycles-Cloth.png",
+          "matrixError": 4.5066434584128956e-08,
+          "samples": 24,
+          "sha256": "589ff4a312b2957ab751f5fe074daef0e191e98fbd057c6741b07351f189316e",
+          "edition": "191e04bcbd71febfe1d084bd5e4073c6ab5893034cfa75914cecd3b678f9d085"
+        },
+        "Y": {
+          "file": "artifacts/phase2b3e/reference/Cycles-Cloth.png",
+          "matrixError": 4.5066434584128956e-08,
+          "samples": 24,
+          "sha256": "5fa451f80beb6ad614978e64b47e7819de8344cb0c61ed85a9c461508ba9d8c2",
+          "edition": "f5ea3246a8a1b466bcc481d9b470c1251b404dc9944f1c37cdb5d9743f449776"
+        }
+      },
+      "Mid": {
+        "A": {
+          "file": "artifacts/phase2b3e/baseline/A-Mid.png",
+          "sha256": "23f2fd6e5906835c8f04419326c9636874b1b203905481d00e230a7c979316c9"
+        },
+        "B": {
+          "file": "artifacts/phase2b3e/baseline/B-Mid.png",
+          "sha256": "8a6bf590e391ffafe57fa87318453be706730c515b2164d5d6982d949415ad6b"
+        },
+        "C": {
+          "file": "artifacts/phase2b3e/release/C-Mid.png",
+          "sha256": "42f3fcb07995205554f139823bc2f7f40f8180ccb3ef4455ca9a6ced8ad6dd94"
+        },
+        "D": {
+          "file": "artifacts/phase2b3e/static/D-Mid.png",
+          "sha256": "c680b67fd9cf8d4945b27e8a1eca0fac3ba87ff6925700e38ed2463fbafd8c4a"
+        },
+        "X": {
+          "file": "artifacts/phase2b3e/approved/Cycles-Mid.png",
+          "matrixError": 1.0562749963582974e-07,
+          "samples": 24,
+          "sha256": "73797ad6114cf3db008bc5e6af8f1f181091799df26c32153e98de51e298d6d3",
+          "edition": "191e04bcbd71febfe1d084bd5e4073c6ab5893034cfa75914cecd3b678f9d085"
+        },
+        "Y": {
+          "file": "artifacts/phase2b3e/reference/Cycles-Mid.png",
+          "matrixError": 1.0562749963582974e-07,
+          "samples": 24,
+          "sha256": "9fc58d7d72fc6f1a56e29d671a71ddf450ae136340c5c64d26a21ffb3efc64a9",
+          "edition": "f5ea3246a8a1b466bcc481d9b470c1251b404dc9944f1c37cdb5d9743f449776"
+        }
+      }
+    }
+  },
+  "comparison": "A original, B expanded, C fireside, D still, X approved 3C, Y corrected 3E Cycles",
+  "preliminary": {
+    "groups": {
+      "B-D": {
+        "ms": 180016.7,
+        "samples": 10787,
+        "fps": 59.92221832752183,
+        "median": 16.69999999999709,
+        "p95": 16.80000000000291,
+        "p99": 17,
+        "worst": 83.29999999999927,
+        "over20": 17,
+        "over33": 8,
+        "cpu": 1.7999999821186066,
+        "cpu95": 2.9000000059604645,
+        "cpu99": 4.799999982118607,
+        "cpuMax": 51.5,
+        "gpu": 10.3406245,
+        "gpu95": 11.976354,
+        "gpu99": 13.113593,
+        "gpuMax": 29.354322,
+        "calls": 96,
+        "triangles": 273620,
+        "peakCalls": 96,
+        "peakTriangles": 273620,
+        "geometries": 61,
+        "textures": 59,
+        "sceneGeometries": 74,
+        "sceneMaterials": 60,
+        "sceneTextures": 63,
+        "memory": 82.47930431365967,
+        "includingPoints": 82.48453521728516,
+        "placed": 278687,
+        "transfer": 10.717782020568848,
+        "payload": 10.711773872375488,
+        "decoderKiB": 529.787109375,
+        "decoderMs": 717.3000000119209,
+        "surfacesMs": 1384.5999999940395,
+        "installMs": 1389.300000011921,
+        "ready": 1991.5999999940395,
+        "turns": 0,
+        "longTasks": 2,
+        "layerMs": 0,
+        "worstP99": 17,
+        "runs": 3,
+        "over20PerMinute": 5.666140974698458,
+        "over33PerMinute": 2.6664192822110393
+      },
+      "B-Walk": {
+        "ms": 180008.7,
+        "samples": 10728,
+        "fps": 59.59711947255882,
+        "median": 16.69999999999709,
+        "p95": 16.89999999999418,
+        "p99": 17.099999999998545,
+        "worst": 637.5,
+        "over20": 35,
+        "over33": 14,
+        "cpu": 2,
+        "cpu95": 3.4000000059604645,
+        "cpu99": 5.300000011920929,
+        "cpuMax": 70.2999999821186,
+        "gpu": 9.3610675,
+        "gpu95": 12.292291,
+        "gpu99": 13.418905,
+        "gpuMax": 53.482916,
+        "calls": 106.79838709677419,
+        "triangles": 276906.87096774194,
+        "peakCalls": 119,
+        "peakTriangles": 279018,
+        "geometries": 61,
+        "textures": 59,
+        "sceneGeometries": 74,
+        "sceneMaterials": 60,
+        "sceneTextures": 63,
+        "memory": 82.47930431365967,
+        "includingPoints": 82.48453521728516,
+        "placed": 278687,
+        "transfer": 10.717782020568848,
+        "payload": 10.711773872375488,
+        "decoderKiB": 529.787109375,
+        "decoderMs": 722,
+        "surfacesMs": 1316.7999999821186,
+        "installMs": 1321.4000000059605,
+        "ready": 1930.5999999940395,
+        "turns": 19,
+        "longTasks": 3,
+        "layerMs": 0,
+        "worstP99": 18,
+        "runs": 3,
+        "over20PerMinute": 11.66610280503109,
+        "over33PerMinute": 4.6664411220124355
+      },
+      "C-D": {
+        "ms": 180004.5,
+        "samples": 10783,
+        "fps": 59.904057954106705,
+        "median": 16.69999999999709,
+        "p95": 16.80000000000291,
+        "p99": 16.900000000001455,
+        "worst": 91.70000000000437,
+        "over20": 48,
+        "over33": 7,
+        "cpu": 2.0999999940395355,
+        "cpu95": 3.2000000178813934,
+        "cpu99": 4.800000011920929,
+        "cpuMax": 58.89999997615814,
+        "gpu": 12.6938795,
+        "gpu95": 13.642812,
+        "gpu99": 14.299531,
+        "gpuMax": 24.190468,
+        "calls": 95,
+        "triangles": 311872,
+        "peakCalls": 95,
+        "peakTriangles": 311872,
+        "geometries": 76,
+        "textures": 64,
+        "sceneGeometries": 85,
+        "sceneMaterials": 71,
+        "sceneTextures": 67,
+        "memory": 90.02208995819092,
+        "includingPoints": 90.02730941772461,
+        "placed": 316957,
+        "transfer": 14.013254165649414,
+        "payload": 14.005815505981445,
+        "decoderKiB": 529.787109375,
+        "decoderMs": 712.5999999940395,
+        "surfacesMs": 1358.2999999821186,
+        "installMs": 1363.2000000178814,
+        "ready": 2489.9000000059605,
+        "turns": 0,
+        "longTasks": 3,
+        "layerMs": 660.0999999940395,
+        "worstP99": 20.799999999999272,
+        "runs": 3,
+        "over20PerMinute": 15.99960000999975,
+        "over33PerMinute": 2.333275001458297
+      },
+      "C-Walk": {
+        "ms": 180029.0,
+        "samples": 10760,
+        "fps": 59.768148464969535,
+        "median": 16.69999999999709,
+        "p95": 16.80000000000291,
+        "p99": 16.900000000001455,
+        "worst": 91.5,
+        "over20": 41,
+        "over33": 16,
+        "cpu": 2.4000000059604645,
+        "cpu95": 3.9000000059604645,
+        "cpu99": 6.0999999940395355,
+        "cpuMax": 84.7000000178814,
+        "gpu": 10.4399215,
+        "gpu95": 13.353802,
+        "gpu99": 14.359791,
+        "gpuMax": 79.875416,
+        "calls": 105.56972111553785,
+        "triangles": 314089.01195219124,
+        "peakCalls": 118,
+        "peakTriangles": 317270,
+        "geometries": 76,
+        "textures": 64,
+        "sceneGeometries": 85,
+        "sceneMaterials": 71,
+        "sceneTextures": 67,
+        "memory": 90.02208995819092,
+        "includingPoints": 90.02730941772461,
+        "placed": 316957,
+        "transfer": 14.013254165649414,
+        "payload": 14.005815505981445,
+        "decoderKiB": 529.787109375,
+        "decoderMs": 711.3000000119209,
+        "surfacesMs": 1339.4000000059605,
+        "installMs": 1344,
+        "ready": 2451.2999999821186,
+        "turns": 19,
+        "longTasks": 6,
+        "layerMs": 621.4000000059605,
+        "worstP99": 17,
+        "runs": 3,
+        "over20PerMinute": 13.664465169500469,
+        "over33PerMinute": 5.3324742124879885
+      },
+      "D-D": {
+        "ms": 180008.4,
+        "samples": 10784,
+        "fps": 59.90831538972626,
+        "median": 16.69999999999709,
+        "p95": 16.80000000000291,
+        "p99": 16.900000000001455,
+        "worst": 108.29999999999927,
+        "over20": 17,
+        "over33": 6,
+        "cpu": 2.0999999940395355,
+        "cpu95": 3.4000000059604645,
+        "cpu99": 5.4000000059604645,
+        "cpuMax": 48.69999998807907,
+        "gpu": 12.7794265,
+        "gpu95": 14.127187,
+        "gpu99": 15.440312,
+        "gpuMax": 55.637239,
+        "calls": 94,
+        "triangles": 311870,
+        "peakCalls": 94,
+        "peakTriangles": 311870,
+        "geometries": 75,
+        "textures": 64,
+        "sceneGeometries": 85,
+        "sceneMaterials": 71,
+        "sceneTextures": 67,
+        "memory": 90.02208995819092,
+        "includingPoints": 90.02730941772461,
+        "placed": 316957,
+        "transfer": 14.013254165649414,
+        "payload": 14.005815505981445,
+        "decoderKiB": 529.787109375,
+        "decoderMs": 740.5999999940395,
+        "surfacesMs": 1404.7000000178814,
+        "installMs": 1409.199999988079,
+        "ready": 2495.9000000059605,
+        "turns": 0,
+        "longTasks": 1,
+        "layerMs": 714,
+        "worstP99": 17,
+        "runs": 3,
+        "over20PerMinute": 5.666402234562387,
+        "over33PerMinute": 1.999906671022019
+      },
+      "D-Walk": {
+        "ms": 180029.4,
+        "samples": 10768,
+        "fps": 59.81245285492259,
+        "median": 16.69999999999709,
+        "p95": 16.80000000000291,
+        "p99": 16.900000000001455,
+        "worst": 120.79999999999563,
+        "over20": 33,
+        "over33": 16,
+        "cpu": 2.300000011920929,
+        "cpu95": 3.5,
+        "cpu99": 4.699999988079071,
+        "cpuMax": 35.5,
+        "gpu": 10.361354,
+        "gpu95": 13.234375,
+        "gpu99": 13.93875,
+        "gpuMax": 84.257552,
+        "calls": 104.58333333333333,
+        "triangles": 314097.9285714286,
+        "peakCalls": 117,
+        "peakTriangles": 317268,
+        "geometries": 75,
+        "textures": 64,
+        "sceneGeometries": 85,
+        "sceneMaterials": 71,
+        "sceneTextures": 67,
+        "memory": 90.02208995819092,
+        "includingPoints": 90.02730941772461,
+        "placed": 316957,
+        "transfer": 14.013254165649414,
+        "payload": 14.005815505981445,
+        "decoderKiB": 529.787109375,
+        "decoderMs": 685.0999999940395,
+        "surfacesMs": 1363.5,
+        "installMs": 1368.2000000178814,
+        "ready": 2473.0999999940395,
+        "turns": 19,
+        "longTasks": 0,
+        "layerMs": 660.7000000178814,
+        "worstP99": 17.5,
+        "runs": 3,
+        "over20PerMinute": 10.998203626740967,
+        "over33PerMinute": 5.3324623644804685
+      }
+    },
+    "index": "ba1010487a4401aba45abcf745bf9095e294e1006f686dd38e30e96649f09e3f",
+    "outliers": [
+      {
+        "run": "B-Walk-1",
+        "secondsFromStartApprox": 120.20419999999999,
+        "frame": 2075,
+        "ms": 637.5,
+        "timestamp": 40555.1,
+        "previousGpuMs": 11.41802,
+        "cpuMs": 1.899999976158142,
+        "previousCpuMs": 5.200000017881393
+      },
+      {
+        "run": "D-Walk-2",
+        "secondsFromStartApprox": 597.9711,
+        "frame": 2136,
+        "ms": 120.79999999999563,
+        "timestamp": 41432.2,
+        "previousGpuMs": 9.203697,
+        "cpuMs": 1.5999999940395355,
+        "previousCpuMs": 3.0999999940395355
+      },
+      {
+        "run": "D-D-2",
+        "secondsFromStartApprox": 637.9719,
+        "frame": 545,
+        "ms": 108.29999999999927,
+        "timestamp": 15461.4,
+        "previousGpuMs": 11.594114,
+        "cpuMs": 2.5999999940395355,
+        "previousCpuMs": 3
+      },
+      {
+        "run": "D-Walk-2",
+        "secondsFromStartApprox": 598.3011,
+        "frame": 2147,
+        "ms": 95.19999999999709,
+        "timestamp": 41762.2,
+        "previousGpuMs": 9.652604,
+        "cpuMs": 4.5,
+        "previousCpuMs": 2.300000011920929
+      },
+      {
+        "run": "C-D-1",
+        "secondsFromStartApprox": 187.77210000000002,
+        "frame": 1318,
+        "ms": 91.70000000000437,
+        "timestamp": 42497.3,
+        "previousGpuMs": 17.124531,
+        "cpuMs": 2.7999999821186066,
+        "previousCpuMs": 58.89999997615814
+      }
+    ]
+  },
+  "placements": {
+    "sockets": {
+      "Runtime_Brass": [
+        [
+          -0.86,
+          0.86
+        ],
+        [
+          5.1399999,
+          5.2199998
+        ],
+        [
+          0.3849897,
+          0.47
+        ]
+      ],
+      "Runtime_Iron": [
+        [
+          -0.846,
+          0.846
+        ],
+        [
+          5.1100001,
+          5.7159996
+        ],
+        [
+          0.096,
+          0.4050142
+        ]
+      ]
+    },
+    "contacts": [
+      {
+        "object": "Merino",
+        "kind": "resting",
+        "offsetMm": 0,
+        "permittedDepthMm": 0,
+        "toleranceMm": 0.5,
+        "vertices": 6,
+        "hits": 6,
+        "support": "floor",
+        "gapMm": 0.0,
+        "status": "pass"
+      },
+      {
+        "object": "pedestal",
+        "kind": "resting",
+        "offsetMm": 0,
+        "permittedDepthMm": 0,
+        "toleranceMm": 0.5,
+        "vertices": 129,
+        "hits": 129,
+        "support": "Merino",
+        "gapMm": 0.0,
+        "status": "pass"
+      },
+      {
+        "object": "table",
+        "kind": "resting",
+        "offsetMm": 0,
+        "permittedDepthMm": 0,
+        "toleranceMm": 0.5,
+        "vertices": 193,
+        "hits": 1,
+        "support": "pedestal",
+        "gapMm": 0.0,
+        "status": "pass"
+      },
+      {
+        "object": "urn",
+        "kind": "resting",
+        "offsetMm": 0,
+        "permittedDepthMm": 0,
+        "toleranceMm": 0.5,
+        "vertices": 73,
+        "hits": 73,
+        "support": "floor",
+        "gapMm": 0.0,
+        "status": "pass"
+      },
+      {
+        "object": "saucer",
+        "kind": "resting",
+        "offsetMm": 0,
+        "permittedDepthMm": 0,
+        "toleranceMm": 0.5,
+        "vertices": 129,
+        "hits": 129,
+        "support": "table",
+        "gapMm": 0.0,
+        "status": "pass"
+      },
+      {
+        "object": "cup",
+        "kind": "resting",
+        "offsetMm": 0,
+        "permittedDepthMm": 0,
+        "toleranceMm": 0.5,
+        "vertices": 129,
+        "hits": 129,
+        "support": "saucer",
+        "gapMm": 0.0,
+        "status": "pass"
+      },
+      {
+        "object": "boards",
+        "kind": "resting",
+        "offsetMm": 0,
+        "permittedDepthMm": 0,
+        "toleranceMm": 0.5,
+        "vertices": 6,
+        "hits": 6,
+        "support": "table",
+        "gapMm": 0.0,
+        "status": "pass"
+      },
+      {
+        "object": "pages",
+        "kind": "resting",
+        "offsetMm": 0,
+        "permittedDepthMm": 0,
+        "toleranceMm": 0.5,
+        "vertices": 6,
+        "hits": 6,
+        "support": "boards",
+        "gapMm": 0.0,
+        "status": "pass"
+      },
+      {
+        "object": "temple",
+        "kind": "resting",
+        "offsetMm": 0,
+        "permittedDepthMm": 0,
+        "toleranceMm": 0.5,
+        "vertices": 6,
+        "hits": 6,
+        "support": "table",
+        "gapMm": 0.0004,
+        "status": "pass"
+      },
+      {
+        "object": "temple",
+        "kind": "resting",
+        "offsetMm": 0,
+        "permittedDepthMm": 0,
+        "toleranceMm": 0.5,
+        "vertices": 6,
+        "hits": 6,
+        "support": "table",
+        "gapMm": 0.0004,
+        "status": "pass"
+      },
+      {
+        "object": "Les neiges",
+        "kind": "offset",
+        "offsetMm": 0.13999999999999999,
+        "permittedDepthMm": 0,
+        "toleranceMm": 0.1,
+        "vertices": 6,
+        "hits": 6,
+        "support": "boards",
+        "gapMm": 0.14,
+        "status": "pass"
+      }
+    ],
+    "regressions": 6,
+    "retained": 180,
+    "books": 160,
+    "lamp": {
+      "scale": 0.59,
+      "shelfTop": 1.2545000314712524,
+      "footBottom": 1.2545000314712524,
+      "footSetback": 0.03289985656738281,
+      "shadeWidth": 0.1628398895263672,
+      "height": 0.29499995708465576,
+      "leftClearance": 0.029967546463012695,
+      "rightClearance": 0.029967546463012695,
+      "headroom": 0.17599999904632568,
+      "setback": 0.004580020904541016,
+      "light": [
+        2.430933952331543,
+        5.563499927520752,
+        1.4254001379013062
+      ],
+      "shiftX": {
+        "Volume.283": -0.023,
+        "Volume.284": -0.023,
+        "Volume.285": -0.023,
+        "Volume.286": -0.023,
+        "Volume.287": 0.036
+      }
+    },
+    "fuel": [
+      {
+        "object": "split 2",
+        "bounds": [
+          [
+            -0.41559,
+            0.6836
+          ],
+          [
+            5.42175,
+            5.68224
+          ],
+          [
+            0.30632,
+            0.48987
+          ]
+        ],
+        "gaps": {
+          "Runtime_Iron": -0.0035
+        }
+      },
+      {
+        "object": "split 1",
+        "bounds": [
+          [
+            -0.69488,
+            0.35489
+          ],
+          [
+            5.20344,
+            5.40856
+          ],
+          [
+            0.31287,
+            0.55117
+          ]
+        ],
+        "gaps": {
+          "Runtime_Iron": 0.0043,
+          "split 2": null
+        }
+      },
+      {
+        "object": "split 5",
+        "bounds": [
+          [
+            0.29481,
+            0.7432
+          ],
+          [
+            5.24297,
+            5.71102
+          ],
+          [
+            0.44499,
+            0.59204
+          ]
+        ],
+        "gaps": {
+          "Runtime_Iron": 136.9677,
+          "split 2": -0.0085,
+          "split 1": null
+        }
+      },
+      {
+        "object": "split 4",
+        "bounds": [
+          [
+            -0.49232,
+            0.29233
+          ],
+          [
+            5.5921,
+            5.79591
+          ],
+          [
+            0.46232,
+            0.63802
+          ]
+        ],
+        "gaps": {
+          "Runtime_Iron": 165.3297,
+          "split 2": -0.0102,
+          "split 1": null,
+          "split 5": null
+        }
+      },
+      {
+        "object": "split 3",
+        "bounds": [
+          [
+            -0.74984,
+            0.31585
+          ],
+          [
+            5.24397,
+            5.55203
+          ],
+          [
+            0.51255,
+            0.73694
+          ]
+        ],
+        "gaps": {
+          "Runtime_Iron": 208.5249,
+          "split 2": 70.8509,
+          "split 1": 0.0046,
+          "split 5": null,
+          "split 4": null
+        }
+      }
+    ],
+    "placements": {
+      "Fauteuil": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Fen": [
+        0.48887208186052755,
+        0,
+        0.8723554823449863,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -0.8723554823449863,
+        0,
+        0.48887208186052755,
+        0,
+        -5.585375115708915,
+        0,
+        -3.272566302038006,
+        1
+      ],
+      "Est": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "Rayon": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  },
+  "verification": {
+    "phase": "2B.3E",
+    "date": "2026-12-31",
+    "base": "6484efa6825343333952c1154e5cb94623701f1d",
+    "dirty": true,
+    "indexSHA256": "7aa18bc729a06215b74c1f0173be12849b0b8233d609f4336f10470b44e11462",
+    "git": {
+      "initialClean": true,
+      "objectCheck": "passed",
+      "branch": "main",
+      "upstream": "origin/main",
+      "ahead": 0,
+      "behind": 0,
+      "pushed": false
+    },
+    "tests": {
+      "typecheck": true,
+      "production": true,
+      "unit": 26,
+      "browser": 32,
+      "handoff": 23,
+      "preservation": 7,
+      "placement": 8,
+      "powerHistories": 4,
+      "retainedContacts": 180,
+      "newRelationships": 11,
+      "woodPieces": 5,
+      "injectedRejected": 6
+    },
+    "assets": {
+      "unchangedRuntimeChecks": 15,
+      "protectedFiles": 126,
+      "deep": "passed",
+      "offlinePackedImages": {
+        "2B.3B": 46,
+        "2B.3C": 56
+      },
+      "separateEdition": {
+        "file": "blender/authored/phase2b3e/Winter-Cafe-2B3E-r2.blend",
+        "sha256": "f5ea3246a8a1b466bcc481d9b470c1251b404dc9944f1c37cdb5d9743f449776",
+        "packedImages": 56,
+        "correctionTransformMaxError": 0,
+        "reference": "artifacts/phase2b3e/reference/edition.json"
+      },
+      "historicalFilesOverwritten": false,
+      "issues": [
+        "First new Blender draft omitted one unused packed image. Retained separately outside the active checkout. r2 verifies all 56 images."
+      ]
+    },
+    "handoff": {
+      "accepted": null,
+      "latest": null,
+      "verifiedReceivingComputers": [],
+      "pendingSendBytes": 1356655865,
+      "pendingRestoreBytes": 0,
+      "uncovered": [],
+      "missingOrChangedApproved": [],
+      "unreadable": [],
+      "sendDryRunExit": 1,
+      "reason": "Review, commit and push source changes before switching computers",
+      "published": false
+    },
+    "viewer": {
+      "matchedPoses": 12,
+      "browserPoses": 18,
+      "sources": 10,
+      "verifiedImages": 120,
+      "motionFrames": 16,
+      "wideCaptures": 2,
+      "controls": [
+        "swap",
+        "divider",
+        "actual pixels",
+        "mobile width"
+      ],
+      "result": "passed"
+    },
+    "limits": [
+      "Local computer only. Renderer timings exclude headless regressions.",
+      "Full WebGL recovery test reloads after restoration.",
+      "Cold start is fresh Chromium with OS and driver caches retained.",
+      "ANGLE reported X4122 arithmetic precision warnings. No shader link failures."
+    ],
+    "browserRun": {
+      "stats": {
+        "startTime": "2027-01-01T01:20:59.075Z",
+        "duration": 197569.71699999998,
+        "expected": 32,
+        "skipped": 0,
+        "unexpected": 0,
+        "flaky": 0
+      },
+      "checks": [
+        {
+          "file": "assets.browser.ts",
+          "name": "lazy GLB, PBR maps, KTX2 transcoding, cache reuse and disposal leave colliders intact",
+          "ok": true,
+          "durationMs": 13302
+        },
+        {
+          "file": "hearth.browser.ts",
+          "name": "geometry preserves six views, paired batches, both stair directions and seated lifecycle",
+          "ok": true,
+          "durationMs": 8061
+        },
+        {
+          "file": "hearth.browser.ts",
+          "name": "baked preserves six views, paired batches, both stair directions and seated lifecycle",
+          "ok": true,
+          "durationMs": 4215
+        },
+        {
+          "file": "hearth.browser.ts",
+          "name": "optimized preserves six views, paired batches, both stair directions and seated lifecycle",
+          "ok": true,
+          "durationMs": 4480
+        },
+        {
+          "file": "hearth.browser.ts",
+          "name": "expanded preserves six views, paired batches, both stair directions and seated lifecycle",
+          "ok": true,
+          "durationMs": 4193
+        },
+        {
+          "file": "hearth.browser.ts",
+          "name": "fireside preserves six views, paired batches, both stair directions and seated lifecycle",
+          "ok": true,
+          "durationMs": 30064
+        },
+        {
+          "file": "hearth.browser.ts",
+          "name": "still preserves six views, paired batches, both stair directions and seated lifecycle",
+          "ok": true,
+          "durationMs": 4288
+        },
+        {
+          "file": "hearth.browser.ts",
+          "name": "failed model or light texture keeps the procedural pair and authored fireplace on re-entry",
+          "ok": true,
+          "durationMs": 7677
+        },
+        {
+          "file": "hearth.browser.ts",
+          "name": "codec failure retries only the surfaces with WebP and keeps the authored shelf lighting",
+          "ok": true,
+          "durationMs": 2125
+        },
+        {
+          "file": "hearth.browser.ts",
+          "name": "incomplete extensions restore the entire procedural set and allow subsequent re-entry",
+          "ok": true,
+          "durationMs": 13701
+        },
+        {
+          "file": "hearth.browser.ts",
+          "name": "expanded context loss stops drawing and reload recovers the same scene",
+          "ok": true,
+          "durationMs": 4133
+        },
+        {
+          "file": "hearth.browser.ts",
+          "name": "fireside context loss stops drawing and reload recovers the same scene",
+          "ok": true,
+          "durationMs": 5167
+        },
+        {
+          "file": "hearth.browser.ts",
+          "name": "a single rejected salon plate retries WebP, missing finish and unavailable lighting restore intact tiers",
+          "ok": true,
+          "durationMs": 11617
+        },
+        {
+          "file": "hearth.browser.ts",
+          "name": "active steam, suspension, resume, reduced motion and static comparison use one local clock",
+          "ok": true,
+          "durationMs": 9342
+        },
+        {
+          "file": "phase2a.browser.ts",
+          "name": "the normal production URL exposes no developer controls",
+          "ok": true,
+          "durationMs": 1640
+        },
+        {
+          "file": "phase2a.browser.ts",
+          "name": "F3 metrics, F4 canvas-only capture and F6 camera download work on the developer URL",
+          "ok": true,
+          "durationMs": 3674
+        },
+        {
+          "file": "phase2a.browser.ts",
+          "name": "seated limiter, suspension, benchmark cancellation and standing restore the correct state",
+          "ok": true,
+          "durationMs": 7493
+        },
+        {
+          "file": "phase2b.browser.ts",
+          "name": "the production Camera D frame matches the isolated exporter and preserves collision geometry",
+          "ok": true,
+          "durationMs": 1549
+        },
+        {
+          "file": "phase2b2.browser.ts",
+          "name": "authored fireplace round trip preserves D, landmarks, collisions and suspend/resume/stand",
+          "ok": true,
+          "durationMs": 2875
+        },
+        {
+          "file": "phase2b2.browser.ts",
+          "name": "missing authored GLB restores the exact original visible fireplace",
+          "ok": true,
+          "durationMs": 1708
+        },
+        {
+          "file": "phase2b2.browser.ts",
+          "name": "authored GLB PBR channels and cached resources survive instance release and dispose once",
+          "ok": true,
+          "durationMs": 1760
+        },
+        {
+          "file": "world.browser.ts",
+          "name": "complete A \u2192 B \u2192 E \u2192 upstairs C \u2192 downstairs D walk and seating circuit",
+          "ok": true,
+          "durationMs": 15804
+        },
+        {
+          "file": "world.browser.ts",
+          "name": "west windows wrap the corner around a solid espresso bar",
+          "ok": true,
+          "durationMs": 3367
+        },
+        {
+          "file": "world.browser.ts",
+          "name": "the two window prompts follow the closest chair on each side of the table",
+          "ok": true,
+          "durationMs": 2529
+        },
+        {
+          "file": "world.browser.ts",
+          "name": "green lamp view is reachable directly from the entrance and listed in the field guide",
+          "ok": true,
+          "durationMs": 3244
+        },
+        {
+          "file": "world.browser.ts",
+          "name": "gallery tables have opposing chairs and an open walkway to the bar overlook",
+          "ok": true,
+          "durationMs": 3150
+        },
+        {
+          "file": "world.browser.ts",
+          "name": "the hearth is discoverable by walking straight ahead and from either side of the chair",
+          "ok": true,
+          "durationMs": 6691
+        },
+        {
+          "file": "world.browser.ts",
+          "name": "both table rows allow cross-traffic and leave the windows and stair clear",
+          "ok": true,
+          "durationMs": 3222
+        },
+        {
+          "file": "world.browser.ts",
+          "name": "standing keeps movement and drag look available if mouse recapture fails",
+          "ok": true,
+          "durationMs": 2948
+        },
+        {
+          "file": "world.browser.ts",
+          "name": "real keyboard movement, mouse look, collision, pointer release and blur",
+          "ok": true,
+          "durationMs": 3545
+        },
+        {
+          "file": "world.browser.ts",
+          "name": "reduced-motion seating, settings and isolated furniture collisions",
+          "ok": true,
+          "durationMs": 3528
+        },
+        {
+          "file": "world.browser.ts",
+          "name": "candlelit corner seat faces across the hall",
+          "ok": true,
+          "durationMs": 3292
+        }
+      ]
+    }
+  },
+  "appearance": {
+    "intervalSeconds": 4.750800000011921,
+    "method": "Median weighted sRGB code value in fixed upper-left rectangles [left,top,right,bottom), 0-255. Changes in artwork, view transforms and lighting all affect these patches. Motion measures channel range across 16 live frames. Local firelight also varies.",
+    "regions": {
+      "pier": [
+        178,
+        400,
+        302,
+        512
+      ],
+      "upper brick": [
+        442,
+        343,
+        649,
+        398
+      ],
+      "stair return": [
+        1137,
+        312,
+        1267,
+        422
+      ],
+      "chair arm": [
+        1303,
+        577,
+        1410,
+        654
+      ],
+      "rug": [
+        1101,
+        797,
+        1359,
+        876
+      ],
+      "parquet": [
+        650,
+        802,
+        752,
+        863
+      ]
+    },
+    "medians": {
+      "A": {
+        "pier": 214.26,
+        "upper brick": 64.07,
+        "stair return": 26.16,
+        "chair arm": 63.52,
+        "rug": 119.08,
+        "parquet": 127.95
+      },
+      "B": {
+        "pier": 214.26,
+        "upper brick": 64.07,
+        "stair return": 26.16,
+        "chair arm": 163.63,
+        "rug": 112.79,
+        "parquet": 127.95
+      },
+      "C": {
+        "pier": 160.38,
+        "upper brick": 18.02,
+        "stair return": 12.68,
+        "chair arm": 114.42,
+        "rug": 60.23,
+        "parquet": 96.99
+      },
+      "D": {
+        "pier": 160.03,
+        "upper brick": 17.81,
+        "stair return": 12.68,
+        "chair arm": 114.28,
+        "rug": 60.08,
+        "parquet": 95.34
+      },
+      "X": {
+        "pier": 163.33,
+        "upper brick": 31.29,
+        "stair return": 46.98,
+        "chair arm": 126.81,
+        "rug": 91.95,
+        "parquet": 88.09
+      },
+      "Y": {
+        "pier": 163.39,
+        "upper brick": 31.29,
+        "stair return": 46.95,
+        "chair arm": 126.8,
+        "rug": 91.88,
+        "parquet": 87.34
+      }
+    },
+    "motionRectangles": {
+      "fire": [
+        396,
+        431,
+        739,
+        653
+      ],
+      "above coffee": [
+        881,
+        568,
+        912,
+        605
+      ],
+      "above coffee adjacent": [
+        842,
+        568,
+        873,
+        605
+      ],
+      "upper trim": [
+        462,
+        110,
+        596,
+        145
+      ]
+    },
+    "motion": {
+      "fire": {
+        "meanRange": 44.581,
+        "pixelsAboveFive": 66046,
+        "maximum": 224.0
+      },
+      "above coffee": {
+        "meanRange": 17.842,
+        "pixelsAboveFive": 1128,
+        "maximum": 35.0
+      },
+      "above coffee adjacent": {
+        "meanRange": 0.652,
+        "pixelsAboveFive": 0,
+        "maximum": 5.0
+      },
+      "upper trim": {
+        "meanRange": 0.42,
+        "pixelsAboveFive": 0,
+        "maximum": 4.0
+      }
+    },
+    "wide": {
+      "C-D.png": "b0260459466679d9192f54ea32f250a93cf9d2c305a4e94b2ad3058f82fcae3e",
+      "C-D2.png": "123bc1d0b4861de09ce4c434cc99ecfa6466023d8c44afb7c54b5c37c261e8e7"
+    }
+  },
+  "release": {
+    "schema": 1,
+    "phase": "2B.3E",
+    "source": "191e04bcbd71febfe1d084bd5e4073c6ab5893034cfa75914cecd3b678f9d085",
+    "protected": {
+      "blender/source-assets/phase2b3b/merino.jpg": "502027ee89a7b4015a02f9a7e6c286ed12723f935e4f62b7b089086237255098",
+      "blender/source-assets/phase2b3a/dark_wood_diff_2k.jpg": "ff811f97ab46f1148f2753451fd9d64abf0ab9101e85922ed9f45fc3595a3cf2",
+      "blender/authored/phase2b3c/Winter-Cafe-2B3C.blend": "191e04bcbd71febfe1d084bd5e4073c6ab5893034cfa75914cecd3b678f9d085",
+      "blender/authored/phase2b3e/Winter-Cafe-2B3E-r2.blend": "f5ea3246a8a1b466bcc481d9b470c1251b404dc9944f1c37cdb5d9743f449776"
+    },
+    "retained": {
+      "shared": "artifacts/phase2b3d1/release.json",
+      "placement": "artifacts/phase2b3d1/physical/validated/placement.json"
+    },
+    "authorship": {
+      "merino": "Original 3B knot field by project, blender/phase2b3b/weaver.py. Resampled into matching 3E KTX2 and WebP.",
+      "salon, cut, veneer": "Poly Haven dark_wood, CC0, https://polyhaven.com/a/dark_wood . Local 3A input, procedural grain placement, bevels and finish by project.",
+      "logs": "Rigid transforms on existing model and baked maps. Project 2B.2, CC0 Poly Haven bark and wood. See PHASE2B2.md.",
+      "other": "Original parametric meshes, original title and Canvas ornament, shaders and material recipes. No new external artwork or typeface files."
+    },
+    "files": {
+      "public/assets/hearth/phase2b3e/v1/cut.webp": {
+        "sha256": "71df5a3bf532672e78dc7e3de17fb4473aaaf3870addde0341ef5ef6c720e369",
+        "bytes": 453160
+      },
+      "public/assets/hearth/phase2b3e/v1/merino.ktx2": {
+        "sha256": "cdb15af14d1fe966c075ab5c747db96f4360cad8653f777f22d2137f2352665f",
+        "bytes": 2207715
+      },
+      "public/assets/hearth/phase2b3e/v1/merino.webp": {
+        "sha256": "dbd5406aa403f0eda15c511442a5277179a61a7c8f12d4721134ccecdd41f2d2",
+        "bytes": 811108
+      },
+      "public/assets/hearth/phase2b3e/v1/salon.ktx2": {
+        "sha256": "fd24a0c931ebf77b75b348a077b15423f2a7cdd1f4313922fe4d8078ad1d4b56",
+        "bytes": 662481
+      },
+      "public/assets/hearth/phase2b3e/v1/salon.webp": {
+        "sha256": "83f0454b49f18bde41f62c12e3869aaa4e99b65016d90f932cccf52c9fba2511",
+        "bytes": 342064
+      },
+      "public/assets/hearth/phase2b3e/v1/veneer.webp": {
+        "sha256": "5a0dcc37587b008b138f93b828c73b770d82d364ea767e0f8d6c858ba9566394",
+        "bytes": 121300
+      },
+      "src/world/logs.json": {
+        "sha256": "3e3b5f945e733fd1d2364a7c360ad47528d2aba8668acbe8118f222ea8aeea0e",
+        "bytes": 1244
+      },
+      "public/assets/fireplace/fireplace-v1.glb": {
+        "sha256": "99d4ae6fc1b5d726cbd7ec71123ad9f60e9326737bfce99bb1da1b1445124ed8",
+        "bytes": 4845056
+      }
+    },
+    "meshes": {
+      "Marquetry": {
+        "vertices": 3308,
+        "triangles": 6208,
+        "parts": {
+          "table": 1,
+          "pedestal": 1
+        }
+      },
+      "Ivory": {
+        "vertices": 2731,
+        "triangles": 5056,
+        "parts": {
+          "saucer": 1,
+          "cup": 1,
+          "handle": 1
+        }
+      },
+      "Caf\u00e9 noir": {
+        "vertices": 260,
+        "triangles": 384,
+        "parts": {
+          "Caf\u00e9 noir": 1
+        }
+      },
+      "Binding": {
+        "vertices": 3948,
+        "triangles": 1380,
+        "parts": {
+          "boards": 2,
+          "back": 1,
+          "pages": 15,
+          "silk": 1
+        }
+      },
+      "Les neiges": {
+        "vertices": 4,
+        "triangles": 2,
+        "parts": {
+          "Les neiges": 1
+        }
+      },
+      "Burnished": {
+        "vertices": 10781,
+        "triangles": 13328,
+        "parts": {
+          "band": 12,
+          "spine band": 4,
+          "rim": 2,
+          "temple": 2,
+          "bridge": 1
+        }
+      },
+      "Merino": {
+        "vertices": 1764,
+        "triangles": 588,
+        "parts": {
+          "Merino": 1
+        }
+      },
+      "Stiles": {
+        "vertices": 11340,
+        "triangles": 3780,
+        "parts": {
+          "panel": 35
+        }
+      },
+      "Laurus": {
+        "vertices": 6435,
+        "triangles": 8082,
+        "parts": {
+          "urn": 1,
+          "terracotta": 1,
+          "soil": 1,
+          "trunk": 1,
+          "stem": 23,
+          "leaf": 230
+        }
+      }
+    },
+    "otherGeometry": {
+      "flameBatch": 72,
+      "vapour": 2
+    },
+    "instrumentation": "Triangle counts for new static batches before culling. Fire and vapour are separate transparent meshes."
+  },
+  "cold": {
+    "B": {
+      "readyMs": 15098.90000000596,
+      "decoder": {
+        "codec": "ktx2",
+        "decoderMs": 5226,
+        "surfacesMs": 12116.90000000596,
+        "installMs": 12122.800000011921
+      },
+      "layer": null,
+      "transfers": [
+        {
+          "name": "/",
+          "bytes": 2163,
+          "transfer": 2463,
+          "duration": 6637.4000000059605
+        },
+        {
+          "name": "/assets/index-C4V8jOag.js",
+          "bytes": 32478,
+          "transfer": 32778,
+          "duration": 20.19999998807907
+        },
+        {
+          "name": "/assets/three-B27zpTMt.js",
+          "bytes": 151227,
+          "transfer": 151527,
+          "duration": 42.89999997615814
+        },
+        {
+          "name": "/assets/index-B-ZoYBGt.css",
+          "bytes": 2660,
+          "transfer": 2960,
+          "duration": 16.299999982118607
+        },
+        {
+          "name": "/assets/loaders-Bj2MDiWF.js",
+          "bytes": 37803,
+          "transfer": 38103,
+          "duration": 15.400000005960464
+        },
+        {
+          "name": "/assets/BufferGeometryUtils-DAPJNR-K.js",
+          "bytes": 1462,
+          "transfer": 1762,
+          "duration": 10.400000005960464
+        },
+        {
+          "name": "/assets/hearth/phase2b3d1/v1/silk.webp",
+          "bytes": 1982,
+          "transfer": 2282,
+          "duration": 19.19999998807907
+        },
+        {
+          "name": "/assets/hearth/phase2b3d1/v1/lighting/indirect.png",
+          "bytes": 385984,
+          "transfer": 386284,
+          "duration": 22.30000001192093
+        },
+        {
+          "name": "/assets/hearth/phase2b3d/v2/contact.png",
+          "bytes": 10176,
+          "transfer": 10476,
+          "duration": 15.700000017881393
+        },
+        {
+          "name": "/assets/hearth/phase2b3d1/v1/lighting/fen.png",
+          "bytes": 123006,
+          "transfer": 123306,
+          "duration": 19.799999982118607
+        },
+        {
+          "name": "/assets/hearth/phase2b3d1/v1/extension/fen-contact.png",
+          "bytes": 10280,
+          "transfer": 10580,
+          "duration": 18.900000005960464
+        },
+        {
+          "name": "/assets/hearth/phase2b3d1/v1/extension/east.png",
+          "bytes": 347669,
+          "transfer": 347969,
+          "duration": 22.700000017881393
+        },
+        {
+          "name": "/assets/fireplace/fireplace-v1.glb",
+          "bytes": 4845056,
+          "transfer": 4845356,
+          "duration": 57
+        },
+        {
+          "name": "/assets/hearth/phase2b3d1/v1/pair.glb",
+          "bytes": 585036,
+          "transfer": 585336,
+          "duration": 30.5
+        },
+        {
+          "name": "/assets/hearth/phase2b3d1/v1/extension/east.glb",
+          "bytes": 263188,
+          "transfer": 263488,
+          "duration": 25.900000005960464
+        },
+        {
+          "name": "/assets/basis_transcoder-o4Hde_L7.js",
+          "bytes": 15169,
+          "transfer": 15469,
+          "duration": 33.20000001788139
+        },
+        {
+          "name": "/assets/basis_transcoder-VXdx5NbI.wasm",
+          "bytes": 527333,
+          "transfer": 527633,
+          "duration": 30.299999982118607
+        },
+        {
+          "name": "/favicon.svg",
+          "bytes": 246,
+          "transfer": 546,
+          "duration": 14.5
+        },
+        {
+          "name": "/assets/hearth/phase2b3d1/v1/oak.ktx2",
+          "bytes": 2172666,
+          "transfer": 2172966,
+          "duration": 123.40000000596046
+        },
+        {
+          "name": "/assets/hearth/phase2b3d1/v1/normal.ktx2",
+          "bytes": 1452366,
+          "transfer": 1452666,
+          "duration": 137
+        },
+        {
+          "name": "/assets/hearth/phase2b3d1/v1/finish.ktx2",
+          "bytes": 264156,
+          "transfer": 264456,
+          "duration": 102.69999998807907
+        }
+      ]
+    },
+    "C": {
+      "readyMs": 28461,
+      "decoder": {
+        "codec": "ktx2",
+        "decoderMs": 4669.800000011921,
+        "surfacesMs": 11568.90000000596,
+        "installMs": 11575.90000000596
+      },
+      "layer": {
+        "removed": 10,
+        "ms": 6950.200000017881,
+        "static": false,
+        "seconds": 3.295800000000001,
+        "glow": 0.975538252345066
+      },
+      "transfers": [
+        {
+          "name": "/",
+          "bytes": 2163,
+          "transfer": 2463,
+          "duration": 6349.199999988079
+        },
+        {
+          "name": "/assets/index-C4V8jOag.js",
+          "bytes": 32478,
+          "transfer": 32778,
+          "duration": 25.900000005960464
+        },
+        {
+          "name": "/assets/three-B27zpTMt.js",
+          "bytes": 151227,
+          "transfer": 151527,
+          "duration": 49.900000005960464
+        },
+        {
+          "name": "/assets/index-B-ZoYBGt.css",
+          "bytes": 2660,
+          "transfer": 2960,
+          "duration": 22.600000023841858
+        },
+        {
+          "name": "/assets/loaders-Bj2MDiWF.js",
+          "bytes": 37803,
+          "transfer": 38103,
+          "duration": 19.5
+        },
+        {
+          "name": "/assets/BufferGeometryUtils-DAPJNR-K.js",
+          "bytes": 1462,
+          "transfer": 1762,
+          "duration": 10.099999994039536
+        },
+        {
+          "name": "/assets/fireside-wilhxCwr.js",
+          "bytes": 9571,
+          "transfer": 9871,
+          "duration": 10.800000011920929
+        },
+        {
+          "name": "/assets/hearth/phase2b3d1/v1/silk.webp",
+          "bytes": 1982,
+          "transfer": 2282,
+          "duration": 14.299999982118607
+        },
+        {
+          "name": "/assets/hearth/phase2b3d1/v1/lighting/indirect.png",
+          "bytes": 385984,
+          "transfer": 386284,
+          "duration": 19.5
+        },
+        {
+          "name": "/assets/hearth/phase2b3d/v2/contact.png",
+          "bytes": 10176,
+          "transfer": 10476,
+          "duration": 14.700000017881393
+        },
+        {
+          "name": "/assets/hearth/phase2b3d1/v1/lighting/fen.png",
+          "bytes": 123006,
+          "transfer": 123306,
+          "duration": 15.799999982118607
+        },
+        {
+          "name": "/assets/hearth/phase2b3d1/v1/extension/fen-contact.png",
+          "bytes": 10280,
+          "transfer": 10580,
+          "duration": 17.899999976158142
+        },
+        {
+          "name": "/assets/hearth/phase2b3d1/v1/extension/east.png",
+          "bytes": 347669,
+          "transfer": 347969,
+          "duration": 21
+        },
+        {
+          "name": "/assets/hearth/phase2b3e/v1/veneer.webp",
+          "bytes": 121300,
+          "transfer": 121600,
+          "duration": 50.79999998211861
+        },
+        {
+          "name": "/assets/hearth/phase2b3e/v1/cut.webp",
+          "bytes": 453160,
+          "transfer": 453460,
+          "duration": 98.89999997615814
+        },
+        {
+          "name": "/assets/fireplace/fireplace-v1.glb",
+          "bytes": 4845056,
+          "transfer": 4845356,
+          "duration": 230.09999999403954
+        },
+        {
+          "name": "/assets/hearth/phase2b3d1/v1/pair.glb",
+          "bytes": 585036,
+          "transfer": 585336,
+          "duration": 101.19999998807907
+        },
+        {
+          "name": "/assets/hearth/phase2b3d1/v1/extension/east.glb",
+          "bytes": 263188,
+          "transfer": 263488,
+          "duration": 99.59999999403954
+        },
+        {
+          "name": "/assets/basis_transcoder-o4Hde_L7.js",
+          "bytes": 15169,
+          "transfer": 15469,
+          "duration": 86.5
+        },
+        {
+          "name": "/assets/basis_transcoder-VXdx5NbI.wasm",
+          "bytes": 527333,
+          "transfer": 527633,
+          "duration": 128.30000001192093
+        },
+        {
+          "name": "/assets/hearth/phase2b3e/v1/merino.ktx2",
+          "bytes": 2207715,
+          "transfer": 2208015,
+          "duration": 170.09999999403954
+        },
+        {
+          "name": "/assets/hearth/phase2b3e/v1/salon.ktx2",
+          "bytes": 662481,
+          "transfer": 662781,
+          "duration": 124.59999999403954
+        },
+        {
+          "name": "/favicon.svg",
+          "bytes": 246,
+          "transfer": 546,
+          "duration": 70.40000000596046
+        },
+        {
+          "name": "/assets/hearth/phase2b3d1/v1/oak.ktx2",
+          "bytes": 2172666,
+          "transfer": 2172966,
+          "duration": 74.80000001192093
+        },
+        {
+          "name": "/assets/hearth/phase2b3d1/v1/normal.ktx2",
+          "bytes": 1452366,
+          "transfer": 1452666,
+          "duration": 64.69999998807907
+        },
+        {
+          "name": "/assets/hearth/phase2b3d1/v1/finish.ktx2",
+          "bytes": 264156,
+          "transfer": 264456,
+          "duration": 34.60000002384186
+        }
+      ]
+    },
+    "D": {
+      "readyMs": 27928.69999998808,
+      "decoder": {
+        "codec": "ktx2",
+        "decoderMs": 4546.800000011921,
+        "surfacesMs": 11607.59999999404,
+        "installMs": 11612.300000011921
+      },
+      "layer": {
+        "removed": 10,
+        "ms": 7061.9000000059605,
+        "static": true,
+        "seconds": 3.1,
+        "glow": 0.9275905480327757
+      },
+      "transfers": [
+        {
+          "name": "/",
+          "bytes": 2163,
+          "transfer": 2463,
+          "duration": 6051.5
+        },
+        {
+          "name": "/assets/index-C4V8jOag.js",
+          "bytes": 32478,
+          "transfer": 32778,
+          "duration": 23.69999998807907
+        },
+        {
+          "name": "/assets/three-B27zpTMt.js",
+          "bytes": 151227,
+          "transfer": 151527,
+          "duration": 44.900000005960464
+        },
+        {
+          "name": "/assets/index-B-ZoYBGt.css",
+          "bytes": 2660,
+          "transfer": 2960,
+          "duration": 19.30000001192093
+        },
+        {
+          "name": "/assets/loaders-Bj2MDiWF.js",
+          "bytes": 37803,
+          "transfer": 38103,
+          "duration": 24.900000005960464
+        },
+        {
+          "name": "/assets/BufferGeometryUtils-DAPJNR-K.js",
+          "bytes": 1462,
+          "transfer": 1762,
+          "duration": 13.800000011920929
+        },
+        {
+          "name": "/assets/fireside-wilhxCwr.js",
+          "bytes": 9571,
+          "transfer": 9871,
+          "duration": 10.900000005960464
+        },
+        {
+          "name": "/assets/hearth/phase2b3d1/v1/silk.webp",
+          "bytes": 1982,
+          "transfer": 2282,
+          "duration": 16.30000001192093
+        },
+        {
+          "name": "/assets/hearth/phase2b3d1/v1/lighting/indirect.png",
+          "bytes": 385984,
+          "transfer": 386284,
+          "duration": 20.700000017881393
+        },
+        {
+          "name": "/assets/hearth/phase2b3d/v2/contact.png",
+          "bytes": 10176,
+          "transfer": 10476,
+          "duration": 17.19999998807907
+        },
+        {
+          "name": "/assets/hearth/phase2b3d1/v1/lighting/fen.png",
+          "bytes": 123006,
+          "transfer": 123306,
+          "duration": 18
+        },
+        {
+          "name": "/assets/hearth/phase2b3d1/v1/extension/fen-contact.png",
+          "bytes": 10280,
+          "transfer": 10580,
+          "duration": 17.400000005960464
+        },
+        {
+          "name": "/assets/hearth/phase2b3d1/v1/extension/east.png",
+          "bytes": 347669,
+          "transfer": 347969,
+          "duration": 23.700000017881393
+        },
+        {
+          "name": "/assets/hearth/phase2b3e/v1/veneer.webp",
+          "bytes": 121300,
+          "transfer": 121600,
+          "duration": 29.400000005960464
+        },
+        {
+          "name": "/assets/hearth/phase2b3e/v1/cut.webp",
+          "bytes": 453160,
+          "transfer": 453460,
+          "duration": 46.599999994039536
+        },
+        {
+          "name": "/assets/fireplace/fireplace-v1.glb",
+          "bytes": 4845056,
+          "transfer": 4845356,
+          "duration": 199.40000000596046
+        },
+        {
+          "name": "/assets/hearth/phase2b3d1/v1/pair.glb",
+          "bytes": 585036,
+          "transfer": 585336,
+          "duration": 68
+        },
+        {
+          "name": "/assets/hearth/phase2b3d1/v1/extension/east.glb",
+          "bytes": 263188,
+          "transfer": 263488,
+          "duration": 63.10000002384186
+        },
+        {
+          "name": "/assets/basis_transcoder-o4Hde_L7.js",
+          "bytes": 15169,
+          "transfer": 15469,
+          "duration": 46.400000005960464
+        },
+        {
+          "name": "/assets/basis_transcoder-VXdx5NbI.wasm",
+          "bytes": 527333,
+          "transfer": 527633,
+          "duration": 67.59999999403954
+        },
+        {
+          "name": "/assets/hearth/phase2b3e/v1/merino.ktx2",
+          "bytes": 2207715,
+          "transfer": 2208015,
+          "duration": 114.2000000178814
+        },
+        {
+          "name": "/assets/hearth/phase2b3e/v1/salon.ktx2",
+          "bytes": 662481,
+          "transfer": 662781,
+          "duration": 89.39999997615814
+        },
+        {
+          "name": "/favicon.svg",
+          "bytes": 246,
+          "transfer": 546,
+          "duration": 79.5
+        },
+        {
+          "name": "/assets/hearth/phase2b3d1/v1/oak.ktx2",
+          "bytes": 2172666,
+          "transfer": 2172966,
+          "duration": 130.40000000596046
+        },
+        {
+          "name": "/assets/hearth/phase2b3d1/v1/normal.ktx2",
+          "bytes": 1452366,
+          "transfer": 1452666,
+          "duration": 71.2999999821186
+        },
+        {
+          "name": "/assets/hearth/phase2b3d1/v1/finish.ktx2",
+          "bytes": 264156,
+          "transfer": 264456,
+          "duration": 73.80000001192093
+        }
+      ]
+    }
+  },
+  "resolution": {
+    "1280x720": {
+      "B-D": {
+        "mode": "B",
+        "view": "D",
+        "trial": 1,
+        "ms": 12004.099999999999,
+        "samples": 712,
+        "fps": 59.31306803508802,
+        "median": 16.69999999999709,
+        "p95": 16.799999999999272,
+        "p99": 17.399999999997817,
+        "worst": 87.70000000000073,
+        "over20": 5,
+        "over33": 3,
+        "cpu": 1.5999999940395355,
+        "cpu95": 2.9000000059604645,
+        "cpu99": 4,
+        "cpuMax": 5.5999999940395355,
+        "gpu": 7.5511455,
+        "gpu95": 9.253593,
+        "gpu99": 10.644531,
+        "gpuMax": 11.9875,
+        "calls": 96,
+        "triangles": 273620,
+        "peakCalls": 96,
+        "peakTriangles": 273620,
+        "geometries": 63,
+        "textures": 60,
+        "sceneGeometries": 74,
+        "sceneMaterials": 60,
+        "sceneTextures": 63,
+        "memory": 82.47930431365967,
+        "includingPoints": 82.48453521728516,
+        "placed": 278687,
+        "transfer": 10.717779159545898,
+        "payload": 10.711771011352539,
+        "decoderKiB": 529.787109375,
+        "decoderMs": 4765.5999999940395,
+        "surfacesMs": 11774,
+        "installMs": 11781.5,
+        "ready": 14831.300000011921,
+        "turns": 0,
+        "longTasks": 0
+      },
+      "B-Walk": {
+        "mode": "B",
+        "view": "Walk",
+        "trial": 1,
+        "ms": 12000,
+        "samples": 720,
+        "fps": 59.99999999999999,
+        "median": 16.69999999999891,
+        "p95": 16.80000000000109,
+        "p99": 16.900000000000546,
+        "worst": 25,
+        "over20": 1,
+        "over33": 0,
+        "cpu": 1.800000011920929,
+        "cpu95": 2.800000011920929,
+        "cpu99": 4.0999999940395355,
+        "cpuMax": 6.0999999940395355,
+        "gpu": 7.1370045,
+        "gpu95": 9.740781,
+        "gpu99": 10.40677,
+        "gpuMax": 21.808333,
+        "calls": 107.95,
+        "triangles": 277184.76666666666,
+        "peakCalls": 121,
+        "peakTriangles": 279308,
+        "geometries": 63,
+        "textures": 60,
+        "sceneGeometries": 74,
+        "sceneMaterials": 60,
+        "sceneTextures": 63,
+        "memory": 82.47930431365967,
+        "includingPoints": 82.48453521728516,
+        "placed": 278687,
+        "transfer": 10.717779159545898,
+        "payload": 10.711771011352539,
+        "decoderKiB": 529.787109375,
+        "decoderMs": 799.5,
+        "surfacesMs": 1523.5,
+        "installMs": 1528.4000000059605,
+        "ready": 2134,
+        "turns": 4,
+        "longTasks": 0
+      },
+      "C-D": {
+        "mode": "C",
+        "view": "D",
+        "trial": 1,
+        "ms": 12000.100000000002,
+        "samples": 720,
+        "fps": 59.99950000416662,
+        "median": 16.700000000000728,
+        "p95": 16.80000000000291,
+        "p99": 16.899999999997817,
+        "worst": 17.599999999998545,
+        "over20": 0,
+        "over33": 0,
+        "cpu": 2,
+        "cpu95": 3.0999999940395355,
+        "cpu99": 3.800000011920929,
+        "cpuMax": 5.5,
+        "gpu": 9.5813275,
+        "gpu95": 10.56552,
+        "gpu99": 11.273854,
+        "gpuMax": 11.928125,
+        "calls": 95,
+        "triangles": 311872,
+        "peakCalls": 95,
+        "peakTriangles": 311872,
+        "geometries": 78,
+        "textures": 65,
+        "sceneGeometries": 85,
+        "sceneMaterials": 71,
+        "sceneTextures": 67,
+        "memory": 90.02208995819092,
+        "includingPoints": 90.02730941772461,
+        "placed": 316957,
+        "transfer": 14.01341724395752,
+        "payload": 14.00597858428955,
+        "decoderKiB": 529.787109375,
+        "decoderMs": 696.8999999761581,
+        "surfacesMs": 1434.199999988079,
+        "installMs": 1438.2999999821186,
+        "ready": 16804,
+        "turns": 0,
+        "longTasks": 0
+      },
+      "C-Walk": {
+        "mode": "C",
+        "view": "Walk",
+        "trial": 1,
+        "ms": 12016.6,
+        "samples": 721,
+        "fps": 60.000332872859204,
+        "median": 16.69999999999891,
+        "p95": 16.80000000000109,
+        "p99": 16.899999999999636,
+        "worst": 17.5,
+        "over20": 0,
+        "over33": 0,
+        "cpu": 2.2000000178813934,
+        "cpu95": 3.5,
+        "cpu99": 4.799999982118607,
+        "cpuMax": 7.399999976158142,
+        "gpu": 7.822187,
+        "gpu95": 10.096406,
+        "gpu99": 11.184947,
+        "gpuMax": 13.079062,
+        "calls": 106.78333333333333,
+        "triangles": 315114.5333333333,
+        "peakCalls": 119,
+        "peakTriangles": 317558,
+        "geometries": 78,
+        "textures": 65,
+        "sceneGeometries": 85,
+        "sceneMaterials": 71,
+        "sceneTextures": 67,
+        "memory": 90.02208995819092,
+        "includingPoints": 90.02730941772461,
+        "placed": 316957,
+        "transfer": 14.01341724395752,
+        "payload": 14.00597858428955,
+        "decoderKiB": 529.787109375,
+        "decoderMs": 663.9000000059605,
+        "surfacesMs": 1354.7999999821186,
+        "installMs": 1360.7000000178814,
+        "ready": 2511,
+        "turns": 4,
+        "longTasks": 0
+      },
+      "D-D": {
+        "mode": "D",
+        "view": "D",
+        "trial": 1,
+        "ms": 12000.1,
+        "samples": 720,
+        "fps": 59.999500004166634,
+        "median": 16.69999999999891,
+        "p95": 16.799999999999272,
+        "p99": 16.80000000000109,
+        "worst": 16.900000000001455,
+        "over20": 0,
+        "over33": 0,
+        "cpu": 2,
+        "cpu95": 2.9000000059604645,
+        "cpu99": 4.300000011920929,
+        "cpuMax": 14.600000023841858,
+        "gpu": 8.876588,
+        "gpu95": 9.956718,
+        "gpu99": 10.826145,
+        "gpuMax": 21.463906,
+        "calls": 94,
+        "triangles": 311870,
+        "peakCalls": 94,
+        "peakTriangles": 311870,
+        "geometries": 77,
+        "textures": 65,
+        "sceneGeometries": 85,
+        "sceneMaterials": 71,
+        "sceneTextures": 67,
+        "memory": 90.02208995819092,
+        "includingPoints": 90.02730941772461,
+        "placed": 316957,
+        "transfer": 14.01341724395752,
+        "payload": 14.00597858428955,
+        "decoderKiB": 529.787109375,
+        "decoderMs": 806.9000000059605,
+        "surfacesMs": 1404.5,
+        "installMs": 1409,
+        "ready": 2491.7000000178814,
+        "turns": 0,
+        "longTasks": 0
+      },
+      "D-Walk": {
+        "mode": "D",
+        "view": "Walk",
+        "trial": 1,
+        "ms": 12016.8,
+        "samples": 721,
+        "fps": 59.99933426536184,
+        "median": 16.69999999999891,
+        "p95": 16.899999999999636,
+        "p99": 16.900000000001455,
+        "worst": 17.099999999998545,
+        "over20": 0,
+        "over33": 0,
+        "cpu": 2.2000000178813934,
+        "cpu95": 3.2000000178813934,
+        "cpu99": 4.4000000059604645,
+        "cpuMax": 5.5,
+        "gpu": 7.722812,
+        "gpu95": 10.273437,
+        "gpu99": 11.605468,
+        "gpuMax": 13.084843,
+        "calls": 105.83333333333333,
+        "triangles": 315137.43333333335,
+        "peakCalls": 118,
+        "peakTriangles": 317556,
+        "geometries": 77,
+        "textures": 65,
+        "sceneGeometries": 85,
+        "sceneMaterials": 71,
+        "sceneTextures": 67,
+        "memory": 90.02208995819092,
+        "includingPoints": 90.02730941772461,
+        "placed": 316957,
+        "transfer": 14.01341724395752,
+        "payload": 14.00597858428955,
+        "decoderKiB": 529.787109375,
+        "decoderMs": 1246.800000011921,
+        "surfacesMs": 1916,
+        "installMs": 1920.699999988079,
+        "ready": 3023.5,
+        "turns": 4,
+        "longTasks": 0
+      }
+    },
+    "1920x1080": {
+      "B-D": {
+        "mode": "B",
+        "view": "D",
+        "trial": 1,
+        "ms": 12012.5,
+        "samples": 652,
+        "fps": 54.276795005202914,
+        "median": 16.700000000000728,
+        "p95": 21.399999999999636,
+        "p99": 29.299999999999272,
+        "worst": 548.6000000000022,
+        "over20": 181,
+        "over33": 1,
+        "cpu": 2.100000023841858,
+        "cpu95": 4.100000023841858,
+        "cpu99": 5.5,
+        "cpuMax": 9.099999994039536,
+        "gpu": 15.648385000000001,
+        "gpu95": 16.861874,
+        "gpu99": 17.879531,
+        "gpuMax": 19.937604,
+        "calls": 96,
+        "triangles": 273620,
+        "peakCalls": 96,
+        "peakTriangles": 273620,
+        "geometries": 63,
+        "textures": 60,
+        "sceneGeometries": 74,
+        "sceneMaterials": 60,
+        "sceneTextures": 63,
+        "memory": 82.47930431365967,
+        "includingPoints": 82.48453521728516,
+        "placed": 278687,
+        "transfer": 10.717779159545898,
+        "payload": 10.711771011352539,
+        "decoderKiB": 529.787109375,
+        "decoderMs": 717.5999999940395,
+        "surfacesMs": 1443.0999999940395,
+        "installMs": 1448.0999999940395,
+        "ready": 3407.300000011921,
+        "turns": 0,
+        "longTasks": 0
+      },
+      "B-Walk": {
+        "mode": "B",
+        "view": "Walk",
+        "trial": 1,
+        "ms": 12004.199999999999,
+        "samples": 699,
+        "fps": 58.22961963312841,
+        "median": 16.69999999999891,
+        "p95": 21,
+        "p99": 29.199999999999818,
+        "worst": 38,
+        "over20": 171,
+        "over33": 3,
+        "cpu": 2.300000011920929,
+        "cpu95": 4.399999976158142,
+        "cpu99": 6.300000011920929,
+        "cpuMax": 37.19999998807907,
+        "gpu": 12.424322,
+        "gpu95": 17.840156,
+        "gpu99": 18.917186,
+        "gpuMax": 19.604739,
+        "calls": 108,
+        "triangles": 277215.69491525425,
+        "peakCalls": 120,
+        "peakTriangles": 279306,
+        "geometries": 63,
+        "textures": 60,
+        "sceneGeometries": 74,
+        "sceneMaterials": 60,
+        "sceneTextures": 63,
+        "memory": 82.47930431365967,
+        "includingPoints": 82.48453521728516,
+        "placed": 278687,
+        "transfer": 10.717779159545898,
+        "payload": 10.711771011352539,
+        "decoderKiB": 529.787109375,
+        "decoderMs": 794.1000000238419,
+        "surfacesMs": 1491.9000000059605,
+        "installMs": 1496.4000000059605,
+        "ready": 2172.300000011921,
+        "turns": 4,
+        "longTasks": 0
+      },
+      "C-D": {
+        "mode": "C",
+        "view": "D",
+        "trial": 1,
+        "ms": 12016.7,
+        "samples": 601,
+        "fps": 50.01373089117644,
+        "median": 20.799999999999272,
+        "p95": 21.69999999999891,
+        "p99": 30.19999999999891,
+        "worst": 91.70000000000073,
+        "over20": 431,
+        "over33": 4,
+        "cpu": 2.5,
+        "cpu95": 5.199999988079071,
+        "cpu99": 7.5,
+        "cpuMax": 92.30000001192093,
+        "gpu": 17.912863,
+        "gpu95": 19.457031,
+        "gpu99": 20.143072,
+        "gpuMax": 23.681509,
+        "calls": 95,
+        "triangles": 311872,
+        "peakCalls": 95,
+        "peakTriangles": 311872,
+        "geometries": 78,
+        "textures": 65,
+        "sceneGeometries": 85,
+        "sceneMaterials": 71,
+        "sceneTextures": 67,
+        "memory": 90.02208995819092,
+        "includingPoints": 90.02730941772461,
+        "placed": 316957,
+        "transfer": 14.01341724395752,
+        "payload": 14.00597858428955,
+        "decoderKiB": 529.787109375,
+        "decoderMs": 752.8000000119209,
+        "surfacesMs": 1493.0999999940395,
+        "installMs": 1501.1000000238419,
+        "ready": 2867.5999999940395,
+        "turns": 0,
+        "longTasks": 2
+      },
+      "C-Walk": {
+        "mode": "C",
+        "view": "Walk",
+        "trial": 1,
+        "ms": 12004.2,
+        "samples": 677,
+        "fps": 56.39692774195697,
+        "median": 16.700000000000728,
+        "p95": 21.600000000000364,
+        "p99": 27.899999999999636,
+        "worst": 41.600000000000364,
+        "over20": 161,
+        "over33": 2,
+        "cpu": 2.800000011920929,
+        "cpu95": 4.699999988079071,
+        "cpu99": 5.5999999940395355,
+        "cpuMax": 7.0999999940395355,
+        "gpu": 14.111302,
+        "gpu95": 19.196666,
+        "gpu99": 20.01776,
+        "gpuMax": 20.728176,
+        "calls": 107.08771929824562,
+        "triangles": 315246.2456140351,
+        "peakCalls": 119,
+        "peakTriangles": 317558,
+        "geometries": 78,
+        "textures": 65,
+        "sceneGeometries": 85,
+        "sceneMaterials": 71,
+        "sceneTextures": 67,
+        "memory": 90.02208995819092,
+        "includingPoints": 90.02730941772461,
+        "placed": 316957,
+        "transfer": 14.01341724395752,
+        "payload": 14.00597858428955,
+        "decoderKiB": 529.787109375,
+        "decoderMs": 772.4000000059605,
+        "surfacesMs": 1521.9000000059605,
+        "installMs": 1527.300000011921,
+        "ready": 2828.5,
+        "turns": 4,
+        "longTasks": 0
+      },
+      "D-D": {
+        "mode": "D",
+        "view": "D",
+        "trial": 1,
+        "ms": 12012.2,
+        "samples": 607,
+        "fps": 50.53195917483891,
+        "median": 20.80000000000291,
+        "p95": 21.5,
+        "p99": 32.299999999995634,
+        "worst": 37.400000000001455,
+        "over20": 442,
+        "over33": 4,
+        "cpu": 2.7000000178813934,
+        "cpu95": 4.700000017881393,
+        "cpu99": 6.5999999940395355,
+        "cpuMax": 7.9000000059604645,
+        "gpu": 17.689687,
+        "gpu95": 19.1325,
+        "gpu99": 19.655832,
+        "gpuMax": 20.835312,
+        "calls": 94,
+        "triangles": 311870,
+        "peakCalls": 94,
+        "peakTriangles": 311870,
+        "geometries": 77,
+        "textures": 65,
+        "sceneGeometries": 85,
+        "sceneMaterials": 71,
+        "sceneTextures": 67,
+        "memory": 90.02208995819092,
+        "includingPoints": 90.02730941772461,
+        "placed": 316957,
+        "transfer": 14.01341724395752,
+        "payload": 14.00597858428955,
+        "decoderKiB": 529.787109375,
+        "decoderMs": 4779.0999999940395,
+        "surfacesMs": 11632.799999982119,
+        "installMs": 11638.700000017881,
+        "ready": 28168.30000001192,
+        "turns": 0,
+        "longTasks": 0
+      },
+      "D-Walk": {
+        "mode": "D",
+        "view": "Walk",
+        "trial": 1,
+        "ms": 12004.299999999997,
+        "samples": 680,
+        "fps": 56.646368384662175,
+        "median": 16.700000000000728,
+        "p95": 22,
+        "p99": 29.19999999999891,
+        "worst": 41.69999999999982,
+        "over20": 200,
+        "over33": 2,
+        "cpu": 2.9000000059604645,
+        "cpu95": 5.5,
+        "cpu99": 7.100000023841858,
+        "cpuMax": 12.700000017881393,
+        "gpu": 14.41513,
+        "gpu95": 19.201822,
+        "gpu99": 20.374634,
+        "gpuMax": 21.811666,
+        "calls": 106.12068965517241,
+        "triangles": 315320.9655172414,
+        "peakCalls": 118,
+        "peakTriangles": 317556,
+        "geometries": 77,
+        "textures": 65,
+        "sceneGeometries": 85,
+        "sceneMaterials": 71,
+        "sceneTextures": 67,
+        "memory": 90.02208995819092,
+        "includingPoints": 90.02730941772461,
+        "placed": 316957,
+        "transfer": 14.01341724395752,
+        "payload": 14.00597858428955,
+        "decoderKiB": 529.787109375,
+        "decoderMs": 734.4000000059605,
+        "surfacesMs": 1438,
+        "installMs": 1443,
+        "ready": 2617.800000011921,
+        "turns": 4,
+        "longTasks": 0
+      }
+    }
+  },
+  "trace": {
+    "path": "artifacts/phase2b3e/trace/C-Walk-2.json",
+    "lost": false,
+    "calibrated": true,
+    "driftMs": 0.03700000047683716,
+    "events": [
+      {
+        "event": "gpu_info_collector::CollectDawnInfo",
+        "thread": "CrGpuMain",
+        "durationMs": 551.97,
+        "pageTimeMs": 27295.743000000715,
+        "secondsFromBrowserMetadata": 119.66284301757813,
+        "relativeToSteadyMs": 21563.443000000716,
+        "overlapsWarmup": false,
+        "callbackGapsMs": [
+          542.5
+        ],
+        "matchedIntervalsMs": [
+          550.7999999999993
+        ]
+      }
+    ],
+    "gl": {},
+    "requests": 0,
+    "gaps": [
+      {
+        "frame": 1294,
+        "ms": 550.7999999999993,
+        "timestamp": 27849.7,
+        "previousGpuMs": 13.428281,
+        "cpuMs": 4.9000000059604645,
+        "previousCpuMs": 2.4000000059604645,
+        "callbacks": [
+          {
+            "start": 27307.2,
+            "priorCallback": 27308.100000023842,
+            "t": 27849.7,
+            "now": 27856.100000023842
+          }
+        ],
+        "longest": [
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "CrGpuMain",
+            "ms": 552.075,
+            "at": 27295.717999994755
+          },
+          {
+            "name": "gpu_info_collector::CollectDawnInfo",
+            "thread": "CrGpuMain",
+            "ms": 551.97,
+            "at": 27295.743000000715
+          },
+          {
+            "name": "ThreadPool_RunTask",
+            "thread": "ThreadPoolSingleThreadForegroundBlocking",
+            "ms": 207.279,
+            "at": 27525.643000006676
+          },
+          {
+            "name": "ThreadPool_RunTask",
+            "thread": "ThreadPoolSingleThreadForegroundBlocking",
+            "ms": 187.782,
+            "at": 27337.57500001788
+          },
+          {
+            "name": "ThreadPool_RunTask",
+            "thread": "ThreadPoolSingleThreadForegroundBlocking",
+            "ms": 12.872,
+            "at": 27296.93299999833
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "MemoryInfra",
+            "ms": 6.807,
+            "at": 27848.5340000093
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "MemoryInfra",
+            "ms": 6.615,
+            "at": 27291.996000021696
+          },
+          {
+            "name": "SimpleWatcher::OnHandleReady",
+            "thread": "MemoryInfra",
+            "ms": 6.59,
+            "at": 27292.0189999938
+          },
+          {
+            "name": "Receive mojo message",
+            "thread": "MemoryInfra",
+            "ms": 6.57,
+            "at": 27292.03100001812
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "CrRendererMain",
+            "ms": 5.702,
+            "at": 27850.79500001669
+          },
+          {
+            "name": "FireAnimationFrame",
+            "thread": "CrRendererMain",
+            "ms": 5.175,
+            "at": 27850.912000000477
+          },
+          {
+            "name": "v8.callFunction",
+            "thread": "CrRendererMain",
+            "ms": 5.147,
+            "at": 27850.930000007153
+          },
+          {
+            "name": "FunctionCall",
+            "thread": "CrRendererMain",
+            "ms": 5.129,
+            "at": 27850.94500002265
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.658,
+            "at": 27786.388000011444
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.577,
+            "at": 27773.937000006437
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.568,
+            "at": 27432.196000009775
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.559,
+            "at": 27832.20900002122
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.549,
+            "at": 27765.624000012875
+          }
+        ],
+        "animation": 10,
+        "gc": 0,
+        "beginFrames": 27,
+        "gpu": 2,
+        "hostDelays": []
+      },
+      {
+        "frame": 3474,
+        "ms": 116.90000000000146,
+        "timestamp": 64399.1,
+        "previousGpuMs": 14.304322,
+        "cpuMs": 3.5999999940395355,
+        "previousCpuMs": 3.300000011920929,
+        "callbacks": [
+          {
+            "start": 64273.8,
+            "priorCallback": 64274.20000001788,
+            "t": 64282.2,
+            "now": 64400.80000001192
+          },
+          {
+            "start": 64282.2,
+            "priorCallback": 64400.80000001192,
+            "t": 64399.1,
+            "now": 64418.5
+          }
+        ],
+        "longest": [
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 5.69,
+            "at": 64399.09200000763
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 5.429,
+            "at": 64390.5150000155
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.289,
+            "at": 64282.18400001526
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.214,
+            "at": 64302.98700001836
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.214,
+            "at": 64307.20300000906
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.21,
+            "at": 64369.66600000858
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.192,
+            "at": 64323.83799999952
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.184,
+            "at": 64332.16100001335
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.181,
+            "at": 64286.47699999809
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.177,
+            "at": 64382.159999996424
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.176,
+            "at": 64348.8370000124
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.175,
+            "at": 64386.33799999952
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.172,
+            "at": 64365.493000000715
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.169,
+            "at": 64353.01600000262
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.162,
+            "at": 64340.50800001621
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.162,
+            "at": 64344.67200002074
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.16,
+            "at": 64336.346000015736
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.153,
+            "at": 64315.52900001407
+          }
+        ],
+        "animation": 3,
+        "gc": 0,
+        "beginFrames": 98,
+        "gpu": 0,
+        "hostDelays": [
+          {
+            "start": 1798765703705.8958,
+            "ms": 99.10420000000158
+          }
+        ]
+      },
+      {
+        "frame": 3444,
+        "ms": 54.400000000001455,
+        "timestamp": 63761.6,
+        "previousGpuMs": 51.292968,
+        "cpuMs": 2.5,
+        "previousCpuMs": 1.9000000059604645,
+        "callbacks": [
+          {
+            "start": 63707.2,
+            "priorCallback": 63709.5,
+            "t": 63711.5,
+            "now": 63758.90000000596
+          },
+          {
+            "start": 63711.5,
+            "priorCallback": 63758.90000000596,
+            "t": 63761.6,
+            "now": 63764.70000001788
+          }
+        ],
+        "longest": [
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.553,
+            "at": 63757.149000018835
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.296,
+            "at": 63719.72499999404
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.253,
+            "at": 63707.24200001359
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.222,
+            "at": 63740.493000000715
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.218,
+            "at": 63748.83000001311
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.161,
+            "at": 63736.32800000906
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.137,
+            "at": 63732.18700000644
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.125,
+            "at": 63703.11300000548
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.124,
+            "at": 63711.50200000405
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.106,
+            "at": 63744.71999999881
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.095,
+            "at": 63753.050999999046
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.089,
+            "at": 63715.63100001216
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.082,
+            "at": 63728.092999994755
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 4.05,
+            "at": 63724.025999993086
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "GpuVSyncThread",
+            "ms": 3.822,
+            "at": 63761.707000017166
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "thread": "CrRendererMain",
+            "ms": 3.037,
+            "at": 63761.913000017405
+          },
+          {
+            "name": "FireAnimationFrame",
+            "thread": "CrRendererMain",
+            "ms": 2.694,
+            "at": 63761.96999999881
+          },
+          {
+            "name": "v8.callFunction",
+            "thread": "CrRendererMain",
+            "ms": 2.676,
+            "at": 63761.98300001025
+          }
+        ],
+        "animation": 7,
+        "gc": 0,
+        "beginFrames": 62,
+        "gpu": 2,
+        "hostDelays": []
+      }
+    ]
+  },
+  "cadence": {
+    "observed": {
+      "first": 31830.4,
+      "last": 91847.1,
+      "intervals": 3601,
+      "callbacks": 14381,
+      "callbackGapsOver6_25": 35,
+      "over20": 1,
+      "over33": 0,
+      "nearFive240HzTicks": 1,
+      "nearThree240HzTicks": 1,
+      "fiveThenThree": 1,
+      "histogram": {
+        "16.7": 1704,
+        "16.6": 1250,
+        "16.8": 377,
+        "16.5": 172,
+        "16.4": 15,
+        "16.9": 34,
+        "17.0": 9,
+        "16.3": 7,
+        "18.1": 1,
+        "15.1": 1,
+        "17.1": 4,
+        "16.2": 3,
+        "17.6": 2,
+        "15.7": 3,
+        "17.5": 4,
+        "17.8": 1,
+        "15.6": 1,
+        "17.7": 1,
+        "16.1": 1,
+        "15.8": 2,
+        "20.9": 1,
+        "12.5": 1,
+        "18.4": 1,
+        "14.9": 1,
+        "15.9": 1,
+        "17.4": 1,
+        "16.0": 2,
+        "17.3": 1
+      }
+    },
+    "reference": {
+      "mode": "D",
+      "view": "D",
+      "trial": 1,
+      "ms": 60016.700000000004,
+      "samples": 3601,
+      "fps": 59.99996667594186,
+      "median": 16.69999999999709,
+      "p95": 16.80000000000291,
+      "p99": 16.900000000001455,
+      "worst": 20.900000000001455,
+      "over20": 1,
+      "over33": 0,
+      "cpu": 2.2999999821186066,
+      "cpu95": 3.5999999940395355,
+      "cpu99": 4.9000000059604645,
+      "cpuMax": 9.599999994039536,
+      "gpu": 12.359062,
+      "gpu95": 13.426718,
+      "gpu99": 13.995781,
+      "gpuMax": 14.995625,
+      "calls": 94,
+      "triangles": 311870,
+      "peakCalls": 94,
+      "peakTriangles": 311870,
+      "geometries": 75,
+      "textures": 64,
+      "sceneGeometries": 85,
+      "sceneMaterials": 71,
+      "sceneTextures": 67,
+      "memory": 90.02208995819092,
+      "includingPoints": 90.02730941772461,
+      "placed": 316957,
+      "transfer": 14.01341724395752,
+      "payload": 14.00597858428955,
+      "decoderKiB": 529.787109375,
+      "decoderMs": 4663.9000000059605,
+      "surfacesMs": 11787.59999999404,
+      "installMs": 11792.700000017881,
+      "ready": 28171.5,
+      "turns": 0,
+      "longTasks": 0
+    }
+  },
+  "costs": {
+    "fire sheets": {
+      "changes": 1,
+      "controlsMs": [
+        12.9349735,
+        12.9960415
+      ],
+      "disabledMs": 12.70401,
+      "differenceMs": 0.2614975000000008
+    },
+    "reflection streak": {
+      "changes": 33,
+      "controlsMs": [
+        12.9960415,
+        12.411041
+      ],
+      "disabledMs": 12.5569265,
+      "differenceMs": 0.14661475000000124
+    },
+    "local response": {
+      "changes": 33,
+      "controlsMs": [
+        12.411041,
+        12.368281
+      ],
+      "disabledMs": 12.077447,
+      "differenceMs": 0.3122140000000009
+    },
+    "shadow lookup": {
+      "changes": 101,
+      "controlsMs": [
+        12.368281,
+        12.67901
+      ],
+      "disabledMs": 11.137031,
+      "differenceMs": 1.3866145000000003
+    }
+  },
+  "endurance": {
+    "points": [
+      {
+        "at": 88805.30000001192,
+        "textures": 64,
+        "geometries": 76,
+        "gpu": 12.766223499999999,
+        "fps": 59.362709152723156,
+        "p99": 17.69999999999709,
+        "max": 121.79999999999563,
+        "over33": 12,
+        "requests": 25,
+        "triangles": 311872,
+        "calls": 95,
+        "usedSize": 16298092,
+        "totalSize": 43663360,
+        "embedderHeapUsedSize": 3193432,
+        "backingStorageSize": 27131186,
+        "documents": 1,
+        "nodes": 315,
+        "jsEventListeners": 63
+      },
+      {
+        "at": 149020,
+        "textures": 64,
+        "geometries": 76,
+        "gpu": 12.547135,
+        "fps": 58.800000000000004,
+        "p99": 20.60000000000582,
+        "max": 533.8000000000029,
+        "over33": 12,
+        "requests": 25,
+        "triangles": 311872,
+        "calls": 95,
+        "usedSize": 22430984,
+        "totalSize": 43925504,
+        "embedderHeapUsedSize": 14901616,
+        "backingStorageSize": 27131186,
+        "documents": 1,
+        "nodes": 315,
+        "jsEventListeners": 63
+      },
+      {
+        "at": 209219.09999999404,
+        "textures": 64,
+        "geometries": 76,
+        "gpu": 12.5268745,
+        "fps": 59.96666666666666,
+        "p99": 16.900000000023283,
+        "max": 49.89999999999418,
+        "over33": 1,
+        "requests": 25,
+        "triangles": 311872,
+        "calls": 95,
+        "usedSize": 24972480,
+        "totalSize": 43925504,
+        "embedderHeapUsedSize": 13376512,
+        "backingStorageSize": 27131186,
+        "documents": 1,
+        "nodes": 315,
+        "jsEventListeners": 63
+      },
+      {
+        "at": 269427.90000000596,
+        "textures": 64,
+        "geometries": 76,
+        "gpu": 12.575625,
+        "fps": 59.978834920714306,
+        "p99": 17,
+        "max": 37.5,
+        "over33": 1,
+        "requests": 25,
+        "triangles": 311872,
+        "calls": 95,
+        "usedSize": 17969820,
+        "totalSize": 43925504,
+        "embedderHeapUsedSize": 11824336,
+        "backingStorageSize": 27130318,
+        "documents": 1,
+        "nodes": 315,
+        "jsEventListeners": 63
+      },
+      {
+        "at": 329641.3000000119,
+        "textures": 64,
+        "geometries": 76,
+        "gpu": 12.554739,
+        "fps": 60.000266593797676,
+        "p99": 17,
+        "max": 29.300000000046566,
+        "over33": 0,
+        "requests": 25,
+        "triangles": 311872,
+        "calls": 95,
+        "usedSize": 23248556,
+        "totalSize": 44187648,
+        "embedderHeapUsedSize": 10422432,
+        "backingStorageSize": 27129927,
+        "documents": 1,
+        "nodes": 315,
+        "jsEventListeners": 63
+      },
+      {
+        "at": 389853.7000000179,
+        "textures": 64,
+        "geometries": 76,
+        "gpu": 12.56276,
+        "fps": 59.73745513442179,
+        "p99": 17.099999999976717,
+        "max": 135.19999999995343,
+        "over33": 5,
+        "requests": 25,
+        "triangles": 311872,
+        "calls": 95,
+        "usedSize": 14274168,
+        "totalSize": 43925504,
+        "embedderHeapUsedSize": 8880064,
+        "backingStorageSize": 27129927,
+        "documents": 1,
+        "nodes": 315,
+        "jsEventListeners": 63
+      },
+      {
+        "at": 450070.5,
+        "textures": 64,
+        "geometries": 76,
+        "gpu": 12.578489000000001,
+        "fps": 59.953676703380935,
+        "p99": 16.899999999965075,
+        "max": 62.59999999997672,
+        "over33": 1,
+        "requests": 25,
+        "triangles": 311872,
+        "calls": 95,
+        "usedSize": 18846316,
+        "totalSize": 43925504,
+        "embedderHeapUsedSize": 7202656,
+        "backingStorageSize": 27129927,
+        "documents": 1,
+        "nodes": 315,
+        "jsEventListeners": 63
+      },
+      {
+        "at": 510297.59999999404,
+        "textures": 64,
+        "geometries": 76,
+        "gpu": 12.5474995,
+        "fps": 59.9540763106414,
+        "p99": 16.900000000023283,
+        "max": 62.40000000002328,
+        "over33": 1,
+        "requests": 25,
+        "triangles": 311872,
+        "calls": 95,
+        "usedSize": 24096604,
+        "totalSize": 43925504,
+        "embedderHeapUsedSize": 5637560,
+        "backingStorageSize": 27129927,
+        "documents": 1,
+        "nodes": 315,
+        "jsEventListeners": 63
+      },
+      {
+        "at": 570508.5,
+        "textures": 64,
+        "geometries": 76,
+        "gpu": 12.725885,
+        "fps": 59.92074997583844,
+        "p99": 17,
+        "max": 45.70000000006985,
+        "over33": 3,
+        "requests": 25,
+        "triangles": 311872,
+        "calls": 95,
+        "usedSize": 14733184,
+        "totalSize": 44187648,
+        "embedderHeapUsedSize": 4089224,
+        "backingStorageSize": 27129927,
+        "documents": 1,
+        "nodes": 315,
+        "jsEventListeners": 63
+      },
+      {
+        "at": 630721.3000000119,
+        "textures": 64,
+        "geometries": 76,
+        "gpu": 12.580468,
+        "fps": 59.73755467610915,
+        "p99": 17,
+        "max": 151.5,
+        "over33": 3,
+        "requests": 25,
+        "triangles": 311872,
+        "calls": 95,
+        "usedSize": 18816408,
+        "totalSize": 44187648,
+        "embedderHeapUsedSize": 2553704,
+        "backingStorageSize": 27129927,
+        "documents": 1,
+        "nodes": 315,
+        "jsEventListeners": 63
+      },
+      {
+        "at": 690932.400000006,
+        "textures": 64,
+        "geometries": 76,
+        "gpu": 12.515103499999999,
+        "fps": 59.79172881084778,
+        "p99": 16.900000000023283,
+        "max": 150.29999999993015,
+        "over33": 3,
+        "requests": 25,
+        "triangles": 311872,
+        "calls": 95,
+        "usedSize": 11681968,
+        "totalSize": 44187648,
+        "embedderHeapUsedSize": 14267432,
+        "backingStorageSize": 27129927,
+        "documents": 1,
+        "nodes": 315,
+        "jsEventListeners": 63
+      },
+      {
+        "at": 751145.7000000179,
+        "textures": 64,
+        "geometries": 76,
+        "gpu": 12.721484,
+        "fps": 59.999800000666596,
+        "p99": 16.900000000023283,
+        "max": 24.900000000023283,
+        "over33": 0,
+        "requests": 25,
+        "triangles": 311872,
+        "calls": 95,
+        "usedSize": 15238472,
+        "totalSize": 44187648,
+        "embedderHeapUsedSize": 12743736,
+        "backingStorageSize": 27129927,
+        "documents": 1,
+        "nodes": 315,
+        "jsEventListeners": 63
+      },
+      {
+        "at": 811346.599999994,
+        "textures": 64,
+        "geometries": 76,
+        "gpu": 12.5181765,
+        "fps": 59.99999999999999,
+        "p99": 16.900000000023283,
+        "max": 25.099999999976717,
+        "over33": 0,
+        "requests": 25,
+        "triangles": 311872,
+        "calls": 95,
+        "usedSize": 21129660,
+        "totalSize": 43925504,
+        "embedderHeapUsedSize": 11327144,
+        "backingStorageSize": 27129927,
+        "documents": 1,
+        "nodes": 315,
+        "jsEventListeners": 63
+      },
+      {
+        "at": 871546.3000000119,
+        "textures": 64,
+        "geometries": 76,
+        "gpu": 12.539739,
+        "fps": 59.99999999999999,
+        "p99": 16.900000000023283,
+        "max": 18.5,
+        "over33": 0,
+        "requests": 25,
+        "triangles": 311872,
+        "calls": 95,
+        "usedSize": 13802624,
+        "totalSize": 43925504,
+        "embedderHeapUsedSize": 9838424,
+        "backingStorageSize": 27129927,
+        "documents": 1,
+        "nodes": 315,
+        "jsEventListeners": 63
+      },
+      {
+        "at": 931779.599999994,
+        "textures": 64,
+        "geometries": 76,
+        "gpu": 12.595625,
+        "fps": 59.99996667594191,
+        "p99": 16.900000000023283,
+        "max": 17.5,
+        "over33": 0,
+        "requests": 25,
+        "triangles": 311872,
+        "calls": 95,
+        "usedSize": 19119836,
+        "totalSize": 44187648,
+        "embedderHeapUsedSize": 8312032,
+        "backingStorageSize": 27129927,
+        "documents": 1,
+        "nodes": 315,
+        "jsEventListeners": 63
+      }
+    ],
+    "start": "2027-01-01T00:50:06.950Z",
+    "powerSupply": "Online",
+    "stable": {
+      "textures": [
+        64
+      ],
+      "geometries": [
+        76
+      ],
+      "requests": [
+        25
+      ],
+      "nodes": [
+        315
+      ],
+      "documents": [
+        1
+      ],
+      "jsEventListeners": [
+        63
+      ]
+    },
+    "heapMiB": [
+      15.543071746826172,
+      21.39185333251953,
+      23.81561279296875,
+      17.13735580444336,
+      22.171550750732422,
+      13.612907409667969,
+      17.973247528076172,
+      22.98031234741211,
+      14.0506591796875,
+      17.944725036621094,
+      11.140792846679688,
+      14.532539367675781,
+      20.150814056396484,
+      13.1632080078125,
+      18.23409652709961
+    ]
+  },
+  "checksums": {
+    "artifacts/phase2b3e/1280x720/B-D-1.json": "1cc4daef1343e6a017bc2d2774982ebed487d26fdff29e6dc0086665ad907943",
+    "artifacts/phase2b3e/1280x720/B-Walk-1.json": "9e09f78c3abae8a3551bae63c382ecc0c80e819e8cdc56742fc8b1d97323b19d",
+    "artifacts/phase2b3e/1280x720/C-D-1.json": "3648a83d499b0a387bb67ecc1174e34134c37d83a28427d5aca939bee6e60e87",
+    "artifacts/phase2b3e/1280x720/C-Walk-1.json": "16e481112367a04116c18f3c70b803b9c1313644eef2c9d082af640b70b6253d",
+    "artifacts/phase2b3e/1280x720/D-D-1.json": "3f99466f072fecfc2115d7fd7540cbad524cba284901a6b25ecebbbbaa2c28b5",
+    "artifacts/phase2b3e/1280x720/D-Walk-1.json": "127c48f8cbdedee082991ec7d1aa890d8322dde717b196435586b015fd6d86d9",
+    "artifacts/phase2b3e/1920x1080/B-D-1.json": "ec37654f0819a603e1e7cc10b554538ef00830f6d19b4d1ff34bbb06d836c72a",
+    "artifacts/phase2b3e/1920x1080/B-Walk-1.json": "1b7e3227b639756b75535728dab2e287c40957543079f9b669adb15c857ea3db",
+    "artifacts/phase2b3e/1920x1080/C-D-1.json": "52f52dd6ca5cc4c2090fd345de0df97c11f023d7c6c5a755d4ef3303c16bd6a9",
+    "artifacts/phase2b3e/1920x1080/C-Walk-1.json": "046370f22e4f77a042099b502fccef3b5246a4af34bf1b291c034ad36651177b",
+    "artifacts/phase2b3e/1920x1080/D-D-1.json": "7c9ba4a44eae8344f4edd73e1a952e0df5d3165076a63dcb0a27e312b0549e30",
+    "artifacts/phase2b3e/1920x1080/D-Walk-1.json": "e9d54a7edc81dbf2d066a973fff9f108f33ff8bbd39dac096ae73583aeca170c",
+    "artifacts/phase2b3e/approved/renders.json": "20e4242b339f473626be16195ad647b3fd786cca8a48691d060984a279e71b44",
+    "artifacts/phase2b3e/baseline/A-capture.json": "176ded8e87ee1cab9ea96e14935a498e438e83ebcc5b9a7ff417e95dc727d88f",
+    "artifacts/phase2b3e/baseline/B-capture.json": "a785fdc93dc1edab72d711f8f82fe25e28bcf0d5f43cbf6ca4f85b9ac3c9345e",
+    "artifacts/phase2b3e/benchmark.json": "e4afb1b9c764277fa8e019fe74b7849ab2a83b3df57b3ef3768de9fe0ac8f325",
+    "artifacts/phase2b3e/cadence/D-D-1.json": "5781ee94921e9a90c1f9ac7fa3af3ba1c09353d9d2f79076d11b9227759f7c7d",
+    "artifacts/phase2b3e/cold/B-cold.json": "3c4a1856caa38b31bce554b41d7a38538b5a2bf37e70194cd772fb04e643aad5",
+    "artifacts/phase2b3e/cold/supports.json": "00782a42fc99819e56e247c16460a5ae0f35fe8445ed02acf58b687811a44c81",
+    "artifacts/phase2b3e/detail/C-capture.json": "0609af4aa277d11e03b081b5645fe6637e246f8ec0559112694071f4b3a715e4",
+    "artifacts/phase2b3e/display.json": "4c191d96973a2aae0010a35ad05410284c77401113e8cc9fe247b1318b815b3b",
+    "artifacts/phase2b3e/edition/edition.json": "3fcb385de459f28ffd46ec65390d05c3e6a271029c42c9c378835d9b9c17aada",
+    "artifacts/phase2b3e/endurance/point-1.json": "e8177db0b89f36790b40c09458429d198b1ff92fbaa9d9fb62e33fa849be56b9",
+    "artifacts/phase2b3e/endurance/point-10.json": "9d86c6f36fa6059a930eeb67e3f64f6da9ee8b49d7ae57207c40dd6664444467",
+    "artifacts/phase2b3e/endurance/point-11.json": "2bf15dbd3e323871ccae17578d7666c8a9bfc34e0f4d94eb858cdd09822b103b",
+    "artifacts/phase2b3e/endurance/point-12.json": "394c88a47a67c3f7ab69721f6dfd801c729e74b2c64245e5cf1c4adc13254029",
+    "artifacts/phase2b3e/endurance/point-13.json": "54fa55e707e3863b13f3de1be73f848b0c02a38067cfcbbff91917a1de31c7e1",
+    "artifacts/phase2b3e/endurance/point-14.json": "5b56823130741e6ed577c8e94c083cc53a731b39b3cc9c00f75e1becf4dc051d",
+    "artifacts/phase2b3e/endurance/point-15.json": "f390bdb81436854d15d455d06de53823f02f2a643f5b5e35f789ffacb5a4622b",
+    "artifacts/phase2b3e/endurance/point-2.json": "6861b4b07a10f100e8a97921b33f198c76de92cb70e518d1a15446ee7cb213de",
+    "artifacts/phase2b3e/endurance/point-3.json": "3e463d4619869c2b33ddc22b39182dcf503464b2df346725c699d0fc0aeda223",
+    "artifacts/phase2b3e/endurance/point-4.json": "689fdc0c10c3c77da112d7c045fe2d5d0428d43a987fb004fc42ae1eb66b5588",
+    "artifacts/phase2b3e/endurance/point-5.json": "a5318580b413ef74f8e40d7ab5c739381c99d4e1565092275301d382752275b2",
+    "artifacts/phase2b3e/endurance/point-6.json": "022c0b8a359f54a5e48b5788537ac7c646119ae48fb7cca60a17f76a0de589db",
+    "artifacts/phase2b3e/endurance/point-7.json": "7d0476888374356ac2919a1a5f717300d4176cd4e9307208254586a6137b1bf3",
+    "artifacts/phase2b3e/endurance/point-8.json": "503132e8aeccb162970bed9d02027eb0a78a92ae09c88d6547b184e2a458478f",
+    "artifacts/phase2b3e/endurance/point-9.json": "e6f9cc197a62207700004f2c6945b02f77f809fc6591c80cffeb758fa498e101",
+    "artifacts/phase2b3e/endurance/soak.json": "dc40ad99758d5990758f3044d6a7b18bc2716a1dad0fa6459ce2729ea4ca63b5",
+    "artifacts/phase2b3e/final/C-capture.json": "78976efdb51306d629436cfefd457e34f6476b257b9e2780007ceba4ba472240",
+    "artifacts/phase2b3e/final/supports.json": "fb916a9fea762708c484fcc073aecd41db76fc5e3715e3e64b731b429286c675",
+    "artifacts/phase2b3e/isolate/cost.json": "3a9cd3290bc50ae8b5c3af568552ad405c2b462f0470a7c7bfd390873b8226fa",
+    "artifacts/phase2b3e/lighting/C-capture.json": "db04ab5c4bc9cdb9cbf1f2d10f7cff0dcb5e2978dfd09c141b2a9355d3a7198c",
+    "artifacts/phase2b3e/motion/C-motion.json": "b4a1a037737372a8e185ad92758bf4efebebdbe01eb1949c1a468ad82bcba209",
+    "artifacts/phase2b3e/motion-review/C-motion.json": "ea6a429a37adc0da5788ef7e035dcb3de431bcba058c5a50ca91a0918ec513b8",
+    "artifacts/phase2b3e/pilot/C-D-1.json": "8344f5d0c975852918fc275fc6ec09cf1ba459bb83aabcac8ec55a817cc06b21",
+    "artifacts/phase2b3e/pilot/C-Walk-1.json": "05d7d5954b8eadfbe9af84bf7325d94069a16308463eb2444974693d7b5653e0",
+    "artifacts/phase2b3e/power.json": "8c7cc1dd10964d63e5151b553bbbbd8d0ec6030acb3747b12991ec3443b191c0",
+    "artifacts/phase2b3e/primary/B-D-1.json": "a4978fd4343c3ceca07aea010ede2560996065d20da3dbc3b14617a2e9a459ba",
+    "artifacts/phase2b3e/primary/B-D-2.json": "d4414248eb8e38b719293b10aea353ede73c2fe2baa7526df02bf7c2a8695a7f",
+    "artifacts/phase2b3e/primary/B-D-3.json": "0878f1655439bc5d609da915be8067813f97300a0e9455369b7699c5d9db8337",
+    "artifacts/phase2b3e/primary/B-Walk-1.json": "41716218e82d497e73492a83ac8157cb53e36fad4b51203dd57043e4245d5452",
+    "artifacts/phase2b3e/primary/B-Walk-2.json": "7d28e42d9e8b7c986fd758055c2f5ffed4494566a12bd4df9179436bf7fc4952",
+    "artifacts/phase2b3e/primary/B-Walk-3.json": "8057cb40f785eea11a4de931501ec871df360d5cbeb93b3cf10b5bd4eb06d08e",
+    "artifacts/phase2b3e/primary/C-D-1.json": "6592eadf56b5f8267ab92e856fe1b9424f05bad900c68452f6cdc34f403ffb40",
+    "artifacts/phase2b3e/primary/C-D-2.json": "93685b9ff383a339b87c830622826571a764270ccd24cf965d0a542e61bb1115",
+    "artifacts/phase2b3e/primary/C-D-3.json": "07de7883dbb8da8253fdf03060f923b78c9d0f1d46b42215ac8b004afb9329f2",
+    "artifacts/phase2b3e/primary/C-Walk-1.json": "c00b020f303dac7e4fbc2ccb4e1140253ec3bc3ddbd0da0cf9c5f08d5c00e1dc",
+    "artifacts/phase2b3e/primary/C-Walk-2.json": "d783326777f13629d7a0698e090eeb3ba31561d344927d579edf66f28b14b683",
+    "artifacts/phase2b3e/primary/C-Walk-3.json": "5ecb5b1492c12a5cf066ac7c12a555ba8a769d1319d0a141999ce8db67983ccf",
+    "artifacts/phase2b3e/primary/D-D-1.json": "219b9ddfad8bd358da2ef81527ef8f52fab50ba0a5e11b21adb67ac01f9b2274",
+    "artifacts/phase2b3e/primary/D-D-2.json": "c2023f5b04a87cd8ec142ab2826b13bda3239a2f580dd6cf73ec2bfeae8e881c",
+    "artifacts/phase2b3e/primary/D-D-3.json": "98e2bd42ea1ef19ab370351bbfc6ab8d74e15ce53b035e604714da4834be1a7b",
+    "artifacts/phase2b3e/primary/D-Walk-1.json": "cffa1eb5843804876375803f8075552350a8c258f69200880a5844bf75fddd5b",
+    "artifacts/phase2b3e/primary/D-Walk-2.json": "2494091ca92e63edbc2f643e349580e1558e836fedfa3a8e311ee3f2dda923d4",
+    "artifacts/phase2b3e/primary/D-Walk-3.json": "74d94d02ef2704ee2421fc01f4b02a41acbb956c03cf5d8ec8ff71520695b740",
+    "artifacts/phase2b3e/qualified/benchmark.json": "5462eeb6411459801f45cae86ebccecaf4db0be18745175d7c92f92f784c4d9c",
+    "artifacts/phase2b3e/qualified/display.json": "4c191d96973a2aae0010a35ad05410284c77401113e8cc9fe247b1318b815b3b",
+    "artifacts/phase2b3e/qualified/power.json": "7868d0f9638b69eb6c8a4d4f0a2f8cdb8831a4a814d840d96431024d862c2c00",
+    "artifacts/phase2b3e/qualified/primary/B-D-1.json": "91c799ee40177cd2b96190bff63801f8e67537763de15c9ec6ad3bed14cf7df8",
+    "artifacts/phase2b3e/qualified/primary/B-D-2.json": "14e7c4c120354b7e0e980ca9201049051bb335f878ea9042b25e8e555c1a541f",
+    "artifacts/phase2b3e/qualified/primary/B-D-3.json": "f26bc76e1d9da72670a5edbc52bb9e0e064b084995d92ab72fdda1a5bb598115",
+    "artifacts/phase2b3e/qualified/primary/B-Walk-1.json": "52e1907062865cfd31875b6c302c6767fc4064b26488d587b5158fd43e4447ed",
+    "artifacts/phase2b3e/qualified/primary/B-Walk-2.json": "e06fa296776487db728e69222d4e00853242c3f44d790cf594f292aa0fa543d8",
+    "artifacts/phase2b3e/qualified/primary/B-Walk-3.json": "877bbb02506f3a8ac20d762a9c0a3cecbdc3fa35f00e453734d09b0d417ccc26",
+    "artifacts/phase2b3e/qualified/primary/C-D-1.json": "77052f266dfb49f3aeb1486aed0127d3a553338459661ce2ce6586c9a825fed6",
+    "artifacts/phase2b3e/qualified/primary/C-D-2.json": "74da63bfdf99ef515d78827c8b1a17c8b9be6640248269d35dd8f546098f9f86",
+    "artifacts/phase2b3e/qualified/primary/C-D-3.json": "1dddda0cd28adfc99f98e613daf9983ea72fd78d1ae5d78160705d3222caa360",
+    "artifacts/phase2b3e/qualified/primary/C-Walk-1.json": "e5b86be34724816a75c6f9db07d48c5e931d57ba6c89c1f5515409ef998b0ca4",
+    "artifacts/phase2b3e/qualified/primary/C-Walk-2.json": "416b7070daa3199a11cf64d83536195550aff441a111cf0d53026269b3a6281d",
+    "artifacts/phase2b3e/qualified/primary/C-Walk-3.json": "993b53dff6a9e36792a2660d02eaeb7d7998e1d62d8f237948328bf913643964",
+    "artifacts/phase2b3e/qualified/primary/D-D-1.json": "ce660f771aedf0a7e2ffc6f4eb8d1d498962cb11c4d680a55ee8de60eaebf7bd",
+    "artifacts/phase2b3e/qualified/primary/D-D-2.json": "552b0915c7023871cb6b2096ae892f090eb7a46fce48ae7ef06db357d27b1577",
+    "artifacts/phase2b3e/qualified/primary/D-D-3.json": "188debde77ab6c9745ffdc4ccfc88f4a20058de8cd938d4b70f6d3234a9bf8d1",
+    "artifacts/phase2b3e/qualified/primary/D-Walk-1.json": "b527f7d4dc07f22795a21d01c5f005e2f9c2a4d3bf8774bfe80df83615c7839a",
+    "artifacts/phase2b3e/qualified/primary/D-Walk-2.json": "f42178b2e4ed9d76a0207fa478f44a8ce4fe70e4fb3bfaab80ffb3ecf56f1c98",
+    "artifacts/phase2b3e/qualified/primary/D-Walk-3.json": "7b4989267d3059a800b418aeaf99059af34e7258ad68bafbc46eb6f5ce5b47ba",
+    "artifacts/phase2b3e/reference/edition.json": "650d105d32a8b2c45bcffbd776d7f2ff67e35cdadeca7f48f49cbdcc6dc0efc1",
+    "artifacts/phase2b3e/reference/renders.json": "27eb51e9075b743ee465dd6e70a0ddda7ab1cbfd1338af8740f91dd0608bc328",
+    "artifacts/phase2b3e/release/C-capture.json": "b99b5a0caa13694c35e1d5f5b2ac507fe45f3bbb5a688679f9b69b8d92e993cb",
+    "artifacts/phase2b3e/release/C-cold.json": "b70849b801f8534dd48b11c4ba0a751f6564678d8b93869d878802ac599acbd7",
+    "artifacts/phase2b3e/release/supports.json": "fb916a9fea762708c484fcc073aecd41db76fc5e3715e3e64b731b429286c675",
+    "artifacts/phase2b3e/release.json": "ee5a0a78a9eea52e16f5bd0aaac0d85cc1830c4358545f2c96741157e2ddc436",
+    "artifacts/phase2b3e/review/C-capture.json": "e3613e129bbb976488217f5ab5d7d437c0f7da5c61f3da1b8912d33b41b7e044",
+    "artifacts/phase2b3e/review/supports.json": "ede44b65bc36d52a6d6f6b333e75c00caa16fa362808e9cf4934fe7ecb86a152",
+    "artifacts/phase2b3e/static/D-capture.json": "8319326b252144c2e538dafeab52c2718a4cc27fcd1eb6a91059fca5d400dcb5",
+    "artifacts/phase2b3e/static/D-cold.json": "544f9d0fb6ed091f6c3a023810bbad5aff1b12065cb9e1be1a5915c1d9e35ec1",
+    "artifacts/phase2b3e/structure/C-capture.json": "972590d47626b1368fcf9f0eb044f528da09b349ae59ba8dd9c1284b06011408",
+    "artifacts/phase2b3e/trace/C-Walk-1.json": "faa50c4836c5123d66b76e4d0394cb9332040eb6f0e1faaa6c9376570bb0b22d",
+    "artifacts/phase2b3e/trace/C-Walk-2.json": "035476000cd67ec0ae14e65bd931279e4dc838adc22d7f92b0660319846e9722",
+    "artifacts/phase2b3e/verification.json": "e1bb0064b3b05b27e8f2693955ca67af517f09639e05a651e0cfe3376bec059b",
+    "artifacts/phase2b3e/wide/C-capture.json": "b52777175049b9d4e18197861b7ddbdd4cd134266918c6afd369cdb898fac0aa",
+    "artifacts/phase2b3e/trace/C-Walk-2.ndjson.gz": "a7b0ba474475d6da98a9b6c9897c38d66a1f5b8274e40b6899777f328723dc42",
+    "artifacts/phase2b3e/primary/trials.csv": "563ac7fd69280b35c1071b34939b3b00a70a489bae565555bee1ec04aba27b40",
+    "artifacts/phase2b3e/qualified/primary/trials.csv": "ed6b72ab276069b1b9f562d45caf3ccbdd72e3dc5b2de584a0e4ed4ba76ef3d7",
+    "artifacts/phase2b3e/textures.csv": "bcb955afadb62218f7c8e31cb4807dd42166a10bd1d703287b369ba3136052b5"
+  }
+}

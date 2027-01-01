@@ -1,6 +1,24 @@
 # L’hiver — World 01 design
 
-Updated 31 December 2026 for Phase 2B.3D. This describes the playable version, authored fireplace and separate offline art direction.
+Updated 31 December 2026 for Phase 2B.3F. This describes the playable version, authored fireplace and separate offline art direction.
+
+## Phase 2B.3F · Arriving and settling in
+
+In the [runtime experiment](../PHASE2B3F.md), let the visitor see the actual entrance before the first WebGL draw. Use a centred Camera A still from the 3E browser scene with its full vertical field. Keep the lettering, field guide and controls in HTML. Show what is being prepared on the entrance button. Enable it only after the room, colliders, seating and the first shaded frame agree. A brief dissolve is optional. Reduced motion switches directly.
+
+Use the same geometry, lighting, contacts and material slots on both sides of the doorway. Trade fine grain and weave for early availability, then replace each compact map on all its receivers together. The full look keeps fire, coffee steam, soft shadow sampling and reflected warmth. Spend fewer segments on the smaller brass bands. Keep both large rings and the rims of the spectacles.
+
+Let visitors choose stillness. Only seated views can opt into 30 or 24 FPS here. They return to normal interactive delivery when standing. Scale only the drawing buffer. Manual choices stay fixed and Automatic respects a ceiling. A single missed frame, entering a seat or returning from a different tab must never reduce quality on its own.
+
+The live 3E setting remains the comparison. The default still opens the 2B.2 browser version. Existing art and camera records are unchanged.
+
+## Phase 2B.3E · What the reader sees
+
+Use the [fireside study](../PHASE2B3E.md) as a local target for material response. Keep the room navigable with its original collision map. At the left seat the cup is a surveyed landmark. Shape the vessel around that point, give the book a separate silhouette and leave clear walnut between them. The two chairs retain shared geometry and a different response to light. Seat the lamp between the same books and verify the support on the actual board.
+
+Keep the local light attached to the room. The exposed stone should stay cooler than the firebrick. Recesses need gradation and each small pool should have a source. Keep the original ACES output, exposure and winter street. Repeat the main parquet in world units across both slabs. A calm fire and a trace of vapour should be optional. Hold them still for reduced motion. Use the live build for navigation checks and the approved 3C edition for comparisons of materials and depth.
+
+The 3E Blender reference records the lamp correction. The browser has its own fuel placement and reduced furniture detail. Preserve both lines of work. Keep the default at 2B.2 until the second device and loading costs are understood.
 
 ## Phase 2B.3D.1 · Material reuse at the hearth
 

@@ -1,0 +1,1050 @@
+{
+  "commit": "6484efa6825343333952c1154e5cb94623701f1d",
+  "power": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)",
+  "createdUTC": "2027-01-01T06:10:56.647Z",
+  "powerSupply": "Online",
+  "system": "10.0.26300",
+  "logicalCores": 22,
+  "ram": 33736097792,
+  "sourceDirty": true,
+  "assetVersion": "2B.3F / entry v1 + 3E v1 + 3D.1 v1",
+  "release": "1855f61e3ff26436def8decc090d28d5d064142173b4d0bc54c79681e6dbe7b7",
+  "headless": false,
+  "backgroundDesktop": true,
+  "platform": "win32",
+  "cpu": "Intel(R) Core(TM) Ultra 9 185H",
+  "browser": "161.0.8219.4",
+  "size": {
+    "width": 1440,
+    "height": 900
+  },
+  "ratio": 1,
+  "productionHash": "1421e5511682015361ebe384329eeeec9421dfd232621ba904ae83fedea1da34",
+  "duration": 0,
+  "rounds": 3,
+  "variants": "AB",
+  "v": "B",
+  "i": 3,
+  "scenario": "warm",
+  "launchMs": null,
+  "speed": 0,
+  "latency": 0,
+  "start": 1798784114872.5,
+  "operations": {
+    "getContext": {
+      "count": 1,
+      "first": 152.2999999821186,
+      "ms": 17.700000017881393,
+      "worst": 17.700000017881393,
+      "last": 170
+    },
+    "getExtension": {
+      "count": 16,
+      "first": 170.39999997615814,
+      "ms": 218,
+      "worst": 206.2999999821186,
+      "last": 914
+    },
+    "getParameter": {
+      "count": 18,
+      "first": 178.09999999403954,
+      "ms": 2.199999988079071,
+      "worst": 0.699999988079071,
+      "last": 1382.4
+    },
+    "texImage2D": {
+      "count": 22,
+      "first": 180.69999998807907,
+      "ms": 0.30000001192092896,
+      "worst": 0.19999998807907104,
+      "last": 1434.3
+    },
+    "bindFramebuffer": {
+      "count": 61,
+      "first": 825.5,
+      "ms": 0.10000002384185791,
+      "worst": 0.10000002384185791,
+      "last": 1466
+    },
+    "bufferData": {
+      "count": 497,
+      "first": 830.2999999821186,
+      "ms": 7.200000047683716,
+      "worst": 0.9000000059604645,
+      "last": 1828.7
+    },
+    "createShader": {
+      "count": 102,
+      "first": 836.0999999940395,
+      "ms": 0.29999998211860657,
+      "worst": 0.09999999403953552,
+      "last": 1547.4
+    },
+    "compileShader": {
+      "count": 102,
+      "first": 836.1999999880791,
+      "ms": 0.09999999403953552,
+      "worst": 0.09999999403953552,
+      "last": 1547.9
+    },
+    "linkProgram": {
+      "count": 51,
+      "first": 836.3999999761581,
+      "ms": 2.5,
+      "worst": 2,
+      "last": 1547.9
+    },
+    "getProgramInfoLog": {
+      "count": 51,
+      "first": 838.5999999940395,
+      "ms": 89.5,
+      "worst": 14,
+      "last": 1827.2
+    },
+    "getShaderInfoLog": {
+      "count": 102,
+      "first": 842.2999999821186,
+      "ms": 180.4000000357628,
+      "worst": 19.899999976158142,
+      "last": 1828.6
+    },
+    "getProgramParameter": {
+      "count": 297,
+      "first": 842.8999999761581,
+      "ms": 1.300000011920929,
+      "worst": 0.10000002384185791,
+      "last": 1828.6
+    },
+    "getActiveUniform": {
+      "count": 3104,
+      "first": 843.1999999880791,
+      "ms": 3.5999999940395355,
+      "worst": 0.10000002384185791,
+      "last": 1828.6
+    },
+    "getUniformLocation": {
+      "count": 3104,
+      "first": 843.2999999821186,
+      "ms": 6.299999982118607,
+      "worst": 0.10000002384185791,
+      "last": 1828.6
+    },
+    "useProgram": {
+      "count": 2013,
+      "first": 844,
+      "ms": 2.2999999821186066,
+      "worst": 0.10000002384185791,
+      "last": 2386.5
+    },
+    "drawElements": {
+      "count": 1685,
+      "first": 845.2999999821186,
+      "ms": 1.600000023841858,
+      "worst": 0.10000002384185791,
+      "last": 2386.5
+    },
+    "texStorage2D": {
+      "count": 65,
+      "first": 858.0999999940395,
+      "ms": 0.4999999701976776,
+      "worst": 0.09999999403953552,
+      "last": 2359.3
+    },
+    "texSubImage2D": {
+      "count": 59,
+      "first": 858.2999999821186,
+      "ms": 146.0999999344349,
+      "worst": 23.30000001192093,
+      "last": 1826.4
+    },
+    "drawElementsInstanced": {
+      "count": 2597,
+      "first": 869.2999999821186,
+      "ms": 3.2000001072883606,
+      "worst": 0.10000002384185791,
+      "last": 2386.1
+    },
+    "drawArrays": {
+      "count": 167,
+      "first": 887.5999999940395,
+      "ms": 0.5000000894069672,
+      "worst": 0.10000002384185791,
+      "last": 2386.2
+    },
+    "generateMipmap": {
+      "count": 55,
+      "first": 1382.5999999940395,
+      "ms": 0,
+      "worst": 0,
+      "last": 1826.4
+    },
+    "drawArraysInstanced": {
+      "count": 158,
+      "first": 1415.7999999821186,
+      "ms": 0.30000001192092896,
+      "worst": 0.10000002384185791,
+      "last": 2383.6
+    },
+    "compressedTexSubImage2D": {
+      "count": 58,
+      "first": 2193.0999999940395,
+      "ms": 1.699999988079071,
+      "worst": 0.20000001788139343,
+      "last": 2359.7
+    }
+  },
+  "long": [
+    [
+      72,
+      61
+    ],
+    [
+      151.09999999403954,
+      435
+    ],
+    [
+      603.8999999761581,
+      293
+    ],
+    [
+      1137.5,
+      69
+    ],
+    [
+      1207.0999999940395,
+      67
+    ],
+    [
+      1356.0999999940395,
+      472
+    ]
+  ],
+  "calls": [
+    [
+      "getContext",
+      152.2999999821186,
+      17.700000017881393
+    ],
+    [
+      "getExtension",
+      618.5999999940395,
+      206.2999999821186
+    ],
+    [
+      "getProgramInfoLog",
+      848.6999999880791,
+      7.5999999940395355
+    ],
+    [
+      "getProgramInfoLog",
+      860.0999999940395,
+      8.099999994039536
+    ],
+    [
+      "getProgramInfoLog",
+      870.2999999821186,
+      5
+    ],
+    [
+      "getProgramInfoLog",
+      888.5999999940395,
+      4.4000000059604645
+    ],
+    [
+      "getProgramInfoLog",
+      1374.5,
+      6.199999988079071
+    ],
+    [
+      "getProgramInfoLog",
+      1383.7999999821186,
+      6.5999999940395355
+    ],
+    [
+      "texSubImage2D",
+      1391.5999999940395,
+      22.400000005960464
+    ],
+    [
+      "getProgramInfoLog",
+      1418.5999999940395,
+      8.099999994039536
+    ],
+    [
+      "texSubImage2D",
+      1427.5999999940395,
+      4.699999988079071
+    ],
+    [
+      "getProgramInfoLog",
+      1435.0999999940395,
+      14
+    ],
+    [
+      "getShaderInfoLog",
+      1469.699999988079,
+      13
+    ],
+    [
+      "texSubImage2D",
+      1485.3999999761581,
+      23.30000001192093
+    ],
+    [
+      "getShaderInfoLog",
+      1509.0999999940395,
+      4.5
+    ],
+    [
+      "getShaderInfoLog",
+      1524.5,
+      15.199999988079071
+    ],
+    [
+      "getProgramInfoLog",
+      1547.8999999761581,
+      13.200000017881393
+    ],
+    [
+      "getShaderInfoLog",
+      1563.8999999761581,
+      12.400000005960464
+    ],
+    [
+      "getShaderInfoLog",
+      1577.7999999821186,
+      17.700000017881393
+    ],
+    [
+      "getShaderInfoLog",
+      1597.0999999940395,
+      10.199999988079071
+    ],
+    [
+      "getShaderInfoLog",
+      1613.699999988079,
+      7.0999999940395355
+    ],
+    [
+      "getShaderInfoLog",
+      1630.3999999761581,
+      11.800000011920929
+    ],
+    [
+      "getShaderInfoLog",
+      1645,
+      4.199999988079071
+    ],
+    [
+      "texSubImage2D",
+      1655.7999999821186,
+      5.200000017881393
+    ],
+    [
+      "getShaderInfoLog",
+      1670,
+      19.899999976158142
+    ],
+    [
+      "texSubImage2D",
+      1695.699999988079,
+      6.0999999940395355
+    ],
+    [
+      "texSubImage2D",
+      1701.8999999761581,
+      11.400000005960464
+    ],
+    [
+      "getShaderInfoLog",
+      1716.8999999761581,
+      9.700000017881393
+    ],
+    [
+      "texSubImage2D",
+      1727.699999988079,
+      7.199999988079071
+    ],
+    [
+      "texSubImage2D",
+      1737.5,
+      10.799999982118607
+    ],
+    [
+      "texSubImage2D",
+      1751.5,
+      20.399999976158142
+    ],
+    [
+      "getShaderInfoLog",
+      1782.3999999761581,
+      7.600000023841858
+    ],
+    [
+      "texSubImage2D",
+      1792,
+      12.5
+    ]
+  ],
+  "draws": [
+    [
+      1,
+      1844.5
+    ],
+    [
+      2,
+      1864
+    ],
+    [
+      3,
+      1869.9
+    ],
+    [
+      4,
+      1887.2
+    ],
+    [
+      5,
+      1945.8
+    ]
+  ],
+  "marks": {
+    "welcome": 130.7,
+    "api": 603.9,
+    "first": 1844.5,
+    "ready": 2370.7,
+    "cafe:shell": 130.69999998807907,
+    "cafe:poster": 131,
+    "cafe:module": 147,
+    "cafe:renderer": 151.59999999403954,
+    "cafe:rendererReady": 184.89999997615814,
+    "cafe:architecture": 186.09999999403954,
+    "cafe:architectureReady": 558.3999999761581,
+    "cafe:environmentStart": 604.3999999761581,
+    "cafe:environmentEnd": 896.5999999940395,
+    "cafe:decode:oak.webp": 917,
+    "cafe:decode:normal.webp": 919.0999999940395,
+    "cafe:decode:finish.webp": 923.5999999940395,
+    "cafe:decode:silk.webp": 924.5,
+    "cafe:decoded:oak.webp": 927.1999999880791,
+    "cafe:decoded:normal.webp": 928,
+    "cafe:decoded:finish.webp": 928.5,
+    "cafe:decoded:silk.webp": 929.6999999880791,
+    "cafe:decode:pair.glb": 969.3999999761581,
+    "cafe:decoded:pair.glb": 976.5,
+    "cafe:decode:east.glb": 977.6999999880791,
+    "cafe:decoded:east.glb": 978.6999999880791,
+    "cafe:decode:fireplace-v1.glb": 982.0999999940395,
+    "cafe:decode:indirect.png": 1023.0999999940395,
+    "cafe:decoded:indirect.png": 1042.5,
+    "cafe:decode:contact.png": 1043.5999999940395,
+    "cafe:decode:fen.png": 1047.0999999940395,
+    "cafe:decoded:contact.png": 1052.5,
+    "cafe:decode:fen-contact.png": 1060.2999999821186,
+    "cafe:decoded:fen.png": 1082.5,
+    "cafe:decoded:fen-contact.png": 1083.3999999761581,
+    "cafe:decoded:fireplace-v1.glb": 1102.7999999821186,
+    "cafe:decode:east.png": 1112.3999999761581,
+    "cafe:decode:merino.webp": 1117.3999999761581,
+    "cafe:decode:salon.webp": 1119.199999988079,
+    "cafe:decoded:east.png": 1120.7999999821186,
+    "cafe:decode:veneer.webp": 1126.5999999940395,
+    "cafe:decoded:merino.webp": 1128.2999999821186,
+    "cafe:decoded:salon.webp": 1128.5999999940395,
+    "cafe:decoded:veneer.webp": 1132.5,
+    "cafe:decode:cut.webp": 1132.8999999761581,
+    "cafe:decoded:cut.webp": 1137.5999999940395,
+    "cafe:nearby": 1206.5,
+    "cafe:shaders": 1208,
+    "cafe:shadersReady": 1356.199999988079,
+    "cafe:shadows": 1357.199999988079,
+    "cafe:firstSubmit": 1357.2999999821186,
+    "cafe:firstDraw": 1828.699999988079,
+    "cafe:shadowsReady": 1828.7999999821186,
+    "cafe:interactive": 1829.199999988079,
+    "cafe:basis": 1829.699999988079,
+    "cafe:basisReady": 1855.5999999940395,
+    "cafe:decode:salon.ktx2": 1924.3999999761581,
+    "cafe:decode:normal.ktx2": 1936.7999999821186,
+    "cafe:decode:merino.ktx2": 1944.3999999761581,
+    "cafe:decode:oak.ktx2": 1945.199999988079,
+    "cafe:decoded:salon.ktx2": 2188.899999976158,
+    "cafe:upload:salon": 2192.7999999821186,
+    "cafe:uploaded:salon": 2193.699999988079,
+    "cafe:decode:finish.ktx2": 2207.899999976158,
+    "cafe:decoded:normal.ktx2": 2256.2999999821186,
+    "cafe:upload:normal": 2256.699999988079,
+    "cafe:uploaded:normal": 2257.399999976158,
+    "cafe:decoded:merino.ktx2": 2293.5,
+    "cafe:upload:merino": 2305.399999976158,
+    "cafe:uploaded:merino": 2306,
+    "cafe:decoded:finish.ktx2": 2319.0999999940395,
+    "cafe:upload:finish": 2319.399999976158,
+    "cafe:uploaded:finish": 2320,
+    "cafe:decoded:oak.ktx2": 2355.5,
+    "cafe:upload:oak": 2359.199999988079,
+    "cafe:uploaded:oak": 2359.7999999821186,
+    "cafe:resources": 2360,
+    "cafe:complete": 2370.5999999940395
+  },
+  "end": 2387.1,
+  "resources": [
+    {
+      "path": "/",
+      "begin": 0,
+      "first": 14.5,
+      "end": 15.199999988079071,
+      "body": 2903,
+      "received": 300,
+      "decoded": 7248
+    },
+    {
+      "path": "/assets/index-ymrZnTpj.js",
+      "begin": 28.19999998807907,
+      "first": 34.89999997615814,
+      "end": 36,
+      "body": 37119,
+      "received": 300,
+      "decoded": 94347
+    },
+    {
+      "path": "/assets/three-CSYx-et7.js",
+      "begin": 28.5,
+      "first": 37.099999994039536,
+      "end": 41.69999998807907,
+      "body": 151228,
+      "received": 300,
+      "decoded": 591227
+    },
+    {
+      "path": "/assets/index-ZoWXU0Nv.css",
+      "begin": 28.599999994039536,
+      "first": 39.099999994039536,
+      "end": 40.099999994039536,
+      "body": 2764,
+      "received": 300,
+      "decoded": 8653
+    },
+    {
+      "path": "/assets/hearth/phase2b3f/v1/entrance.webp",
+      "begin": 50.19999998807907,
+      "first": 55.099999994039536,
+      "end": 55.79999998211861,
+      "body": 285998,
+      "received": 300,
+      "decoded": 285998
+    },
+    {
+      "path": "/assets/loaders-Dqt5Gp2d.js",
+      "begin": 562.5,
+      "first": 564.5999999940395,
+      "end": 565.6999999880791,
+      "body": 37803,
+      "received": 300,
+      "decoded": 103659
+    },
+    {
+      "path": "/assets/BufferGeometryUtils-BZbr2CcF.js",
+      "begin": 563.0999999940395,
+      "first": 565.3999999761581,
+      "end": 565.7999999821186,
+      "body": 1462,
+      "received": 300,
+      "decoded": 4854
+    },
+    {
+      "path": "/assets/fireside-BUZqatel.js",
+      "begin": 565.3999999761581,
+      "first": 567,
+      "end": 567.5999999940395,
+      "body": 9659,
+      "received": 300,
+      "decoded": 22425
+    },
+    {
+      "path": "/assets/hearth/phase2b3f/v1/oak.webp",
+      "begin": 584.5999999940395,
+      "first": 586.5999999940395,
+      "end": 587,
+      "body": 24052,
+      "received": 300,
+      "decoded": 24052
+    },
+    {
+      "path": "/assets/hearth/phase2b3f/v1/normal.webp",
+      "begin": 584.7999999821186,
+      "first": 587.8999999761581,
+      "end": 588.3999999761581,
+      "body": 5398,
+      "received": 300,
+      "decoded": 5398
+    },
+    {
+      "path": "/assets/hearth/phase2b3f/v1/finish.webp",
+      "begin": 585.0999999940395,
+      "first": 589.1999999880791,
+      "end": 589.5,
+      "body": 1888,
+      "received": 300,
+      "decoded": 1888
+    },
+    {
+      "path": "/assets/hearth/phase2b3d1/v1/silk.webp",
+      "begin": 585.2999999821186,
+      "first": 590,
+      "end": 590.3999999761581,
+      "body": 1982,
+      "received": 300,
+      "decoded": 1982
+    },
+    {
+      "path": "/favicon.svg",
+      "begin": 898.5,
+      "first": 900.7999999821186,
+      "end": 901.1999999880791,
+      "body": 246,
+      "received": 300,
+      "decoded": 246
+    },
+    {
+      "path": "/assets/fireplace/fireplace-v1.glb",
+      "begin": 927.5,
+      "first": 930.0999999940395,
+      "end": 942.0999999940395,
+      "body": 4845056,
+      "received": 300,
+      "decoded": 4845056
+    },
+    {
+      "path": "/assets/hearth/phase2b3d1/v1/pair.glb",
+      "begin": 928.2999999821186,
+      "first": 930.8999999761581,
+      "end": 932.0999999940395,
+      "body": 585036,
+      "received": 300,
+      "decoded": 585036
+    },
+    {
+      "path": "/assets/hearth/phase2b3d1/v1/extension/east.glb",
+      "begin": 928.6999999880791,
+      "first": 932.3999999761581,
+      "end": 933.1999999880791,
+      "body": 263188,
+      "received": 300,
+      "decoded": 263188
+    },
+    {
+      "path": "/assets/hearth/phase2b3d1/v1/lighting/indirect.png",
+      "begin": 930.2999999821186,
+      "first": 936.3999999761581,
+      "end": 937,
+      "body": 385984,
+      "received": 300,
+      "decoded": 385984
+    },
+    {
+      "path": "/assets/hearth/phase2b3d/v2/contact.png",
+      "begin": 977,
+      "first": 979.3999999761581,
+      "end": 980.0999999940395,
+      "body": 10176,
+      "received": 300,
+      "decoded": 10176
+    },
+    {
+      "path": "/assets/hearth/phase2b3d1/v1/lighting/fen.png",
+      "begin": 978.8999999761581,
+      "first": 981.2999999821186,
+      "end": 981.7999999821186,
+      "body": 123006,
+      "received": 300,
+      "decoded": 123006
+    },
+    {
+      "path": "/assets/hearth/phase2b3d1/v1/extension/fen-contact.png",
+      "begin": 1043,
+      "first": 1046.199999988079,
+      "end": 1046.699999988079,
+      "body": 10280,
+      "received": 300,
+      "decoded": 10280
+    },
+    {
+      "path": "/assets/hearth/phase2b3d1/v1/extension/east.png",
+      "begin": 1053,
+      "first": 1070.5,
+      "end": 1071.0999999940395,
+      "body": 347669,
+      "received": 300,
+      "decoded": 347669
+    },
+    {
+      "path": "/assets/hearth/phase2b3f/v1/merino.webp",
+      "begin": 1083,
+      "first": 1088,
+      "end": 1088.5999999940395,
+      "body": 103630,
+      "received": 300,
+      "decoded": 103630
+    },
+    {
+      "path": "/assets/hearth/phase2b3f/v1/salon.webp",
+      "begin": 1084,
+      "first": 1090,
+      "end": 1090.5,
+      "body": 126808,
+      "received": 300,
+      "decoded": 126808
+    },
+    {
+      "path": "/assets/hearth/phase2b3e/v1/veneer.webp",
+      "begin": 1103.2999999821186,
+      "first": 1105.5,
+      "end": 1106,
+      "body": 121300,
+      "received": 300,
+      "decoded": 121300
+    },
+    {
+      "path": "/assets/hearth/phase2b3e/v1/cut.webp",
+      "begin": 1121.0999999940395,
+      "first": 1123.7999999821186,
+      "end": 1124.5999999940395,
+      "body": 453160,
+      "received": 300,
+      "decoded": 453160
+    },
+    {
+      "path": "/assets/basis_transcoder-o4Hde_L7.js",
+      "begin": 1831,
+      "first": 1833,
+      "end": 1833.699999988079,
+      "body": 15169,
+      "received": 300,
+      "decoded": 57529
+    },
+    {
+      "path": "/assets/basis_transcoder-VXdx5NbI.wasm",
+      "begin": 1831.199999988079,
+      "first": 1835.5999999940395,
+      "end": 1836.3999999761581,
+      "body": 527333,
+      "received": 300,
+      "decoded": 527333
+    },
+    {
+      "path": "/assets/hearth/phase2b3e/v1/salon.ktx2",
+      "begin": 1862.699999988079,
+      "first": 1870.3999999761581,
+      "end": 1873.2999999821186,
+      "body": 662481,
+      "received": 300,
+      "decoded": 662481
+    },
+    {
+      "path": "/assets/hearth/phase2b3e/v1/merino.ktx2",
+      "begin": 1863.199999988079,
+      "first": 1870.2999999821186,
+      "end": 1892.199999988079,
+      "body": 2207715,
+      "received": 300,
+      "decoded": 2207715
+    },
+    {
+      "path": "/assets/hearth/phase2b3d1/v1/oak.ktx2",
+      "begin": 1863.5,
+      "first": 1871,
+      "end": 1901.5,
+      "body": 2172666,
+      "received": 300,
+      "decoded": 2172666
+    },
+    {
+      "path": "/assets/hearth/phase2b3d1/v1/normal.ktx2",
+      "begin": 1863.5999999940395,
+      "first": 1872.199999988079,
+      "end": 1877.2999999821186,
+      "body": 1452366,
+      "received": 300,
+      "decoded": 1452366
+    },
+    {
+      "path": "/assets/hearth/phase2b3d1/v1/finish.ktx2",
+      "begin": 2189.699999988079,
+      "first": 2196,
+      "end": 2196.899999976158,
+      "body": 264156,
+      "received": 300,
+      "decoded": 264156
+    }
+  ],
+  "nav": {
+    "name": "http://127.0.0.1:4392/?test=1&hearth=progressive&quality=balanced&rate=60",
+    "entryType": "navigation",
+    "startTime": 0,
+    "duration": 148.69999998807907,
+    "navigationId": 2714,
+    "initiatorType": "navigation",
+    "deliveryType": "cache",
+    "nextHopProtocol": "",
+    "renderBlockingStatus": "non-blocking",
+    "contentType": "text/html",
+    "contentEncoding": "gzip",
+    "workerStart": 0,
+    "workerRouterEvaluationStart": 0,
+    "workerCacheLookupStart": 0,
+    "workerMatchedRouterSource": "",
+    "workerFinalRouterSource": "",
+    "workerMatchedSourceType": "",
+    "workerFinalSourceType": "",
+    "redirectStart": 0,
+    "redirectEnd": 0,
+    "fetchStart": 0.8999999761581421,
+    "domainLookupStart": 0.8999999761581421,
+    "domainLookupEnd": 0.8999999761581421,
+    "connectStart": 0.8999999761581421,
+    "secureConnectionStart": 0,
+    "connectEnd": 0.8999999761581421,
+    "requestStart": 2.699999988079071,
+    "responseStart": 14.5,
+    "firstInterimResponseStart": 0,
+    "finalResponseHeadersStart": 14.5,
+    "responseEnd": 15.199999988079071,
+    "transferSize": 300,
+    "encodedBodySize": 2903,
+    "decodedBodySize": 7248,
+    "responseStatus": 200,
+    "serverTiming": [],
+    "unloadEventStart": 0,
+    "unloadEventEnd": 0,
+    "domInteractive": 70.59999999403954,
+    "domContentLoadedEventStart": 147.19999998807907,
+    "domContentLoadedEventEnd": 147.2999999821186,
+    "domComplete": 148.69999998807907,
+    "loadEventStart": 148.69999998807907,
+    "loadEventEnd": 148.69999998807907,
+    "type": "navigate",
+    "redirectCount": 0,
+    "activationStart": 0,
+    "criticalCHRestart": 0,
+    "notRestoredReasons": null,
+    "confidence": {
+      "randomizedTriggerRate": 0.4994798,
+      "value": "high"
+    }
+  },
+  "paint": [
+    [
+      "first-paint",
+      216
+    ],
+    [
+      "first-contentful-paint",
+      216
+    ]
+  ],
+  "gpu": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "parallel": true,
+  "total": 15239681,
+  "essential": 7937795,
+  "received": 9600,
+  "early": 1829.199999988079,
+  "state": "progressive",
+  "profile": {
+    "stage": "ready",
+    "interactive": true,
+    "complete": true,
+    "lost": false,
+    "finishes": {
+      "salon": "ktx2",
+      "merino": "ktx2",
+      "oak": "ktx2",
+      "normal": "ktx2",
+      "finish": "ktx2"
+    },
+    "jobs": {
+      "/assets/hearth/phase2b3f/v1/oak.webp": {
+        "zone": "fireside",
+        "priority": 50,
+        "status": "ready",
+        "attempts": 1,
+        "start": 583.3999999761581,
+        "end": 927.5999999940395
+      },
+      "/assets/hearth/phase2b3f/v1/normal.webp": {
+        "zone": "fireside",
+        "priority": 50,
+        "status": "ready",
+        "attempts": 1,
+        "start": 584.6999999880791,
+        "end": 928.2999999821186
+      },
+      "/assets/hearth/phase2b3f/v1/finish.webp": {
+        "zone": "fireside",
+        "priority": 50,
+        "status": "ready",
+        "attempts": 1,
+        "start": 584.8999999761581,
+        "end": 929
+      },
+      "/assets/hearth/phase2b3d1/v1/silk.webp": {
+        "zone": "fireside",
+        "priority": 50,
+        "status": "ready",
+        "attempts": 1,
+        "start": 585.1999999880791,
+        "end": 930.2999999821186
+      },
+      "/assets/hearth/phase2b3d1/v1/lighting/indirect.png": {
+        "zone": "fireside",
+        "priority": 50,
+        "status": "ready",
+        "attempts": 1,
+        "start": 929.8999999761581,
+        "end": 1043
+      },
+      "/assets/hearth/phase2b3d/v2/contact.png": {
+        "zone": "fireside",
+        "priority": 50,
+        "status": "ready",
+        "attempts": 1,
+        "start": 976.5999999940395,
+        "end": 1053.0999999940395
+      },
+      "/assets/hearth/phase2b3d1/v1/lighting/fen.png": {
+        "zone": "fireside",
+        "priority": 50,
+        "status": "ready",
+        "attempts": 1,
+        "start": 978.6999999880791,
+        "end": 1083
+      },
+      "/assets/hearth/phase2b3d1/v1/extension/fen-contact.png": {
+        "zone": "fireside",
+        "priority": 50,
+        "status": "ready",
+        "attempts": 1,
+        "start": 1042.5999999940395,
+        "end": 1084.199999988079
+      },
+      "/assets/hearth/phase2b3d1/v1/extension/east.png": {
+        "zone": "fireside",
+        "priority": 50,
+        "status": "ready",
+        "attempts": 1,
+        "start": 1052.5999999940395,
+        "end": 1121.199999988079
+      },
+      "/assets/hearth/phase2b3f/v1/merino.webp": {
+        "zone": "fireside",
+        "priority": 50,
+        "status": "ready",
+        "attempts": 1,
+        "start": 1082.5,
+        "end": 1128.2999999821186
+      },
+      "/assets/hearth/phase2b3f/v1/salon.webp": {
+        "zone": "fireside",
+        "priority": 50,
+        "status": "ready",
+        "attempts": 1,
+        "start": 1083.5,
+        "end": 1128.5999999940395
+      },
+      "/assets/hearth/phase2b3e/v1/veneer.webp": {
+        "zone": "fireside",
+        "priority": 50,
+        "status": "ready",
+        "attempts": 1,
+        "start": 1102.8999999761581,
+        "end": 1132.5
+      },
+      "/assets/hearth/phase2b3e/v1/cut.webp": {
+        "zone": "fireside",
+        "priority": 50,
+        "status": "ready",
+        "attempts": 1,
+        "start": 1120.8999999761581,
+        "end": 1137.5999999940395
+      },
+      "/assets/fireplace/fireplace-v1.glb": {
+        "zone": "fireside",
+        "priority": 100,
+        "status": "ready",
+        "attempts": 1,
+        "start": 927.2999999821186,
+        "end": 1103.2999999821186
+      },
+      "/assets/hearth/phase2b3d1/v1/pair.glb": {
+        "zone": "fireside",
+        "priority": 100,
+        "status": "ready",
+        "attempts": 1,
+        "start": 928,
+        "end": 977.0999999940395
+      },
+      "/assets/hearth/phase2b3d1/v1/extension/east.glb": {
+        "zone": "fireside",
+        "priority": 100,
+        "status": "ready",
+        "attempts": 1,
+        "start": 928.5999999940395,
+        "end": 979
+      },
+      "basis": {
+        "zone": "fireside",
+        "priority": 20,
+        "status": "ready",
+        "attempts": 1,
+        "start": 1829.699999988079,
+        "end": 1855.5999999940395
+      },
+      "/assets/hearth/phase2b3e/v1/salon.ktx2": {
+        "zone": "fireside",
+        "priority": 10,
+        "status": "ready",
+        "attempts": 1,
+        "start": 1862.199999988079,
+        "end": 2189.899999976158
+      },
+      "/assets/hearth/phase2b3e/v1/merino.ktx2": {
+        "zone": "fireside",
+        "priority": 10,
+        "status": "ready",
+        "attempts": 1,
+        "start": 1862.7999999821186,
+        "end": 2293.5
+      },
+      "/assets/hearth/phase2b3d1/v1/oak.ktx2": {
+        "zone": "fireside",
+        "priority": 10,
+        "status": "ready",
+        "attempts": 1,
+        "start": 1863.199999988079,
+        "end": 2355.5999999940395
+      },
+      "/assets/hearth/phase2b3d1/v1/normal.ktx2": {
+        "zone": "fireside",
+        "priority": 10,
+        "status": "ready",
+        "attempts": 1,
+        "start": 1863.5,
+        "end": 2256.399999976158
+      },
+      "/assets/hearth/phase2b3d1/v1/finish.ktx2": {
+        "zone": "fireside",
+        "priority": 10,
+        "status": "ready",
+        "attempts": 1,
+        "start": 2188.899999976158,
+        "end": 2319.199999988079
+      }
+    },
+    "budget": 1296000,
+    "changes": [],
+    "limit": "high",
+    "rate": 60,
+    "programs": 45,
+    "frozen": true
+  }
+}

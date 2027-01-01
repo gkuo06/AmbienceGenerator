@@ -2,6 +2,18 @@
 
 A traversable winter bookshop café built with Three.js, TypeScript, and Vite, with a Blender-authored limestone fireplace and a procedural room. The reading gallery sits above and behind the fireplace. Arched windows along the entrance and espresso bar look onto two snowy streets that meet outside the southwest corner. All runtime assets are served locally; no external network services, audio or video are required.
 
+## Progressive entrance and seated efficiency · Phase 2B.3F
+
+[Automatic](http://127.0.0.1:4173/?hearth=progressive&quality=auto) · [Balanced](http://127.0.0.1:4173/?hearth=progressive&quality=balanced&rate=60) · [30 FPS at a seat](http://127.0.0.1:4173/?hearth=progressive&quality=balanced&rate=30) · [24 FPS at a seat](http://127.0.0.1:4173/?hearth=progressive&quality=balanced&rate=24) · [Runtime guide](PHASE2B3F.md) · [Review](Winter-Cafe-Technical-Audit-Phase-2B.3F.pdf) · [Data](Winter-Cafe-Technical-Audit-Phase-2B.3F.json)
+
+The loopback experiment opens the same fireside setting with compact initial textures and a Camera A poster. Adjust quality and seated frame rate in **Settings**. Use [the saved setting](http://127.0.0.1:4173/?hearth=progressive) on later visits. The frame-rate choice only applies once seated. The public default and [live 3E comparison](http://127.0.0.1:4173/?hearth=fireside) remain available. See [measurement instructions](blender/phase2b3f/README.md) for the separate Windows qualification.
+
+## By the fire · Phase 2B.3E
+
+[Open the live slice](http://127.0.0.1:4173/?hearth=fireside) · [Hold the effects still](http://127.0.0.1:4173/?hearth=still) · [Matched views](artifacts/phase2b3e/compare.html) · [Study](PHASE2B3E.md) · [Audit](Winter-Cafe-Technical-Audit-Phase-2B.3E.pdf) · [Reproduce](blender/phase2b3e/README.md)
+
+After `npm.cmd run build`, use `npm.cmd run preview`. Click **Come inside**, walk to the near edge of the rug and press **E** when the armchair prompt appears. **Stand up** returns to the approach. Mode letters are local to each audit. The baseline for this study is [3D.1 expanded](http://127.0.0.1:4173/?hearth=expanded). The [default](http://127.0.0.1:4173/) remains 2B.2. Run `node blender/phase2b3e/viewer.mjs` in a second terminal to [use the divider](http://127.0.0.1:4188/phase2b3e/compare.html).
+
 ## Resource and placement study · Phase 2B.3D.1
 
 [Results and limits](PHASE2B3D1.md) · [Compare the five versions](artifacts/phase2b3d1/compare.html) · [Technical audit](Winter-Cafe-Technical-Audit-Phase-2B.3D.1.pdf) · [Second computer](blender/phase2b3d1/README.md) · [Hardware data](Winter-Cafe-Technical-Audit-Phase-2B.3D.1.json)

@@ -1,10 +1,11 @@
+import { entry } from '../assets/finishes';
 import { Box3, Color, LinearFilter, Mesh, MeshBasicMaterial, MeshStandardMaterial, type Object3D, type Scene, type Texture } from 'three';
 import type { AssetLibrary } from '../assets/library';
 import { collectionVisibility, modelMetrics } from './fireplaceAsset';
 
-export type Hearth = 'original' | 'geometry' | 'baked' | 'optimized' | 'chair' | 'expanded';
+export type Hearth = 'original' | 'geometry' | 'baked' | 'optimized' | 'chair' | 'expanded' | 'fireside' | 'still' | 'progressive';
 export function hearthMode(value: string | null): Hearth {
-  return value === 'geometry' || value === 'baked' || value === 'optimized' || value === 'expanded' ? value : 'original';
+  return value === 'geometry' || value === 'baked' || value === 'optimized' || value === 'expanded' || value === 'fireside' || value === 'still' || value === 'progressive' ? value : 'original';
 }
 
 const folder = '/assets/hearth/phase2b3d/v2/';
@@ -55,12 +56,19 @@ function applyIrradiance(base: MeshStandardMaterial, map: Texture, loden = false
 }
 
 type Library = Pick<AssetLibrary, 'loadModel' | 'release' | 'texture'> &
-  Partial<Pick<AssetLibrary, 'prepareCompressedTextures' | 'supportsBlocks'>>;
+  Partial<Pick<AssetLibrary, 'delivery' | 'prepareCompressedTextures' | 'supportsBlocks'>>;
 const compact = '/assets/hearth/phase2b3d1/v1/';
 const extra = compact + 'extension/';
 
 async function surfaces(assets: Library) {
   const start = performance.now();
+  if (assets.delivery) {
+    const [map,normalMap,roughnessMap] = await Promise.all([
+      assets.texture(entry+'oak.webp','map'), assets.texture(entry+'normal.webp','normalMap'),
+      assets.texture(entry+'finish.webp','roughnessMap'),
+    ]);
+    return { map, normalMap, roughnessMap, metrics: {codec:'entry', decoderMs:0, surfacesMs:performance.now()-start} };
+  }
   let decoderMs = 0;
   let reason: string | undefined;
   const fetch = async (ext: 'webp' | 'ktx2') => {

@@ -4,6 +4,16 @@
 
 Use one computer at a time for authoring. Each computer should have an independent local workspace and a local package vault. Use Git for source history. Use a verified package for the matching asset and working-file snapshot. Keep a second, independently verified copy off the authoring computer, plus a disconnected or separately protected copy for recovery from account loss or synchronized damage.
 
+## Phase 2B.3F · Browser derivatives
+
+The [entry edition](public/assets/hearth/phase2b3f/v1/edition.json) records input and output SHA-256 for a wide 3E Camera A browser capture and five compact WebP textures. Keep the capture in [the preflight evidence](artifacts/phase2b3f/preflight/wide.png). The plates derive from existing 3D.1 and 3E WebP files under their existing licenses. [Reproduction and checks](blender/phase2b3f/README.md) cover the graphics release. These small public assets, records and utilities belong in Git. The existing handoff catalog still protects the same r2 master and source inputs. This phase adds no external asset or new ignored artistic edition. Do not synchronize the active development folder, test outputs or Git metadata.
+
+## Phase 2B.3E · Protected reference and playable materials
+
+The [new pinned edition](blender/authored/phase2b3e/Winter-Cafe-2B3E-r2.blend) is a separate 110,515,816-byte derivative of 3C. It retains all 56 packed images, including the unused datablock that Blender otherwise prunes on save. The [edition record](artifacts/phase2b3e/reference/edition.json) identifies the verified bytes and physical offsets. The [first-save record](artifacts/phase2b3e/edition/edition.json) describes an incomplete draft kept separately in local scratch. It is outside the protected work set. Never substitute that draft for r2.
+
+Keep the 3A walnut source, 3B merino design, earlier 3D.1 derivatives and all previous masters. The [release manifest](artifacts/phase2b3e/release.json) covers origins, licensing, checksums, mesh counts and the 3E derivative group. The browser loads only versioned assets under `public` and local code. No new encoder, Blender scene or Cycles image belongs in the browser build. [Reproduce or verify the study](blender/phase2b3e/README.md). Existing milestone packages remain independent of the exchange.
+
 ## Phase 2B.3D.1 · Shared browser resources
 
 The [derived release](artifacts/phase2b3d1/release.json) depends on the existing 3C master, corrected 3D v2 assets, seven texture inputs and the already pinned 3A landscape. Its new GLBs, lightmaps, WebP alternatives and KTX2 files live in `public/assets/hearth/phase2b3d1/v1/` with Git source. The original contact mask remains at its v2 URL. No new protected Blender master, untracked artistic dependency or exchange rule is required. Keep the development encoder and its comparison variants outside the checkout. [Rebuild and verify](blender/phase2b3d1/README.md).

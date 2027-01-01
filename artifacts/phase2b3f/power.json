@@ -1,0 +1,150 @@
+{
+  "processStart": "Online",
+  "transitions": [],
+  "conditions": {
+    "A-D-1": {
+      "power": "Online",
+      "events": [],
+      "timingUTC": "2027-01-01T05:13:54.620000+00:00",
+      "approxEndUTC": "2027-01-01T05:14:57.856800+00:00"
+    },
+    "A-Walk-1": {
+      "power": "Online",
+      "events": [],
+      "timingUTC": "2027-01-01T05:15:00.629000+00:00",
+      "approxEndUTC": "2027-01-01T05:16:03.884200+00:00"
+    },
+    "B-D-1": {
+      "power": "Online",
+      "events": [],
+      "timingUTC": "2027-01-01T05:16:06.838000+00:00",
+      "approxEndUTC": "2027-01-01T05:17:10.070900+00:00"
+    },
+    "B-Walk-1": {
+      "power": "Online",
+      "events": [],
+      "timingUTC": "2027-01-01T05:17:12.518000+00:00",
+      "approxEndUTC": "2027-01-01T05:18:15.755900+00:00"
+    },
+    "C-D-1": {
+      "power": "Online",
+      "events": [],
+      "timingUTC": "2027-01-01T05:18:18.989000+00:00",
+      "approxEndUTC": "2027-01-01T05:19:22.221900+00:00"
+    },
+    "C-Walk-1": {
+      "power": "Online",
+      "events": [],
+      "timingUTC": "2027-01-01T05:19:24.793000+00:00",
+      "approxEndUTC": "2027-01-01T05:20:28.025500+00:00"
+    },
+    "D-D-1": {
+      "power": "Online",
+      "events": [],
+      "timingUTC": "2027-01-01T05:20:31.106000+00:00",
+      "approxEndUTC": "2027-01-01T05:21:34.440900+00:00"
+    },
+    "E-D-1": {
+      "power": "Online",
+      "events": [],
+      "timingUTC": "2027-01-01T05:21:37.401000+00:00",
+      "approxEndUTC": "2027-01-01T05:22:40.759300+00:00"
+    },
+    "B-Walk-2": {
+      "power": "Online",
+      "events": [],
+      "timingUTC": "2027-01-01T05:22:43.227000+00:00",
+      "approxEndUTC": "2027-01-01T05:23:46.460000+00:00"
+    },
+    "B-D-2": {
+      "power": "Online",
+      "events": [],
+      "timingUTC": "2027-01-01T05:23:49.818000+00:00",
+      "approxEndUTC": "2027-01-01T05:24:53.059100+00:00"
+    },
+    "C-Walk-2": {
+      "power": "Online",
+      "events": [],
+      "timingUTC": "2027-01-01T05:24:55.644000+00:00",
+      "approxEndUTC": "2027-01-01T05:25:58.888000+00:00"
+    },
+    "C-D-2": {
+      "power": "Online",
+      "events": [],
+      "timingUTC": "2027-01-01T05:26:01.929000+00:00",
+      "approxEndUTC": "2027-01-01T05:27:05.162200+00:00"
+    },
+    "D-D-2": {
+      "power": "Online",
+      "events": [],
+      "timingUTC": "2027-01-01T05:27:08.080000+00:00",
+      "approxEndUTC": "2027-01-01T05:28:11.409600+00:00"
+    },
+    "E-D-2": {
+      "power": "Online",
+      "events": [],
+      "timingUTC": "2027-01-01T05:28:14.414000+00:00",
+      "approxEndUTC": "2027-01-01T05:29:17.754000+00:00"
+    },
+    "A-Walk-2": {
+      "power": "Online",
+      "events": [],
+      "timingUTC": "2027-01-01T05:29:20.661000+00:00",
+      "approxEndUTC": "2027-01-01T05:30:23.912000+00:00"
+    },
+    "A-D-2": {
+      "power": "Online",
+      "events": [],
+      "timingUTC": "2027-01-01T05:30:27.196000+00:00",
+      "approxEndUTC": "2027-01-01T05:31:30.441700+00:00"
+    },
+    "D-D-3": {
+      "power": "Online",
+      "events": [],
+      "timingUTC": "2027-01-01T05:31:33.446000+00:00",
+      "approxEndUTC": "2027-01-01T05:32:36.789200+00:00"
+    },
+    "E-D-3": {
+      "power": "Online",
+      "events": [],
+      "timingUTC": "2027-01-01T05:32:39.748000+00:00",
+      "approxEndUTC": "2027-01-01T05:33:43.112500+00:00"
+    },
+    "A-D-3": {
+      "power": "Online",
+      "events": [],
+      "timingUTC": "2027-01-01T05:33:46.557000+00:00",
+      "approxEndUTC": "2027-01-01T05:34:49.806700+00:00"
+    },
+    "A-Walk-3": {
+      "power": "Online",
+      "events": [],
+      "timingUTC": "2027-01-01T05:34:52.782000+00:00",
+      "approxEndUTC": "2027-01-01T05:35:56.023000+00:00"
+    },
+    "B-D-3": {
+      "power": "Online",
+      "events": [],
+      "timingUTC": "2027-01-01T05:35:59.427000+00:00",
+      "approxEndUTC": "2027-01-01T05:37:02.660800+00:00"
+    },
+    "B-Walk-3": {
+      "power": "Online",
+      "events": [],
+      "timingUTC": "2027-01-01T05:37:05.089000+00:00",
+      "approxEndUTC": "2027-01-01T05:38:08.325000+00:00"
+    },
+    "C-D-3": {
+      "power": "Online",
+      "events": [],
+      "timingUTC": "2027-01-01T05:38:11.207000+00:00",
+      "approxEndUTC": "2027-01-01T05:39:14.455900+00:00"
+    },
+    "C-Walk-3": {
+      "power": "Online",
+      "events": [],
+      "timingUTC": "2027-01-01T05:39:16.975000+00:00",
+      "approxEndUTC": "2027-01-01T05:40:20.224900+00:00"
+    }
+  }
+}

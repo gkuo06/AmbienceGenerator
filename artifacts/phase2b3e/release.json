@@ -1,0 +1,140 @@
+{
+  "schema": 1,
+  "phase": "2B.3E",
+  "source": "191e04bcbd71febfe1d084bd5e4073c6ab5893034cfa75914cecd3b678f9d085",
+  "protected": {
+    "blender/source-assets/phase2b3b/merino.jpg": "502027ee89a7b4015a02f9a7e6c286ed12723f935e4f62b7b089086237255098",
+    "blender/source-assets/phase2b3a/dark_wood_diff_2k.jpg": "ff811f97ab46f1148f2753451fd9d64abf0ab9101e85922ed9f45fc3595a3cf2",
+    "blender/authored/phase2b3c/Winter-Cafe-2B3C.blend": "191e04bcbd71febfe1d084bd5e4073c6ab5893034cfa75914cecd3b678f9d085",
+    "blender/authored/phase2b3e/Winter-Cafe-2B3E-r2.blend": "f5ea3246a8a1b466bcc481d9b470c1251b404dc9944f1c37cdb5d9743f449776"
+  },
+  "retained": {
+    "shared": "artifacts/phase2b3d1/release.json",
+    "placement": "artifacts/phase2b3d1/physical/validated/placement.json"
+  },
+  "authorship": {
+    "merino": "Original 3B knot field by project, blender/phase2b3b/weaver.py. Resampled into matching 3E KTX2 and WebP.",
+    "salon, cut, veneer": "Poly Haven dark_wood, CC0, https://polyhaven.com/a/dark_wood . Local 3A input, procedural grain placement, bevels and finish by project.",
+    "logs": "Rigid transforms on existing model and baked maps. Project 2B.2, CC0 Poly Haven bark and wood. See PHASE2B2.md.",
+    "other": "Original parametric meshes, original title and Canvas ornament, shaders and material recipes. No new external artwork or typeface files."
+  },
+  "files": {
+    "public/assets/hearth/phase2b3e/v1/cut.webp": {
+      "sha256": "71df5a3bf532672e78dc7e3de17fb4473aaaf3870addde0341ef5ef6c720e369",
+      "bytes": 453160
+    },
+    "public/assets/hearth/phase2b3e/v1/merino.ktx2": {
+      "sha256": "cdb15af14d1fe966c075ab5c747db96f4360cad8653f777f22d2137f2352665f",
+      "bytes": 2207715
+    },
+    "public/assets/hearth/phase2b3e/v1/merino.webp": {
+      "sha256": "dbd5406aa403f0eda15c511442a5277179a61a7c8f12d4721134ccecdd41f2d2",
+      "bytes": 811108
+    },
+    "public/assets/hearth/phase2b3e/v1/salon.ktx2": {
+      "sha256": "fd24a0c931ebf77b75b348a077b15423f2a7cdd1f4313922fe4d8078ad1d4b56",
+      "bytes": 662481
+    },
+    "public/assets/hearth/phase2b3e/v1/salon.webp": {
+      "sha256": "83f0454b49f18bde41f62c12e3869aaa4e99b65016d90f932cccf52c9fba2511",
+      "bytes": 342064
+    },
+    "public/assets/hearth/phase2b3e/v1/veneer.webp": {
+      "sha256": "5a0dcc37587b008b138f93b828c73b770d82d364ea767e0f8d6c858ba9566394",
+      "bytes": 121300
+    },
+    "src/world/logs.json": {
+      "sha256": "3e3b5f945e733fd1d2364a7c360ad47528d2aba8668acbe8118f222ea8aeea0e",
+      "bytes": 1244
+    },
+    "public/assets/fireplace/fireplace-v1.glb": {
+      "sha256": "99d4ae6fc1b5d726cbd7ec71123ad9f60e9326737bfce99bb1da1b1445124ed8",
+      "bytes": 4845056
+    }
+  },
+  "meshes": {
+    "Marquetry": {
+      "vertices": 3308,
+      "triangles": 6208,
+      "parts": {
+        "table": 1,
+        "pedestal": 1
+      }
+    },
+    "Ivory": {
+      "vertices": 2731,
+      "triangles": 5056,
+      "parts": {
+        "saucer": 1,
+        "cup": 1,
+        "handle": 1
+      }
+    },
+    "Caf\u00e9 noir": {
+      "vertices": 260,
+      "triangles": 384,
+      "parts": {
+        "Caf\u00e9 noir": 1
+      }
+    },
+    "Binding": {
+      "vertices": 3948,
+      "triangles": 1380,
+      "parts": {
+        "boards": 2,
+        "back": 1,
+        "pages": 15,
+        "silk": 1
+      }
+    },
+    "Les neiges": {
+      "vertices": 4,
+      "triangles": 2,
+      "parts": {
+        "Les neiges": 1
+      }
+    },
+    "Burnished": {
+      "vertices": 10781,
+      "triangles": 13328,
+      "parts": {
+        "band": 12,
+        "spine band": 4,
+        "rim": 2,
+        "temple": 2,
+        "bridge": 1
+      }
+    },
+    "Merino": {
+      "vertices": 1764,
+      "triangles": 588,
+      "parts": {
+        "Merino": 1
+      }
+    },
+    "Stiles": {
+      "vertices": 11340,
+      "triangles": 3780,
+      "parts": {
+        "panel": 35
+      }
+    },
+    "Laurus": {
+      "vertices": 6435,
+      "triangles": 8082,
+      "parts": {
+        "urn": 1,
+        "terracotta": 1,
+        "soil": 1,
+        "trunk": 1,
+        "stem": 23,
+        "leaf": 230
+      }
+    }
+  },
+  "otherGeometry": {
+    "flameBatch": 72,
+    "vapour": 2
+  },
+  "instrumentation": "Triangle counts for new static batches before culling. Fire and vapour are separate transparent meshes."
+}

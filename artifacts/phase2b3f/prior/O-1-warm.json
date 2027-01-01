@@ -1,0 +1,479 @@
+{
+  "commit": "6484efa6825343333952c1154e5cb94623701f1d",
+  "power": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)",
+  "createdUTC": "2027-01-01T05:06:12.723Z",
+  "powerSupply": "Online",
+  "system": "10.0.26300",
+  "logicalCores": 22,
+  "ram": 33736097792,
+  "sourceDirty": true,
+  "assetVersion": "2B.3F / entry v1 + 3E v1 + 3D.1 v1",
+  "release": "1855f61e3ff26436def8decc090d28d5d064142173b4d0bc54c79681e6dbe7b7",
+  "headless": false,
+  "backgroundDesktop": true,
+  "platform": "win32",
+  "cpu": "Intel(R) Core(TM) Ultra 9 185H",
+  "browser": "161.0.8219.4",
+  "size": {
+    "width": 1440,
+    "height": 900
+  },
+  "ratio": 1,
+  "productionHash": "7aa18bc729a06215b74c1f0173be12849b0b8233d609f4336f10470b44e11462",
+  "duration": 0,
+  "rounds": 2,
+  "variants": "AO",
+  "v": "O",
+  "i": 1,
+  "scenario": "warm",
+  "launchMs": null,
+  "speed": 0,
+  "latency": 0,
+  "start": 1798780024810.9,
+  "operations": {
+    "getContext": {
+      "count": 1,
+      "first": 116.69999998807907,
+      "ms": 8.199999988079071,
+      "worst": 8.199999988079071,
+      "last": 125
+    },
+    "getExtension": {
+      "count": 16,
+      "first": 125.19999998807907,
+      "ms": 9.999999970197678,
+      "worst": 2.7999999821186066,
+      "last": 1068.3
+    },
+    "getParameter": {
+      "count": 18,
+      "first": 130.5,
+      "ms": 1.6999999582767487,
+      "worst": 0.5999999940395355,
+      "last": 769.8
+    },
+    "texImage2D": {
+      "count": 10,
+      "first": 132.09999999403954,
+      "ms": 0.09999999403953552,
+      "worst": 0.09999999403953552,
+      "last": 567.6
+    },
+    "bindFramebuffer": {
+      "count": 36,
+      "first": 144.89999997615814,
+      "ms": 0.10000002384185791,
+      "worst": 0.10000002384185791,
+      "last": 786
+    },
+    "bufferData": {
+      "count": 370,
+      "first": 147,
+      "ms": 3.200000047683716,
+      "worst": 0.4000000059604645,
+      "last": 1031.5
+    },
+    "createShader": {
+      "count": 46,
+      "first": 151.5,
+      "ms": 0.09999999403953552,
+      "worst": 0.09999999403953552,
+      "last": 1027
+    },
+    "compileShader": {
+      "count": 46,
+      "first": 151.69999998807907,
+      "ms": 0.29999998211860657,
+      "worst": 0.09999999403953552,
+      "last": 1027.1
+    },
+    "linkProgram": {
+      "count": 23,
+      "first": 151.7999999821186,
+      "ms": 0.4000000059604645,
+      "worst": 0.20000001788139343,
+      "last": 1027.1
+    },
+    "getProgramInfoLog": {
+      "count": 23,
+      "first": 152.2999999821186,
+      "ms": 428.80000004172325,
+      "worst": 195.7000000178814,
+      "last": 1030.1
+    },
+    "getShaderInfoLog": {
+      "count": 46,
+      "first": 155,
+      "ms": 16.19999998807907,
+      "worst": 1.5999999940395355,
+      "last": 1030.4
+    },
+    "getProgramParameter": {
+      "count": 69,
+      "first": 156,
+      "ms": 0.4000000059604645,
+      "worst": 0.10000002384185791,
+      "last": 1030.6
+    },
+    "getActiveUniform": {
+      "count": 803,
+      "first": 156.09999999403954,
+      "ms": 1.100000023841858,
+      "worst": 0.10000002384185791,
+      "last": 1030.5
+    },
+    "getUniformLocation": {
+      "count": 803,
+      "first": 156.19999998807907,
+      "ms": 1.9999999403953552,
+      "worst": 0.10000002384185791,
+      "last": 1030.5
+    },
+    "useProgram": {
+      "count": 390,
+      "first": 156.5,
+      "ms": 7.0999999940395355,
+      "worst": 6.399999976158142,
+      "last": 1239
+    },
+    "drawElements": {
+      "count": 350,
+      "first": 158.39999997615814,
+      "ms": 0.6000000536441803,
+      "worst": 0.10000002384185791,
+      "last": 1239
+    },
+    "texStorage2D": {
+      "count": 13,
+      "first": 174.89999997615814,
+      "ms": 0,
+      "worst": 0,
+      "last": 1030.8
+    },
+    "texSubImage2D": {
+      "count": 12,
+      "first": 175.19999998807907,
+      "ms": 0.5999999940395355,
+      "worst": 0.10000002384185791,
+      "last": 1030.8
+    },
+    "drawElementsInstanced": {
+      "count": 840,
+      "first": 186.89999997615814,
+      "ms": 1,
+      "worst": 0.10000002384185791,
+      "last": 1238.8
+    },
+    "drawArrays": {
+      "count": 57,
+      "first": 206.59999999403954,
+      "ms": 0.10000002384185791,
+      "worst": 0.10000002384185791,
+      "last": 1238.8
+    },
+    "generateMipmap": {
+      "count": 11,
+      "first": 770,
+      "ms": 0,
+      "worst": 0,
+      "last": 1030.8
+    },
+    "drawArraysInstanced": {
+      "count": 48,
+      "first": 784.2999999821186,
+      "ms": 0,
+      "worst": 0,
+      "last": 1238.1
+    }
+  },
+  "long": [
+    [
+      39.29999998211861,
+      51
+    ],
+    [
+      108.39999997615814,
+      429
+    ],
+    [
+      552.3999999761581,
+      481
+    ],
+    [
+      1251.5999999940395,
+      277
+    ]
+  ],
+  "calls": [
+    [
+      "getContext",
+      116.69999998807907,
+      8.199999988079071
+    ],
+    [
+      "getProgramInfoLog",
+      163.39999997615814,
+      8.600000023841858
+    ],
+    [
+      "getProgramInfoLog",
+      177.19999998807907,
+      7.4000000059604645
+    ],
+    [
+      "getProgramInfoLog",
+      188.5,
+      4.5999999940395355
+    ],
+    [
+      "getProgramInfoLog",
+      569.8999999761581,
+      195.7000000178814
+    ],
+    [
+      "getProgramInfoLog",
+      772.1999999880791,
+      7.5
+    ],
+    [
+      "getProgramInfoLog",
+      789,
+      44.599999994039536
+    ],
+    [
+      "getProgramInfoLog",
+      841.7999999821186,
+      18.200000017881393
+    ],
+    [
+      "getProgramInfoLog",
+      863.8999999761581,
+      11.900000005960464
+    ],
+    [
+      "getProgramInfoLog",
+      881.8999999761581,
+      9.700000017881393
+    ],
+    [
+      "getProgramInfoLog",
+      893.7999999821186,
+      10.800000011920929
+    ],
+    [
+      "getProgramInfoLog",
+      912.6999999880791,
+      29.400000005960464
+    ],
+    [
+      "getProgramInfoLog",
+      945.0999999940395,
+      9.799999982118607
+    ],
+    [
+      "getProgramInfoLog",
+      956.6999999880791,
+      4
+    ],
+    [
+      "getProgramInfoLog",
+      967.5999999940395,
+      11.299999982118607
+    ],
+    [
+      "getProgramInfoLog",
+      981.2999999821186,
+      11.800000011920929
+    ],
+    [
+      "getProgramInfoLog",
+      996.8999999761581,
+      12
+    ],
+    [
+      "getProgramInfoLog",
+      1012.5999999940395,
+      13.099999994039536
+    ],
+    [
+      "useProgram",
+      1207.5,
+      6.399999976158142
+    ]
+  ],
+  "draws": [
+    [
+      1,
+      1038.1
+    ],
+    [
+      2,
+      1057.8
+    ],
+    [
+      3,
+      1082.1
+    ],
+    [
+      4,
+      1089.3
+    ],
+    [
+      5,
+      1105.5
+    ]
+  ],
+  "marks": {
+    "welcome": 88.6,
+    "api": 552.5,
+    "first": 1038.1,
+    "ready": 1251.6
+  },
+  "end": 1251.7,
+  "resources": [
+    {
+      "path": "/",
+      "begin": 0,
+      "first": 3.7999999821186066,
+      "end": 4.399999976158142,
+      "body": 2163,
+      "received": 300,
+      "decoded": 5242
+    },
+    {
+      "path": "/assets/index-C4V8jOag.js",
+      "begin": 19.599999994039536,
+      "first": 26.19999998807907,
+      "end": 27.099999994039536,
+      "body": 32478,
+      "received": 300,
+      "decoded": 82335
+    },
+    {
+      "path": "/assets/three-B27zpTMt.js",
+      "begin": 19.799999982118607,
+      "first": 28.799999982118607,
+      "end": 31.19999998807907,
+      "body": 151227,
+      "received": 300,
+      "decoded": 591227
+    },
+    {
+      "path": "/assets/index-B-ZoYBGt.css",
+      "begin": 20,
+      "first": 27.399999976158142,
+      "end": 28.19999998807907,
+      "body": 2660,
+      "received": 300,
+      "decoded": 8195
+    },
+    {
+      "path": "/assets/loaders-Bj2MDiWF.js",
+      "begin": 517.5999999940395,
+      "first": 520.1999999880791,
+      "end": 521.0999999940395,
+      "body": 37803,
+      "received": 300,
+      "decoded": 103659
+    },
+    {
+      "path": "/assets/BufferGeometryUtils-DAPJNR-K.js",
+      "begin": 518,
+      "first": 521.2999999821186,
+      "end": 521.5999999940395,
+      "body": 1462,
+      "received": 300,
+      "decoded": 4854
+    },
+    {
+      "path": "/favicon.svg",
+      "begin": 1057.5999999940395,
+      "first": 1060.0999999940395,
+      "end": 1060.5999999940395,
+      "body": 246,
+      "received": 300,
+      "decoded": 246
+    },
+    {
+      "path": "/assets/fireplace/fireplace-v1.glb",
+      "begin": 1070.5999999940395,
+      "first": 1072.8999999761581,
+      "end": 1103.5,
+      "body": 4845056,
+      "received": 300,
+      "decoded": 4845056
+    }
+  ],
+  "nav": {
+    "name": "http://127.0.0.1:4392/?test=1&hearth=original",
+    "entryType": "navigation",
+    "startTime": 0,
+    "duration": 537.6999999880791,
+    "navigationId": 4195,
+    "initiatorType": "navigation",
+    "deliveryType": "cache",
+    "nextHopProtocol": "",
+    "renderBlockingStatus": "non-blocking",
+    "contentType": "text/html",
+    "contentEncoding": "gzip",
+    "workerStart": 0,
+    "workerRouterEvaluationStart": 0,
+    "workerCacheLookupStart": 0,
+    "workerMatchedRouterSource": "",
+    "workerFinalRouterSource": "",
+    "workerMatchedSourceType": "",
+    "workerFinalSourceType": "",
+    "redirectStart": 0,
+    "redirectEnd": 0,
+    "fetchStart": 0.7999999821186066,
+    "domainLookupStart": 0.7999999821186066,
+    "domainLookupEnd": 0.7999999821186066,
+    "connectStart": 0.7999999821186066,
+    "secureConnectionStart": 0,
+    "connectEnd": 0.7999999821186066,
+    "requestStart": 1.699999988079071,
+    "responseStart": 3.7999999821186066,
+    "firstInterimResponseStart": 0,
+    "finalResponseHeadersStart": 3.7999999821186066,
+    "responseEnd": 4.399999976158142,
+    "transferSize": 300,
+    "encodedBodySize": 2163,
+    "decodedBodySize": 5242,
+    "responseStatus": 200,
+    "serverTiming": [],
+    "unloadEventStart": 0,
+    "unloadEventEnd": 0,
+    "domInteractive": 29.799999982118607,
+    "domContentLoadedEventStart": 534.2999999821186,
+    "domContentLoadedEventEnd": 534.3999999761581,
+    "domComplete": 537.6999999880791,
+    "loadEventStart": 537.6999999880791,
+    "loadEventEnd": 537.6999999880791,
+    "type": "navigate",
+    "redirectCount": 0,
+    "activationStart": 0,
+    "criticalCHRestart": 0,
+    "notRestoredReasons": null,
+    "confidence": {
+      "randomizedTriggerRate": 0.4994798,
+      "value": "high"
+    }
+  },
+  "paint": [
+    [
+      "first-paint",
+      116
+    ],
+    [
+      "first-contentful-paint",
+      116
+    ]
+  ],
+  "gpu": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "parallel": true,
+  "total": 5073095,
+  "essential": 5073095,
+  "received": 2400,
+  "early": 1251.7,
+  "state": "original"
+}

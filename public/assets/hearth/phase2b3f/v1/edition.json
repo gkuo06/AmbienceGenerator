@@ -1,0 +1,44 @@
+{
+  "entrance": {
+    "source": "de26e326545e452ff34fe20524a93cac2d03c8bf680ddb7a2243d29f7d634c83",
+    "sha256": "9c5ea6f030ddde1a2c7803b5af46d2cf395e70723ced7a442d4aa67882adec4e",
+    "width": 3072,
+    "height": 864,
+    "bytes": 285998
+  },
+  "oak": {
+    "source": "4122183802519847ba6028212171b6f8211086ae6f9432f8cb4e5051026de1ae",
+    "sha256": "87e0ce45a2016475e5e29033934f646474f37cb332b4968f50bcb177665805d1",
+    "width": 768,
+    "height": 384,
+    "bytes": 24052
+  },
+  "normal": {
+    "source": "71bbb430e75d12474b288965571c576d6f09139174b8514d7e0a295d40f1d23f",
+    "sha256": "767418bf0cceb5bf64b5e9b12312c7d1a6ebf5455f5f957d0e5371b97b60f195",
+    "width": 512,
+    "height": 256,
+    "bytes": 5398
+  },
+  "finish": {
+    "source": "1c4c7be06229a8a5239a5fde46a8142a4c5fa2d2566217ba13426d7bf12abcbe",
+    "sha256": "4c1a22226c977fed0fb369ff0db3c57b57fb1a5814a1a8c5d80f3114ec19abd0",
+    "width": 256,
+    "height": 128,
+    "bytes": 1888
+  },
+  "merino": {
+    "source": "dbd5406aa403f0eda15c511442a5277179a61a7c8f12d4721134ccecdd41f2d2",
+    "sha256": "4d554b267b6f159b62ccc000061b06f65d678fe097e072b1985ea547e0ba3bcb",
+    "width": 768,
+    "height": 318,
+    "bytes": 103630
+  },
+  "salon": {
+    "source": "83f0454b49f18bde41f62c12e3869aaa4e99b65016d90f932cccf52c9fba2511",
+    "sha256": "05d75e2a0e16fa2b3b1baf69574892e904e27bf21f9d4af74d963e91aac68f02",
+    "width": 768,
+    "height": 768,
+    "bytes": 126808
+  }
+}

@@ -47,7 +47,7 @@ export function lighting(b: Builder, m: Materials) {
     fireLight.color.set(authored ? '#ffb16e' : '#ff9e46');
     fire.flames.forEach((flame, i) => { flame.position.y = fire.heights[i] + (authored ? .055 : 0); });
   }
-  return { key, chairContact, fireShadow: fireLight.shadow,
+  return { key, chairContact, fireLight, fire, alcove, moon, fireShadow: fireLight.shadow,
     setAuthoredFireplace(enabled: boolean) { authored = enabled; syncFire(); },
     setQuality(quality: string) { shadows = quality !== 'battery'; syncFire(); },
     update(time: number, reduced: boolean) {

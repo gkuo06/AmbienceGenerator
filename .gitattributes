@@ -1,3 +1,24 @@
 # Preserve the exact camera exports pinned by the Blender asset manifest.
 artifacts/phase2a/cameras.json text eol=lf
 artifacts/phase2b2/original-cameras.json text eol=crlf
+
+# Keep production hashes reproducible in the copied files and HTML entry point.
+index.html text eol=lf
+public/assets/hearth/phase2b3f/v1/edition.json text eol=lf
+public/favicon.svg text eol=crlf
+public/assets/fireplace/LICENSES.md text eol=crlf
+public/assets/hearth/phase2b3d/v1/inventory.json text eol=crlf
+public/assets/hearth/phase2b3d/v2/inventory.json text eol=crlf
+public/assets/hearth/phase2b3d1/v1/extension/placements.json text eol=crlf
+# Catalog and release inputs, matching existing bytes.
+src/world/logs.json text eol=crlf
+scripts/handoff/approved.json text eol=lf
+Winter-Cafe-Technical-Audit-Phase-2B.3E.json text eol=crlf
+Winter-Cafe-Technical-Audit-Phase-2B.3F.json text eol=crlf
+# Immutable measurement and proof records have mixed line endings.
+artifacts/phase2b3e/**/*.json -text
+artifacts/phase2b3e/**/*.csv -text
+artifacts/phase2b3e/**/*.txt -text
+artifacts/phase2b3f/**/*.json -text
+artifacts/phase2b3f/**/*.csv -text
+artifacts/phase2b3f/**/*.txt -text

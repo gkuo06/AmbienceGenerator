@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { Group, InstancedMesh, Mesh, MeshStandardMaterial, Scene, SphereGeometry, Texture } from 'three';
 import { Builder } from '../src/world/builder';
-import { fireplaceVisibility } from '../src/world/fireplaceAsset';
+import { collectionVisibility, fireplaceVisibility } from '../src/world/fireplaceAsset';
 import { hearthStudy, hearthMode } from '../src/world/hearthStudy';
 
 function fixture() {
@@ -64,7 +64,7 @@ test('teardown during asynchronous loading releases late clones without touching
 });
 
 test('only the public experimental choices opt in, including no implicit chair probe', () => {
-  for (const code of ['optimized', 'expanded', 'baked', 'geometry']) assert.equal(hearthMode(code), code);
+  for (const code of ['optimized', 'expanded', 'baked', 'geometry', 'fireside', 'still']) assert.equal(hearthMode(code), code);
   for (const code of ['', 'chair', 'next', 'D', null]) assert.equal(hearthMode(code), 'original');
 });
 
@@ -116,4 +116,24 @@ test('late secondary GLB is released even if the primary model failed or disposa
     assert.equal(count(), 1);
     assert.equal(batch.count, 3);
   }
+});
+
+test('the foreground restores the surviving batch before prior authored swaps unwind', () => {
+  const scene=new Scene(), builder=new Builder(scene,true), material=new MeshStandardMaterial();
+  for(const [i,label] of (['Fireplace','Furniture','HearthStudy','FiresideProps','Architecture'] as const).entries()){
+    builder.collection(label,()=>builder.box(material,i,0,-4,1,1,1,0,'#abeecc'));
+  }
+  builder.flush();
+  const mesh=scene.children[0] as InstancedMesh;
+  const original=Array.from(mesh.instanceMatrix.array);
+  const history=(['Fireplace','HearthStudy','FiresideProps'] as const).map(label=>{
+    const swap=collectionVisibility(scene,label);
+    assert.equal(swap.removed,1);
+    swap.set(false);return swap;
+  });
+  assert.equal(mesh.count,2);
+  assert.deepEqual(mesh.userData.sourceCollections,['Furniture','Architecture']);
+  history.reverse().forEach(s=>s.set(true));
+  assert.deepEqual(Array.from(mesh.instanceMatrix.array),original);
+  assert.equal(mesh.count,5);
 });

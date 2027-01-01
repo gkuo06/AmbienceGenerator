@@ -7,7 +7,7 @@ export function fireplaceVisibility(scene: Scene) {
   return collectionVisibility(scene, 'Fireplace');
 }
 
-export function collectionVisibility(scene: Scene, target: 'Fireplace' | 'HearthStudy') {
+export function collectionVisibility(scene: Scene, target: 'Fireplace' | 'HearthStudy' | 'FiresideProps') {
   const batches: { mesh: InstancedMesh; matrices: Float32Array; colors?: Float32Array; labels: string[]; keep: number[] }[] = [];
   const standalone: { object: Object3D; visible: boolean }[] = [];
   let removed = 0;
