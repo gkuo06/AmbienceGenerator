@@ -2,6 +2,12 @@
 
 A traversable winter bookshop café built with Three.js, TypeScript, and Vite, with a Blender-authored limestone fireplace and a procedural room. The reading gallery sits above and behind the fireplace. Arched windows along the entrance and espresso bar look onto two snowy streets that meet outside the southwest corner. All runtime assets are served locally; no external network services, audio or video are required.
 
+## West counter and pastry display · Phase 2B.3G.1
+
+[West counter](http://127.0.0.1:4173/?hearth=progressive&quality=balanced&rate=60&counter=west) · [Same room before](http://127.0.0.1:4173/?hearth=progressive&quality=balanced&rate=60) · [Guide](PHASE2B3G1.md) · [Illustrated audit](Winter-Cafe-Technical-Audit-Phase-2B.3G.1.pdf) · [Hardware results](Winter-Cafe-Technical-Audit-Phase-2B.3G.1.json)
+
+Choose Explore, walk toward the fire and turn left. The local experiment adds an oiled walnut front, dark stone, a brass rail and a two-level pastry case. The existing espresso equipment, route and seats remain. The default link still opens 2B.2. Run `npm.cmd run west:qualify -- --suite quick` for a short hardware check on Windows. See the [workshop](blender/phase2b3g1/README.md) for the source edition and contact tests.
+
 ## Progressive entrance and seated efficiency · Phase 2B.3F
 
 [Automatic](http://127.0.0.1:4173/?hearth=progressive&quality=auto) · [Balanced](http://127.0.0.1:4173/?hearth=progressive&quality=balanced&rate=60) · [30 FPS at a seat](http://127.0.0.1:4173/?hearth=progressive&quality=balanced&rate=30) · [24 FPS at a seat](http://127.0.0.1:4173/?hearth=progressive&quality=balanced&rate=24) · [Runtime guide](PHASE2B3F.md) · [Review](Winter-Cafe-Technical-Audit-Phase-2B.3F.pdf) · [Data](Winter-Cafe-Technical-Audit-Phase-2B.3F.json)

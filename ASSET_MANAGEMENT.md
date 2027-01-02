@@ -4,6 +4,12 @@
 
 Use one computer at a time for authoring. Each computer should have an independent local workspace and a local package vault. Use Git for source history. Use a verified package for the matching asset and working-file snapshot. Keep a second, independently verified copy off the authoring computer, plus a disconnected or separately protected copy for recovery from account loss or synchronized damage.
 
+## Phase 2B.3G.1 · West working edition
+
+Use `blender/authored/phase2b3g1/r2/West-Counter-G1-r2.blend` and its adjacent `selection.json`. Retain the first study one level above, which lacks an unreferenced image. The [catalog](scripts/handoff/approved.json) pins all four files. The r2 file includes all 56 source images. The selection record links the 3C hash, the new working file, the offline triangle inventory and the scan derivative. Use a new folder for any further resave. Do not regenerate pinned files in place.
+
+Git carries the [workflow](blender/phase2b3g1/README.md), [provenance](blender/phase2b3g1/provenance.json), [release files](public/assets/west/v1) and [review](PHASE2B3G1.md). The compact and full browser maps, GLB and [edition record](public/assets/west/v1/edition.json) are distinct from the protected Blender sources. Raw timing, exploratory builds and proof images stay in independent local evidence storage. Only the audit and concise JSON accompany the source. Keep the historical evidence directories intact.
+
 ## Phase 2B.3F · Browser derivatives
 
 The [entry edition](public/assets/hearth/phase2b3f/v1/edition.json) records input and output SHA-256 for a wide 3E Camera A browser capture and five compact WebP textures. Keep the capture in [the preflight evidence](artifacts/phase2b3f/preflight/wide.png). The plates derive from existing 3D.1 and 3E WebP files under their existing licenses. [Reproduction and checks](blender/phase2b3f/README.md) cover the graphics release. These small public assets, records and utilities belong in Git. The existing handoff catalog still protects the same r2 master and source inputs. This phase adds no external asset or new ignored artistic edition. Do not synchronize the active development folder, test outputs or Git metadata.

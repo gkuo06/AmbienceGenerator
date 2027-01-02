@@ -46,6 +46,14 @@ export function installTestBridge(ctx: TestContext) {
     seats, colliders, assets: ctx.assets, scene: ctx.scene,
     hearth: ctx.hearth, runtime: ctx.runtime,
     fireplace: () => fireplaceProbe(ctx.scene, camera, renderer),
+    // Diagnostic pose after sitting. The seat table stays immutable.
+    fixed(eye: number[], target: [number,number,number]) {
+      if (ctx.state().mode !== 'seated') throw Error('Requires a settled seat');
+      camera.position.fromArray(eye);
+      camera.lookAt(...target);
+      camera.updateMatrixWorld(true);
+      return cameraRecord(camera,renderer,ctx.revision);
+    },
     inspect(eye: number[] | number, target: [number,number,number]) {
       const original = camera.clone();
       try {

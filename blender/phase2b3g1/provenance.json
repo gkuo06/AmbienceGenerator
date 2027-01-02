@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "edition": "2B.3G.1 / west v1",
+  "source": "blender/authored/phase2b3c/Winter-Cafe-2B3C.blend",
+  "sourceSha256": "191e04bcbd71febfe1d084bd5e4073c6ab5893034cfa75914cecd3b678f9d085",
+  "workingCopy": "blender/authored/phase2b3g1/r2/West-Counter-G1-r2.blend",
+  "selection": "blender/authored/phase2b3g1/r2/selection.json",
+  "initialStudy": "blender/authored/phase2b3g1/West-Counter-G1.blend",
+  "initialStudyNote": "Protected as built. Blender omitted the unreferenced Image_16 on the first save. Use r2 with all 56 source images.",
+  "protectedHashes": "scripts/handoff/approved.json",
+  "runtimeHashes": "public/assets/west/v1/edition.json",
+  "sources": [
+    {
+      "name": "Dark Wood",
+      "credits": "Dimitrios Savva (photography), Rico Cilliers (tiling), Dario Barresi (baking)",
+      "url": "https://polyhaven.com/a/dark_wood",
+      "license": "CC0-1.0",
+      "record": "artifacts/phase2b3a/sources.json",
+      "use": "Diffuse, normal and roughness resized and graded for walnut."
+    },
+    {
+      "name": "Croissant",
+      "credits": "Dario Barresi (scan), Greg Zaal (processing)",
+      "url": "https://polyhaven.com/a/croissant",
+      "license": "CC0-1.0",
+      "record": "artifacts/phase2b3c/asset-manifest.v1.json",
+      "use": "UV-preserving reduction of the packed 3C scan, diffuse, ARM and OpenGL normals."
+    },
+    {
+      "name": "3C four pastry cards",
+      "credits": "L’Hiver",
+      "record": "artifacts/phase2b3c/asset-manifest.v1.json",
+      "use": "Original raster artwork scaled into the colour plate."
+    }
+  ],
+  "original": "Walnut counter profiles, case, liners, plates, tarts, pains au chocolat, opéra, mineral and pastry bakes, vertex lighting, analytic highlights and contact masks are project work. No additional licensed downloads or font files.",
+  "tool": "Basis Universal 1.16.3, UASTC with Zstandard. Tool only, no new runtime decoder.",
+  "runtime": "Fireside entry and promotion unchanged for existing presets. Three.js and its existing KTX2Loader serve the additional plates."
+}

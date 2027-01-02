@@ -7,6 +7,10 @@ import { fileURLToPath } from 'node:url';
 
 const here = dirname(fileURLToPath(import.meta.url));
 const env = process.env;
+const args = process.argv.slice(2);
+const west = args[0] === '--west';
+if (west) args.shift();
+const script = west ? join(here, '..', 'phase2b3g1', 'benchmark.py') : join(here, 'benchmark.py');
 function subfolders(path, prefix = '') {
   return existsSync(path) ? readdirSync(path).filter(n => n.startsWith(prefix))
     .sort((a, b) => b.localeCompare(a, 'en', {numeric: true})).map(n => join(path, n)) : [];
@@ -29,7 +33,7 @@ for (const [exe, ...prefix] of candidates) {
   const probe = spawnSync(exe, [...prefix, '-I', '-B', '-c', 'import sys; sys.exit(sys.version_info < (3,11))'],
     {stdio: 'ignore', timeout: 5000});
   if (probe.status !== 0) continue;
-  const result = spawnSync(exe, [...prefix, '-B', '-X', 'utf8', join(here, 'benchmark.py'), ...process.argv.slice(2)],
+  const result = spawnSync(exe, [...prefix, '-B', '-X', 'utf8', script, ...args],
     {stdio: 'inherit', cwd: join(here, '..', '..')});
   if (result.error) console.error(result.error.message);
   process.exit(result.status ?? 1);

@@ -1,10 +1,17 @@
 # L’hiver — World 01 development handoff
 
-Updated 31 December 2026, Pacific time. Read [AGENTS.md](AGENTS.md), [DESIGN.md](DESIGN.md) and this handoff. Preserve the original brief and [floor plan](Cafe-Plan.svg). Record design decisions in DESIGN.md before updating this file.
+Updated 1 January 2027, Pacific time. Read [AGENTS.md](AGENTS.md), [DESIGN.md](DESIGN.md) and this handoff. Preserve the original brief and [floor plan](Cafe-Plan.svg). Record design decisions in DESIGN.md before updating this file.
 
 ## Start here
 
-**Phase 2B.3F is the current runtime review.** The [3E fireside setting](../PHASE2B3E.md) remains the artistic reference. The [3C espresso master](../blender/authored/phase2b3c/Winter-Cafe-2B3C.blend) remains the approved interior. Keep it intact. The separate [3E r2 copy](../blender/authored/phase2b3e/Winter-Cafe-2B3E-r2.blend) carries the inset lamp into the offline reference. The interactive reading table, stacked logs and surface treatment live in the browser project. Use the independent Git working tree outside OneDrive. The original 2B.2 browser setting is still the default.
+**Phase 2B.3G.1 is the current opt-in review.** Use the [west counter](../PHASE2B3G1.md) with Progressive. 3F remains the comparison build. The [3E fireside setting](../PHASE2B3E.md) remains the artistic reference. The [3C espresso master](../blender/authored/phase2b3c/Winter-Cafe-2B3C.blend) remains the approved interior. Keep it intact. The separate [3E r2 copy](../blender/authored/phase2b3e/Winter-Cafe-2B3E-r2.blend) carries the inset lamp into the offline reference. The interactive reading table, stacked logs and surface treatment live in the browser project. Use the independent Git working tree outside OneDrive. The original 2B.2 browser setting is still the default.
+
+## Phase 2B.3G.1 · 1 January 2027
+
+- [West at 60 FPS](http://127.0.0.1:4173/?hearth=progressive&quality=balanced&rate=60&counter=west) · [Comparison](http://127.0.0.1:4173/?hearth=progressive&quality=balanced&rate=60) · [Audit](../Winter-Cafe-Technical-Audit-Phase-2B.3G.1.pdf) · [Measurements](../Winter-Cafe-Technical-Audit-Phase-2B.3G.1.json) · [Reproduction](../blender/phase2b3g1/README.md)
+- The 14 door fronts, stone slab, brass, glass and two tiers replace the earlier counter. The room, service equipment, stools, controls and colliders stay put. The original 3C master remains the offline reference. The new working copy and selection file are protected locally.
+- Across 30 Intel Arc minutes the largest median GPU increase was 0.28 ms. The maximum addition was five draws and 20,798 triangles. The BC7 increase was 1.67 MiB. All ten Progressive captures match the pre-edit build. West preserves the Camera D PNG exactly.
+- **CONDITIONALLY APPROVE.** The close-up p99 was 18.7 ms against 18 ms. Qualify the second computer and investigate shorter pacing misses before adding to the service area. Keep the local evidence, prior approved editions and shared baseline separate. No publication accompanied this review.
 
 ## Phase 2B.3F · 31 December 2026
 

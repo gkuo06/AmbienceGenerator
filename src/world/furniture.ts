@@ -7,7 +7,7 @@ import { labelTexture, random, type Materials } from './materials';
 export class Furniture {
   private rnd = random(101);
   private bookMaterial = new THREE.MeshStandardMaterial({ roughness: .88 });
-  constructor(private b: Builder, private m: Materials) {}
+  constructor(private b: Builder, private m: Materials, private west = false) {}
 
   rounded(material: THREE.Material, x: number, y: number, z: number, w: number, h: number, d: number, ry = 0) {
     const geo = this.b.geometry('rounded', () => new RoundedBoxGeometry(1, 1, 1, 2, .08));
@@ -172,14 +172,18 @@ export class Furniture {
 
   bar() {
     const { b, m } = this;
-    b.box(m.charcoal, -5.05, .52, .34, .82, 1.04, 4.6);
-    b.box(m.walnut, -5.05, 1.085, .34, .99, .12, 4.78);
-    b.box(m.brass, -4.627, .96, .34, .018, .025, 4.5);
-    for (let z = -1.72; z < 2.6; z += .68) {
-      b.box(m.darkWood, -4.63, .52, z, .025, .78, .59);
-      b.box(m.charcoal, -4.61, .52, z, .018, .7, .51);
-    }
-    b.rod(m.brass, [-4.48, .18, -1.8], [-4.48, .18, 2.5], .025);
+    const original = () => {
+      b.box(m.charcoal, -5.05, .52, .34, .82, 1.04, 4.6);
+      b.box(m.walnut, -5.05, 1.085, .34, .99, .12, 4.78);
+      b.box(m.brass, -4.627, .96, .34, .018, .025, 4.5);
+      for (let z = -1.72; z < 2.6; z += .68) {
+        b.box(m.darkWood, -4.63, .52, z, .025, .78, .59);
+        b.box(m.charcoal, -4.61, .52, z, .018, .7, .51);
+      }
+      b.rod(m.brass, [-4.48, .18, -1.8], [-4.48, .18, 2.5], .025);
+    };
+    if (this.west) b.collection('WestOriginal', original);
+    else original();
     b.solid(-5.05, .61, .34, .99, 1.22, 4.78, 'espresso bar');
     b.box(m.charcoal, -6.59, .5, .35, .66, 1, 4.6);
     b.box(m.stone, -6.59, 1.025, .35, .72, .06, 4.7);
@@ -226,7 +230,10 @@ export class Furniture {
     for (const z of [-.88, -.34]) { b.cylinder(m.brass, -6.18, 1.29, z, .045, .1); this.cup(-6.13, 1.11, z); }
     for (let j = 0; j < 4; j++) this.cup(-6.45, 1.57, -.96 + j * .235);
     this.sign('CAFÉ & LIBRAIRIE', 'ESPRESSO  ·  CHOCOLAT  ·  THÉ', -6.87, 1.4, 1.04, 1.56, .56, Math.PI / 2);
-    this.cup(-5.02, 1.15, 1.7); this.book(-5, 1.15, -.4);
+    this.cup(-5.02, this.west ? 1.145 : 1.15, 1.7);
+    const book = () => this.book(-5, 1.15, -.4);
+    if (this.west) b.collection('WestOriginal', book);
+    else book();
   }
 
   plant(x: number, y: number, z: number, scale = 1) {

@@ -1,6 +1,6 @@
 {
-  "milestone": "2B.3E",
-  "source": "Stage 3 verified restoration and historical originals with Phase 2B.3C.1 per artifacts/phase2b3c/asset-manifest.v1.json and the verified lamp edition per artifacts/phase2b3e/reference/edition.json",
+  "milestone": "2B.3G.1",
+  "source": "Stage 3 verified restoration and historical originals with Phase 2B.3C.1 per artifacts/phase2b3c/asset-manifest.v1.json and the verified lamp edition per artifacts/phase2b3e/reference/edition.json. First west study and r2 working edition with both selection records per blender/phase2b3g1/README.md",
   "assets": {
     ".local/recover/blender/authored/phase2b2/sources/bark_brown_01_diff_2k.jpg": "0cdd066f34d357fdbf7eb99159e668a6dc346bb7fd093a9e27058eb827d09b9a",
     ".local/recover/blender/authored/phase2b2/sources/bark_brown_01_disp_2k.png": "7d2c56b93806701c4260e8d353949d01010301a6daa6e465d5e5e1a18d4b1465",
@@ -107,6 +107,10 @@
     "blender/source-assets/phase2b3c/origin1.png": "28cd571b453feb7552d24f23c77dd89cc8b835daadba6a3a10bb1c695a964eb9",
     "blender/source-assets/phase2b3c/plaque.png": "611619dcf55d0cd47a45e6b52975cc8f02891664aee1f60e439bd22aea5f87e2",
     "blender/source-assets/phase2b3c/steam.png": "dc922ae30bdde6e68c82732d7a18a3b92a851600322805be703f0437799d73c2",
-    "blender/authored/phase2b3e/Winter-Cafe-2B3E-r2.blend": "f5ea3246a8a1b466bcc481d9b470c1251b404dc9944f1c37cdb5d9743f449776"
+    "blender/authored/phase2b3e/Winter-Cafe-2B3E-r2.blend": "f5ea3246a8a1b466bcc481d9b470c1251b404dc9944f1c37cdb5d9743f449776",
+    "blender/authored/phase2b3g1/West-Counter-G1.blend": "7540978967a6187d4e5ee9a107945e925117301726be4921c9d1740dd5699d0f",
+    "blender/authored/phase2b3g1/selection.json": "1688aa8667616a203891f64b6ddd42597f6273c71fe76a06be606fb916c6e9c6",
+    "blender/authored/phase2b3g1/r2/West-Counter-G1-r2.blend": "b5edd7f90835f64959a065e4301ead1bbb84df2ac717dd5ea1545174a3b4572a",
+    "blender/authored/phase2b3g1/r2/selection.json": "963b0a9bf850c5f0a55995d2d98e5902a595460589b2eb356b15d0e4d69aea40"
   }
 }

@@ -1,7 +1,7 @@
 import * as THREE from 'three';
 import { boxCollider, type Collider } from '../engine/physics';
 
-export type Collection = 'Architecture' | 'Fireplace' | 'Furniture' | 'Bookshelves' | 'Mezzanine' | 'Lighting' | 'Exterior' | 'Decorations' | 'HearthStudy' | 'FiresideProps';
+export type Collection = 'Architecture' | 'Fireplace' | 'Furniture' | 'Bookshelves' | 'Mezzanine' | 'Lighting' | 'Exterior' | 'Decorations' | 'HearthStudy' | 'FiresideProps' | 'WestOriginal';
 type Batch = { geometry: THREE.BufferGeometry; material: THREE.Material; matrices: THREE.Matrix4[]; colors: THREE.Color[]; collections: Collection[] };
 
 /** Small procedural parts share geometry/material and are emitted as instanced batches.

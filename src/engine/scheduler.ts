@@ -18,14 +18,26 @@ class Cadence {
   private last: number | undefined;
   private next = 0;
   private rate = 0;
+  private recoverThrough = 0;
 
   reset() { this.last = undefined; this.next = 0; }
 
   step(now: number, rate: number) {
     if (this.rate !== rate) { this.rate = rate; this.next = 0; }
-    if (rate && now + .5 < this.next) return;
+    if (rate && now + .5 < this.next) {
+      // A stall can leave regular callbacks straddling the 0.5 ms boundary.
+      // Align once to a near tick, then keep the ordinary fractional deadlines.
+      if (now > this.recoverThrough || now + 1 < this.next) return;
+      this.recoverThrough = 0;
+      this.next = now;
+    }
     const interval = rate ? 1000 / rate : 0;
-    if (!this.next || now - this.next >= interval) this.next = now;
+    if (!this.next || now - this.next >= interval) {
+      // Allow up to 1 ms of correction only after losing a full 60 FPS interval.
+      // Eight periods cover recovery jitter without changing the steady cap.
+      this.recoverThrough = this.next && rate === 60 ? now + 8 * interval : 0;
+      this.next = now;
+    }
     this.next += interval;
     const dt = this.last === undefined ? 0 : Math.max(0, now - this.last) / 1000;
     this.last = now;

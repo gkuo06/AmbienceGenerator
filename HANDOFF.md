@@ -4,6 +4,12 @@ Each computer has its own local Git clone, node_modules, Blender workspace and r
 
 **Start on the computer that has the complete artwork.** The first sender needs the approved originals and inputs. A fresh Git clone should receive the baseline. Save edits under new edition names. Close Blender and other asset writers before sending, receiving, backing up or rolling back.
 
+## Phase 2B.3G.1 west counter
+
+The primary started from accepted handoff `b5f766723c9ad7d403ab907da5d23904730484c9f3f4ddb66c069d02b6a3c758`. Check the current accepted history on both machines with `npm.cmd run handoff:status`. Use its normal incremental path. **Do not start another baseline for this edition.** The initial west study, corrected r2 and both selection records are four additional protected files. Use r2 for reproduction. Until a separately approved incremental send, the accepted parent lacks the new pins. Full status and verification against that parent will report the mismatch. See [local checks](PHASE2B3G1.md#verification-and-decision). The seven browser derivatives and their manifest travel with the matching source. Keep raw qualification evidence out of the exchange.
+
+After a separately approved source and asset transfer, verify the received artwork with `npm.cmd run handoff:verify -- --deep` and the [west edition check](blender/phase2b3g1/README.md). Follow [second-computer qualification](PHASE2B3G1.md#qualify-a-second-computer) for the browser. An older receipt covers the earlier edition only. No new shared publication is part of this artistic review.
+
 ## Phase 2B.3F runtime check
 
 The [progressive edition](PHASE2B3F.md) keeps the 3E r2 artwork and existing protected inventory. Use the Git versions of the compact browser textures and [edition hashes](public/assets/hearth/phase2b3f/v1/edition.json). Keep local benchmark runs outside the shared exchange. For independent qualification, use the [Windows procedure](blender/phase2b3f/README.md) on matching code and browser asset versions. Running the qualification does not initialize or publish a baseline.

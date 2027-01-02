@@ -51,7 +51,7 @@ export class AssetLibrary {
   private request<T>(url: string, decode: (bytes: ArrayBuffer) => Promise<T>) {
     const detail = /\.ktx2$/.test(url);
     const priority = url.endsWith('.glb') ? 100 : detail ? 10 : 50;
-    return this.delivery!.run(url, { zone: 'fireside', priority, retries: detail ? 0 : 1 }, parent =>
+    return this.delivery!.run(url, { zone: url.startsWith('/assets/west/') ? 'espresso' : 'fireside', priority, retries: detail ? 0 : 1 }, parent =>
       deadline(parent, async signal => {
         const response = await fetch(url, { signal, priority: priority === 100 ? 'high' : detail ? 'low' : 'auto' });
         if (!response.ok) throw Error(url + ' HTTP ' + response.status);

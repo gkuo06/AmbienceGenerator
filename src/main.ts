@@ -46,10 +46,11 @@ function start() {
   let sampler: GpuTimer | undefined;
   let count = 0;
   let finishes: Record<string,string> = {};
-  const revision = progressive ? 'winter-cafe/runtime-2b3f-v1' : hearth === 'original' ? SCENE_REVISION :
+  const counter = progressive ? params.get('counter') ?? undefined : undefined;
+  const revision = counter === 'west' ? 'winter-cafe/west-2b3g1-v1' : progressive ? 'winter-cafe/runtime-2b3f-v1' : hearth === 'original' ? SCENE_REVISION :
     (hearth === 'fireside' || hearth === 'still' ? 'winter-cafe/hearth-2b3e-v1-' :
       hearth === 'geometry' || hearth === 'baked' ? 'winter-cafe/hearth-2b3d-v2-' : 'winter-cafe/hearth-2b3d1-v1-') + hearth;
-  const world = createWorld(renderer, false, developer && params.get('fireplace') === 'original', hearth);
+  const world = createWorld(renderer, false, developer && params.get('fireplace') === 'original', hearth, counter);
   const camera = createCamera();
   const queue = world.assets.delivery;
   // A watchdog reports stalled module requests as well as graphics initialization.
@@ -277,7 +278,8 @@ function start() {
     const state = world.study.snapshot().state;
     if (state !== 'progressive') hud.notice('Some furnishings are unavailable. You can explore, or reload to retry.');
     if (state === 'progressive') {
-      finishes = await refine(world.scene,world.assets,renderer);
+      finishes = await refine(world.scene,world.assets,renderer,world.study.counter());
+      if (world.study.counterMissing()) finishes.west = 'compact';
       if (Object.values(finishes).includes('compact') && !signal.aborted) {
         hud.notice('Using lighter textures for this visit. Reload to retry the full detail.');
       }

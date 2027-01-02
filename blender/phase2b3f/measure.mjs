@@ -40,6 +40,10 @@ const presets={B:'balanced',C:'auto',D:'balanced',E:'balanced',L:'low',H:'high',
 const config=Object.fromEntries(Object.entries(variants).map(([k,v])=>[k,'&hearth='+v+(presets[k]?'&quality='+presets[k]+'&rate='+(k==='D'?30:k==='E'?24:60):'')]));
 
 import {observeStartup,startupReport} from './startup.mjs';
+const west = flags.has('--west') ? await import('../phase2b3g1/qualify.mjs') : null;
+if(west) {
+  west.configure({config,variants,presets,flags,metadata,dist});
+}
 async function startup(){
   let first=true;
   for(let i=1;i<=Number(rounds);i++)for(const v of (i%2?[...run]:[...run].reverse())){
@@ -52,6 +56,7 @@ async function startup(){
         await context?.close();
         context=await browser.newContext({viewport:size,deviceScaleFactor:1});
         await context.addInitScript(observeStartup);
+        if(west)await context.addInitScript(west.observeTextures);
       }
       const page=await context.newPage();
       page.setDefaultTimeout(140000);
@@ -65,6 +70,7 @@ async function startup(){
       await page.goto(url,{waitUntil:'commit'});
       await page.waitForFunction(()=>window.bootProbe.end);
       const row=await page.evaluate(startupReport);
+      if(west)row.storage=await page.evaluate(()=>window.westAllocations);
       writes([v,i,scenario].join('-')+'.json',{...metadata,v,i,scenario,launchMs:scenario==='fresh'?launchMs:null,speed,latency,...row});
       console.log(v,i,scenario,Math.round(row.early),row.end,row.essential,row.total,row.received,row.state,row.calls.sort((a,b)=>b[2]-a[2]).slice(0,5));
       assert(!/swiftshader|llvmpipe|software|basic render|warp|unavailable/i.test(row.gpu),row.gpu);
@@ -121,7 +127,8 @@ async function enter(variant,reducedMotion) {
   assert.equal(info.quality,presets[variant]??'balanced');assert(Math.abs(info.dpr-1)<1e-6);assert.equal(info.visibility,'visible');
   if(presets[variant]){
     assert.equal(info.runtime.stage,'ready');
-    assert.equal(Object.keys(info.runtime.finishes).length,5);
+    if(west) west.check(variant,info);
+    else assert.equal(Object.keys(info.runtime.finishes).length,5);
   }
   return {context,page,info};
 }
@@ -253,13 +260,16 @@ async function measure(variant,round,mode) {
   const {context,page,info}=await enter(variant,'no-preference');
   await walk(page);
   if(mode==='D')await sit(page);
+  else if(west && mode!=='Walk')await west.pose(page,mode,sit);
   const state=await page.evaluate(()=>({before:window.__world.snapshot(),probe:window.__world.fireplace().resources}));
+  if(west)state.camera=await page.evaluate(()=>window.__cafe.currentCamera());
   console.log('Timing',variant,round,mode,new Date().toISOString());
   const perf=await page.context().newCDPSession(page);
   await perf.send('Performance.enable');
   const sample=async()=>Object.fromEntries((await perf.send('Performance.getMetrics')).metrics.map(t=>[t.name,t.value]));
   const metrics=await sample();
   const stop=flags.has('--trace') || (flags.has('--late-trace') && round===2) ? await traceStart(page,out,variant+'-'+mode+'-'+round) : null;
+  const ticks=west && stop ? await west.cadence(page) : null;
   const result=await page.evaluate(async({mode,ms,uncapped})=>{
     const api=window.__cafe,w=window.__world;
     const longTasks=[],draws=[];
@@ -295,11 +305,13 @@ async function measure(variant,round,mode) {
     }finally{change('');cancelAnimationFrame(handle);observer.disconnect()}
   },{mode,ms:Number(duration),uncapped});
   if(stop)result.trace=await stop(result);
+  if(ticks)writes(variant+'-'+mode+'-'+round+'.ticks.json.gz',await ticks());
   const last=await sample();
   result.mainThread={metrics,last,mainDutyPct:100*(last.TaskDuration-metrics.TaskDuration)/(last.Timestamp-metrics.Timestamp)};
   await perf.detach();
   const b=result.benchmark;
   result.gpuMsPerSecond=b.gpuMs ? b.gpuMs.mean*b.fps : null;
+  if(west)result.finishedSupply=identify('powershell.exe',['-NoProfile','-Command','Add-Type -AssemblyName System.Windows.Forms; [Windows.Forms.SystemInformation]::PowerStatus.PowerLineStatus']);
   result.end=await page.evaluate(()=>({now:performance.now(),resources:performance.getEntriesByType('resource').length,
     heap:performance.memory?.usedJSHeapSize,runtime:window.__world.runtime(),snapshot:window.__world.snapshot()}));
   console.log('Result',variant,round,mode,b.fps.toFixed(2),b.frameMs.p95,b.frameMs.p99,b.gaps.over33_3ms,b.gpuMs?.median,result.turns);
@@ -333,7 +345,8 @@ async function soak(){
 
 import { isolate, lifecycle, sequence } from './diagnostics.mjs';
 try{
-  if(flags.has('--hidden')){
+  if(west && !flags.has('--startup')) await west.runSuite({enter,measure,flags,metadata,run,rounds,writes,hash,out});
+  else if(flags.has('--hidden')){
     await browser.close();
     const {visibility}=await import('./visibility.mjs');
     await visibility({chromium,origin,config,metadata,assert,writes});

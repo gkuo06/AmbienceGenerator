@@ -2,6 +2,7 @@ import { Material, Mesh, Texture, type Scene, type WebGLRenderer } from 'three';
 import { type AssetLibrary } from './library';
 import { deadline, mark } from './delivery';
 
+export const westPath = '/assets/west/v1/';
 export const entry = '/assets/hearth/phase2b3f/v1/';
 
 const detail = [
@@ -24,7 +25,7 @@ function slots(scene: Scene, url: string) {
 
 /** Keep UVs, lighting, maps and shader permutations fixed. Only the texel
  * density changes. One upload per animation frame, shared across all receivers. */
-export async function refine(scene: Scene, library: AssetLibrary, renderer: WebGLRenderer) {
+export async function refine(scene: Scene, library: AssetLibrary, renderer: WebGLRenderer, counter?: string) {
   const queue = library.delivery!;
   const signal = queue.signal;
   let blocks = library.supportsBlocks();
@@ -36,12 +37,19 @@ export async function refine(scene: Scene, library: AssetLibrary, renderer: WebG
       mark('basisReady');
     } catch { blocks = false; }
   }
+  const plates = detail.map(([name,role]) => ({
+    name,role,url:entry+name+'.webp',blocks,
+    path:'/assets/hearth/' + (name === 'merino' || name === 'salon' ? 'phase2b3e' : 'phase2b3d1') + '/v1/' + name,
+  }));
+  const west = counter && counter !== 'compact' ? (['fond','grain'] as const).map(name => ({
+    name,role:name==='fond'?'map' as const:'normalMap' as const,
+    url:westPath+'entry-'+name+'.webp',path:westPath+name,blocks:blocks && counter !== 'webp',
+  })) : [];
+  const all = [...plates,...west];
   let upload = Promise.resolve();
-  const outcomes = await Promise.all(detail.map(async ([name, role]) => {
-    const url = entry + name + '.webp';
+  const outcomes = await Promise.all(all.map(async ({name,role,url,path,blocks}) => {
     const uses = slots(scene,url);
     if (!uses.length) return 'absent';
-    const path = '/assets/hearth/' + (name === 'merino' || name === 'salon' ? 'phase2b3e' : 'phase2b3d1') + '/v1/' + name;
     let next: Texture | undefined;
     if (blocks) {
       try {
@@ -77,5 +85,5 @@ export async function refine(scene: Scene, library: AssetLibrary, renderer: WebG
       return 'compact';
     }
   }));
-  return Object.fromEntries(detail.map(([name],i)=>[name,outcomes[i]]));
+  return Object.fromEntries(all.map(({name},i)=>[name,outcomes[i]]));
 }

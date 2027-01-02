@@ -5,6 +5,7 @@ artifacts/phase2b2/original-cameras.json text eol=crlf
 # Keep production hashes reproducible in the copied files and HTML entry point.
 index.html text eol=lf
 public/assets/hearth/phase2b3f/v1/edition.json text eol=lf
+public/assets/west/v1/edition.json text eol=lf
 public/favicon.svg text eol=crlf
 public/assets/fireplace/LICENSES.md text eol=crlf
 public/assets/hearth/phase2b3d/v1/inventory.json text eol=crlf
@@ -15,6 +16,8 @@ src/world/logs.json text eol=crlf
 scripts/handoff/approved.json text eol=lf
 Winter-Cafe-Technical-Audit-Phase-2B.3E.json text eol=crlf
 Winter-Cafe-Technical-Audit-Phase-2B.3F.json text eol=crlf
+Winter-Cafe-Technical-Audit-Phase-2B.3G.1.json text eol=lf
+blender/phase2b3g1/release-2B.3G.1A.json text eol=lf
 # Immutable measurement and proof records have mixed line endings.
 artifacts/phase2b3e/**/*.json -text
 artifacts/phase2b3e/**/*.csv -text

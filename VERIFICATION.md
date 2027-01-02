@@ -1,5 +1,22 @@
 # World 01 — verification record
 
+## Phase 2B.3G.1 · 1 January 2027
+
+[West guide](PHASE2B3G1.md) · [Audit](Winter-Cafe-Technical-Audit-Phase-2B.3G.1.pdf) · [Build hashes and timing groups](Winter-Cafe-Technical-Audit-Phase-2B.3G.1.json)
+
+- **Build and unit tests** — TypeScript passed. 34 tests passed. All 57 build hashes match.
+- **Browser regression** — 41 passed including navigation, fallback and disposal.
+- **Support and timing** — 19 utility tests, 345 checks and 6 injected faults passed.
+- **Handoff and recovery** — 23 handoff and 7 preservation tests passed.
+- **Artwork** — 130 verified locally. R2 matches 56 images and 80 matrices.
+- **Parent baseline** — 126 files and 101 stored objects verified. Four local additions.
+
+Hardware trials used private-desktop Chromium on Intel Arc, 1440 × 900, DPR 1 and Balanced at 60 FPS. The ten pre-edit and rebuilt controls matched exactly on the same device. All ten west views and three native High pairs use matching matrices. The offline series uses original 3C. The release and support replay retain 79 colliders and all five seat records. The review checks 345 relationships and catches all six injected failures. No screenshot threshold changed.
+
+At the glass West reached 20.9, 17.4 and 18.7 ms p99. The primary 558.1 ms pause at D has no trace. Separate 533–562 ms stalls in both versions overlapped Chromium’s CollectDawnInfo near 120 seconds. The shorter misses remain unresolved. The walking trace recorded 545.9 ms, the West close-up 532.6 ms and Progressive close-up 561.9 ms. Their GPU collection calls lasted 543.6, 541.7 and 561.2 ms. Starts were 119.586, 119.666 and 119.648 s after the recorded harness start. Absolute clock drift stayed below 0.13 ms with no reported loss, visibility change, new network resources, shader links, uploads or readbacks during those probes. The close West probe observed 13 draws over 20 ms. Four included one browser callback interval over 20 ms. The instrumented p99 was only 17.7 ms. A joinery-only diagnostic also reached 20.9 ms p99 without any display. Removing the glass alone cannot establish a fix. Preserve the earlier 3F evidence and qualify the short misses independently.
+
+The second device is pending. Preserve raw runs outside Git. Use the [Windows procedure](PHASE2B3G1.md#qualify-a-second-computer) with the same release files and an unused local destination.
+
 ## Phase 2B.3F · 31 December 2026
 
 [Guide](PHASE2B3F.md) · [Checks and named browser cases](artifacts/phase2b3f/verification.json) · [Hardware record](artifacts/phase2b3f/qualification.json) · [Audit JSON](Winter-Cafe-Technical-Audit-Phase-2B.3F.json) · [Proof check](artifacts/phase2b3f/audit-check.json)

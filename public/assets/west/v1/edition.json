@@ -1,0 +1,44 @@
+{
+  "inputs": {
+    "phase2b3a/dark_wood_diff_2k.jpg": "ff811f97ab46f1148f2753451fd9d64abf0ab9101e85922ed9f45fc3595a3cf2",
+    "phase2b3a/dark_wood_rough_2k.jpg": "09eb42a24aeadcd5dd04d19f89d8df4116fd9cdbd405d0dab17e263b54ece133",
+    "phase2b3a/dark_wood_nor_gl_2k.jpg": "624c7262c726cbc7da8ad02941dc6c95dec104fdc20e2804560ea112814b1d5d",
+    "phase2b3b/textures/croissant_arm_2k.jpg": "12ff3af92f3716f285771b58aded8d0dd5a417bdea49c433c58144596ad6380c",
+    "phase2b3b/textures/croissant_diff_2k.jpg": "b7965b3b90b7885cb6117b0f70139cfcae3edce7a17200b7cbd06e7724030263",
+    "phase2b3b/textures/croissant_nor_gl_2k.jpg": "2a25fbd103c703797a05b48357fabafe7e865b29d3767431be1b545260e28c6f",
+    "phase2b3c/card0.png": "610f16a61d76f129ca828557f69a836fbb7368ad2cd683c8f37bbf82e339d0e7",
+    "phase2b3c/card1.png": "549733d69d7c75a59c1e9f1284ed532882bf96da534c69edb4ac873bb19916d6",
+    "phase2b3c/card2.png": "2522770a0485e98c85955451065f46289644beca69aa62ff399dc4091f79fd6d",
+    "phase2b3c/card3.png": "1c260e95ed0f727196457cac632e95d757144509c91b7f0fe5e57ebf00a43c68"
+  },
+  "files": {
+    "beurre.glb": {
+      "bytes": 24016,
+      "sha256": "9ff03d808c9aa48610d77bd4ea18d809460a9dbe57b56f601504aa07b9d87785"
+    },
+    "entry-fond.webp": {
+      "bytes": 26112,
+      "sha256": "7e3251be3b3e02859c36155f5a07f417bff7c4055c0bd5f8de94a578899e5eb4"
+    },
+    "entry-grain.webp": {
+      "bytes": 4504,
+      "sha256": "8d893c34ea2f55a74f4ef6821382498abf919bb4d5b53f03168e13b651019f9c"
+    },
+    "fond.ktx2": {
+      "bytes": 909002,
+      "sha256": "1feae223d91bca000e0134af6cb646277a181af2b7451dbd7c65ace5a2534f83"
+    },
+    "fond.webp": {
+      "bytes": 313278,
+      "sha256": "400c87dffc7188cca835bac3e56cbde038d5d906a5ff5614ee15b554a51d99a3"
+    },
+    "grain.ktx2": {
+      "bytes": 175428,
+      "sha256": "af19fcb872573d7fa6c67104a5743b822668691ce2ce3620b7f90991e08185cc"
+    },
+    "grain.webp": {
+      "bytes": 48024,
+      "sha256": "2e824f74e0ed5d05932e364dd8c704acc7457b4799494578eaf0bb46b5dbc9ba"
+    }
+  }
+}

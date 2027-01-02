@@ -129,6 +129,67 @@ test('hidden, suspended and resumed frames preserve simulation time across the s
   }
 });
 
+test('a full miss cannot leave a 240 Hz stream alternating five and three ticks', () => {
+  for (const mode of ['walking', 'seated'] as const) {
+    const times: number[] = [];
+    let updates = 0, moves = 0;
+    const loop = new FrameScheduler({
+      player() { moves++; }, environment() { updates++; }, render(t) { times.push(t); }, ui() {},
+    });
+    loop.tick(1000, mode, 60, false);
+    // A delayed callback is half a millisecond off the returning refresh grid.
+    loop.tick(1038, mode, 60, false);
+    for (let i = 1; i <= 2400; i++) {
+      const jitter = i % 8 < 4 ? .08 : -.08;
+      loop.tick(1037.5 + i * 1000 / 240 + jitter, mode, 60, false);
+    }
+    assert.equal(times.length, 602);
+    assert.equal(updates, times.length);
+    assert.equal(moves, mode === 'walking' ? updates : 0);
+    assert.ok(Math.abs(loop.time - (times.at(-1)! - 1000) / 1000) < 1e-8);
+    for (let i = 2; i < times.length; i++) {
+      assert.ok(Math.abs(times[i] - times[i - 1] - 1000 / 60) < 1);
+    }
+  }
+});
+
+test('phase recovery expires, applies once and leaves other rates and resets alone', () => {
+  const frames: number[] = [];
+  const s = new FrameScheduler({
+    player() {}, environment() {}, render(t) { frames.push(t); }, ui() {},
+  });
+  const tick = (t: number) => s.tick(t, 'seated', 60, false);
+  const due = 1000 / 60;
+  tick(1000);
+  tick(1000 + due - .7); // no missed frame
+  tick(1038);
+  tick(1038 + due - 1.1);
+  tick(1038 + due - .7);
+  tick(1038 + 2 * due - 1.4); // already used
+  assert.deepEqual(frames, [1000, 1038, 1038 + due - .7]);
+  tick(1200);
+  for (let i = 1; i <= 8; i++) tick(1200 + i * due);
+  tick(1200 + 9 * due - .7);
+  assert.equal(frames.at(-1), 1200 + 8 * due);
+  tick(1500);
+  s.setHidden(true);
+  s.setHidden(false);
+  tick(1520);
+  tick(1520 + due - .7);
+  assert.equal(frames.at(-1), 1520);
+  for (const rate of [30, 24, 15] as const) {
+    s.setSeatedRate(rate);
+    const base = 6000 - 100 * rate;
+    tick(base - 400);
+    tick(base);
+    tick(base + 1000 / rate - .7);
+    assert.equal(frames.at(-1), base);
+    s.tick(base + 100, 'seated', 60, true);
+    s.tick(base + 101, 'seated', 60, true);
+    assert.deepEqual(frames.slice(-2), [base + 100, base + 101]);
+  }
+});
+
 test('startup timestamps are browser performance entries',()=>{
   mark('probe');
   assert.equal(performance.getEntriesByName('cafe:probe','mark').length,1);

@@ -2,6 +2,12 @@
 
 This directory contains development tools for exporting the existing café, constructing a Blender master, importing the five seated cameras, rendering Camera D and checking alignment. It does not supply browser runtime assets. The original procedural constructors, room dimensions, seat poses and public controls remain the source of truth. No art pass is included.
 
+## West counter · Phase 2B.3G.1
+
+[Working copy and camera replay](phase2b3g1/README.md) · [Provenance](phase2b3g1/provenance.json) · [Release](../PHASE2B3G1.md)
+
+The approved 3C scene remains the reference for the service counter. The protected G.1 file isolates the walnut and croissant study. Generate any later edition in a fresh directory. The public GLB contains only the reduced scan. The remaining service geometry is assembled from indexed profiles in the browser. The interactive release and archival Cycles renders are separate.
+
 ## Browser runtime · Phase 2B.3F
 
 [Runtime guide](../PHASE2B3F.md) · [Private Windows benchmark](phase2b3f/README.md) · [Entry assets](../public/assets/hearth/phase2b3f/v1/edition.json)

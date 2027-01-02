@@ -1,0 +1,2571 @@
+{
+  "schema": 1,
+  "edition": "2B.3G.1",
+  "commit": "ae7b4bfa0fcafb5080fd854ed310ee9aac5245d3",
+  "dirty": true,
+  "productionHash": "6057cb6ad88a0a3f7ed89f98714afd87085983eb02274833334a69a0744b7ff9",
+  "assetVersion": "2B.3F / entry v1 + 3E v1 + 3D.1 v1 + west 70566216d0a6269751844f51941d5f882df307a259b812c868e27b44bbbef458",
+  "cpu": "Intel(R) Core(TM) Ultra 9 185H",
+  "browser": "161.0.8219.4",
+  "gpu": "ANGLE (Intel, Intel(R) Arc(TM) Graphics (0x00007D55) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "system": "10.0.26300",
+  "dpr": 1.0000000298023224,
+  "extensions": [
+    "EXT_disjoint_timer_query_webgl2",
+    "EXT_texture_compression_bptc",
+    "EXT_texture_compression_rgtc",
+    "WEBGL_compressed_texture_s3tc",
+    "WEBGL_compressed_texture_s3tc_srgb",
+    "WEBGL_lose_context"
+  ],
+  "power": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)",
+  "display": [
+    {
+      "Name": "NVIDIA GeForce RTX 4080 Laptop GPU",
+      "DriverVersion": "32.0.16.2124",
+      "CurrentHorizontalResolution": null,
+      "CurrentVerticalResolution": null,
+      "CurrentRefreshRate": null
+    },
+    {
+      "Name": "Intel(R) Arc(TM) Graphics",
+      "DriverVersion": "32.0.101.8626",
+      "CurrentHorizontalResolution": 2560,
+      "CurrentVerticalResolution": 1600,
+      "CurrentRefreshRate": 240
+    }
+  ],
+  "startup": {
+    "B-context": {
+      "runs": 3,
+      "interactiveSeries": [
+        1887,
+        1816.8,
+        1740.9
+      ],
+      "interactive": 1816.8,
+      "readyDraw": 2447.9,
+      "essential": 7938488,
+      "body": 15240374,
+      "transfer": 15249974
+    },
+    "B-fresh": {
+      "runs": 3,
+      "interactiveSeries": [
+        5999.6,
+        6587.6,
+        6433.9
+      ],
+      "interactive": 6433.9,
+      "readyDraw": 7024.4,
+      "essential": 7938488,
+      "body": 15240374,
+      "transfer": 15249974
+    },
+    "B-warm": {
+      "runs": 3,
+      "interactiveSeries": [
+        1636.2,
+        1757.7,
+        1768.1
+      ],
+      "interactive": 1757.7,
+      "readyDraw": 2302.3,
+      "essential": 7938488,
+      "body": 15240374,
+      "transfer": 9600
+    },
+    "W-context": {
+      "runs": 3,
+      "interactiveSeries": [
+        2012.9,
+        1702.8,
+        1884.3
+      ],
+      "interactive": 1884.3,
+      "readyDraw": 2619.4,
+      "essential": 7999379,
+      "body": 16385695,
+      "transfer": 16397095,
+      "peaks": [
+        2534104,
+        2381152,
+        2381152
+      ],
+      "resident": [
+        1747680,
+        1747680,
+        1747680
+      ]
+    },
+    "W-fresh": {
+      "runs": 3,
+      "interactiveSeries": [
+        6790.6,
+        6522.4,
+        6427.1
+      ],
+      "interactive": 6522.4,
+      "readyDraw": 7153.5,
+      "essential": 7999379,
+      "body": 16385695,
+      "transfer": 16397095,
+      "peaks": [
+        2381152,
+        2534104,
+        2381152
+      ],
+      "resident": [
+        1747680,
+        1747680,
+        1747680
+      ]
+    },
+    "W-warm": {
+      "runs": 3,
+      "interactiveSeries": [
+        1804.7,
+        1849.7,
+        1797.2
+      ],
+      "interactive": 1804.7,
+      "readyDraw": 2408.3,
+      "essential": 7999379,
+      "body": 16385695,
+      "transfer": 11400,
+      "peaks": [
+        2381152,
+        2381152,
+        2534104
+      ],
+      "resident": [
+        1747680,
+        1747680,
+        1747680
+      ]
+    }
+  },
+  "traces": {
+    "W-Walk": {
+      "cadence": {
+        "callbacks": 14232,
+        "medianCallbackMs": 4.2,
+        "observed": 3566,
+        "expected": 3566,
+        "ticksPerDraw": {
+          "4": 3539,
+          "3": 24,
+          "1": 2,
+          "2": 1
+        },
+        "over20": 2,
+        "ticksPerSlowDraw": {
+          "1": 1,
+          "3": 1
+        },
+        "over20WithCallbackGap": 2,
+        "worstMs": 545.9
+      },
+      "calibrated": true,
+      "lost": false,
+      "driftMs": -0.0690000057220459,
+      "probe": {
+        "api": {},
+        "visibility": [],
+        "newResources": 0
+      },
+      "maxMs": 545.8999999999942,
+      "p99": 16.900000000001455,
+      "events": 2,
+      "longTasks": [
+        {
+          "start": 42200.59999996424,
+          "duration": 54
+        }
+      ],
+      "longest": [
+        {
+          "frame": 2527,
+          "ms": 545.8999999999942,
+          "timestamp": 48264.7,
+          "previousGpuMs": 552.199895,
+          "cpuMs": 2.600000023841858,
+          "previousCpuMs": 3.300000011920929,
+          "callbacks": [
+            {
+              "start": 47727.1,
+              "priorCallback": 47727.5,
+              "t": 48264.7,
+              "now": 48272.09999996424
+            }
+          ],
+          "longest": [
+            {
+              "name": "ThreadControllerImpl::RunTask",
+              "thread": "CrGpuMain",
+              "ms": 543.739,
+              "at": 47723.466999948025
+            },
+            {
+              "name": "gpu_info_collector::CollectDawnInfo",
+              "thread": "CrGpuMain",
+              "ms": 543.608,
+              "at": 47723.511999964714
+            },
+            {
+              "name": "ThreadPool_RunTask",
+              "thread": "ThreadPoolSingleThreadForegroundBlocking",
+              "ms": 152.018,
+              "at": 47763.75900000334
+            },
+            {
+              "name": "ThreadPool_RunTask",
+              "thread": "ThreadPoolSingleThreadForegroundBlocking",
+              "ms": 115.924,
+              "at": 47915.95699995756
+            },
+            {
+              "name": "ThreadPool_RunTask",
+              "thread": "ThreadPoolSingleThreadForegroundBlocking",
+              "ms": 12.674,
+              "at": 47721.50599998236
+            },
+            {
+              "name": "ThreadControllerImpl::RunTask",
+              "thread": "GpuVSyncThread",
+              "ms": 4.807,
+              "at": 48006.29099994898
+            },
+            {
+              "name": "ThreadControllerImpl::RunTask",
+              "thread": "GpuVSyncThread",
+              "ms": 4.779,
+              "at": 48027.13899999857
+            },
+            {
+              "name": "ThreadControllerImpl::RunTask",
+              "thread": "GpuVSyncThread",
+              "ms": 4.764,
+              "at": 48114.53999996185
+            },
+            {
+              "name": "ThreadControllerImpl::RunTask",
+              "thread": "GpuVSyncThread",
+              "ms": 4.579,
+              "at": 48081.19799995422
+            },
+            {
+              "name": "ThreadControllerImpl::RunTask",
+              "thread": "GpuVSyncThread",
+              "ms": 4.554,
+              "at": 48147.8599999547
+            },
+            {
+              "name": "ThreadControllerImpl::RunTask",
+              "thread": "GpuVSyncThread",
+              "ms": 4.553,
+              "at": 48047.89099997282
+            },
+            {
+              "name": "ThreadControllerImpl::RunTask",
+              "thread": "GpuVSyncThread",
+              "ms": 4.502,
+              "at": 48173.002999961376
+            },
+            {
+              "name": "ThreadControllerImpl::RunTask",
+              "thread": "GpuVSyncThread",
+              "ms": 4.486,
+              "at": 48139.549999952316
+            },
+            {
+              "name": "ThreadControllerImpl::RunTask",
+              "thread": "GpuVSyncThread",
+              "ms": 4.485,
+              "at": 48156.296000003815
+            },
+            {
+              "name": "ThreadControllerImpl::RunTask",
+              "thread": "GpuVSyncThread",
+              "ms": 4.47,
+              "at": 48122.967999994755
+            },
+            {
+              "name": "ThreadControllerImpl::RunTask",
+              "thread": "GpuVSyncThread",
+              "ms": 4.461,
+              "at": 48131.28899997473
+            },
+            {
+              "name": "ThreadControllerImpl::RunTask",
+              "thread": "GpuVSyncThread",
+              "ms": 4.407,
+              "at": 47814.61299997568
+            },
+            {
+              "name": "ThreadControllerImpl::RunTask",
+              "thread": "GpuVSyncThread",
+              "ms": 4.405,
+              "at": 48243.71199995279
+            }
+          ],
+          "animation": 12,
+          "gc": 0,
+          "beginFrames": 22,
+          "gpu": 1,
+          "hostDelays": []
+        }
+      ]
+    },
+    "W-Pastry": {
+      "cadence": {
+        "callbacks": 14180,
+        "medianCallbackMs": 4.2,
+        "observed": 3568,
+        "expected": 3568,
+        "ticksPerDraw": {
+          "4": 3498,
+          "3": 52,
+          "2": 14,
+          "1": 4
+        },
+        "over20": 13,
+        "ticksPerSlowDraw": {
+          "3": 6,
+          "4": 4,
+          "2": 1,
+          "1": 2
+        },
+        "over20WithCallbackGap": 4,
+        "worstMs": 532.6
+      },
+      "calibrated": true,
+      "lost": false,
+      "driftMs": -0.050000011920928955,
+      "probe": {
+        "api": {},
+        "visibility": [],
+        "newResources": 0
+      },
+      "maxMs": 532.5999999999985,
+      "p99": 17.69999999999709,
+      "events": 2,
+      "longTasks": [],
+      "longest": [
+        {
+          "frame": 2465,
+          "ms": 532.5999999999985,
+          "timestamp": 47674.4,
+          "previousGpuMs": 5.060989,
+          "cpuMs": 1.4000000357627869,
+          "previousCpuMs": 2.300000011920929,
+          "callbacks": [
+            {
+              "start": 47149.5,
+              "priorCallback": 47150.19999998808,
+              "t": 47674.4,
+              "now": 47678.09999996424
+            }
+          ],
+          "longest": [
+            {
+              "name": "ThreadControllerImpl::RunTask",
+              "thread": "CrGpuMain",
+              "ms": 541.863,
+              "at": 47131.360000014305
+            },
+            {
+              "name": "gpu_info_collector::CollectDawnInfo",
+              "thread": "CrGpuMain",
+              "ms": 541.733,
+              "at": 47131.41399997473
+            },
+            {
+              "name": "ThreadPool_RunTask",
+              "thread": "ThreadPoolSingleThreadForegroundBlocking",
+              "ms": 238.838,
+              "at": 47163.07999998331
+            },
+            {
+              "name": "ThreadPool_RunTask",
+              "thread": "ThreadPoolSingleThreadForegroundBlocking",
+              "ms": 173.432,
+              "at": 47401.92900002003
+            },
+            {
+              "name": "ThreadPool_RunTask",
+              "thread": "ThreadPoolSingleThreadForegroundBlocking",
+              "ms": 21.13,
+              "at": 47131.37999999523
+            },
+            {
+              "name": "ThreadPool_RunTask",
+              "thread": "ThreadPoolForegroundWorker",
+              "ms": 8.329,
+              "at": 47168.05199998617
+            },
+            {
+              "name": "ThreadControllerImpl::RunTask",
+              "thread": "GpuVSyncThread",
+              "ms": 4.951,
+              "at": 47403.731999993324
+            },
+            {
+              "name": "ThreadControllerImpl::RunTask",
+              "thread": "GpuVSyncThread",
+              "ms": 4.923,
+              "at": 47216.09700000286
+            },
+            {
+              "name": "ThreadControllerImpl::RunTask",
+              "thread": "GpuVSyncThread",
+              "ms": 4.711,
+              "at": 47482.70999997854
+            },
+            {
+              "name": "ThreadControllerImpl::RunTask",
+              "thread": "GpuVSyncThread",
+              "ms": 4.652,
+              "at": 47466.125
+            },
+            {
+              "name": "ThreadControllerImpl::RunTask",
+              "thread": "GpuVSyncThread",
+              "ms": 4.644,
+              "at": 47237.06699997187
+            },
+            {
+              "name": "ThreadControllerImpl::RunTask",
+              "thread": "GpuVSyncThread",
+              "ms": 4.636,
+              "at": 47453.57800000906
+            },
+            {
+              "name": "ThreadControllerImpl::RunTask",
+              "thread": "GpuVSyncThread",
+              "ms": 4.572,
+              "at": 47166.0529999733
+            },
+            {
+              "name": "ThreadControllerImpl::RunTask",
+              "thread": "GpuVSyncThread",
+              "ms": 4.518,
+              "at": 47395.28299999237
+            },
+            {
+              "name": "ThreadControllerImpl::RunTask",
+              "thread": "GpuVSyncThread",
+              "ms": 4.491,
+              "at": 47653.638000011444
+            },
+            {
+              "name": "ThreadControllerImpl::RunTask",
+              "thread": "GpuVSyncThread",
+              "ms": 4.477,
+              "at": 47149.39600002766
+            },
+            {
+              "name": "ThreadControllerImpl::RunTask",
+              "thread": "GpuVSyncThread",
+              "ms": 4.468,
+              "at": 47645.28700000048
+            },
+            {
+              "name": "ThreadControllerImpl::RunTask",
+              "thread": "GpuVSyncThread",
+              "ms": 4.442,
+              "at": 47561.999000012875
+            }
+          ],
+          "animation": 12,
+          "gc": 0,
+          "beginFrames": 28,
+          "gpu": 2,
+          "hostDelays": []
+        }
+      ]
+    },
+    "B-Pastry": {
+      "cadence": {
+        "callbacks": 14211,
+        "medianCallbackMs": 4.2,
+        "observed": 3563,
+        "expected": 3563,
+        "ticksPerDraw": {
+          "4": 3535,
+          "3": 18,
+          "2": 7,
+          "1": 3
+        },
+        "over20": 9,
+        "ticksPerSlowDraw": {
+          "3": 2,
+          "1": 2,
+          "2": 3,
+          "4": 2
+        },
+        "over20WithCallbackGap": 6,
+        "worstMs": 561.9
+      },
+      "calibrated": true,
+      "lost": false,
+      "driftMs": -0.12200003862380981,
+      "probe": {
+        "api": {},
+        "visibility": [],
+        "newResources": 0
+      },
+      "maxMs": 561.9000000000015,
+      "p99": 17.10000000000582,
+      "events": 3,
+      "longTasks": [],
+      "longest": [
+        {
+          "frame": 2428,
+          "ms": 561.9000000000015,
+          "timestamp": 46948.5,
+          "previousGpuMs": 5.850781,
+          "cpuMs": 1.300000011920929,
+          "previousCpuMs": 1.199999988079071,
+          "callbacks": [
+            {
+              "start": 46394.4,
+              "priorCallback": 46394.89999997616,
+              "t": 46948.5,
+              "now": 46950.69999998808
+            }
+          ],
+          "longest": [
+            {
+              "name": "ThreadPool_RunTask",
+              "thread": "ThreadPoolBackgroundWorker",
+              "ms": 6417.814,
+              "at": 40784.386999964714
+            },
+            {
+              "name": "ThreadControllerImpl::RunTask",
+              "thread": "CrGpuMain",
+              "ms": 561.345,
+              "at": 46385.30399996042
+            },
+            {
+              "name": "gpu_info_collector::CollectDawnInfo",
+              "thread": "CrGpuMain",
+              "ms": 561.241,
+              "at": 46385.3219999671
+            },
+            {
+              "name": "ThreadPool_RunTask",
+              "thread": "ThreadPoolSingleThreadForegroundBlocking",
+              "ms": 268.938,
+              "at": 46413.625999987125
+            },
+            {
+              "name": "ThreadPool_RunTask",
+              "thread": "ThreadPoolSingleThreadForegroundBlocking",
+              "ms": 221.307,
+              "at": 46682.752999961376
+            },
+            {
+              "name": "ThreadPool_RunTask",
+              "thread": "ThreadPoolSingleThreadForegroundBlocking",
+              "ms": 20.565,
+              "at": 46380.658999979496
+            },
+            {
+              "name": "ThreadPool_RunTask",
+              "thread": "ThreadPoolForegroundWorker",
+              "ms": 18.826,
+              "at": 46401.57499998808
+            },
+            {
+              "name": "ThreadControllerImpl::RunTask",
+              "thread": "CrBrowserMain",
+              "ms": 7.103,
+              "at": 46451.7120000124
+            },
+            {
+              "name": "ThreadControllerImpl::RunTask",
+              "thread": "GpuVSyncThread",
+              "ms": 5.098,
+              "at": 46490.15299999714
+            },
+            {
+              "name": "ThreadControllerImpl::RunTask",
+              "thread": "GpuVSyncThread",
+              "ms": 4.839,
+              "at": 46402.6060000062
+            },
+            {
+              "name": "ThreadControllerImpl::RunTask",
+              "thread": "GpuVSyncThread",
+              "ms": 4.825,
+              "at": 46535.95499998331
+            },
+            {
+              "name": "ThreadControllerImpl::RunTask",
+              "thread": "GpuVSyncThread",
+              "ms": 4.645,
+              "at": 46619.24000000954
+            },
+            {
+              "name": "ThreadControllerImpl::RunTask",
+              "thread": "MemoryInfra",
+              "ms": 4.581,
+              "at": 46384.62999999523
+            },
+            {
+              "name": "SimpleWatcher::OnHandleReady",
+              "thread": "MemoryInfra",
+              "ms": 4.578,
+              "at": 46384.63099998236
+            },
+            {
+              "name": "Receive mojo message",
+              "thread": "MemoryInfra",
+              "ms": 4.567,
+              "at": 46384.636999964714
+            },
+            {
+              "name": "ThreadControllerImpl::RunTask",
+              "thread": "GpuVSyncThread",
+              "ms": 4.561,
+              "at": 46852.700999975204
+            },
+            {
+              "name": "ThreadControllerImpl::RunTask",
+              "thread": "GpuVSyncThread",
+              "ms": 4.476,
+              "at": 46410.81099998951
+            },
+            {
+              "name": "ThreadControllerImpl::RunTask",
+              "thread": "GpuVSyncThread",
+              "ms": 4.468,
+              "at": 46723.33599996567
+            }
+          ],
+          "animation": 13,
+          "gc": 0,
+          "beginFrames": 28,
+          "gpu": 2,
+          "hostDelays": []
+        }
+      ]
+    }
+  },
+  "widescreen": {
+    "H-D": {
+      "runs": 1,
+      "size": [
+        1920,
+        1080
+      ],
+      "preset": "high",
+      "fps": 51.9286,
+      "median": 20.7,
+      "p95": 21.6,
+      "p99": 25.1,
+      "worst": 37.2,
+      "cpu": 2.5,
+      "cpu95": 4.2,
+      "gpu": 17.2547,
+      "gpu95": 18.2529,
+      "calls": 95,
+      "maxCalls": 95,
+      "triangles": 308032,
+      "maxTriangles": 308032,
+      "textures": 64,
+      "geometry": 73,
+      "residency": 94400476,
+      "body": 15240374,
+      "ready": 6711.8,
+      "samples": 624,
+      "gpuSamples": 624,
+      "over20": 368,
+      "over33": 2,
+      "turns": 0,
+      "maxInterval": 37.2,
+      "p99Series": [
+        25.1
+      ],
+      "gpuSeries": [
+        17.2547
+      ],
+      "gpu95Series": [
+        18.2529
+      ],
+      "fpsSeries": [
+        51.9286
+      ]
+    },
+    "H-Pastry": {
+      "runs": 1,
+      "size": [
+        1920,
+        1080
+      ],
+      "preset": "high",
+      "fps": 57.4206,
+      "median": 16.7,
+      "p95": 16.8,
+      "p99": 17,
+      "worst": 533.6,
+      "cpu": 1.4,
+      "cpu95": 2.7,
+      "gpu": 7.3499,
+      "gpu95": 8.5266,
+      "calls": 74,
+      "maxCalls": 74,
+      "triangles": 209956,
+      "maxTriangles": 209956,
+      "textures": 67,
+      "geometry": 77,
+      "residency": 94400476,
+      "body": 15240374,
+      "ready": 2247.9,
+      "samples": 690,
+      "gpuSamples": 690,
+      "over20": 1,
+      "over33": 1,
+      "turns": 0,
+      "maxInterval": 533.6,
+      "p99Series": [
+        17
+      ],
+      "gpuSeries": [
+        7.3499
+      ],
+      "gpu95Series": [
+        8.5266
+      ],
+      "fpsSeries": [
+        57.4206
+      ]
+    },
+    "J-D": {
+      "runs": 1,
+      "size": [
+        1920,
+        1080
+      ],
+      "preset": "high",
+      "fps": 51.7622,
+      "median": 20.7,
+      "p95": 21.4,
+      "p99": 25.1,
+      "worst": 37,
+      "cpu": 2.8,
+      "cpu95": 4.9,
+      "gpu": 17.3391,
+      "gpu95": 18.5733,
+      "calls": 94,
+      "maxCalls": 94,
+      "triangles": 307724,
+      "maxTriangles": 307724,
+      "textures": 66,
+      "geometry": 78,
+      "residency": 96148156,
+      "body": 16385695,
+      "ready": 2661.7,
+      "samples": 622,
+      "gpuSamples": 622,
+      "over20": 386,
+      "over33": 4,
+      "turns": 0,
+      "maxInterval": 37,
+      "p99Series": [
+        25.1
+      ],
+      "gpuSeries": [
+        17.3391
+      ],
+      "gpu95Series": [
+        18.5733
+      ],
+      "fpsSeries": [
+        51.7622
+      ]
+    },
+    "J-Pastry": {
+      "runs": 1,
+      "size": [
+        1920,
+        1080
+      ],
+      "preset": "high",
+      "fps": 59.9995,
+      "median": 16.7,
+      "p95": 20.7,
+      "p99": 20.8,
+      "worst": 21,
+      "cpu": 1.3,
+      "cpu95": 2.4,
+      "gpu": 6.3572,
+      "gpu95": 7.2708,
+      "calls": 78,
+      "maxCalls": 78,
+      "triangles": 230706,
+      "maxTriangles": 230706,
+      "textures": 69,
+      "geometry": 82,
+      "residency": 96148156,
+      "body": 16385695,
+      "ready": 2324.2,
+      "samples": 720,
+      "gpuSamples": 720,
+      "over20": 76,
+      "over33": 0,
+      "turns": 0,
+      "maxInterval": 21,
+      "p99Series": [
+        20.8
+      ],
+      "gpuSeries": [
+        6.3572
+      ],
+      "gpu95Series": [
+        7.2708
+      ],
+      "fpsSeries": [
+        59.9995
+      ]
+    },
+    "Y-D": {
+      "runs": 1,
+      "size": [
+        1517,
+        853
+      ],
+      "preset": "auto",
+      "fps": 59.9995,
+      "median": 16.7,
+      "p95": 16.8,
+      "p99": 16.9,
+      "worst": 20.9,
+      "cpu": 2.5,
+      "cpu95": 3.7,
+      "gpu": 11.9953,
+      "gpu95": 12.9889,
+      "calls": 94,
+      "maxCalls": 94,
+      "triangles": 307724,
+      "maxTriangles": 307724,
+      "textures": 66,
+      "geometry": 78,
+      "residency": 96148156,
+      "body": 16385695,
+      "ready": 2428.6,
+      "samples": 720,
+      "gpuSamples": 720,
+      "over20": 2,
+      "over33": 0,
+      "turns": 0,
+      "maxInterval": 20.9,
+      "p99Series": [
+        16.9
+      ],
+      "gpuSeries": [
+        11.9953
+      ],
+      "gpu95Series": [
+        12.9889
+      ],
+      "fpsSeries": [
+        59.9995
+      ]
+    },
+    "Y-Pastry": {
+      "runs": 1,
+      "size": [
+        1517,
+        853
+      ],
+      "preset": "auto",
+      "fps": 60.0,
+      "median": 16.7,
+      "p95": 16.8,
+      "p99": 17.5,
+      "worst": 21.4,
+      "cpu": 1.5,
+      "cpu95": 2.5,
+      "gpu": 3.8164,
+      "gpu95": 5.2315,
+      "calls": 78,
+      "maxCalls": 78,
+      "triangles": 230706,
+      "maxTriangles": 230706,
+      "textures": 69,
+      "geometry": 82,
+      "residency": 96148156,
+      "body": 16385695,
+      "ready": 2459.1,
+      "samples": 720,
+      "gpuSamples": 720,
+      "over20": 1,
+      "over33": 0,
+      "turns": 0,
+      "maxInterval": 21.4,
+      "p99Series": [
+        17.5
+      ],
+      "gpuSeries": [
+        3.8164
+      ],
+      "gpu95Series": [
+        5.2315
+      ],
+      "fpsSeries": [
+        60.0
+      ]
+    }
+  },
+  "diagnostics": {
+    "G-Pastry": {
+      "runs": 1,
+      "size": [
+        1440,
+        900
+      ],
+      "preset": "balanced",
+      "fps": 59.9995,
+      "median": 16.7,
+      "p95": 16.8,
+      "p99": 17,
+      "worst": 18.4,
+      "cpu": 1.4,
+      "cpu95": 2.1,
+      "gpu": 3.7618,
+      "gpu95": 4.9067,
+      "calls": 77,
+      "maxCalls": 77,
+      "triangles": 230646,
+      "maxTriangles": 230646,
+      "textures": 68,
+      "geometry": 80,
+      "residency": 96148156,
+      "body": 16385695,
+      "ready": 2299.3,
+      "samples": 720,
+      "gpuSamples": 720,
+      "over20": 0,
+      "over33": 0,
+      "turns": 0,
+      "maxInterval": 18.4,
+      "p99Series": [
+        17
+      ],
+      "gpuSeries": [
+        3.7618
+      ],
+      "gpu95Series": [
+        4.9067
+      ],
+      "fpsSeries": [
+        59.9995
+      ]
+    },
+    "J-Pastry": {
+      "runs": 1,
+      "size": [
+        1440,
+        900
+      ],
+      "preset": "high",
+      "fps": 60.0,
+      "median": 16.7,
+      "p95": 16.8,
+      "p99": 17.5,
+      "worst": 33.4,
+      "cpu": 1.5,
+      "cpu95": 2.8,
+      "gpu": 3.8789,
+      "gpu95": 5.2537,
+      "calls": 78,
+      "maxCalls": 78,
+      "triangles": 230706,
+      "maxTriangles": 230706,
+      "textures": 68,
+      "geometry": 81,
+      "residency": 96148156,
+      "body": 16385695,
+      "ready": 2511.1,
+      "samples": 720,
+      "gpuSamples": 720,
+      "over20": 2,
+      "over33": 1,
+      "turns": 0,
+      "maxInterval": 33.4,
+      "p99Series": [
+        17.5
+      ],
+      "gpuSeries": [
+        3.8789
+      ],
+      "gpu95Series": [
+        5.2537
+      ],
+      "fpsSeries": [
+        60.0
+      ]
+    },
+    "K-Pastry": {
+      "runs": 1,
+      "size": [
+        1440,
+        900
+      ],
+      "preset": "balanced",
+      "fps": 60.0003,
+      "median": 16.7,
+      "p95": 20.8,
+      "p99": 20.9,
+      "worst": 25.1,
+      "cpu": 1.4,
+      "cpu95": 2.8,
+      "gpu": 4.1527,
+      "gpu95": 5.9374,
+      "calls": 75,
+      "maxCalls": 75,
+      "triangles": 216432,
+      "maxTriangles": 216432,
+      "textures": 68,
+      "geometry": 78,
+      "residency": 96148156,
+      "body": 16385695,
+      "ready": 2120.4,
+      "samples": 721,
+      "gpuSamples": 721,
+      "over20": 55,
+      "over33": 0,
+      "turns": 0,
+      "maxInterval": 25.1,
+      "p99Series": [
+        20.9
+      ],
+      "gpuSeries": [
+        4.1527
+      ],
+      "gpu95Series": [
+        5.9374
+      ],
+      "fpsSeries": [
+        60.0003
+      ]
+    },
+    "P-Pastry": {
+      "runs": 1,
+      "size": [
+        1440,
+        900
+      ],
+      "preset": "balanced",
+      "fps": 60.0,
+      "median": 16.7,
+      "p95": 16.8,
+      "p99": 17,
+      "worst": 18.2,
+      "cpu": 1.3,
+      "cpu95": 2.1,
+      "gpu": 3.8929,
+      "gpu95": 5.272,
+      "calls": 77,
+      "maxCalls": 77,
+      "triangles": 217584,
+      "maxTriangles": 217584,
+      "textures": 68,
+      "geometry": 80,
+      "residency": 96148156,
+      "body": 16385695,
+      "ready": 2330.5,
+      "samples": 720,
+      "gpuSamples": 720,
+      "over20": 0,
+      "over33": 0,
+      "turns": 0,
+      "maxInterval": 18.2,
+      "p99Series": [
+        17
+      ],
+      "gpuSeries": [
+        3.8929
+      ],
+      "gpu95Series": [
+        5.272
+      ],
+      "fpsSeries": [
+        60.0
+      ]
+    },
+    "S-Pastry": {
+      "runs": 1,
+      "size": [
+        1440,
+        900
+      ],
+      "preset": "balanced",
+      "fps": 59.999,
+      "median": 16.7,
+      "p95": 16.8,
+      "p99": 17.3,
+      "worst": 17.9,
+      "cpu": 1.3,
+      "cpu95": 2.1,
+      "gpu": 4.4139,
+      "gpu95": 5.6618,
+      "calls": 77,
+      "maxCalls": 77,
+      "triangles": 229106,
+      "maxTriangles": 229106,
+      "textures": 68,
+      "geometry": 80,
+      "residency": 96148156,
+      "body": 16385695,
+      "ready": 2345.4,
+      "samples": 720,
+      "gpuSamples": 720,
+      "over20": 0,
+      "over33": 0,
+      "turns": 0,
+      "maxInterval": 17.9,
+      "p99Series": [
+        17.3
+      ],
+      "gpuSeries": [
+        4.4139
+      ],
+      "gpu95Series": [
+        5.6618
+      ],
+      "fpsSeries": [
+        59.999
+      ]
+    },
+    "T-Pastry": {
+      "runs": 1,
+      "size": [
+        1440,
+        900
+      ],
+      "preset": "balanced",
+      "fps": 59.9998,
+      "median": 16.7,
+      "p95": 16.8,
+      "p99": 17.3,
+      "worst": 19.4,
+      "cpu": 1.3,
+      "cpu95": 2.4,
+      "gpu": 3.6907,
+      "gpu95": 4.8274,
+      "calls": 78,
+      "maxCalls": 78,
+      "triangles": 230706,
+      "maxTriangles": 230706,
+      "textures": 68,
+      "geometry": 81,
+      "residency": 95383500,
+      "body": 15301265,
+      "ready": 2207.8,
+      "samples": 721,
+      "gpuSamples": 721,
+      "over20": 0,
+      "over33": 0,
+      "turns": 0,
+      "maxInterval": 19.4,
+      "p99Series": [
+        17.3
+      ],
+      "gpuSeries": [
+        3.6907
+      ],
+      "gpu95Series": [
+        4.8274
+      ],
+      "fpsSeries": [
+        59.9998
+      ]
+    },
+    "V-Pastry": {
+      "runs": 1,
+      "size": [
+        1440,
+        900
+      ],
+      "preset": "balanced",
+      "fps": 60.0,
+      "median": 16.7,
+      "p95": 16.8,
+      "p99": 17.5,
+      "worst": 22,
+      "cpu": 1.4,
+      "cpu95": 2.1,
+      "gpu": 3.8858,
+      "gpu95": 4.792,
+      "calls": 78,
+      "maxCalls": 78,
+      "triangles": 230706,
+      "maxTriangles": 230706,
+      "textures": 68,
+      "geometry": 81,
+      "residency": 101390980,
+      "body": 15662567,
+      "ready": 2622.6,
+      "samples": 720,
+      "gpuSamples": 720,
+      "over20": 1,
+      "over33": 0,
+      "turns": 0,
+      "maxInterval": 22,
+      "p99Series": [
+        17.5
+      ],
+      "gpuSeries": [
+        3.8858
+      ],
+      "gpu95Series": [
+        4.792
+      ],
+      "fpsSeries": [
+        60.0
+      ]
+    },
+    "W-Pastry": {
+      "runs": 1,
+      "size": [
+        1440,
+        900
+      ],
+      "preset": "balanced",
+      "fps": 60.0,
+      "median": 16.7,
+      "p95": 16.8,
+      "p99": 17.5,
+      "worst": 25,
+      "cpu": 1.4,
+      "cpu95": 2.3,
+      "gpu": 3.8657,
+      "gpu95": 5.4921,
+      "calls": 78,
+      "maxCalls": 78,
+      "triangles": 230706,
+      "maxTriangles": 230706,
+      "textures": 68,
+      "geometry": 81,
+      "residency": 96148156,
+      "body": 16385695,
+      "ready": 6812,
+      "samples": 720,
+      "gpuSamples": 720,
+      "over20": 1,
+      "over33": 0,
+      "turns": 0,
+      "maxInterval": 25,
+      "p99Series": [
+        17.5
+      ],
+      "gpuSeries": [
+        3.8657
+      ],
+      "gpu95Series": [
+        5.4921
+      ],
+      "fpsSeries": [
+        60.0
+      ]
+    },
+    "Y-Pastry": {
+      "runs": 1,
+      "size": [
+        1440,
+        900
+      ],
+      "preset": "auto",
+      "fps": 60.0003,
+      "median": 16.7,
+      "p95": 16.8,
+      "p99": 16.9,
+      "worst": 17.7,
+      "cpu": 1.3,
+      "cpu95": 1.8,
+      "gpu": 3.8085,
+      "gpu95": 5.1134,
+      "calls": 78,
+      "maxCalls": 78,
+      "triangles": 230706,
+      "maxTriangles": 230706,
+      "textures": 68,
+      "geometry": 81,
+      "residency": 96148156,
+      "body": 16385695,
+      "ready": 2330.9,
+      "samples": 721,
+      "gpuSamples": 721,
+      "over20": 0,
+      "over33": 0,
+      "turns": 0,
+      "maxInterval": 17.7,
+      "p99Series": [
+        16.9
+      ],
+      "gpuSeries": [
+        3.8085
+      ],
+      "gpu95Series": [
+        5.1134
+      ],
+      "fpsSeries": [
+        60.0003
+      ]
+    },
+    "J-D": {
+      "runs": 1,
+      "size": [
+        1440,
+        900
+      ],
+      "preset": "high",
+      "fps": 59.9996,
+      "median": 16.7,
+      "p95": 16.9,
+      "p99": 17.1,
+      "worst": 18.1,
+      "cpu": 2.3,
+      "cpu95": 3.8,
+      "gpu": 12.5098,
+      "gpu95": 13.4821,
+      "calls": 94,
+      "maxCalls": 94,
+      "triangles": 307724,
+      "maxTriangles": 307724,
+      "textures": 65,
+      "geometry": 76,
+      "residency": 96148156,
+      "body": 16385695,
+      "ready": 6799.8,
+      "samples": 900,
+      "gpuSamples": 900,
+      "over20": 0,
+      "over33": 0,
+      "turns": 0,
+      "maxInterval": 18.1,
+      "p99Series": [
+        17.1
+      ],
+      "gpuSeries": [
+        12.5098
+      ],
+      "gpu95Series": [
+        13.4821
+      ],
+      "fpsSeries": [
+        59.9996
+      ]
+    },
+    "V-D": {
+      "runs": 1,
+      "size": [
+        1440,
+        900
+      ],
+      "preset": "balanced",
+      "fps": 59.9996,
+      "median": 16.7,
+      "p95": 16.8,
+      "p99": 17,
+      "worst": 17.5,
+      "cpu": 2.1,
+      "cpu95": 3.2,
+      "gpu": 12.7262,
+      "gpu95": 13.6159,
+      "calls": 94,
+      "maxCalls": 94,
+      "triangles": 307724,
+      "maxTriangles": 307724,
+      "textures": 65,
+      "geometry": 76,
+      "residency": 101390980,
+      "body": 15662567,
+      "ready": 2261.7,
+      "samples": 900,
+      "gpuSamples": 900,
+      "over20": 0,
+      "over33": 0,
+      "turns": 0,
+      "maxInterval": 17.5,
+      "p99Series": [
+        17
+      ],
+      "gpuSeries": [
+        12.7262
+      ],
+      "gpu95Series": [
+        13.6159
+      ],
+      "fpsSeries": [
+        59.9996
+      ]
+    },
+    "Y-D": {
+      "runs": 1,
+      "size": [
+        1440,
+        900
+      ],
+      "preset": "auto",
+      "fps": 59.9333,
+      "median": 16.7,
+      "p95": 16.8,
+      "p99": 16.9,
+      "worst": 33.4,
+      "cpu": 2.1,
+      "cpu95": 3.4,
+      "gpu": 12.6584,
+      "gpu95": 13.5225,
+      "calls": 94,
+      "maxCalls": 94,
+      "triangles": 307724,
+      "maxTriangles": 307724,
+      "textures": 65,
+      "geometry": 76,
+      "residency": 96148156,
+      "body": 16385695,
+      "ready": 2300.5,
+      "samples": 899,
+      "gpuSamples": 899,
+      "over20": 1,
+      "over33": 1,
+      "turns": 0,
+      "maxInterval": 33.4,
+      "p99Series": [
+        16.9
+      ],
+      "gpuSeries": [
+        12.6584
+      ],
+      "gpu95Series": [
+        13.5225
+      ],
+      "fpsSeries": [
+        59.9333
+      ]
+    }
+  },
+  "groups": {
+    "B-D": {
+      "runs": 3,
+      "size": [
+        1440,
+        900
+      ],
+      "preset": "balanced",
+      "fps": 59.975,
+      "median": 16.7,
+      "p95": 16.8,
+      "p99": 16.9,
+      "worst": 41.6,
+      "cpu": 2,
+      "cpu95": 3.4,
+      "gpu": 12.8722,
+      "gpu95": 14.2925,
+      "calls": 95,
+      "maxCalls": 95,
+      "triangles": 308032,
+      "maxTriangles": 308032,
+      "textures": 63,
+      "geometry": 71,
+      "residency": 94400476,
+      "body": 15240374,
+      "ready": 2306.2,
+      "samples": 10791,
+      "gpuSamples": 10791,
+      "over20": 18,
+      "over33": 7,
+      "turns": 0,
+      "maxInterval": 55,
+      "p99Series": [
+        17,
+        16.9,
+        16.9
+      ],
+      "gpuSeries": [
+        12.8722,
+        12.882,
+        12.6809
+      ],
+      "gpu95Series": [
+        14.148,
+        14.4873,
+        14.2925
+      ],
+      "fpsSeries": [
+        59.975,
+        59.8792,
+        59.9832
+      ]
+    },
+    "B-F": {
+      "runs": 3,
+      "size": [
+        1440,
+        900
+      ],
+      "preset": "balanced",
+      "fps": 59.7876,
+      "median": 16.7,
+      "p95": 16.8,
+      "p99": 17,
+      "worst": 99.9,
+      "cpu": 2.6,
+      "cpu95": 4.6,
+      "gpu": 9.7723,
+      "gpu95": 11.4724,
+      "calls": 132,
+      "maxCalls": 132,
+      "triangles": 306376,
+      "maxTriangles": 306376,
+      "textures": 66,
+      "geometry": 77,
+      "residency": 94400476,
+      "body": 15240374,
+      "ready": 2212.8,
+      "samples": 10770,
+      "gpuSamples": 10770,
+      "over20": 53,
+      "over33": 13,
+      "turns": 0,
+      "maxInterval": 104.8,
+      "p99Series": [
+        16.8,
+        17,
+        17.1
+      ],
+      "gpuSeries": [
+        9.7799,
+        9.7723,
+        9.7454
+      ],
+      "gpu95Series": [
+        11.1353,
+        11.9234,
+        11.4724
+      ],
+      "fpsSeries": [
+        59.9834,
+        59.7876,
+        59.6876
+      ]
+    },
+    "B-Pastry": {
+      "runs": 3,
+      "size": [
+        1440,
+        900
+      ],
+      "preset": "balanced",
+      "fps": 59.8417,
+      "median": 16.7,
+      "p95": 16.8,
+      "p99": 17.6,
+      "worst": 64.4,
+      "cpu": 1.3,
+      "cpu95": 2.8,
+      "gpu": 5.0278,
+      "gpu95": 6.8913,
+      "calls": 74,
+      "maxCalls": 74,
+      "triangles": 209956,
+      "maxTriangles": 209956,
+      "textures": 66,
+      "geometry": 76,
+      "residency": 94400476,
+      "body": 15240374,
+      "ready": 2203,
+      "samples": 10778,
+      "gpuSamples": 10778,
+      "over20": 32,
+      "over33": 11,
+      "turns": 0,
+      "maxInterval": 95.7,
+      "p99Series": [
+        18,
+        17.6,
+        17.5
+      ],
+      "gpuSeries": [
+        4.903,
+        5.0278,
+        5.2382
+      ],
+      "gpu95Series": [
+        6.639,
+        7.0001,
+        6.8913
+      ],
+      "fpsSeries": [
+        59.925,
+        59.8417,
+        59.8334
+      ]
+    },
+    "B-Walk": {
+      "runs": 3,
+      "size": [
+        1440,
+        900
+      ],
+      "preset": "balanced",
+      "fps": 59.8543,
+      "median": 16.7,
+      "p95": 16.8,
+      "p99": 16.9,
+      "worst": 91.6,
+      "cpu": 2.4,
+      "cpu95": 3.6,
+      "gpu": 10.3936,
+      "gpu95": 13.5553,
+      "calls": 105.5952,
+      "maxCalls": 118,
+      "triangles": 310311.7302,
+      "maxTriangles": 313430,
+      "textures": 63,
+      "geometry": 71,
+      "residency": 94400476,
+      "body": 15240374,
+      "ready": 2201.6,
+      "samples": 10780,
+      "gpuSamples": 10780,
+      "over20": 17,
+      "over33": 7,
+      "turns": 57,
+      "maxInterval": 154.2,
+      "p99Series": [
+        16.9,
+        16.9,
+        16.9
+      ],
+      "gpuSeries": [
+        10.3936,
+        10.2915,
+        10.6096
+      ],
+      "gpu95Series": [
+        13.5553,
+        13.3247,
+        13.7643
+      ],
+      "fpsSeries": [
+        59.8543,
+        59.9541,
+        59.8255
+      ]
+    },
+    "B-Wide": {
+      "runs": 3,
+      "size": [
+        1440,
+        900
+      ],
+      "preset": "balanced",
+      "fps": 59.9375,
+      "median": 16.7,
+      "p95": 16.8,
+      "p99": 16.8,
+      "worst": 58.2,
+      "cpu": 2.2,
+      "cpu95": 3.6,
+      "gpu": 9.3201,
+      "gpu95": 10.696,
+      "calls": 117,
+      "maxCalls": 117,
+      "triangles": 296508,
+      "maxTriangles": 296508,
+      "textures": 65,
+      "geometry": 75,
+      "residency": 94400476,
+      "body": 15240374,
+      "ready": 2241.6,
+      "samples": 10784,
+      "gpuSamples": 10784,
+      "over20": 12,
+      "over33": 8,
+      "turns": 0,
+      "maxInterval": 83.3,
+      "p99Series": [
+        16.9,
+        16.8,
+        16.8
+      ],
+      "gpuSeries": [
+        9.0611,
+        9.3201,
+        9.4893
+      ],
+      "gpu95Series": [
+        11.0632,
+        10.5431,
+        10.696
+      ],
+      "fpsSeries": [
+        59.771,
+        59.9375,
+        60.0
+      ]
+    },
+    "W-D": {
+      "runs": 3,
+      "size": [
+        1440,
+        900
+      ],
+      "preset": "balanced",
+      "fps": 59.9748,
+      "median": 16.7,
+      "p95": 16.8,
+      "p99": 17,
+      "worst": 41.6,
+      "cpu": 2.2,
+      "cpu95": 3.6,
+      "gpu": 12.7212,
+      "gpu95": 14.0365,
+      "calls": 94,
+      "maxCalls": 94,
+      "triangles": 307724,
+      "maxTriangles": 307724,
+      "textures": 65,
+      "geometry": 76,
+      "residency": 96148156,
+      "body": 16385695,
+      "ready": 2419.5,
+      "samples": 10750,
+      "gpuSamples": 10750,
+      "over20": 28,
+      "over33": 7,
+      "turns": 0,
+      "maxInterval": 558.1,
+      "p99Series": [
+        17.2,
+        17,
+        17
+      ],
+      "gpuSeries": [
+        13.0953,
+        12.7026,
+        12.7212
+      ],
+      "gpu95Series": [
+        14.6935,
+        13.941,
+        14.0365
+      ],
+      "fpsSeries": [
+        59.1543,
+        60.0,
+        59.9748
+      ]
+    },
+    "W-F": {
+      "runs": 3,
+      "size": [
+        1440,
+        900
+      ],
+      "preset": "balanced",
+      "fps": 60.0,
+      "median": 16.7,
+      "p95": 16.8,
+      "p99": 16.9,
+      "worst": 24.9,
+      "cpu": 2.9,
+      "cpu95": 4.5,
+      "gpu": 9.1323,
+      "gpu95": 10.3924,
+      "calls": 137,
+      "maxCalls": 137,
+      "triangles": 327174,
+      "maxTriangles": 327174,
+      "textures": 68,
+      "geometry": 82,
+      "residency": 96148156,
+      "body": 16385695,
+      "ready": 2324.2,
+      "samples": 10790,
+      "gpuSamples": 10790,
+      "over20": 6,
+      "over33": 2,
+      "turns": 0,
+      "maxInterval": 150.3,
+      "p99Series": [
+        16.9,
+        16.9,
+        16.8
+      ],
+      "gpuSeries": [
+        9.066,
+        9.1932,
+        9.1323
+      ],
+      "gpu95Series": [
+        10.258,
+        10.6927,
+        10.3924
+      ],
+      "fpsSeries": [
+        60.0,
+        59.8291,
+        60.0
+      ]
+    },
+    "W-Pastry": {
+      "runs": 3,
+      "size": [
+        1440,
+        900
+      ],
+      "preset": "balanced",
+      "fps": 59.9249,
+      "median": 16.7,
+      "p95": 16.8,
+      "p99": 18.7,
+      "worst": 50.1,
+      "cpu": 1.4,
+      "cpu95": 2.5,
+      "gpu": 4.2684,
+      "gpu95": 5.8049,
+      "calls": 78,
+      "maxCalls": 78,
+      "triangles": 230706,
+      "maxTriangles": 230706,
+      "textures": 68,
+      "geometry": 81,
+      "residency": 96148156,
+      "body": 16385695,
+      "ready": 2413.3,
+      "samples": 10792,
+      "gpuSamples": 10792,
+      "over20": 145,
+      "over33": 7,
+      "turns": 0,
+      "maxInterval": 58.3,
+      "p99Series": [
+        20.9,
+        17.4,
+        18.7
+      ],
+      "gpuSeries": [
+        4.5353,
+        3.9114,
+        4.2684
+      ],
+      "gpu95Series": [
+        6.113,
+        5.5567,
+        5.8049
+      ],
+      "fpsSeries": [
+        60.0002,
+        59.9166,
+        59.9249
+      ]
+    },
+    "W-Walk": {
+      "runs": 3,
+      "size": [
+        1440,
+        900
+      ],
+      "preset": "balanced",
+      "fps": 59.925,
+      "median": 16.7,
+      "p95": 16.8,
+      "p99": 16.9,
+      "worst": 50.1,
+      "cpu": 2.4,
+      "cpu95": 4.4,
+      "gpu": 10.6768,
+      "gpu95": 13.963,
+      "calls": 106.9008,
+      "maxCalls": 123,
+      "triangles": 315465.5556,
+      "maxTriangles": 334228,
+      "textures": 65,
+      "geometry": 76,
+      "residency": 96148156,
+      "body": 16385695,
+      "ready": 2369.1,
+      "samples": 10787,
+      "gpuSamples": 10787,
+      "over20": 30,
+      "over33": 7,
+      "turns": 57,
+      "maxInterval": 58.4,
+      "p99Series": [
+        16.9,
+        17,
+        16.9
+      ],
+      "gpuSeries": [
+        10.7051,
+        10.5718,
+        10.6768
+      ],
+      "gpu95Series": [
+        13.963,
+        14.0655,
+        13.7819
+      ],
+      "fpsSeries": [
+        59.925,
+        59.8625,
+        59.9751
+      ]
+    },
+    "W-Wide": {
+      "runs": 3,
+      "size": [
+        1440,
+        900
+      ],
+      "preset": "balanced",
+      "fps": 59.9459,
+      "median": 16.7,
+      "p95": 16.8,
+      "p99": 16.9,
+      "worst": 54.2,
+      "cpu": 2.3,
+      "cpu95": 4,
+      "gpu": 8.5857,
+      "gpu95": 10.3052,
+      "calls": 122,
+      "maxCalls": 122,
+      "triangles": 317306,
+      "maxTriangles": 317306,
+      "textures": 67,
+      "geometry": 80,
+      "residency": 96148156,
+      "body": 16385695,
+      "ready": 2368.6,
+      "samples": 10760,
+      "gpuSamples": 10760,
+      "over20": 32,
+      "over33": 14,
+      "turns": 0,
+      "maxInterval": 155.9,
+      "p99Series": [
+        17.1,
+        16.9,
+        16.9
+      ],
+      "gpuSeries": [
+        8.6481,
+        8.4062,
+        8.5857
+      ],
+      "gpu95Series": [
+        11.778,
+        9.7009,
+        10.3052
+      ],
+      "fpsSeries": [
+        59.3832,
+        59.9459,
+        59.975
+      ]
+    }
+  },
+  "release": {
+    "files": {
+      "assets/basis_transcoder-o4Hde_L7.js": "8478b5b6d6b74e7d3082b89f6417321d8d1dc0307f2b30d4484bb11b441696a1",
+      "assets/basis_transcoder-VXdx5NbI.wasm": "6cf17dc889352c42e9acf8897107978d127005fe3386c36a0e3845e27967630a",
+      "assets/BufferGeometryUtils-B2xa7L8b.js": "aa7beba3e6d3458b04d9cec47890378f8e28a2b93882a656a91c83c027af9e59",
+      "assets/fireplace/fireplace-v1.glb": "99d4ae6fc1b5d726cbd7ec71123ad9f60e9326737bfce99bb1da1b1445124ed8",
+      "assets/fireplace/LICENSES.md": "9160e570b3d08f70a631ea16594b6abac50e161ec8576cc347245eed6be82792",
+      "assets/fireside-XcCMnsko.js": "6a6e69ae619fa3db7b4f935683f1349110e6ab1614112689f0b7f7672133c3c5",
+      "assets/hearth/phase2b3d/v1/contact.png": "e4722123fc1c0d5e0642d9f808b622b7371bb7365c4d41ba3014d713838ae0ce",
+      "assets/hearth/phase2b3d/v1/indirect.png": "d59c506a0ac3f42c9edf4e2904c72e39d4b5fe38a3a655913d151e17b2089a44",
+      "assets/hearth/phase2b3d/v1/inventory.json": "a1e4e52ceaa426f81789521e1490ca1c2dc125f5e91656c82223eb1560a9dbde",
+      "assets/hearth/phase2b3d/v1/salon.glb": "3b2ed7ff653cbc5c731ebe0d0ccbfd34885c42ed2a1e521584ead1ae45ee86bd",
+      "assets/hearth/phase2b3d/v2/contact.png": "e4722123fc1c0d5e0642d9f808b622b7371bb7365c4d41ba3014d713838ae0ce",
+      "assets/hearth/phase2b3d/v2/indirect.png": "3d6743145d36356b94f8186ebf4c900533de68d7509dfd1f7d6e4399c27b6ebe",
+      "assets/hearth/phase2b3d/v2/inventory.json": "5affea6a11dab7ebbadb3121353f03b99fc5bb67f3c0f2f83eb6ea91d2135896",
+      "assets/hearth/phase2b3d/v2/salon.glb": "5f2d344e8d6ec007dbb58ec8302e7d3c8b1b1ce2bc3d9939b580c238a64035ed",
+      "assets/hearth/phase2b3d1/v1/extension/east.glb": "fc1df5167ad36b0f9534b6e3acf76d7654b6e3b03296300cffa762bd9f73c733",
+      "assets/hearth/phase2b3d1/v1/extension/east.png": "c7dec294cdc9a8157879ee61a850bc9e11645b30e762fed543f8dcf39568f204",
+      "assets/hearth/phase2b3d1/v1/extension/fen-contact.png": "4839e94d83637e547970b44c5bb68d18a93dd6427c6e896621a6d380a4efdba1",
+      "assets/hearth/phase2b3d1/v1/extension/fen.png": "a19e09c53deb9242ff24c60a03e05cf701a9e817ed4adb8aee8fa26f9918aeda",
+      "assets/hearth/phase2b3d1/v1/extension/placements.json": "e88e4b83141df24f98992db13bf76f3df6784541ce38306e3c0bc038a12bcf69",
+      "assets/hearth/phase2b3d1/v1/finish.ktx2": "4cfa81870df8182d08953bf0b9a9e31957707f74c716de5e331c3618f7a4dc89",
+      "assets/hearth/phase2b3d1/v1/finish.webp": "1c4c7be06229a8a5239a5fde46a8142a4c5fa2d2566217ba13426d7bf12abcbe",
+      "assets/hearth/phase2b3d1/v1/lighting/fen.png": "ae28af9f5b4362652d0454620e16fab94111eb08fc2d3cc67e19b39e390d82a4",
+      "assets/hearth/phase2b3d1/v1/lighting/indirect.png": "1b77c58aac152767955dfd0961e0b1b3f29796711e18292f9dce7e5e72b2999a",
+      "assets/hearth/phase2b3d1/v1/normal.ktx2": "b07f9aed93d6e5f49958f7e15d46b5407026c73107c56e0ce60fb3cf35f451e2",
+      "assets/hearth/phase2b3d1/v1/normal.webp": "71bbb430e75d12474b288965571c576d6f09139174b8514d7e0a295d40f1d23f",
+      "assets/hearth/phase2b3d1/v1/oak.ktx2": "e58ec621e8779d73da50f1ead386b4d5ebbf97f2dc3f2b0d45acdacf2064be1f",
+      "assets/hearth/phase2b3d1/v1/oak.webp": "4122183802519847ba6028212171b6f8211086ae6f9432f8cb4e5051026de1ae",
+      "assets/hearth/phase2b3d1/v1/pair.glb": "1855f61e3ff26436def8decc090d28d5d064142173b4d0bc54c79681e6dbe7b7",
+      "assets/hearth/phase2b3d1/v1/silk.webp": "d87aff1f900f7809c04b23a4df6c9a623cc2f1287372ff7f8679c2d4b293383f",
+      "assets/hearth/phase2b3e/v1/cut.webp": "71df5a3bf532672e78dc7e3de17fb4473aaaf3870addde0341ef5ef6c720e369",
+      "assets/hearth/phase2b3e/v1/merino.ktx2": "cdb15af14d1fe966c075ab5c747db96f4360cad8653f777f22d2137f2352665f",
+      "assets/hearth/phase2b3e/v1/merino.webp": "dbd5406aa403f0eda15c511442a5277179a61a7c8f12d4721134ccecdd41f2d2",
+      "assets/hearth/phase2b3e/v1/salon.ktx2": "fd24a0c931ebf77b75b348a077b15423f2a7cdd1f4313922fe4d8078ad1d4b56",
+      "assets/hearth/phase2b3e/v1/salon.webp": "83f0454b49f18bde41f62c12e3869aaa4e99b65016d90f932cccf52c9fba2511",
+      "assets/hearth/phase2b3e/v1/veneer.webp": "5a0dcc37587b008b138f93b828c73b770d82d364ea767e0f8d6c858ba9566394",
+      "assets/hearth/phase2b3f/v1/edition.json": "3d1d024d0252951f101391555fa5e62d910f121568bc169a1e15984a0c11b4da",
+      "assets/hearth/phase2b3f/v1/entrance.webp": "9c5ea6f030ddde1a2c7803b5af46d2cf395e70723ced7a442d4aa67882adec4e",
+      "assets/hearth/phase2b3f/v1/finish.webp": "4c1a22226c977fed0fb369ff0db3c57b57fb1a5814a1a8c5d80f3114ec19abd0",
+      "assets/hearth/phase2b3f/v1/merino.webp": "4d554b267b6f159b62ccc000061b06f65d678fe097e072b1985ea547e0ba3bcb",
+      "assets/hearth/phase2b3f/v1/normal.webp": "767418bf0cceb5bf64b5e9b12312c7d1a6ebf5455f5f957d0e5371b97b60f195",
+      "assets/hearth/phase2b3f/v1/oak.webp": "87e0ce45a2016475e5e29033934f646474f37cb332b4968f50bcb177665805d1",
+      "assets/hearth/phase2b3f/v1/salon.webp": "05d75e2a0e16fa2b3b1baf69574892e904e27bf21f9d4af74d963e91aac68f02",
+      "assets/index-BcO8AWRZ.js": "0e56b7119512eecdeb6436f08a365ea0261c180884f0bc305e31c25884aac0d0",
+      "assets/index-ZoWXU0Nv.css": "e6e92fb807f400dbd2a197f100d187e79d2569164d8f66b85803a85b2bd6c58b",
+      "assets/loaders-Uv3iADI0.js": "bca85702718ab2232563149243efd73553b5c6a098f013c73f207654934fbc25",
+      "assets/three-DbxxFC4J.js": "266e3909abcede555afb280c40f780f27bab4ab05662618fc14268aaef4f2213",
+      "assets/west/v1/beurre.glb": "9ff03d808c9aa48610d77bd4ea18d809460a9dbe57b56f601504aa07b9d87785",
+      "assets/west/v1/edition.json": "70566216d0a6269751844f51941d5f882df307a259b812c868e27b44bbbef458",
+      "assets/west/v1/entry-fond.webp": "7e3251be3b3e02859c36155f5a07f417bff7c4055c0bd5f8de94a578899e5eb4",
+      "assets/west/v1/entry-grain.webp": "8d893c34ea2f55a74f4ef6821382498abf919bb4d5b53f03168e13b651019f9c",
+      "assets/west/v1/fond.ktx2": "1feae223d91bca000e0134af6cb646277a181af2b7451dbd7c65ace5a2534f83",
+      "assets/west/v1/fond.webp": "400c87dffc7188cca835bac3e56cbde038d5d906a5ff5614ee15b554a51d99a3",
+      "assets/west/v1/grain.ktx2": "af19fcb872573d7fa6c67104a5743b822668691ce2ce3620b7f90991e08185cc",
+      "assets/west/v1/grain.webp": "2e824f74e0ed5d05932e364dd8c704acc7457b4799494578eaf0bb46b5dbc9ba",
+      "assets/west-CC6chmEr.js": "739d7d04a4f1362fb4364a4b0e45ef7055596350162f0948aaba49167e3847e1",
+      "favicon.svg": "3c3fbb7a3d276158169e56c8bcc77c806efacbf028af9c4d9c116b2f5e354e41",
+      "index.html": "6057cb6ad88a0a3f7ed89f98714afd87085983eb02274833334a69a0744b7ff9"
+    },
+    "verifiedRebuild": true,
+    "edition": "70566216d0a6269751844f51941d5f882df307a259b812c868e27b44bbbef458"
+  },
+  "method": "Three 60 s windows per condition. Median of per-trial statistics, total event counts. Draws and triangles sample every 15th draw. Untraced, foreground, private Windows desktop, AC, 1440x900, Balanced, DPR 1, 60 Hz app limit. Times in ms. Browser launch excluded from readiness.",
+  "keys": {
+    "B": "3F Progressive",
+    "W": "West",
+    "K": "Joinery only",
+    "P": "No food or serving batch",
+    "G": "No glass",
+    "S": "Without local accents and contacts",
+    "T": "Compact",
+    "V": "WebP",
+    "H": "Progressive High",
+    "J": "High",
+    "Y": "Automatic"
+  },
+  "worst": {
+    "B": {
+      "tag": "trials",
+      "variant": "B",
+      "view": "Walk",
+      "round": 3,
+      "file": "trials/B-Walk-3.json",
+      "sha256": "4c17707430cb2b5054c9224b8f87cfaf736d8ca93bd190dcd85bfc7ab5b513a0",
+      "preset": "balanced",
+      "size": [
+        1440,
+        900
+      ],
+      "seconds": 60.0079,
+      "samples": 3590,
+      "fps": 59.825456314918526,
+      "median": 16.69999999999709,
+      "p95": 16.800000000000182,
+      "p99": 16.900000000001455,
+      "worst": 154.1999999999971,
+      "cpu": 2.100000023841858,
+      "cpu95": 3.600000023841858,
+      "gpu": 10.609556999999999,
+      "gpu95": 13.764322,
+      "gpuSamples": 3590,
+      "calls": 105.62301587301587,
+      "maxCalls": 118,
+      "triangles": 310322.84126984124,
+      "maxTriangles": 313430,
+      "textures": 63,
+      "geometry": 71,
+      "residency": 94400476,
+      "body": 15240374,
+      "ready": 2201.599999964237,
+      "turns": 19,
+      "over20": 4,
+      "over33": 2,
+      "power": "Online",
+      "steps": [],
+      "longest": {
+        "frame": 743,
+        "ms": 154.1999999999971,
+        "timestamp": 17890.6,
+        "previousGpuMs": 11.376302,
+        "cpuMs": 3.5,
+        "previousCpuMs": 5.799999952316284
+      }
+    },
+    "W": {
+      "tag": "trials",
+      "variant": "W",
+      "view": "D",
+      "round": 1,
+      "file": "trials/W-D-1.json",
+      "sha256": "b76a46fb8648473e4ff4e6eded275b5cafd0953265092b416369eb963b0223d4",
+      "preset": "balanced",
+      "size": [
+        1440,
+        900
+      ],
+      "seconds": 60.01250000000001,
+      "samples": 3550,
+      "fps": 59.15434284524056,
+      "median": 16.69999999999709,
+      "p95": 16.80000000000291,
+      "p99": 17.200000000004366,
+      "worst": 558.0999999999985,
+      "cpu": 2.299999952316284,
+      "cpu95": 4.199999988079071,
+      "gpu": 13.095312,
+      "gpu95": 14.693489,
+      "gpuSamples": 3550,
+      "calls": 94,
+      "maxCalls": 94,
+      "triangles": 307724,
+      "maxTriangles": 307724,
+      "textures": 65,
+      "geometry": 76,
+      "residency": 96148156,
+      "body": 16385695,
+      "ready": 2332.300000011921,
+      "turns": 0,
+      "over20": 24,
+      "over33": 6,
+      "power": "Online",
+      "steps": [],
+      "longest": {
+        "frame": 2485,
+        "ms": 558.0999999999985,
+        "timestamp": 47965.5,
+        "previousGpuMs": 17.748385,
+        "cpuMs": 1.7000000476837158,
+        "previousCpuMs": 2.300000011920929
+      }
+    }
+  },
+  "resources": {
+    "preEdit": {
+      "encodedBody": 15239681,
+      "wireEstimate": 15249281,
+      "essential": 7937795,
+      "deferred": 7301886,
+      "textureEstimate": 94400476,
+      "requests": 32,
+      "glStorage": 65
+    },
+    "B": {
+      "encodedBody": 15240374,
+      "wireEstimate": 15249974,
+      "essential": 7938488,
+      "deferred": 7301886,
+      "textureEstimate": 94400476,
+      "requests": 32,
+      "glStorage": 65
+    },
+    "W": {
+      "encodedBody": 16385695,
+      "wireEstimate": 16397095,
+      "essential": 7999379,
+      "deferred": 8386316,
+      "textureEstimate": 96148156,
+      "requests": 38,
+      "glStorage": 69
+    },
+    "added": {
+      "encodedBody": 1145321,
+      "wireEstimate": 1147121,
+      "essential": 60891,
+      "deferred": 1084430,
+      "textureEstimate": 1747680,
+      "requests": 6,
+      "glStorage": 4
+    },
+    "requests": {
+      "/assets/west-CC6chmEr.js": 6259,
+      "/assets/west/v1/beurre.glb": 24016,
+      "/assets/west/v1/entry-fond.webp": 26112,
+      "/assets/west/v1/entry-grain.webp": 4504,
+      "/assets/west/v1/fond.ktx2": 909002,
+      "/assets/west/v1/grain.ktx2": 175428
+    },
+    "maps": [
+      {
+        "key": 185,
+        "image": 184,
+        "name": "West / walnut, stone and pastry",
+        "width": 1024,
+        "height": 1024,
+        "levels": 11,
+        "bytes": 1398128,
+        "format": "BC7",
+        "space": "srgb",
+        "refs": [
+          "MeshBasicMaterial/186/map"
+        ]
+      },
+      {
+        "key": 188,
+        "image": 187,
+        "name": "West / slope and roughness",
+        "width": 512,
+        "height": 512,
+        "levels": 10,
+        "bytes": 349552,
+        "format": "BC7",
+        "space": "data",
+        "refs": [
+          "MeshBasicMaterial/186/alphaMap"
+        ]
+      }
+    ],
+    "additionalStorage": [
+      [
+        "8c43",
+        384,
+        384,
+        9.584962500721156
+      ],
+      [
+        "8058",
+        192,
+        192,
+        8.584962500721156
+      ],
+      [
+        "8e8d",
+        1024,
+        1024,
+        11
+      ],
+      [
+        "8e8c",
+        512,
+        512,
+        10
+      ]
+    ],
+    "meaning": "Encoded HTTP body. Deferred includes Basis and all KTX2 maps. Wire includes browser-estimated protocol overhead. Residency estimates count mip levels, not driver overhead."
+  },
+  "comparison": {
+    "order": [
+      "preEdit",
+      "west",
+      "approved3C"
+    ],
+    "identicalProgressive": 10,
+    "unchangedFireside": true,
+    "matchedViews": 10,
+    "matchedHD": 3,
+    "sha256": {
+      "A": [
+        "6b0e4e96fba6188cd2e28009259acecaa7a73cf59e86f6b2b4f80149dcd30466",
+        "345da4c03b1edb8c9ac48f31b7124e0f33d7bb129ac1ee1024e678b421d8eed5",
+        "f397b45ead70f43a12cc05b23e44aaede44cdf5eeb6f5f77aad2d48f62c81b60"
+      ],
+      "D": [
+        "e266b8167f6c9a19530703c049947dc1a19faac5c7d24ca9c388a9fd50a8bb5d",
+        "e266b8167f6c9a19530703c049947dc1a19faac5c7d24ca9c388a9fd50a8bb5d",
+        "d04eb4a5ce2346ceee8ef034cc6ac6f710705ab26b549847e10e01d6dd8c96c6"
+      ],
+      "F": [
+        "2d9ee23154da3533a28e59c5144e4d9c0f62d20112fbfbcf10593d0e68ae5282",
+        "34bcd50b4b3f2d53940dea40d2091c67b61f2311e0543f1162426f14abf32785",
+        "5ab57e78dca73ed36897455b083793c9dec9ffea379f66424a796aa4c81c2a25"
+      ],
+      "Approach": [
+        "50a136a3a0aae1fc886ad2ba1d21ac429821c613d5ff7a413e364c01b6b34597",
+        "77de5b14a366e356352e180b376ede857ebb00698c3c51cffdc071a5d0366ebf",
+        "c8799e2c04e72abf21a6150584b5b16a6ade437c543ba1ec005af332e6586d1c"
+      ],
+      "Counter": [
+        "8ec0a8107b3edc32c0723bfd4d4baee55e07fb3ad1bc4f6df7a68335a94ca5d5",
+        "e16a1a4bf23cec7ee41e406399af7246daabd66bc727f0e83246a54b1c76fcc8",
+        "fc3a4ddca3e642db6e2bb1f006465bd5b19c1f4983dd21739814ffae54c43345"
+      ],
+      "Pastry": [
+        "92db87163b91f5ff44be6705be6448c82f999d4c51dfe233e1a6b8c5ff5b2176",
+        "5e4e227602fb9fe8f37e7ff865ced1d3d2e4049877929829830cb3eab455bd26",
+        "3974f173dbacb746e4bb12ac32d4a8c2f2823b987a5bb3f8e7e12ef02c6824ee"
+      ],
+      "Glass": [
+        "9d03c236c940d1cd92bbd6790d730b303ea30ca05428fdbb48b3d75563014047",
+        "7b74d6d1692c4df0f111c5ee0b12fb939f1d1d6fef486b68db9990a537803310",
+        "49cb7d7c90dba3df004e928a62b515c45a4b1397d0dc282612b24152b4c83698"
+      ],
+      "Joinery": [
+        "3ec88b1ef17cde98ff991909f54a2748b2cbb69a32b427ee2aa82c5e82e9f12e",
+        "2b1e140cf9f2f9079b63b8d1b4ea8314eeefc977937768e6a9ed0ab556790ee8",
+        "417a2b0f9066a543a0e9df83181c381d997b7d4f380b798f87b9da9a9130d55e"
+      ],
+      "Contact": [
+        "e41d693184d6567041ed1874be01bbdf774c790accd25b5b575335e363019ab6",
+        "bd7b3ffd73667a49685ab2ea7a7fd54b6a915dfb9413f0a8f22542c6f59b5bc6",
+        "593638dcdb7ef1b9a3459f1da49ab696975f4051fcaedbf26dd5f2d441210418"
+      ],
+      "Wide": [
+        "e73dccb48a05d7dac69f5873f1f166a07230cdff980eef5930cb3396c4e1cc25",
+        "96356151c2e5e046efcffdd73c34dc065ca5e9fd04b93eb9753c529bdd251423",
+        "1cd83f3912d4f534579fade39c8622c388581d9aad17c7a7e6b1903fa701d697"
+      ],
+      "F1080": [
+        "98b4ec84005c196d725790bd938d01cb87b583fd222c58f1228ff36337a1de06",
+        "a3be5a03fc94b926297f3ce2c2c0e702826a81a1aba9d94ff03f2391df867619",
+        "f7b5070ba2b95b6a4203d0ef1bbd9017bb469bf08add2cb66745018760f630c7"
+      ],
+      "Counter1080": [
+        "c5725b9043db7abdcf71fb3cd0c57d0578ef6f26972ecbd548030482f8369762",
+        "87de70ea97f7264b92dcfd881d01dd3bc3a27705a9292cbea18ffd1421048b75",
+        "8ff27aea2925d067934e01234b6781c983a0cdaf7a654a6150c948f2b229c51b"
+      ],
+      "Pastry1080": [
+        "3c46c17ad8071435c0814a069d6a4e16f58f64908927f2b91ac688a74ff14361",
+        "380558fc865ca0a62251dbf42e2994689dbbbec90f434129ebb3830546829d33",
+        "c661b2634bf74c428c4ab3e33386fb06d09a365cec080f6890e94bf309a0f280"
+      ]
+    }
+  },
+  "geometry": {
+    "placed": 374786,
+    "runtime": 21058,
+    "removedInstances": 20,
+    "reductionPct": 94.381,
+    "batches": {
+      "walnut": 6656,
+      "vitrine": 1028,
+      "service": 11714,
+      "glass": 60,
+      "contact": 1600
+    }
+  },
+  "placement": {
+    "spans": 334,
+    "checks": 345,
+    "injected": [
+      {
+        "object": "croissant0",
+        "support": "paper-1",
+        "axis": "Z",
+        "gapMm": 10.0,
+        "toleranceMm": 0.45,
+        "socketMm": 0.0,
+        "status": "floating"
+      },
+      {
+        "object": "roll1",
+        "support": "paper1",
+        "axis": "Z",
+        "gapMm": -5.0,
+        "toleranceMm": 0.45,
+        "socketMm": 0.0,
+        "status": "penetration"
+      },
+      {
+        "object": "plate1/2",
+        "support": "shelf",
+        "axis": "Z",
+        "gapMm": 8.0,
+        "toleranceMm": 0.45,
+        "socketMm": 0.0,
+        "status": "floating"
+      },
+      {
+        "object": "front",
+        "support": "glazing channel",
+        "gapMm": 7.9999,
+        "toleranceMm": 0.5,
+        "status": "misaligned"
+      },
+      {
+        "object": "carcass",
+        "support": "plinth",
+        "axis": "Z",
+        "gapMm": 14.0,
+        "toleranceMm": 0.45,
+        "socketMm": 0.0,
+        "status": "floating"
+      },
+      {
+        "object": "boss-4/1",
+        "support": "field-4",
+        "axis": "X",
+        "gapMm": -6.4997,
+        "toleranceMm": 0.45,
+        "socketMm": 0.55,
+        "status": "penetration"
+      }
+    ],
+    "colliders": 79,
+    "unchangedViews": [
+      "A",
+      "D",
+      "F",
+      "Approach",
+      "Counter",
+      "Pastry",
+      "Glass",
+      "Joinery",
+      "Contact",
+      "Wide"
+    ],
+    "seats": [
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ]
+  },
+  "checks": {
+    "cameraDelta": {
+      "measured": -0.151,
+      "limit": 0.75,
+      "comparison": "<=",
+      "pass": true
+    },
+    "delta": {
+      "measured": 0.2832,
+      "limit": 0.75,
+      "comparison": "<=",
+      "pass": true
+    },
+    "gpu": {
+      "measured": 12.7212,
+      "limit": 14,
+      "comparison": "<=",
+      "pass": true
+    },
+    "gpu95": {
+      "measured": 14.0365,
+      "limit": 15.5,
+      "comparison": "<",
+      "pass": true
+    },
+    "p99": {
+      "measured": 18.7,
+      "limit": 18,
+      "comparison": "<=",
+      "pass": false
+    },
+    "everyP99": {
+      "measured": 20.9,
+      "limit": 18,
+      "comparison": "<=",
+      "pass": false
+    },
+    "calls": {
+      "measured": 5,
+      "limit": 8,
+      "comparison": "<=",
+      "pass": true
+    },
+    "triangles": {
+      "measured": 20798,
+      "limit": 25000,
+      "comparison": "<=",
+      "pass": true
+    },
+    "texture": {
+      "measured": 1747680,
+      "limit": 6291456,
+      "comparison": "<=",
+      "pass": true
+    },
+    "essential": {
+      "measured": 60891,
+      "limit": 209715.2,
+      "comparison": "<=",
+      "pass": true
+    },
+    "deferred": {
+      "measured": 1084430,
+      "limit": 1310720.0,
+      "comparison": "<=",
+      "pass": true
+    },
+    "extraPasses": {
+      "measured": 0,
+      "limit": 0,
+      "comparison": "<=",
+      "pass": true
+    }
+  },
+  "acceptance": "Largest matched difference between group medians. Signed changes. Frame interval p99 is also checked in every individual west run. Zero additional scene passes by design review.",
+  "decision": "CONDITIONALLY APPROVE",
+  "next": "Retain this local visual edition. Hold further expansion for close-view pacing work and a second-device check.",
+  "pacingNote": "At the glass West reached 20.9, 17.4 and 18.7 ms p99. The primary 558.1 ms pause at D has no trace. Separate 533–562 ms stalls in both versions overlapped Chromium’s CollectDawnInfo near 120 seconds. The shorter misses remain unresolved.",
+  "traceNote": "The walking trace recorded 545.9 ms, the West close-up 532.6 ms and Progressive close-up 561.9 ms. Their GPU collection calls lasted 543.6, 541.7 and 561.2 ms. Starts were 119.586, 119.666 and 119.648 s after the recorded harness start. Absolute clock drift stayed below 0.13 ms with no reported loss, visibility change, new network resources, shader links, uploads or readbacks during those probes. The close West probe observed 13 draws over 20 ms. Four included one browser callback interval over 20 ms. The instrumented p99 was only 17.7 ms. A joinery-only diagnostic also reached 20.9 ms p99 without any display. Removing the glass alone cannot establish a fix. Preserve the earlier 3F evidence and qualify the short misses independently.",
+  "preservation": {
+    "accepted": "b5f766723c9ad7d403ab907da5d23904730484c9f3f4ddb66c069d02b6a3c758",
+    "previousInventory": 126,
+    "publication": false,
+    "parentVerified": true,
+    "previousObjects": 101,
+    "parentMatchesLocal": true,
+    "localOnlyDeep": 130,
+    "pins": 110,
+    "protectedObjects": 105,
+    "inventoryBytes": 1695161708,
+    "receivingPendingBytes": 220980505,
+    "receiptAppliesTo": "2B.3F.1D only",
+    "exchangeStatus": "Mismatch expected. The accepted manifest predates four new protected paths. No incoming handoff. No shared changes.",
+    "edition": "blender/authored/phase2b3g1/r2/West-Counter-G1-r2.blend",
+    "packedImages": 56,
+    "matchedMatrices": 80,
+    "initialStudy": "Retained in place. Image_16 had no users and was dropped on first save. R2 uses fake users. GLB bytes match.",
+    "working": "b5edd7f90835f64959a065e4301ead1bbb84df2ac717dd5ea1545174a3b4572a",
+    "source": "191e04bcbd71febfe1d084bd5e4073c6ab5893034cfa75914cecd3b678f9d085",
+    "selection": "963b0a9bf850c5f0a55995d2d98e5902a595460589b2eb356b15d0e4d69aea40"
+  },
+  "scope": "Local working tree derived from ae7b4bfa0fcafb5080fd854ed310ee9aac5245d3. Original 3C references, guest counter and small display only. No automatic promotion or new shared baseline.",
+  "secondary": "Pending independent G.1 qualification on WINTER-SECONDARY.",
+  "verification": [
+    [
+      "Build and unit tests",
+      "TypeScript passed. 34 tests passed. All 57 build hashes match."
+    ],
+    [
+      "Browser regression",
+      "41 passed including navigation, fallback and disposal."
+    ],
+    [
+      "Support and timing",
+      "19 utility tests, 345 checks and 6 injected faults passed."
+    ],
+    [
+      "Handoff and recovery",
+      "23 handoff and 7 preservation tests passed."
+    ],
+    [
+      "Artwork",
+      "130 verified locally. R2 matches 56 images and 80 matrices."
+    ],
+    [
+      "Parent baseline",
+      "126 files and 101 stored objects verified. Four local additions."
+    ]
+  ],
+  "qualification": {
+    "minutes": 30,
+    "traceRuns": 3,
+    "extraDiagnostics": 12,
+    "widescreenDiagnostics": 6,
+    "boot": 18,
+    "powerChanges": 0,
+    "units": "ms, bytes and counts",
+    "browserTests": 41,
+    "applicationTests": 34,
+    "handoffTests": 23,
+    "preservationTests": 7,
+    "toolsTests": 19,
+    "scope": "Browser regression headless. Timing on hardware-accelerated headed Chromium on a separate desktop."
+  },
+  "evidence": {
+    "index": "INDEX.md",
+    "hashes": "SHA256SUMS",
+    "viewer": "Compare.html",
+    "campaign": "West-3G1-1798860044040",
+    "qualificationSHA256": "d9bb083138e8f3275201673961e7e1f588f57f1554d7dd420829f940884295ec"
+  }
+}

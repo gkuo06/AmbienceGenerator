@@ -1,6 +1,14 @@
 # L’hiver — World 01 design
 
-Updated 31 December 2026 for Phase 2B.3F. This describes the playable version, authored fireplace and separate offline art direction.
+Updated 1 January 2027 for Phase 2B.3G.1. This describes the playable version, authored fireplace and separate offline art direction.
+
+## Phase 2B.3G.1 · Looking across the west counter
+
+The [west study](../PHASE2B3G1.md) keeps the approved room, slab height and aisle. Oiled walnut on the guest side echoes the fireside shelves. Use warm brass sparingly at the pulls, foot rail and glass supports. Let the front fall into shade below the stone. Cool window reflections belong on the ledge and thin edges of the case. Preserve the light at the fireplace. Existing stools, equipment and back service cabinetry remain in place.
+
+Separate the buttery pastry on paper from the smaller plated cakes. Leave enough space to see each curve, its shadow and the name card. Judge the silhouette while approaching from the central aisle. Low and close diagnostic views help check contacts. The original 3C scene supplies the scale and the offline light reference. The [G.1 copy](../blender/phase2b3g1/README.md) holds the walnut and linked scan study.
+
+The entire counter arrives with its final geometry. Higher-density finishes can replace two compact maps without moving the food. Keep a single shared opaque material, local highlights and a small transparent batch. Avoid changing room light to compensate for a dark corner of the case. Preserve the 3F Balanced control and the earlier default. Require matched walking and counter-facing measurements before expanding the service area.
 
 ## Phase 2B.3F · Arriving and settling in
 
